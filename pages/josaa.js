@@ -27,10 +27,7 @@ export default function JoSAA() {
       <div className="min-h-screen bg-[#fdf8f6] px-4 py-8">
         <div className="mx-auto max-w-md">
           <BackLink />
-          <p className="mt-4 text-xs font-extrabold uppercase tracking-[0.08em] text-[#B52326]">
-            Start here
-          </p>
-          <h1 className="mt-1 text-[clamp(24px,3.6vw,30px)] font-black leading-tight text-[#2f2320]">
+          <h1 className="mt-4 text-[clamp(24px,3.6vw,30px)] font-black leading-tight text-[#2f2320]">
             How JoSAA counselling works
           </h1>
           <div className="mt-4">

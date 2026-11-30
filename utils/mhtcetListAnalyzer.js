@@ -1,7 +1,8 @@
 /**
- * "Analyse & Improve Your List" for MHT-CET — the same critique as JoSAA's
- * (utils/listAnalyzer.js): tag each of the student's choices reach/match/
- * safety, score the list's overall balance, and recommend what's missing.
+ * "Analyse & Improve Your List" for MHT-CET: tag each of the student's
+ * choices reach/match/safety, score the list's overall balance, and
+ * recommend what's missing. (JoSAA's mock now shows High / Moderate / Low
+ * Chance cards instead; see components/MockResults.js.)
  *
  * Reuses `tagForRank` from utils/listAnalyzer.js (same REACH_RATIO/
  * MATCH_RATIO thresholds — no reason for MHT-CET to judge "reach" or "safety"
@@ -29,10 +30,8 @@ export function analyzeMhtcetList({ choices, catalog, rank }) {
   const nSafety = evaluated.filter((c) => c.tag === "safety").length;
   const tagged = nReach + nMatch + nSafety;
 
-  // Exact rubric from utils/listAnalyzer.js (ported from
-  // avanti-student-tutorial.html's resultsHTML()) — kept identical rather
-  // than re-derived, since it's a fixed scoring formula, not a JoSAA-specific
-  // decision.
+  // Exact rubric from avanti-student-tutorial.html's resultsHTML(), kept
+  // as is rather than re-derived, since it's a fixed scoring formula.
   let balanceScore = 20;
   if (nSafety >= 1) balanceScore += 35;
   if (nMatch >= 1) balanceScore += 25;

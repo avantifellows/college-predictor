@@ -1538,8 +1538,8 @@ const PredictedCollegesTable = ({
     return pickedData.filter((item) => getJeeExamType(item) === activeExam);
   }, [pickedData, josaaCollegeGroup, showJosaaCollegeGroupToggle]);
 
-  // Choice-builder order (utils/choiceScore.js), from the whole result set
-  // so a search or exam tab doesn't move the percentiles
+  // Choice-builder order (utils/choiceScore.js), worked out over the whole
+  // result set, so a search or exam tab doesn't change it
   const choiceScore = useMemo(() => {
     if (!choicePrefs || !branchParents) return null;
     return buildOrder(fullData, choicePrefs, branchParents);

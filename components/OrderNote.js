@@ -83,13 +83,12 @@ const OrderNote = ({ prefs, className = "" }) => {
         {before}
         {after !== undefined && (
           <>
-            NIRF{" "}
             <button
               type="button"
               onClick={openNirf}
-              className="font-bold text-[#B52326] underline underline-offset-2"
+              className="whitespace-nowrap font-bold text-[#B52326] underline underline-offset-2"
             >
-              (what is NIRF?)
+              What is NIRF?
             </button>
             {after}
           </>

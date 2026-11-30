@@ -38,7 +38,7 @@ const BUCKETS = [
   {
     tag: "reach",
     title: "Low Chance",
-    line: "Closed before your rank last year",
+    line: "Filled up before reaching your rank last year",
     box: "border-[#f0c9c9] bg-[#fdf4f3]",
     accent: "text-[#b52326]",
     badge: "bg-[#fbeeec] text-[#8f2e31]",
@@ -97,8 +97,30 @@ const ChanceCard = ({ bucket, items }) => {
 };
 
 // the one line on balance
-const feedbackFor = ({ nReach, nMatch, nSafety }) => {
+// the one line on balance. First the ORDER: a safe (High Chance) choice
+// placed above harder ones blocks them, since JoSAA never gives a seat
+// below the one you get. Then the mix of reach / match / safety.
+const feedbackFor = ({ evaluated, nReach, nMatch, nSafety }) => {
   if (nReach + nMatch + nSafety === 0) return null;
+  const safeAt = evaluated.findIndex(
+    (c, i) =>
+      c.tag === "safety" &&
+      evaluated.slice(i + 1).some((d) => d.tag === "match" || d.tag === "reach")
+  );
+  if (safeAt >= 0) {
+    const blocked = evaluated
+      .slice(safeAt + 1)
+      .filter((d) => d.tag === "match" || d.tag === "reach").length;
+    const n = safeAt + 1;
+    return {
+      tone: "border-[#f0c9c9] bg-[#fbeeec] text-[#8f2e31]",
+      text: `#${n} ${
+        evaluated[safeAt].institute
+      } is a safe choice placed above ${blocked} harder choice${
+        blocked === 1 ? "" : "s"
+      }. Once you get #${n}, JoSAA won't give you anything below it. Try moving it further down.`,
+    };
+  }
   if (nSafety === 0)
     return {
       tone: "border-[#f0c9c9] bg-[#fbeeec] text-[#8f2e31]",
@@ -197,8 +219,17 @@ const MockResults = ({
   const unrated = analysis.evaluated.filter((c) => !c.tag).length;
   const feedback = feedbackFor(analysis);
 
-  // Help me improve my list: the quiz, then 20 picks
-  const [prefs, setPrefs] = useState(null);
+  // Help me improve my list: the quiz, then 20 picks. Answers saved earlier
+  // (here or in the predictor's Help me choose) show their picks straight
+  // away, so a reload doesn't lose them.
+  const [prefs, setPrefs] = useState(() => {
+    try {
+      const saved = JSON.parse(window.localStorage.getItem(PREFS_KEY));
+      return saved?.interest && saved.workplace ? saved : null;
+    } catch {
+      return null;
+    }
+  });
   const [quizOpen, setQuizOpen] = useState(false);
   const [branchParents, setBranchParents] = useState(null);
   useEffect(() => {
@@ -206,14 +237,6 @@ const MockResults = ({
       .then((r) => (r.ok ? r.json() : {}))
       .then(setBranchParents)
       .catch(() => setBranchParents({}));
-  }, []);
-  const savedPrefs = useMemo(() => {
-    try {
-      const saved = JSON.parse(window.localStorage.getItem(PREFS_KEY));
-      return saved?.interest && saved.workplace ? saved : null;
-    } catch {
-      return null;
-    }
   }, []);
 
   // everything this student could be offered (not Low Chance), on the list
@@ -373,7 +396,7 @@ const MockResults = ({
         <ChoiceBuilder
           states={quizStates}
           branches={quizBranches}
-          initial={prefs || savedPrefs}
+          initial={prefs}
           onDone={onQuizDone}
           onClose={() => setQuizOpen(false)}
         />

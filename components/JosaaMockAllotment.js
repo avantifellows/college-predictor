@@ -100,70 +100,26 @@ export const ProfileChips = ({ profile }) => {
   );
 };
 
-// after locking, before Round 1: the three answers JoSAA asks after every
-// round, and when each one fits
-const SEAT_OPTIONS = [
+// The three answers JoSAA asks for after every round, and when each one
+// fits. Shown above the buttons in each round, where the student actually
+// chooses (flash card 4 and "How JoSAA works" teach them up front).
+const ROUND_OPTIONS = [
   {
     name: "Freeze",
-    tag: "Take this seat. You're done.",
-    what: "You accept the seat and leave the remaining rounds. Every other choice is dropped, even ones you ranked higher.",
+    what: "accept this seat and end your counselling here.",
     when: "it's your top choice, or a seat you're happy with and don't want to risk.",
   },
   {
     name: "Float",
-    tag: "Keep it, and try for better anywhere",
-    what: "You keep the seat but stay in the running for any choice you ranked above it, at any institute. If you're moved up, the old seat is released.",
+    what: "keep this seat, but try for anything higher on your list next round.",
     when: "you'd take a higher choice even at a different college.",
   },
   {
     name: "Slide",
-    tag: "Keep it, and try for a better branch here",
-    what: "You keep the seat but only move up to a higher-ranked branch at the same institute. Choices at other institutes are dropped.",
+    what: "keep this institute, but try for a better branch here next round.",
     when: "you like this college and only want a better branch in it.",
   },
 ];
-
-function OptionsStep({ count, onStart }) {
-  return (
-    <div className="mt-6">
-      <p className="text-center text-sm font-bold text-[#3d7a4a]">
-        ✓ {count} choices locked
-      </p>
-      <h2 className="mt-1 text-center text-2xl font-black text-[#2f2320]">
-        You have 3 options
-      </h2>
-      <p className="mt-1 text-center text-sm text-[#6d5550]">
-        Every time you&apos;re offered a seat, you pick one of these.
-      </p>
-      <div className="mt-5 grid gap-3 md:grid-cols-3">
-        {SEAT_OPTIONS.map((o) => (
-          <div
-            key={o.name}
-            className="flex flex-col rounded-2xl border border-[#eaded8] bg-white p-5"
-          >
-            <h3 className="text-2xl font-black text-[#2f2320]">{o.name}</h3>
-            <p className="mt-1 font-bold text-[#B52326]">{o.tag}</p>
-            <p className="mt-3 text-sm leading-relaxed text-[#4f403a]">
-              {o.what}
-            </p>
-            <p className="mt-auto rounded-xl bg-[#fdf8f6] px-3 py-2 pt-2 text-sm leading-relaxed text-[#4f403a]">
-              <b>Choose this when</b> {o.when}
-            </p>
-          </div>
-        ))}
-      </div>
-      <div className="mt-6 text-center">
-        <button
-          type="button"
-          onClick={onStart}
-          className="inline-flex items-center gap-2 rounded-[10px] bg-[#B52326] px-6 py-3 text-base font-black text-white transition hover:bg-[#9E1F22]"
-        >
-          Got it. Start Round 1 →
-        </button>
-      </div>
-    </div>
-  );
-}
 
 const defaultProfile = {
   category: "",
@@ -197,6 +153,9 @@ export function loadPersistedState() {
       ...defaultState,
       ...parsed,
       profile: { ...defaultProfile, ...parsed.profile },
+      // the "You have 3 options" screen is gone: a run saved there goes on
+      // to Round 1
+      ...(parsed.step === "options" ? { step: "simulate" } : {}),
     };
   } catch {
     return defaultState;
@@ -229,6 +188,14 @@ const JosaaMockAllotment = ({ onChangeExam }) => {
 
   // the flash cards reopened over a later step (header link)
   const [showCards, setShowCards] = useState(false);
+  useEffect(() => {
+    if (!showCards) return undefined;
+    const onKey = (e) => {
+      if (e.key === "Escape") setShowCards(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [showCards]);
   const [search, setSearch] = useState("");
   const [programType, setProgramType] = useState("all");
 
@@ -395,8 +362,9 @@ const JosaaMockAllotment = ({ onChangeExam }) => {
       locked: true,
       trail: [],
       frozen: false,
-      // what freeze, float and slide mean comes first, then Round 1
-      step: "options",
+      // straight to Round 1: freeze, float and slide are explained in each
+      // round, next to the buttons
+      step: "simulate",
     }));
   };
 
@@ -461,8 +429,8 @@ const JosaaMockAllotment = ({ onChangeExam }) => {
         JoSAA Mock Allotment
       </h1>
       <p className="mt-2 text-center text-sm text-[#6d5550]">
-        Fill your choices, lock them, then play the rounds: freeze, float or
-        slide, just as JoSAA runs them.
+        Fill your choices, lock them, then play the rounds, just as JoSAA runs
+        them.
       </p>
       <p className="mt-1 flex flex-wrap justify-center gap-x-4 gap-y-1 text-center">
         {onChangeExam && (
@@ -501,17 +469,34 @@ const JosaaMockAllotment = ({ onChangeExam }) => {
         </div>
       )}
 
+      {/* on a white sheet, like the Help me choose quiz: the dots and Skip
+          sat straight on the dimmed page before, over the menu bar on a
+          phone. Escape, the x and a click outside all close it. */}
       {showCards && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-[#2f2320]/55 p-4"
+          className="fixed inset-0 z-[60] flex items-end justify-center bg-[rgba(36,18,14,.55)] p-0 sm:items-center sm:p-4"
           onClick={() => setShowCards(false)}
         >
           <div
             role="dialog"
+            aria-modal="true"
             aria-label="How JoSAA works"
-            className="w-full max-w-md"
+            className="max-h-[92vh] w-full max-w-md overflow-y-auto rounded-t-[20px] bg-white p-4 shadow-[0_24px_56px_rgba(74,42,38,.16)] sm:rounded-[20px] sm:p-5"
             onClick={(e) => e.stopPropagation()}
           >
+            <div className="mb-3 flex items-center justify-between gap-3">
+              <h2 className="text-base font-black text-[#2f2320]">
+                How JoSAA works
+              </h2>
+              <button
+                type="button"
+                onClick={() => setShowCards(false)}
+                aria-label="Close"
+                className="flex h-8 w-8 items-center justify-center rounded-full border border-[#e0cdc6] text-[#5b4a45] transition hover:border-[#b52326]/60 hover:text-[#b52326]"
+              >
+                ×
+              </button>
+            </div>
             <JosaaFlashCards
               doneLabel="Back to the mock"
               onDone={() => setShowCards(false)}
@@ -521,17 +506,15 @@ const JosaaMockAllotment = ({ onChangeExam }) => {
         </div>
       )}
 
-      {state.step !== "intro" &&
-        state.step !== "simulate" &&
-        state.step !== "options" && (
-          <StepBar
-            current={state.step}
-            profileValid={profileValid}
-            choicesCount={state.choices.length}
-            locked={state.locked}
-            onSelect={setStep}
-          />
-        )}
+      {state.step !== "intro" && state.step !== "simulate" && (
+        <StepBar
+          current={state.step}
+          profileValid={profileValid}
+          choicesCount={state.choices.length}
+          locked={state.locked}
+          onSelect={setStep}
+        />
+      )}
 
       {transitionLabel && <LoadingCard label={transitionLabel} />}
 
@@ -573,7 +556,13 @@ const JosaaMockAllotment = ({ onChangeExam }) => {
           choices={state.choices}
           locked={state.locked}
           onBack={() => setStep("choices")}
-          onLock={() => runWithDelay("Locking your choices…", 900, lockChoices)}
+          onLock={() =>
+            runWithDelay(
+              "Locking your choices and running Round 1…",
+              1100,
+              lockChoices
+            )
+          }
           onProceed={() =>
             runWithDelay("Returning to your simulation…", 700, () =>
               setStep("simulate")
@@ -583,17 +572,6 @@ const JosaaMockAllotment = ({ onChangeExam }) => {
           onMoveUp={moveChoiceUp}
           onMoveDown={moveChoiceDown}
           onRemove={removeChoice}
-        />
-      )}
-
-      {!transitionLabel && state.step === "options" && (
-        <OptionsStep
-          count={state.choices.length}
-          onStart={() =>
-            runWithDelay("Running Round 1 allotment…", 1000, () =>
-              setStep("simulate")
-            )
-          }
         />
       )}
 
@@ -1184,19 +1162,14 @@ const SimulateStep = ({
       />
 
       {!finalRevealed && (
-        <div className="rounded-xl border border-[#eaded8] bg-[#fdf8f6] p-4 text-sm leading-6 text-[#4a3a36]">
-          <p>
-            <span className="font-black text-[#2f2320]">Freeze</span>: accept
-            this seat and end your counselling here.
-          </p>
-          <p>
-            <span className="font-black text-[#2f2320]">Float</span>: keep this
-            seat, but try for anything higher on your list next round.
-          </p>
-          <p>
-            <span className="font-black text-[#2f2320]">Slide</span>: keep this
-            institute, but try for a better branch here next round.
-          </p>
+        <div className="space-y-2 rounded-xl border border-[#eaded8] bg-[#fdf8f6] p-4 text-sm leading-6 text-[#4a3a36]">
+          {ROUND_OPTIONS.map((o) => (
+            <p key={o.name}>
+              <span className="font-black text-[#2f2320]">{o.name}</span>:{" "}
+              {o.what}{" "}
+              <span className="text-[#6d5550]">Choose it when {o.when}</span>
+            </p>
+          ))}
         </div>
       )}
 

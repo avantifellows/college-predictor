@@ -180,8 +180,9 @@ const closingRankOf = (r) => {
   return Number.isFinite(n) ? n : null;
 };
 
-// The plan for a student: a sort key from a seat's facts, and what it does
-// in words. Each key is compared low first; closing rank comes after it.
+// The plan for a student: a sort key from a seat's facts, and `line`, the
+// sentence the "Why this order" note shows for it. Each key is compared low
+// first; closing rank comes after it.
 //   x: { iit (0/1), nirf (overall Engineering rank or null), mine (in the
 //   student's branch), coding (CS) }
 // The college-first order, used wherever the college leads: consulting,
@@ -220,9 +221,8 @@ export const planFor = ({ interest, workplace, families, priority }) => {
 
   // Strictly branch first: every seat in it, by college, before any other
   // branch; then other branches by college
-  const branchFirst = (inBranch, name, line) => ({
+  const branchFirst = (inBranch, line) => ({
     line,
-    branchFirst: true,
     key: groups(
       (x) => inBranch(x) && iit30(x),
       (x) => inBranch(x) && nit30(x),
@@ -232,7 +232,6 @@ export const planFor = ({ interest, workplace, families, priority }) => {
       nit30,
       (x) => x.iit
     ),
-    summary: `${name} at IITs in the NIRF top 30, then at NITs in the top 30, then at other IITs, then at other NITs; only then other branches: IITs in the top 30, NITs in the top 30, other IITs, the rest.`,
   });
   const mine = (x) => x.mine;
   const wantsCs = families?.includes("cs");
@@ -240,16 +239,12 @@ export const planFor = ({ interest, workplace, families, priority }) => {
   if (workplace === "government")
     return {
       key: (x) => [1 - x.iit],
-      summary: "All IITs first, then NITs and other colleges.",
       line: "IITs are shown first, since you want a government job.",
     };
   // careers that hire mostly from the best-known campuses: the college-first
   // order, their branch first inside each group
   const collegeFirst = (line) => ({
     key: (x) => [collegeFirstGroup(x), x.mine ? 0 : 1],
-    summary:
-      "Any branch at IITs in the NIRF top 5, then the other top-10 IITs, then IITs ranked 11–30, then NITs in the top 30, then the rest" +
-      (hasBranch ? "; your branch first in each." : "."),
     line,
   });
   if (["consulting", "sales", "operations"].includes(interest))
@@ -280,8 +275,6 @@ export const planFor = ({ interest, workplace, families, priority }) => {
           collegeFirstGroup(x),
           x.mine ? 0 : 1,
         ],
-        summary:
-          "Your branch at IITs in the NIRF top 30 (top 5, then 6–10, then 11–30); then any branch at IITs in the top 5, the other top-10 IITs, IITs 11–30, NITs in the top 30, the rest; your branch first in each.",
         line,
         priorityLine: `${Branch} at the top 30 IITs is shown above other branches at the top 5 IITs.`,
       };
@@ -302,14 +295,11 @@ export const planFor = ({ interest, workplace, families, priority }) => {
         iit30,
         nit30
       ),
-      summary:
-        "CS at IITs in the NIRF top 10, then IITs ranked 11–30, then NITs in the top 30; then other branches the same way; then the rest.",
       line: "CS at the top IITs is shown first, since start-ups hire many coders from there.",
     };
   if (interest === "tech" && workplace === "company" && wantsCs)
     return branchFirst(
       (x) => x.coding,
-      "CS",
       "CS at good colleges is shown first, since you want a coding job."
     );
   if (interest === "tech")
@@ -319,13 +309,10 @@ export const planFor = ({ interest, workplace, families, priority }) => {
         (x) => x.coding && nit30(x),
         iit30
       ),
-      summary:
-        "CS at IITs in the NIRF top 30, then at NITs in the top 30, then other branches at top-30 IITs, then the rest.",
       line: "CS at the top IITs and NITs is shown first, since you want a coding job.",
     };
   if (interest === "research" && workplace === "university" && hasBranch)
     return {
-      branchFirst: true,
       key: groups(
         (x) => x.mine && iit30(x),
         (x) => x.mine && nit30(x),
@@ -334,8 +321,6 @@ export const planFor = ({ interest, workplace, families, priority }) => {
         nit30,
         (x) => x.iit
       ),
-      summary:
-        "Your branch at IITs in the NIRF top 30, then at NITs in the top 30, then at every other college, most competitive first; only then other branches: IITs in the top 30, NITs in the top 30, other IITs, the rest.",
       line: `${Branch} is shown first, since research builds on your subject.`,
     };
   if (interest === "research")
@@ -346,9 +331,6 @@ export const planFor = ({ interest, workplace, families, priority }) => {
         iit30,
         nit30
       ),
-      summary: hasBranch
-        ? "Your branch at IITs in the NIRF top 30, then at NITs in the top 30; then other branches the same way; then the rest."
-        : "IITs in the NIRF top 30, then NITs in the top 30, then the rest.",
       line: hasBranch
         ? `${Branch} at the top IITs and NITs is shown first, for the best labs and teachers.`
         : "Top IITs and NITs are shown first, for the best labs and teachers.",
@@ -356,7 +338,6 @@ export const planFor = ({ interest, workplace, families, priority }) => {
   if (interest === "core" && workplace === "company" && hasBranch)
     return branchFirst(
       mine,
-      "Your branch",
       `${Branch} is shown first, since core companies hire by branch.`
     );
   if (interest === "core")
@@ -367,16 +348,12 @@ export const planFor = ({ interest, workplace, families, priority }) => {
         iit30,
         (x) => x.iit
       ),
-      summary: hasBranch
-        ? "Your branch at IITs in the NIRF top 30, then at NITs in the top 30, then other branches at top-30 IITs, then other IITs, then the rest."
-        : "IITs in the NIRF top 30, then other IITs, then the rest.",
       line: hasBranch
         ? `${Branch} at the top IITs and NITs is shown first, since core companies recruit most there.`
         : "Top IITs are shown first, since core companies recruit most there.",
     };
   return {
     key: () => [],
-    summary: "Most competitive seats first, by closing rank.",
     line: "Harder-to-get seats are shown first, since you haven't picked a career yet.",
   };
 };
@@ -604,20 +581,28 @@ export const buildOrder = (rows, prefs, branchParents) => {
     if (!position.has(id)) position.set(id, i);
   });
   const key = (row) => [position.get(seatId(row)) ?? rows.length];
-  key.summary = plan.summary;
-  // no groups: closing rank alone (the two rules aside)
-  key.grouped = planKey({ iit: 0, nirf: null }).length > 0;
   return key;
 };
 
+// Their college-or-branch answer already matches what their career needs,
+// so there's no trade-off to point out: core engineering or a government
+// job (both hire by branch) with "the branch"; consulting, sales or
+// operations (all hire from top colleges) with "the college"
+const answerFitsCareer = ({ interest, workplace }, priority) =>
+  priority === "branch"
+    ? workplace === "government" || interest === "core"
+    : workplace !== "government" &&
+      ["consulting", "sales", "operations"].includes(interest);
+
 // The order in a few one-line steps, for the "Why this order" walk-through
 // shown with the list after the quiz. Each step is true of what buildOrder
-// does with these answers. A step's text may hold "{NIRF}", where the note
-// puts a "What is NIRF?" link.
+// does with these answers. A step's text may end with "{NIRF}", where the
+// note puts a "What is NIRF?" link.
 //   1  which wins, college or branch (or, with no branch picked, the
 //      career plan's line); where their answers conflict, what we did and
 //      why (resolvePriority)
-//   2  the trade-off between college and branch for their career, or the
+//   2  the trade-off between college and branch for their career (left out
+//      when their answer already fits their career), or the
 //      coding-without-CS conflict
 //   3  the top-10 IIT rule
 //   4  their states, when they picked any
@@ -661,7 +646,7 @@ export const explainOrder = (prefs) => {
         ? `Most coding jobs go to CS students, but you picked ${branch}, so ${branch} stays on top. Consider adding CS seats too.`
         : `Most coding jobs go to CS students, so CS is shown above ${branch} at the top colleges.`
     );
-  else if (priority && !conflict) {
+  else if (priority && !conflict && !answerFitsCareer(prefs, priority)) {
     const tradeoff =
       prefs.workplace === "government"
         ? "Government jobs are filled through exams like GATE, where your branch matters"
@@ -675,14 +660,12 @@ export const explainOrder = (prefs) => {
             sales: "Sales and marketing jobs care more about your college",
             operations: "Business operations jobs care more about your college",
           }[prefs.interest] || "College and branch both shape your career";
-    steps.push(`${tradeoff}, so there's a tradeoff. Choose carefully.`);
+    steps.push(`${tradeoff}, so there's a tradeoff.`);
   }
   steps.push(
     `${
-      branchSplit ? "Within your branch, and again for the rest, top" : "Top"
-    } 10 {NIRF} IITs are ranked above ${
-      branchSplit ? "" : "all "
-    }NITs and IIITs, because along with great placements, they also offer a strong alumni network and research environment.`
+      branchSplit ? "Within your branch, and again for the rest, IITs" : "IITs"
+    } in the NIRF top 10 are ranked above other colleges because along with great placements, they also have strong alumni networks. {NIRF}`
   );
   if (states.length)
     steps.push(

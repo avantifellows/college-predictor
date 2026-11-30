@@ -175,8 +175,8 @@ export const JOSAA_CARDS = [
     body: (
       <>
         <p>
-          Seats left empty after JoSAA are filled by CSAB in its own rounds,
-          usually late July to August.
+          Seats left empty at NITs, IIITs and GFTIs (not IITs) are filled by
+          CSAB in its own rounds, usually late July to August.
         </p>
         <div className="mt-4 rounded-2xl border border-[#eaded8] bg-[#fdf8f6] px-4 py-3.5">
           <p className="text-sm font-extrabold text-[#2f2320]">
