@@ -665,7 +665,7 @@ export const explainOrder = (prefs) => {
   steps.push(
     `${
       branchSplit ? "Within your branch, and again for the rest, IITs" : "IITs"
-    } in the NIRF top 10 are ranked above other colleges because along with great placements, they also have strong alumni networks. {NIRF}`
+    } in the NIRF top 10 are ranked above all NITs, IIITs and GFTIs, because along with great placements, they also have strong alumni networks. {NIRF}`
   );
   if (states.length)
     steps.push(
