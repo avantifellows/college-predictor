@@ -142,7 +142,7 @@ export default async function handler(req, res) {
     }
   }
 
-  // "See the full list of cutoffs": every cutoff for the student's profile,
+  // "Cutoffs for all colleges": every cutoff for the student's profile,
   // with no rank or score to compare. Only while none was given — a rank typed
   // later in Edit Filters turns the prediction back on.
   const fullList =

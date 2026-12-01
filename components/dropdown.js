@@ -88,6 +88,35 @@ const compactStyles = {
   }),
 };
 
+// dense: compact, squeezed for a phone toolbar row (JoSAA results' View
+// and Show beside the sort button)
+const denseStyles = {
+  ...compactStyles,
+  // the size of the toolbar's Help me choose button: 32px tall, 12px text
+  control: (provided, state) => ({
+    ...compactStyles.control(provided, state),
+    minHeight: "32px",
+    borderRadius: "10px",
+    borderWidth: "1.5px",
+    fontSize: "0.75rem",
+  }),
+  valueContainer: (provided) => ({ ...provided, padding: "0 0 0 0.5rem" }),
+  singleValue: (provided) => ({
+    ...customStyles.singleValue(provided),
+    marginLeft: 0,
+    marginRight: 0,
+  }),
+  dropdownIndicator: (provided) => ({
+    ...provided,
+    padding: "0 0.25rem",
+    svg: { width: 16, height: 16 },
+  }),
+  option: (provided, state) => ({
+    ...compactStyles.option(provided, state),
+    fontSize: "0.8125rem",
+  }),
+};
+
 const Dropdown = ({
   options,
   onChange,
@@ -112,6 +141,7 @@ const Dropdown = ({
   // several choices: selectedValue is then an array of values
   isMulti = false,
   compact = false,
+  dense = false,
 }) => {
   const [isOpen, setIsOpen] = React.useState(false);
   return (
@@ -121,7 +151,9 @@ const Dropdown = ({
       isDisabled={isDisabled}
       isClearable={isClearable}
       isSearchable={isSearchable}
-      styles={compact ? compactStyles : customStyles}
+      styles={
+        dense ? denseStyles : compact ? compactStyles : customStyles
+      }
       isMulti={isMulti}
       closeMenuOnSelect={!isMulti}
       instanceId={useId()}

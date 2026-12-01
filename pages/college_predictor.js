@@ -5,6 +5,7 @@ import PredictedCollegeTables from "../components/PredictedCollegeTables";
 import PredictorFaq from "../components/PredictorFaq";
 import PredictorInputsSummary from "../components/PredictorInputsSummary";
 import Head from "next/head";
+import { dataSourceLine } from "../utils/dataSource";
 import Fuse from "fuse.js";
 import examConfigs from "../examConfig";
 import { debounce } from "lodash";
@@ -297,13 +298,15 @@ const CollegePredictor = () => {
     }
   }, [router.isReady, router.query]); // Removed fetchData from here, will be called by debouncedRouterPush or initial useEffect
 
-  // "See the full list of cutoffs" from the form: the same rule the API uses
+  // "Cutoffs for all colleges" from the form: the same rule the API uses
   const isFullList =
     queryObject.view === "full" &&
     !queryObject.rank &&
     !queryObject.mainRank &&
     !queryObject.advRank &&
     !queryObject.scores;
+  // "Based on JoSAA 2025 round 5 official data" (utils/dataSource)
+  const sourceLine = dataSourceLine(queryObject.exam, fullData);
 
   // Check for TGEAPCET disclaimer conditions
   const showTSEAPERTDisclaimer =
@@ -355,15 +358,25 @@ const CollegePredictor = () => {
               ? `All ${queryObject.exam || ""} cutoffs`
               : "College Predictor Results"}
           </h1>
-          {isFullList && (
+          {sourceLine && (
             <p className="mx-auto mb-4 max-w-2xl text-center text-sm leading-6 text-[#6d5550]">
-              Every college and course for your selection, with the rank or
-              score it closed at. Use Edit inputs to add your rank and see only
-              the ones within reach.
+              {sourceLine}
             </p>
           )}
 
           <PredictorInputsSummary query={queryObject} />
+
+          {queryObject.exam === "JoSAA" && (
+            <div className="-mt-1 mb-5 flex justify-center">
+              <Link
+                href="/mock-allotment?exam=josaa"
+                className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-[10px] bg-[#B52326] px-6 py-3 text-[15px] font-bold text-white shadow-[0_1px_2px_rgba(74,42,38,0.05)] transition hover:-translate-y-px hover:bg-[#9E1F22] active:translate-y-0 active:bg-[#8A1B1E]"
+              >
+                Try a mock JoSAA counselling
+                <span aria-hidden="true">→</span>
+              </Link>
+            </div>
+          )}
 
           {/* TGEAPCET Disclaimer - Shows when EWS or OU is selected */}
           {showTSEAPERTDisclaimer && (

@@ -25,6 +25,7 @@ import {
   compareKeys,
 } from "../utils/choiceScore";
 import { collegeFilterOption, shortCollegeName } from "../utils/collegeSearch";
+import { dataSourceLine } from "../utils/dataSource";
 import Dropdown from "./dropdown";
 import { fmtSalary } from "./collegeShared";
 
@@ -1495,22 +1496,11 @@ const PredictedCollegesTable = ({
       Array.from(new Set(fullData.map((r) => r["Institute"])))
         .filter(Boolean)
         .sort()
+        // every college shown the same way, by its full JoSAA name; the
+        // short name students use ("NIT Trichy") stays searchable
         .map((c) => ({ value: c, label: c, short: shortCollegeName(c) })),
     [fullData]
   );
-  // the short name students use on top, the full JoSAA name under it; once
-  // chosen, the short name alone
-  const formatCollegeOption = (o, { context }) =>
-    context === "value" ? (
-      o.short || o.label
-    ) : o.short ? (
-      <span>
-        <span className="block font-bold">{o.short}</span>
-        <span className="block text-xs opacity-75">{o.label}</span>
-      </span>
-    ) : (
-      o.label
-    );
   const pickedData = useMemo(() => {
     if (!isCombinedJosaaExam) return data;
     return data.filter(
@@ -1887,7 +1877,6 @@ const PredictedCollegesTable = ({
         selectedValue={pickCollege}
         onChange={(o) => setPickCollege(o?.value ?? null)}
         filterOption={collegeFilterOption}
-        formatOptionLabel={formatCollegeOption}
         placeholder="All colleges"
         isClearable
         menuAtPageLevel
@@ -1921,15 +1910,18 @@ const PredictedCollegesTable = ({
   );
   // View: default (closing rank) or custom (the choice builder's order;
   // with no answers yet, choosing it opens the builder)
-  const renderViewSelect = (tourId) => (
+  const renderViewSelect = (tourId, dense = false) => (
     <label
       data-tour={tourId}
-      className="flex items-center gap-1.5 whitespace-nowrap font-semibold"
+      className={`flex items-center whitespace-nowrap font-semibold ${
+        dense ? "gap-1" : "gap-1.5"
+      }`}
     >
       View
-      <div className="w-[118px]">
+      <div className={dense ? "w-[82px]" : "w-[118px]"}>
         <Dropdown
           compact
+          dense={dense}
           isSearchable={false}
           options={[
             { value: "default", label: "Default" },
@@ -1975,6 +1967,8 @@ const PredictedCollegesTable = ({
   // Phones: every filter (exam, college, branch, state) sits in one window
   // behind a "Filter this table" button, to keep the page short
   const [filtersOpen, setFiltersOpen] = useState(false);
+  // phones: the sort options sheet (JoSAA)
+  const [sortOpen, setSortOpen] = useState(false);
   const activeFilters =
     (josaaCollegeGroup !== "all" ? 1 : 0) +
     (pickCollege ? 1 : 0) +
@@ -2424,6 +2418,25 @@ const PredictedCollegesTable = ({
     { value: nirfRankColumnKey, label: "NIRF rank", order: "asc" },
     { value: salaryColumnKey, label: "Median salary", order: "desc" },
   ];
+  const phoneSortOptions = PHONE_SORTS.filter(
+    (o) => o.value !== "choice" || (choicePrefs && isCombinedJosaaExam)
+  );
+  const currentSortKey = sortConfig?.key || rankColumnKey;
+  // the combined JoSAA list: an icon beside View and Show, opening a sheet
+  const renderPhoneSortButton = () => (
+    <button
+      type="button"
+      data-tour="sort-phone"
+      onClick={() => setSortOpen(true)}
+      aria-label={`Sort: ${
+        phoneSortOptions.find((o) => o.value === currentSortKey)?.label ||
+        "Closing rank"
+      }`}
+      className="flex h-8 w-8 flex-none items-center justify-center rounded-[10px] border-[1.5px] border-[#B52326] bg-[#fbeeec] text-[#B52326] hover:bg-[#f6dcd8]"
+    >
+      <ArrowUpDown size={15} />
+    </button>
+  );
   const renderPhoneSort = () => (
     <label
       data-tour="sort-phone"
@@ -2438,9 +2451,7 @@ const PredictedCollegesTable = ({
         }}
         className="rounded-lg border border-[#d8c7c1] bg-white px-1.5 py-1 text-xs font-bold text-[#2f2320] focus:border-[#B52326] focus:outline-none"
       >
-        {PHONE_SORTS.filter(
-          (o) => o.value !== "choice" || (choicePrefs && isCombinedJosaaExam)
-        ).map((o) => (
+        {phoneSortOptions.map((o) => (
           <option key={o.value} value={o.value}>
             {o.label}
           </option>
@@ -2534,6 +2545,8 @@ const PredictedCollegesTable = ({
 
     // the combined JoSAA list says this inside its FAQ instead
     if (isCombinedJosaaExam) return null;
+    // the results title's source line says this (utils/dataSource)
+    if (dataSourceLine(exam, fullData)) return null;
     if (isJosaaExam) {
       return (
         // the rows' closing ranks are JoSAA 2025 round 5 (checked against
@@ -2629,7 +2642,8 @@ const PredictedCollegesTable = ({
                 {/* Year + round caption. NEET states the round too, because round depth is not
                     comparable across states; other exams show the year alone. Both read the data
                     rather than hardcoding a year, so they self-correct for the next cycle. */}
-                {isNeet && neetRoundNote ? (
+                {/* the results title's source line says this (utils/dataSource) */}
+                {dataSourceLine(exam, fullData) ? null : isNeet && neetRoundNote ? (
                   <p className="mt-1 text-xs text-[#6d5550]">
                     Cutoffs from: {neetRoundNote}
                   </p>
@@ -2658,14 +2672,15 @@ const PredictedCollegesTable = ({
       )}
       {isCombinedJosaaExam && fullData.length > 0 && (
         <>
-          {/* phones: View and Show on a line of their own */}
+          {/* phones: View on the left, Show flush right */}
           <div className="mb-1 flex items-center justify-between gap-2 text-xs text-[#2f2320] sm:hidden">
-            {renderViewSelect("view-toggle")}
-            <label className="flex items-center gap-1.5 whitespace-nowrap font-semibold">
+            {renderViewSelect("view-toggle", true)}
+            <label className="flex items-center gap-1 whitespace-nowrap font-semibold">
               Show
-              <div className="w-[84px]">
+              <div className="w-[58px]">
                 <Dropdown
                   compact
+                  dense
                   isSearchable={false}
                   options={[25, 50, 100, "all"].map((n) => ({
                     value: String(n),
@@ -2714,15 +2729,25 @@ const PredictedCollegesTable = ({
                 {renderChoiceButton("choice-cta-desktop")}
                 {renderViewSelect("view-toggle-desktop")}
               </div>
+              <div className="sm:hidden">
+                {supportsSalarySort && renderPhoneSortButton()}
+              </div>
               <button
                 type="button"
                 onClick={() => setFiltersOpen(true)}
-                className="flex flex-none items-center gap-1 whitespace-nowrap rounded-lg border-[1.5px] border-[#B52326] bg-[#fbeeec] px-2.5 py-1 text-xs font-extrabold text-[#B52326] sm:hidden"
+                aria-label={
+                  activeFilters > 0
+                    ? `Filter (${activeFilters} on)`
+                    : "Filter"
+                }
+                className="relative flex h-8 w-8 flex-none items-center justify-center rounded-[10px] border-[1.5px] border-[#B52326] bg-[#fbeeec] text-[#B52326] hover:bg-[#f6dcd8] sm:hidden"
               >
-                <SlidersHorizontal size={14} />
-                Filter
+                <SlidersHorizontal size={15} />
                 {activeFilters > 0 && (
-                  <span className="flex h-4 min-w-[16px] items-center justify-center rounded-full bg-[#B52326] px-1 text-[10px] text-white">
+                  <span
+                    aria-hidden="true"
+                    className="absolute -right-1.5 -top-1.5 flex h-4 min-w-[16px] items-center justify-center rounded-full bg-[#B52326] px-1 text-[10px] font-extrabold text-white ring-2 ring-white"
+                  >
                     {activeFilters}
                   </span>
                 )}
@@ -2732,9 +2757,9 @@ const PredictedCollegesTable = ({
                   type="button"
                   onClick={downloadCsv}
                   aria-label="Download"
-                  className="inline-flex flex-none items-center gap-1 whitespace-nowrap rounded-lg border-[1.5px] border-[#B52326] bg-[#B52326] px-2 py-1.5 text-xs font-bold text-white hover:bg-[#9E1F22] sm:gap-1.5 sm:px-2.5 sm:text-sm"
+                  className="inline-flex h-8 w-8 flex-none items-center justify-center whitespace-nowrap rounded-[10px] border-[1.5px] border-[#B52326] bg-[#B52326] text-xs font-bold text-white hover:bg-[#9E1F22] sm:h-auto sm:w-auto sm:gap-1.5 sm:rounded-lg sm:px-2.5 sm:py-1.5 sm:text-sm"
                 >
-                  <Download size={14} />
+                  <Download size={15} />
                   <span className="hidden sm:inline">Download</span>
                 </button>
               )}
@@ -2768,6 +2793,58 @@ const PredictedCollegesTable = ({
       )}
       {isCombinedJosaaExam && sortConfig?.key === "choice" && choicePrefs && (
         <OrderNote prefs={choicePrefs} className="mb-3" />
+      )}
+      {sortOpen && (
+        <div
+          className="fixed inset-0 z-[60] flex items-end justify-center bg-[rgba(36,18,14,.55)] sm:hidden"
+          onClick={() => setSortOpen(false)}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Sort this list"
+            onClick={(e) => e.stopPropagation()}
+            className="w-full rounded-t-[20px] bg-white p-5 text-left shadow-[0_24px_56px_rgba(74,42,38,.16)]"
+          >
+            <div className="mb-3 flex items-center justify-between">
+              <h2 className="font-['Lato',sans-serif] text-xl font-black text-[#2f2320]">
+                Sort by
+              </h2>
+              <button
+                type="button"
+                onClick={() => setSortOpen(false)}
+                aria-label="Close"
+                className="rounded-lg p-1 text-[#7a635d] hover:bg-[#f3dcd8]"
+              >
+                <X size={20} />
+              </button>
+            </div>
+            <div className="flex flex-col gap-2">
+              {phoneSortOptions.map((o) => {
+                const on = o.value === currentSortKey;
+                return (
+                  <button
+                    key={o.value}
+                    type="button"
+                    aria-pressed={on}
+                    onClick={() => {
+                      setSortConfig({ key: o.value, order: o.order || "asc" });
+                      setSortOpen(false);
+                    }}
+                    className={`flex min-h-[48px] items-center justify-between rounded-xl border-[1.5px] px-4 text-[15px] font-bold transition ${
+                      on
+                        ? "border-[#B52326] bg-[#B52326] text-white"
+                        : "border-[#e0cdc6] bg-[#fffdfa] text-[#2f2320] hover:border-[#B52326]"
+                    }`}
+                  >
+                    {o.label}
+                    {on && <span aria-hidden="true">✓</span>}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </div>
       )}
       {filtersOpen && (
         <div
@@ -2902,7 +2979,7 @@ const PredictedCollegesTable = ({
             </table>
           </div>
           <div className="sm:hidden">
-            {supportsSalarySort && renderPhoneSort()}
+            {supportsSalarySort && !isCombinedJosaaExam && renderPhoneSort()}
             <div className="space-y-2.5">{renderCards()}</div>
           </div>
         </div>

@@ -124,3 +124,72 @@ export function matchesQuery(haystack, query) {
 /** react-select filterOption using the same rules (for Dropdown). */
 export const selectFilter = (option, input) =>
   matchesQuery(`${option.label ?? ""} ${option.data?.keywords ?? ""}`, input);
+
+// edit distance (two swapped letters count as one edit: "indain"),
+// stopping early once it passes `max`
+const withinEdits = (a, b, max) => {
+  if (Math.abs(a.length - b.length) > max) return false;
+  let before = null;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let rowMin = i;
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(
+        prev[j] + 1,
+        cur[j - 1] + 1,
+        prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)
+      );
+      if (
+        before &&
+        i > 1 &&
+        j > 1 &&
+        a[i - 1] === b[j - 2] &&
+        a[i - 2] === b[j - 1]
+      )
+        cur[j] = Math.min(cur[j], before[j - 2] + 1);
+      rowMin = Math.min(rowMin, cur[j]);
+    }
+    if (rowMin > max) return false;
+    before = prev;
+    prev = cur;
+  }
+  return prev[b.length] <= max;
+};
+
+// a typed word against a name's words, forgiving typos: 1 edit from 4
+// letters, 2 from 8 ("warangl", "rourkella", "tiruchirapalli"); a word
+// still being typed matches the start of a longer one ("bhubanes")
+const fuzzyWordHits = (words, w) => {
+  if (w.length < 4) return false;
+  const max = w.length >= 8 ? 2 : 1;
+  return words.some(
+    (x) =>
+      withinEdits(w, x, max) ||
+      (x.length > w.length && withinEdits(w, x.slice(0, w.length), max))
+  );
+};
+
+/**
+ * Like matchesQuery, but a word that matches nowhere exactly may match a
+ * name word with a typo or two. Aliases still apply ("nit warangl").
+ */
+export function fuzzyMatchesQuery(haystack, query) {
+  const terms = queryTerms(query);
+  if (terms.length === 0) return true;
+  const plain = plainText(
+    Array.isArray(haystack) ? haystack.join(" ") : haystack
+  );
+  const hay = ` ${plain} `;
+  const words = plain.split(" ");
+  return terms.every((alts) =>
+    alts.some((a) => termHits(hay, a) || fuzzyWordHits(words, a))
+  );
+}
+
+/** react-select filterOption: selectFilter, forgiving typos. */
+export const fuzzySelectFilter = (option, input) =>
+  fuzzyMatchesQuery(
+    `${option.label ?? ""} ${option.data?.keywords ?? ""}`,
+    input
+  );
