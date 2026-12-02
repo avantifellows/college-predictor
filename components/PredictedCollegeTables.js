@@ -2643,7 +2643,8 @@ const PredictedCollegesTable = ({
                     comparable across states; other exams show the year alone. Both read the data
                     rather than hardcoding a year, so they self-correct for the next cycle. */}
                 {/* the results title's source line says this (utils/dataSource) */}
-                {dataSourceLine(exam, fullData) ? null : isNeet && neetRoundNote ? (
+                {dataSourceLine(exam, fullData) ? null : isNeet &&
+                  neetRoundNote ? (
                   <p className="mt-1 text-xs text-[#6d5550]">
                     Cutoffs from: {neetRoundNote}
                   </p>
@@ -2736,9 +2737,7 @@ const PredictedCollegesTable = ({
                 type="button"
                 onClick={() => setFiltersOpen(true)}
                 aria-label={
-                  activeFilters > 0
-                    ? `Filter (${activeFilters} on)`
-                    : "Filter"
+                  activeFilters > 0 ? `Filter (${activeFilters} on)` : "Filter"
                 }
                 className="relative flex h-8 w-8 flex-none items-center justify-center rounded-[10px] border-[1.5px] border-[#B52326] bg-[#fbeeec] text-[#B52326] hover:bg-[#f6dcd8] sm:hidden"
               >

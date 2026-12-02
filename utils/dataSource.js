@@ -40,11 +40,7 @@ const distinct = (rows, keys) => {
   const key = keys.find((k) => rows.some((r) => r?.[k] != null && r[k] !== ""));
   if (!key) return [];
   return [
-    ...new Set(
-      rows
-        .map((r) => String(r?.[key] ?? "").trim())
-        .filter(Boolean)
-    ),
+    ...new Set(rows.map((r) => String(r?.[key] ?? "").trim()).filter(Boolean)),
   ];
 };
 
@@ -59,9 +55,7 @@ export function dataSourceLine(exam, rows = []) {
   const round =
     src.round ||
     (rounds.length === 1 ? rounds[0].replace(/^Round\b/, "round") : "");
-  const head = [src.name, years.join(" and "), round]
-    .filter(Boolean)
-    .join(" ");
+  const head = [src.name, years.join(" and "), round].filter(Boolean).join(" ");
   return `Based on ${head} official data${
     rounds.length > 1 ? " (all rounds)" : ""
   }`;

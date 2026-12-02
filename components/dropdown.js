@@ -151,9 +151,7 @@ const Dropdown = ({
       isDisabled={isDisabled}
       isClearable={isClearable}
       isSearchable={isSearchable}
-      styles={
-        dense ? denseStyles : compact ? compactStyles : customStyles
-      }
+      styles={dense ? denseStyles : compact ? compactStyles : customStyles}
       isMulti={isMulti}
       closeMenuOnSelect={!isMulti}
       instanceId={useId()}
