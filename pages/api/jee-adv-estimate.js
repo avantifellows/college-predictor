@@ -9,16 +9,11 @@
 // (2024 left out: its curve was an outlier). Marks past the published
 // tables, and PwD categories (CRL-PwD has 3-4 points; category-PwD lists
 // aren't published), get no estimate — the student enters the rank.
-import { ADV_MAX_MARKS, advYearsOnScale } from "../../utils/jeeAdvMarks";
-
-// the JoSAA form's category label -> the report's rank list
-const LIST = {
-  OPEN: "CRL",
-  EWS: "GEN-EWS",
-  "OBC-NCL": "OBC-NCL",
-  SC: "SC",
-  ST: "ST",
-};
+import {
+  ADV_MAX_MARKS,
+  ADV_RANK_LIST as LIST,
+  advYearsOnScale,
+} from "../../utils/jeeAdvMarks";
 
 const rangeFor = (points, marks) => {
   // points: [rank, marks] by rank ascending, marks never rising
