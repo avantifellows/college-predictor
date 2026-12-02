@@ -3,7 +3,7 @@ import dynamic from "next/dynamic";
 import { josaaPaperOf } from "../examConfig";
 import { categoryRankToMarks } from "../utils/jeeMainModel";
 import { ADV_MAX_MARKS, advRankToMarks } from "../utils/jeeAdvMarks";
-import { fuzzySelectFilter } from "../utils/search";
+import { matchesCollege, shortCollegeName } from "../utils/collegeSearch";
 
 const Dropdown = dynamic(() => import("./dropdown"), { ssr: false });
 
@@ -46,6 +46,13 @@ const tidyName = (name) =>
     .replace(/\s+\)/g, ")")
     .replace(/\s{2,}/g, " ")
     .trim();
+
+// the results table's college search (utils/collegeSearch: aliases, even
+// half-typed ones like "iit kg" or "mnn", short names like "NIT Trichy",
+// and typos), plus the state, so "nit odisha" finds Rourkela
+const collegeFilter = (option, input) =>
+  matchesCollege(`${option.label} ${option.data?.keywords ?? ""}`, input) ||
+  (!!option.data?.short && matchesCollege(option.data.short, input));
 
 const JosaaTargetCutoff = ({ formData, labelClass }) => {
   const { category, gender, program, homeState, qualifiedJeeAdv } = formData;
@@ -100,6 +107,7 @@ const JosaaTargetCutoff = ({ formData, labelClass }) => {
           value: r["College ID"],
           label: r.Institute,
           keywords: r.State || "",
+          short: shortCollegeName(r.Institute),
         });
     }
     return [...byId.values()].sort((a, b) => a.label.localeCompare(b.label));
@@ -180,7 +188,7 @@ const JosaaTargetCutoff = ({ formData, labelClass }) => {
             placeholder={rows ? "Type to search…" : "Loading…"}
             isDisabled={!rows}
             hideValueWhileSearching
-            filterOption={fuzzySelectFilter}
+            filterOption={collegeFilter}
             className="w-full"
           />
         </div>
