@@ -29,6 +29,24 @@ const parseRank = (v) => {
 
 const fmt = (n) => Number(n).toLocaleString("en-IN");
 
+// JEE Main marks for a rank move from shift to shift (99 percentile took
+// ~148-203 across the 2025 shifts), so the JEE Main score is a range: the
+// estimate to 10 above it, never past 300. Near the top the curve saturates
+// (every rank of ~150 or better reads 300/300, where 2025's toppers scored
+// ~270-285), so an estimate of 270 or more is shown as "270+".
+const MAIN_RANGE = 10;
+const MAIN_TOP = 270;
+const MAIN_MAX = 300;
+
+// some programme names carry stray spaces ("( Artificial Intelligence"),
+// which sort them above their siblings: tidy them for the label and sort
+const tidyName = (name) =>
+  String(name)
+    .replace(/\(\s+/g, "(")
+    .replace(/\s+\)/g, ")")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+
 const JosaaTargetCutoff = ({ formData, labelClass }) => {
   const { category, gender, program, homeState, qualifiedJeeAdv } = formData;
   const [rows, setRows] = useState(null);
@@ -94,8 +112,8 @@ const JosaaTargetCutoff = ({ formData, labelClass }) => {
         .map((r) => r["Academic Program Name"])
     );
     return [...names]
-      .sort((a, b) => a.localeCompare(b))
-      .map((b) => ({ value: b, label: b }));
+      .map((b) => ({ value: b, label: tidyName(b) }))
+      .sort((a, b) => a.label.localeCompare(b.label));
   }, [rows, collegeId]);
 
   const result = useMemo(() => {
@@ -122,7 +140,12 @@ const JosaaTargetCutoff = ({ formData, labelClass }) => {
         exam === "JEE Advanced"
           ? advRankToMarks(category, best.rank.n)
           : categoryRankToMarks(category, best.rank.n);
-      if (est) score = est.marks;
+      if (est && exam === "JEE Advanced") score = `~${est.marks}`;
+      else if (est)
+        score =
+          est.marks >= MAIN_TOP
+            ? `${MAIN_TOP}+`
+            : `${est.marks}–${Math.min(est.marks + MAIN_RANGE, MAIN_MAX)}`;
       else
         scoreNote = /pwd/i.test(category)
           ? "Marks estimates aren't available for PwD categories."
@@ -133,7 +156,7 @@ const JosaaTargetCutoff = ({ formData, labelClass }) => {
       rank: best.rank,
       score,
       scoreNote,
-      maxMarks: exam === "JEE Advanced" ? ADV_MAX_MARKS : 300,
+      maxMarks: exam === "JEE Advanced" ? ADV_MAX_MARKS : MAIN_MAX,
       female: best.row.Gender === "Female-only (including Supernumerary)",
       quota: best.row.Quota,
     };
@@ -187,7 +210,7 @@ const JosaaTargetCutoff = ({ formData, labelClass }) => {
               </p>
               {result.score !== null ? (
                 <p className="mt-1 font-['Lato',sans-serif] text-[32px] font-black leading-tight text-[#B52326]">
-                  ~{result.score}
+                  {result.score}
                   <span className="text-lg font-bold text-[#7a6159]">
                     {" "}
                     / {result.maxMarks}
@@ -217,6 +240,9 @@ const JosaaTargetCutoff = ({ formData, labelClass }) => {
               : ""}
             . The score is our estimate of the marks that reached that rank —
             treat it as a guide, since cutoffs move every year.
+            {result.exam === "JEE Main" &&
+              result.score !== null &&
+              " JEE Main marks for the same rank vary with how hard your shift's paper is, so it's shown as a range."}
           </p>
         </div>
       )}
