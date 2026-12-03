@@ -5,6 +5,7 @@ import { useRouter } from "next/router";
 import Head from "next/head";
 import dynamic from "next/dynamic";
 import TneaScoreCalculator from "../components/TneaScoreCalculator";
+import JosaaTargetCutoff from "../components/JosaaTargetCutoff";
 import CuetScoreInput from "../components/CuetScoreInput";
 import { readProfile, profileDefaultsForFields } from "../utils/portalSession";
 import BackLink from "../components/BackLink";
@@ -125,7 +126,8 @@ const ExamForm = () => {
   const [rankError, setRankError] = useState("");
   const [primaryInputError, setPrimaryInputError] = useState("");
   const [rankMode, setRankMode] = useState("estimate");
-  // "mine" = colleges for my rank / marks, "full" = every cutoff (design's gate)
+  // "mine" = colleges for my rank / marks, "full" = every cutoff (design's
+  // gate), "target" = one college + branch's cutoff (JoSAA)
   const [view, setView] = useState(null);
   // stream -> exam -> counselling (utils/predictorRoutes); the counselling
   // names the examConfigs key held in selectedExam
@@ -183,7 +185,12 @@ const ExamForm = () => {
   useEffect(() => {
     const key = router.isReady && router.query.exam;
     if (!key || !examConfigs[key] || !examsById || counselling) return;
-    const route = routeForKey(String(key), examsById, router.query.examId);
+    const route = routeForKey(
+      String(key),
+      examsById,
+      router.query.examId,
+      router.query.stream
+    );
     if (!route) return;
     setStream(route.stream);
     setRouteExam(route.exam);
@@ -524,7 +531,7 @@ const ExamForm = () => {
     );
   };
 
-  // "See the full list of cutoffs": the profile fields only, no rank, so the
+  // "Cutoffs for all colleges": the profile fields only, no rank, so the
   // results list every cutoff (the API's view=full).
   const handleFullListSubmit = () => {
     const query = { exam: formData.exam, code: formData.code, view: "full" };
@@ -1149,12 +1156,12 @@ const ExamForm = () => {
   // name what the counselling takes: JoSAA ranks or marks, the rest one
   // input, a rank or a score
   const mineLabel = isJosaa
-    ? "See colleges for my rank / marks"
+    ? "Colleges for my score"
     : config?.scoreInput ||
       selectedExam === "TNEA" ||
       /score|marks/i.test(primaryInputConfig.label)
-    ? "See colleges for my score"
-    : "See colleges for my rank";
+    ? "Colleges for my score"
+    : "Colleges for my rank";
   const submitDisabled =
     view === "full"
       ? hasMissingConfiguredFields()
@@ -1272,6 +1279,15 @@ const ExamForm = () => {
                     >
                       {mineLabel}
                     </button>
+                    {isJosaa && (
+                      <button
+                        type="button"
+                        onClick={() => setView("target")}
+                        className={gateButtonClass(view === "target")}
+                      >
+                        Cutoff for a specific college
+                      </button>
+                    )}
                     <button
                       type="button"
                       onClick={() => {
@@ -1281,7 +1297,7 @@ const ExamForm = () => {
                       }}
                       className={gateButtonClass(view === "full")}
                     >
-                      See the full list of cutoffs
+                      Cutoffs for all colleges
                     </button>
                   </div>
                 </div>
@@ -1292,6 +1308,20 @@ const ExamForm = () => {
                   {isJosaa ? renderJosaaInputs() : renderSingleInput()}
                 </div>
               )}
+
+              {showGate &&
+                isJosaa &&
+                view === "target" &&
+                (josaaFieldsReady ? (
+                  <JosaaTargetCutoff
+                    formData={formData}
+                    labelClass={fieldLabelClass}
+                  />
+                ) : (
+                  <p className="text-left text-sm text-[#8f2e31]">
+                    Please fill all the required fields above.
+                  </p>
+                ))}
 
               {showGate && view === "full" && hasMissingConfiguredFields() && (
                 <p className="text-left text-sm text-[#8f2e31]">

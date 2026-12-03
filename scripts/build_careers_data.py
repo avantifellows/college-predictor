@@ -104,6 +104,16 @@ CAREER_BRANCH = {
     "Renewable Energy (Solar/Wind)": "ENERGYENG",
     "Speech-Language Pathology": "AUDI",
     "Sports Coaching and Athletics": "PHYSED",
+    # sports careers (Nov 2026): Sports Coaching and Athletics keeps the
+    # PHYSED branch link (first in the sheet); the rest pin to the branch
+    # whose degree leads there
+    "Sports Science and Exercise Physiology": "PHYSED",
+    "Physical Education Teaching": "PHYSED",
+    "Professional Athlete (Sports Quota and Khelo India)": "PHYSED",
+    "Sports Management": "MBA",
+    "Sports Journalism and Broadcasting": "JOURNAL",
+    "Sports Psychology": "PSYCH",
+    "Sports Analytics and Performance Analysis": "STATISTICS",
     "Surveying": "CIVILENG",
     "Technical/Content Writing": "ENGLISH",
     "Translation and Interpretation": "ENGLISH",
@@ -135,6 +145,22 @@ CAREER_EXAMS = {
     # undergraduate routes the cutoff tables don't carry
     "Business Administration (BBA / MBA)": ["cuet-ug", "jipmat", "nmims-npat"],
     "Philosophy": ["cuet-ug"],
+    # ICAI's own levels, after Class 12 (Inter also direct after a degree)
+    "Chartered Accountancy (CA)": ["ca-foundation", "ca-inter"],
+    # UPSC's own exam; every state PSC's names this career on its page
+    "Public Administration (Civil Services)": ["upsc-cse"],
+}
+
+# the Sports domain on the Careers menu
+SPORTS_CAREERS = {
+    "Physical Education Teaching",
+    "Professional Athlete (Sports Quota and Khelo India)",
+    "Sports Analytics and Performance Analysis",
+    "Sports Coaching and Athletics",
+    "Sports Journalism and Broadcasting",
+    "Sports Management",
+    "Sports Psychology",
+    "Sports Science and Exercise Physiology",
 }
 
 RIASEC = ["R", "I", "A", "S", "E", "C"]
@@ -476,7 +502,7 @@ ACRONYMS = {
 }
 
 
-SUBUNIT = re.compile(r"^(Faculty of Agricultural|Institute of Agricultural Sciences|Palli Siksha)", re.I)
+SUBUNIT = re.compile(r"^(Faculty of Agricultural|Institute of Agricultural Sciences|Palli Siksha|Faculty of Dent)", re.I)
 
 
 def college_linker():
@@ -505,6 +531,11 @@ def college_linker():
         # "Aligarh Muslim University" on an EEE page must not land there
         hits = [d for d, dt in dtokens if toks <= dt
                 and not (SUBUNIT.match(d) and not toks & {"faculty", "institute", "palli"})]
+        # the same college listed twice (the dental council's "Armed Forces
+        # Medical College, Pune-1" beside the tab's own card): the card
+        # whose name is exactly the sheet's wins
+        if len(hits) > 1:
+            hits = [d for d, dt in dtokens if d in hits and dt == toks] or hits
         return hits[0] if len(hits) == 1 else None
 
     return link
@@ -693,6 +724,10 @@ def main():
             "Defence": "Armed Forces",
         }
         vertical = DOMAIN_FOLD.get(vertical, vertical)
+        # sport is its own domain, whatever branch the career sits on
+        # (Sports Management on MBA, Sports Psychology on Psychology)
+        if name in SPORTS_CAREERS:
+            vertical = "Sports"
         # the armed forces are their own domain on the Careers menu;
         # everything without one is "Others"
         if vertical == "Other":
@@ -741,6 +776,8 @@ def main():
     # the list reads A-Z whatever order the sheet's rows are in (renamed
     # careers keep their old row; new ones are appended)
     cards.sort(key=lambda c: c["name"].lower())
+    lost = SPORTS_CAREERS - {c["name"] for c in cards}
+    assert not lost, f"SPORTS_CAREERS names careers that are gone: {lost}"
     ids = [c["career_id"] for c in cards]
     dupes = {i for i in ids if ids.count(i) > 1}
     assert not dupes, f"duplicate career ids: {dupes}"
