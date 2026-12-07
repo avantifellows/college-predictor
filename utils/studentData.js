@@ -12,7 +12,7 @@ import {
   useStudentProfile,
 } from "./portalSession";
 
-// What a signed-in student has saved (stars, pathway, quiz result, Get
+// What a signed-in student has saved (stars, plans, quiz result, Get
 // started answers), loaded
 // once from /api/me and shared by every page. Changes show at once and are
 // rolled back if the save fails. Signed out, every helper is a no-op and
@@ -42,7 +42,6 @@ export function StudentDataProvider({ children }) {
   const [data, setData] = useState({
     loaded: false,
     stars: EMPTY_STARS,
-    pathway: null,
     quiz: null,
     onboarding: null,
     plans: [],
@@ -54,7 +53,6 @@ export function StudentDataProvider({ children }) {
       setData({
         loaded: false,
         stars: EMPTY_STARS,
-        pathway: null,
         quiz: null,
         onboarding: null,
         plans: [],
@@ -75,7 +73,6 @@ export function StudentDataProvider({ children }) {
         setData({
           loaded: true,
           stars: { ...EMPTY_STARS, ...d.stars },
-          pathway: d.pathway,
           quiz: d.quiz,
           onboarding: d.onboarding || null,
           plans: d.plans || [],
@@ -128,24 +125,6 @@ export function StudentDataProvider({ children }) {
       toggleStar(star.kind, star.id, star.label, star.extra);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data.loaded]);
-
-  const savePathway = useCallback(
-    async (patch) => {
-      if (!userId) return;
-      const before = data.pathway;
-      const next = { ...(data.pathway || {}), ...patch };
-      setData((d) => ({ ...d, pathway: next }));
-      try {
-        const out = await post({ action: "pathway", pathway: next });
-        setData((d) => ({ ...d, pathway: out.pathway }));
-        setError(null);
-      } catch (e) {
-        setData((d) => ({ ...d, pathway: before }));
-        if (e.message !== "signed-out") setError(e.message);
-      }
-    },
-    [userId, data.pathway]
-  );
 
   const saveQuiz = useCallback(
     async (quiz) => {
@@ -206,7 +185,6 @@ export function StudentDataProvider({ children }) {
       setData({
         loaded: true,
         stars: EMPTY_STARS,
-        pathway: null,
         quiz: null,
         onboarding: null,
         plans: [],
@@ -219,14 +197,12 @@ export function StudentDataProvider({ children }) {
       profile,
       loaded: data.loaded,
       stars: data.stars,
-      pathway: data.pathway,
       quiz: data.quiz,
       onboarding: data.onboarding,
       plans: data.plans,
       error,
       isStarred,
       toggleStar,
-      savePathway,
       saveQuiz,
       saveOnboarding,
       savePlans,
@@ -239,7 +215,6 @@ export function StudentDataProvider({ children }) {
       error,
       isStarred,
       toggleStar,
-      savePathway,
       saveQuiz,
       saveOnboarding,
       savePlans,
@@ -255,13 +230,11 @@ export function useStudentData() {
       signedIn: false,
       loaded: false,
       stars: EMPTY_STARS,
-      pathway: null,
       quiz: null,
       onboarding: null,
       plans: [],
       isStarred: () => false,
       toggleStar: () => {},
-      savePathway: () => {},
       saveQuiz: async () => false,
       saveOnboarding: () => {},
       savePlans: () => {},

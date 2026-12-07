@@ -14,8 +14,6 @@
     "check:data-versions": "python3 scripts/data_versions.py check"
   },
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "^3.1152.0",
-    "@aws-sdk/lib-dynamodb": "^3.1152.0",
     "exceljs": "^4.4.0",
     "express-rate-limit": "^6.7.0",
     "fuse.js": "^7.0.0",
@@ -23,6 +21,7 @@
     "lodash": "^4.17.21",
     "lucide-react": "^0.395.0",
     "next": "^13.0.7",
+    "pg": "^8.16.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-select": "^5.7.3"
