@@ -860,13 +860,20 @@ def build_mhtcet(client):
     # one indicative rank per branch: open category, all-gender seats, the
     # LOOSEST closing across quotas (state level / home / other) — the easier
     # door, comparable across colleges and never overstating difficulty.
-    # Opening rides on the same row so the pair is one real quota.
+    # Opening rides on the same row so the pair is one real quota. The All
+    # India pools ('All India', 'Minority → All India', 'Maharashtra State →
+    # All India') are left out: their ranks are All India merit numbers, a
+    # different list, and a converted GOPENO seat would otherwise read as the
+    # loosest state rank. sub_pool = '' keeps PWD / defence seats (GEN with a
+    # horizontal flag) out of an "open-category" figure; the tie-break makes
+    # the pick reproducible.
     programs = client.query(f"""
     SELECT college_code, stream, branch_name,
            ARRAY_AGG(
-             IF(category = 'GEN' AND gender = 'All',
+             IF(category = 'GEN' AND gender = 'All' AND sub_pool = ''
+                AND NOT ENDS_WITH(quota, 'All India'),
                 STRUCT(opening_rank, closing_rank, quota), NULL)
-             IGNORE NULLS ORDER BY closing_rank DESC LIMIT 1
+             IGNORE NULLS ORDER BY closing_rank DESC, quota, opening_rank LIMIT 1
            )[SAFE_OFFSET(0)] AS best
     FROM {T}
     WHERE year = (SELECT MAX(year) FROM {T})

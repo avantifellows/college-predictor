@@ -1216,12 +1216,20 @@ const ExamForm = () => {
     const isScore = /score|marks/i.test(primaryInputConfig.label);
     if (offersPercentile) {
       const pct = config.percentileInput;
+      // From outside Maharashtra: only All India seats, ranked on the All
+      // India merit list, where the percentile that counts is JEE Main
+      // (engineering) or NEET (pharmacy). See mhtCetConfig.outOfState.
+      const oos =
+        config.outOfState && formData.homeState === config.outOfState.homeState
+          ? config.outOfState
+          : null;
+      const pctExam = oos ? oos.percentileExam[formData.stream] : "MHT CET";
       return (
         <div className="col-span-full text-left">
           {renderKindToggle(
             [
-              ["rank", "Merit Rank"],
-              ["percentile", "MHT CET Percentile"],
+              ["rank", oos ? oos.rankToggle : "Merit Rank"],
+              ["percentile", `${pctExam} Percentile`],
             ],
             scoreKind,
             handleScoreKindChange
@@ -1229,7 +1237,7 @@ const ExamForm = () => {
           {scoreKind === "percentile"
             ? renderFormCard(
                 "percentileInput",
-                pct.label,
+                oos ? `Enter Your ${pctExam} Percentile` : pct.label,
                 <input
                   type="number"
                   step={pct.step}
@@ -1241,12 +1249,16 @@ const ExamForm = () => {
                   className={inputClass(primaryInputError)}
                   placeholder={pct.placeholder}
                 />,
-                "Your percentile from the MHT CET result. Colleges are matched on the percentile of the last student admitted.",
+                oos
+                  ? oos.percentileHelper(pctExam)
+                  : "Your percentile from the MHT CET result. Colleges are matched on the percentile of the last student admitted.",
                 primaryInputError
               )
             : renderFormCard(
                 "primaryInput",
-                "Enter Your MHT CET Merit Rank",
+                oos
+                  ? "Enter Your All India Merit No."
+                  : "Enter Your MHT CET Merit Rank",
                 <input
                   type="number"
                   step={primaryInputConfig.step}
@@ -1256,9 +1268,15 @@ const ExamForm = () => {
                   onChange={handleRankChange}
                   onKeyDown={blockNumberKeys(false)}
                   className={inputClass(primaryInputError)}
-                  placeholder="Your rank on the state merit list"
+                  placeholder={
+                    oos
+                      ? oos.rankPlaceholder
+                      : "Your rank on the state merit list"
+                  }
                 />,
-                "Don't have your merit rank yet? Choose MHT CET Percentile.",
+                oos
+                  ? oos.rankHelper
+                  : "Don't have your merit rank yet? Choose MHT CET Percentile.",
                 primaryInputError
               )}
         </div>

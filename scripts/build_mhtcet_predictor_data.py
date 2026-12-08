@@ -63,6 +63,27 @@ CHOICE_CODE_SUFFIX = {
 # 200 — not percentiles, so they get no "Closing Percentile".
 PERCENTILE_STREAMS = {"engineering", "pharmacy"}
 
+# All India seats (quota "All India" / "Minority → All India" / "Maharashtra
+# State → All India") are the only seats a student from outside Maharashtra
+# can take. They are ranked on the CET Cell's All India merit list, which is
+# tiered by exam: engineering puts every JEE Main candidate (and NEET, for the
+# few courses that take it, on one percentile order) ahead of every MHT-CET
+# candidate; pharmacy puts NEET ahead of MHT-CET. The bracketed figure is the
+# percentile of whichever exam the last admitted candidate was ranked on, so
+# those rows carry "Score Exam" and the percentile filter in examConfig.js
+# applies the tier rule. State-quota rows don't carry the field: theirs is
+# always the MHT-CET percentile.
+SCORE_EXAM = {
+    "JEE Main percentile (NTA score)": "JEE Main",
+    "MHT-CET merit percentile": "MHT-CET",
+    "NEET-UG percentile": "NEET",
+    # 7 engineering CAP IV buckets closed past the end of the percentile list
+    # (the figure printed there is off the percentile scale, so the table ships
+    # none): the bottom of the MHT-CET tier, reachable from either exam above.
+    "none (printed figure is off the percentile scale)": "MHT-CET",
+}
+ALL_INDIA_RANK_BASIS = "CET Cell All India Merit No."
+
 
 def choice_code_letters(branch_code: str) -> str:
     code = str(branch_code)
@@ -199,12 +220,20 @@ def build(src: Path) -> list[dict]:
         n_before = len(df)
 
         for r in df.itertuples(index=False):
-            cat = predictor_category(r.category_raw, r.sub_pool)
+            region = candidate_region(r.quota)
+            # An All India seat carries no reservation: any out-of-state
+            # candidate competes for it, whatever their category. A converted
+            # "Maharashtra State → All India" seat keeps the state pool's code
+            # (GSCH …) in Category_Key, and a left-over minority seat "MI",
+            # but neither restricts who takes it.
+            cat = ("Open" if region == "All India"
+                   else predictor_category(r.category_raw, r.sub_pool))
             if cat is None:
                 continue
-            flag = str(r.sub_pool)
+            flag = "" if region == "All India" else str(r.sub_pool)
             female_course = "F" in choice_code_letters(r.branch_code)
-            records.append({
+            all_india_list = getattr(r, "rank_basis", "") == ALL_INDIA_RANK_BASIS
+            record = {
                 "Institute": str(r.college_name).strip(),
                 "Academic Program Name": program_name(r.branch_name, r.branch_code),
                 "Category": cat,
@@ -232,7 +261,7 @@ def build(src: Path) -> list[dict]:
                 # hid 2,568 they can, and dropped all 18,081 State Level rows
                 # from out-of-region students -- 11,145 seats shown instead of
                 # 28,831. State Level is open to everyone.
-                "State": candidate_region(r.quota),
+                "State": region,
                 "Quota": str(r.quota),
                 # Which university the "Home"/"Other" in Quota is keyed to.
                 # Empty where the CET Cell doesn't publish it (all of B.Design,
@@ -260,7 +289,12 @@ def build(src: Path) -> list[dict]:
                 # Amogh's feedback: nothing on screen said WHICH cycle or round
                 # this was, and the previous file had no year column at all.
                 "Round": str(getattr(r, "last_round_with_max", "") or ""),
-            })
+            }
+            if all_india_list and stream in PERCENTILE_STREAMS:
+                if r.score_basis not in SCORE_EXAM:
+                    raise SystemExit(f"Unmapped All India score_basis: {r.score_basis!r}")
+                record["Score Exam"] = SCORE_EXAM[r.score_basis]
+            records.append(record)
         kept = len([x for x in records if x["Stream"] == label])
         print(f"  {label:14s} {kept:>6,} rows  (from {n_before:,}; "
               f"{n_before - kept:,} dropped as unmapped category)")
