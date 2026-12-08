@@ -8,7 +8,7 @@ import { Pool } from "pg";
 //   futures_student_activity   what the student really did, one row per action
 //                              ("predictor:JoSAA", "career:doctor", ...) with
 //                              first_at; together these are answers.used
-//   futures_student_star       a bookmarked college / career / exam / scholarship
+//   futures_student_bookmark   a bookmarked college / career / exam / scholarship
 //   futures_student_plan       Student Corner plans: career → exam → college (→ branch)
 //   futures_student_quiz       latest career quiz result the student chose to save
 //
@@ -94,7 +94,7 @@ export async function loadAll(userId) {
     ),
     query(
       `SELECT kind, ref_id, label, extra, inserted_at
-         FROM futures_student_star WHERE user_id = $1
+         FROM futures_student_bookmark WHERE user_id = $1
         ORDER BY inserted_at DESC, id DESC`,
       [userId]
     ),
@@ -158,7 +158,7 @@ export async function loadAll(userId) {
 export async function setStar(userId, { kind, id, label, extra, on }) {
   if (!on) {
     await query(
-      `DELETE FROM futures_student_star
+      `DELETE FROM futures_student_bookmark
         WHERE user_id = $1 AND kind = $2 AND ref_id = $3`,
       [userId, kind, id]
     );
@@ -166,7 +166,7 @@ export async function setStar(userId, { kind, id, label, extra, on }) {
   }
   const { rows } = await query(
     `SELECT count(*)::int AS n, bool_or(ref_id = $3) AS has
-       FROM futures_student_star WHERE user_id = $1 AND kind = $2`,
+       FROM futures_student_bookmark WHERE user_id = $1 AND kind = $2`,
     [userId, kind, id]
   );
   if (rows[0].n >= STAR_LIMIT && !rows[0].has) {
@@ -175,7 +175,7 @@ export async function setStar(userId, { kind, id, label, extra, on }) {
     throw err;
   }
   await query(
-    `INSERT INTO futures_student_star (user_id, kind, ref_id, label, extra)
+    `INSERT INTO futures_student_bookmark (user_id, kind, ref_id, label, extra)
      VALUES ($1, $2, $3, $4, $5)
      ON CONFLICT (user_id, kind, ref_id)
      DO UPDATE SET label = EXCLUDED.label, extra = EXCLUDED.extra, updated_at = now()`,
@@ -375,7 +375,7 @@ export async function deleteAll(userId) {
     for (const table of [
       "futures_student_answers",
       "futures_student_activity",
-      "futures_student_star",
+      "futures_student_bookmark",
       "futures_student_plan",
       "futures_student_quiz",
     ])

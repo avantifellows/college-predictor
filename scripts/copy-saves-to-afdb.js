@@ -96,7 +96,7 @@ async function copyStudent(db, uid, list) {
   const star = async (kind, id, label, extra, at) => {
     if (!STAR_KINDS.includes(kind) || !isRefId(id)) return bump("skipped star");
     const r = await db.query(
-      `INSERT INTO futures_student_star
+      `INSERT INTO futures_student_bookmark
          (user_id, kind, ref_id, label, extra, inserted_at, updated_at)
        VALUES ($1, $2, $3, $4, $5, $6, $6)
        ON CONFLICT (user_id, kind, ref_id) DO NOTHING`,
