@@ -1,14 +1,17 @@
 """
 Build public/data/MHTCET/mhtcet_data.json for the college predictor.
 
-Source: the per-stream closing-rank CSVs that external_data_sources/mhtcet/
-parses from the CET Cell's CAP PDFs (scripts/parse_cap_pdfs.py,
-parse_arch_pdfs.py) — the same files that feed BigQuery
-(external_data_sources.mhtcet_fact_cutoffs). One source of truth, two
-consumers.
+Source: external_data_sources/mhtcet/clean/mhtcet_fact_cutoffs.parquet — the
+validated table that is loaded as-is into BigQuery
+(avantifellows.external_data_sources.mhtcet_fact_cutoffs). Reading the clean
+table, not the parsers' raw CSVs, keeps the app and the warehouse on the same
+rows: build_clean.py's grain and anchor checks have already passed on it.
+One source of truth, two consumers.
 
     python3 scripts/build_mhtcet_predictor_data.py \
-        --src /path/to/external_data_sources/mhtcet/raw
+        --src /path/to/external_data_sources/mhtcet/clean/mhtcet_fact_cutoffs.parquet
+
+(or download it: gs://avantifellows-external-data/mhtcet/clean/mhtcet_fact_cutoffs.parquet)
 
 What this replaces: the previous mhtcet_data.json was the 2024 cycle,
 engineering-only, with no year column. This build is 2025-26 and adds the
@@ -81,12 +84,12 @@ def program_name(branch_name: str, branch_code: str) -> str:
 
 OUT_PATH = REPO / "public" / "data" / "MHTCET" / "mhtcet_data.json"
 
-# Stream -> (source CSV prefix, label shown in the UI)
+# Stream (as in the clean table) -> label shown in the UI
 STREAMS = {
-    "engineering": ("MH_engg", "Engineering"),
-    "pharmacy": ("MH_pharm", "Pharmacy"),
-    "architecture": ("MH_arch", "Architecture"),
-    "bdesign": ("MH_bdesign", "B.Design"),
+    "engineering": "Engineering",
+    "pharmacy": "Pharmacy",
+    "architecture": "Architecture",
+    "bdesign": "B.Design",
 }
 
 # Canonical category -> the predictor's existing dropdown value. The predictor
@@ -175,14 +178,16 @@ def candidate_region(quota: str) -> str:
 
 def build(src: Path) -> list[dict]:
     records: list[dict] = []
-    for stream, (prefix, label) in STREAMS.items():
-        path = src / f"{prefix}_state_quota_closing_ranks_2025.csv"
-        if not path.exists():
-            print(f"  ! missing, skipping: {path.name}")
-            continue
-        df = pd.read_csv(path, dtype={"college_code": "string", "branch_code": "string"})
+    clean = pd.read_parquet(src)
+    unknown = set(clean["stream"]) - set(STREAMS)
+    if unknown:
+        raise SystemExit(f"Streams not mapped to a UI label: {sorted(unknown)}")
+    for stream, label in STREAMS.items():
+        df = clean[clean["stream"] == stream]
+        if df.empty:
+            raise SystemExit(f"No {stream} rows in {src}")
 
-        df["sub_pool"] = df["sub_pool"].fillna("").astype(str)
+        df = df.assign(sub_pool=df["sub_pool"].fillna("").astype(str))
         n_before = len(df)
 
         for r in df.itertuples(index=False):
@@ -257,7 +262,7 @@ def build(src: Path) -> list[dict]:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--src", required=True, type=Path,
-                    help="external_data_sources/mhtcet/raw (the parsed per-stream CSVs)")
+                    help="external_data_sources/mhtcet/clean/mhtcet_fact_cutoffs.parquet")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
