@@ -303,6 +303,12 @@ const expandedFields = {
     { key: "Quota", label: "Quota Pool" },
     { key: "Home University", label: "Home University" },
     { key: "Closing Rank", label: "Closing Rank" },
+    // N/A for B.Arch / B.Design (other exams) and a few TFWS cells
+    {
+      key: "Closing Percentile",
+      label: "Closing MHT CET Percentile",
+      format: (value) => Number(value).toFixed(2),
+    },
     { key: "Year", label: "Cutoff Year" },
     { key: "Round", label: "Round That Set Cutoff" },
   ],
@@ -1062,6 +1068,18 @@ const PredictedCollegesTable = ({
       { key: "institute", label: "Institute" },
       { key: "academic_program_name", label: "Program" },
       { key: "closing_rank", label: "Closing Rank" },
+      // The CET Cell prints the last admitted candidate's MHT CET percentile
+      // under every engineering / pharmacy cutoff. Students get their result
+      // as a percentile, so this is the number they can compare. B.Arch and
+      // B.Design have none, and the empty-column rule drops it there.
+      {
+        key: "closing_percentile",
+        label: "Closing Percentile",
+        format: (value) =>
+          value === null || value === undefined || value === ""
+            ? "N/A"
+            : Number(value).toFixed(2),
+      },
       // Seat code, not the collapsed bucket. One college+program legitimately
       // appears several times (GOBCS / LOBCS / GSEBCS ... all roll up to "OBC"),
       // so showing only the bucket made real rows look like duplicates.
@@ -1433,6 +1451,7 @@ const PredictedCollegesTable = ({
         institute: item["Institute"] || "",
         academic_program_name: item["Academic Program Name"] || "",
         closing_rank: item["Closing Rank"] || "",
+        closing_percentile: item["Closing Percentile"] ?? null,
         category: item["Category"] || "",
         "Category": item["Category"],
         "Gender": item["Gender"],

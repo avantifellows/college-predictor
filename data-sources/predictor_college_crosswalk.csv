@@ -3390,9 +3390,9 @@ MHT CET,Any,"Shri Sant Gajanan Maharaj College of Engineering,Shegaon",mhtcet:01
 MHT CET,Any,"Prof. Ram Meghe Institute of Technology & Research, Amravati",mhtcet:01105,C-43072,"Prof. Ram Meghe Institute of Technology & Research, Amravati",exact name
 MHT CET,Any,"P. R. Pote Patil College of Engineering & Management, Amravati",mhtcet:01107,C-43031,"P. R. Pote Patil College of Engineering & Management, Amravati",exact name
 MHT CET,Any,"Sipna Shikshan Prasarak Mandal College of Engineering & Technology, Amravati",mhtcet:01114,,"Sipna Shikshan Prasarak Mandal College of Engineering & Technology, Amravati",exact name
-MHT CET,Home University,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",,,,none
-MHT CET,Other than Home University,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",,,,none
-MHT CET,Any,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",,,,none
+MHT CET,Home University,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",mhtcet:01116,,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",exact name
+MHT CET,Other than Home University,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",mhtcet:01116,,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",exact name
+MHT CET,Any,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",mhtcet:01116,,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",exact name
 MHT CET,Home University,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",mhtcet:01117,,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",exact name
 MHT CET,Other than Home University,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",mhtcet:01117,,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",exact name
 MHT CET,Any,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",mhtcet:01117,,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",exact name
@@ -5696,117 +5696,211 @@ MHT CET,Other than Home University,Shri L. D. Aher College of Pharmacy,mhtcet:16
 MHT CET,Home University,Karmayogi Institute of Pharmacy,mhtcet:16347,C-73810,Karmayogi Institute of Pharmacy,exact name
 MHT CET,Other than Home University,Karmayogi Institute of Pharmacy,mhtcet:16347,C-73810,Karmayogi Institute of Pharmacy,exact name
 MHT CET,Any,Karmayogi Institute of Pharmacy,mhtcet:16347,C-73810,Karmayogi Institute of Pharmacy,exact name
+MHT CET,All India,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",mhtcet:01116,,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",exact name
+MHT CET,All India,"P.R. Patil College of Architecture, Amravati",mhtcet:1289,C-43226,"P.R. Patil College of Architecture, Amravati",exact name
 MHT CET,Home University,"P.R. Patil College of Architecture, Amravati",mhtcet:1289,C-43226,"P.R. Patil College of Architecture, Amravati",exact name
 MHT CET,Other than Home University,"P.R. Patil College of Architecture, Amravati",mhtcet:1289,C-43226,"P.R. Patil College of Architecture, Amravati",exact name
+MHT CET,Any,"P.R. Patil College of Architecture, Amravati",mhtcet:1289,C-43226,"P.R. Patil College of Architecture, Amravati",exact name
+MHT CET,All India,"Sipna School of Planning and Architecture, Amravati",mhtcet:1298,C-61657,"Sipna School of Planning and Architecture, Amravati",exact name
 MHT CET,Home University,"Sipna School of Planning and Architecture, Amravati",mhtcet:1298,C-61657,"Sipna School of Planning and Architecture, Amravati",exact name
 MHT CET,Other than Home University,"Sipna School of Planning and Architecture, Amravati",mhtcet:1298,C-61657,"Sipna School of Planning and Architecture, Amravati",exact name
+MHT CET,Any,"Sipna School of Planning and Architecture, Amravati",mhtcet:1298,C-61657,"Sipna School of Planning and Architecture, Amravati",exact name
+MHT CET,All India,"G. S. Mandal's Maharashtra Institute of Technology, Aurangabad",mhtcet:02113,,"G. S. Mandal's Maharashtra Institute of Technology, Aurangabad",exact name
+MHT CET,All India,"Dayanand College of Architecture, Latur",mhtcet:2599,C-60988,"Dayanand College of Architecture, Latur",exact name
 MHT CET,Home University,"Dayanand College of Architecture, Latur",mhtcet:2599,C-60988,"Dayanand College of Architecture, Latur",exact name
 MHT CET,Other than Home University,"Dayanand College of Architecture, Latur",mhtcet:2599,C-60988,"Dayanand College of Architecture, Latur",exact name
 MHT CET,Home University,"Rachna Sansad Academy Of Architecture,Mumbai",mhtcet:3018,,"Rachna Sansad Academy Of Architecture,Mumbai",exact name
 MHT CET,Other than Home University,"Rachna Sansad Academy Of Architecture,Mumbai",mhtcet:3018,,"Rachna Sansad Academy Of Architecture,Mumbai",exact name
+MHT CET,Any,"Rachna Sansad Academy Of Architecture,Mumbai",mhtcet:3018,,"Rachna Sansad Academy Of Architecture,Mumbai",exact name
+MHT CET,All India,"Rachna Sansad Academy Of Architecture,Mumbai",mhtcet:3018,,"Rachna Sansad Academy Of Architecture,Mumbai",exact name
 MHT CET,Home University,"Sir J. J. College of Architecture, Mumbai",mhtcet:3019,C-34173,"Sir J. J. College of Architecture, Mumbai",exact name
 MHT CET,Other than Home University,"Sir J. J. College of Architecture, Mumbai",mhtcet:3019,C-34173,"Sir J. J. College of Architecture, Mumbai",exact name
+MHT CET,Any,"Sir J. J. College of Architecture, Mumbai",mhtcet:3019,C-34173,"Sir J. J. College of Architecture, Mumbai",exact name
+MHT CET,All India,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",mhtcet:3244,,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",exact name
 MHT CET,Home University,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",mhtcet:3244,,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",exact name
 MHT CET,Other than Home University,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",mhtcet:3244,,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",exact name
+MHT CET,Any,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",mhtcet:3244,,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",exact name
+MHT CET,All India,"Mahatma Education Society's Pillais College of Architecture, New Panvel",mhtcet:3245,,"Mahatma Education Society's Pillais College of Architecture, New Panvel",exact name
 MHT CET,Any,"Mahatma Education Society's Pillais College of Architecture, New Panvel",mhtcet:3245,,"Mahatma Education Society's Pillais College of Architecture, New Panvel",exact name
+MHT CET,All India,"Rizvi College of Architecture,Bandra(W), Mumbai",mhtcet:3246,,"Rizvi College of Architecture,Bandra(W), Mumbai",exact name
 MHT CET,Home University,"Rizvi College of Architecture,Bandra(W), Mumbai",mhtcet:3246,,"Rizvi College of Architecture,Bandra(W), Mumbai",exact name
 MHT CET,Any,"Rizvi College of Architecture,Bandra(W), Mumbai",mhtcet:3246,,"Rizvi College of Architecture,Bandra(W), Mumbai",exact name
 MHT CET,Other than Home University,"Rizvi College of Architecture,Bandra(W), Mumbai",mhtcet:3246,,"Rizvi College of Architecture,Bandra(W), Mumbai",exact name
+MHT CET,All India,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",mhtcet:3247,C-33517,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",exact name
 MHT CET,Home University,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",mhtcet:3247,C-33517,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",exact name
 MHT CET,Other than Home University,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",mhtcet:3247,C-33517,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",exact name
+MHT CET,Any,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",mhtcet:3247,C-33517,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",exact name
+MHT CET,All India,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",mhtcet:3248,,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",exact name
 MHT CET,Home University,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",mhtcet:3248,,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",exact name
 MHT CET,Other than Home University,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",mhtcet:3248,,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",exact name
+MHT CET,Any,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",mhtcet:3248,,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",exact name
+MHT CET,All India,"Indian Education Society's College of Architecture, Mumbai",mhtcet:3249,C-33789,"Indian Education Society's College of Architecture, Mumbai",exact name
 MHT CET,Home University,"Indian Education Society's College of Architecture, Mumbai",mhtcet:3249,C-33789,"Indian Education Society's College of Architecture, Mumbai",exact name
 MHT CET,Other than Home University,"Indian Education Society's College of Architecture, Mumbai",mhtcet:3249,C-33789,"Indian Education Society's College of Architecture, Mumbai",exact name
+MHT CET,Any,"Indian Education Society's College of Architecture, Mumbai",mhtcet:3249,C-33789,"Indian Education Society's College of Architecture, Mumbai",exact name
+MHT CET,All India,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",mhtcet:3251,,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",exact name
 MHT CET,Home University,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",mhtcet:3251,,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",exact name
 MHT CET,Other than Home University,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",mhtcet:3251,,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",exact name
+MHT CET,Any,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",mhtcet:3251,,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",exact name
+MHT CET,All India,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",mhtcet:3427,C-48371,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",exact name
 MHT CET,Home University,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",mhtcet:3427,C-48371,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",exact name
-MHT CET,Any,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",mhtcet:3427,C-48371,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",exact name
 MHT CET,Other than Home University,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",mhtcet:3427,C-48371,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",exact name
+MHT CET,All India,"St.Wilfreds Institute of Architecture, Panvel",mhtcet:3450,,"St.Wilfreds Institute of Architecture, Panvel",exact name
 MHT CET,Home University,"St.Wilfreds Institute of Architecture, Panvel",mhtcet:3450,,"St.Wilfreds Institute of Architecture, Panvel",exact name
 MHT CET,Other than Home University,"St.Wilfreds Institute of Architecture, Panvel",mhtcet:3450,,"St.Wilfreds Institute of Architecture, Panvel",exact name
+MHT CET,Any,"St.Wilfreds Institute of Architecture, Panvel",mhtcet:3450,,"St.Wilfreds Institute of Architecture, Panvel",exact name
+MHT CET,All India,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",mhtcet:3451,,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",exact name
 MHT CET,Home University,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",mhtcet:3451,,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",exact name
 MHT CET,Any,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",mhtcet:3451,,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",exact name
 MHT CET,Other than Home University,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",mhtcet:3451,,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",exact name
+MHT CET,All India,"Aditya College of Architecture, Borivali (W), Mumbai",mhtcet:3468,C-48541,"Aditya College of Architecture, Borivali (W), Mumbai",exact name
 MHT CET,Home University,"Aditya College of Architecture, Borivali (W), Mumbai",mhtcet:3468,C-48541,"Aditya College of Architecture, Borivali (W), Mumbai",exact name
 MHT CET,Any,"Aditya College of Architecture, Borivali (W), Mumbai",mhtcet:3468,C-48541,"Aditya College of Architecture, Borivali (W), Mumbai",exact name
 MHT CET,Other than Home University,"Aditya College of Architecture, Borivali (W), Mumbai",mhtcet:3468,C-48541,"Aditya College of Architecture, Borivali (W), Mumbai",exact name
+MHT CET,All India,"Thakur School of Architecture and Planning, Kandivali",mhtcet:3472,C-50312,"Thakur School of Architecture and Planning, Kandivali",exact name
 MHT CET,Any,"Thakur School of Architecture and Planning, Kandivali",mhtcet:3472,C-50312,"Thakur School of Architecture and Planning, Kandivali",exact name
+MHT CET,All India,"CTES College of Architecture, Chembur, Mumbai.",mhtcet:3478,,"CTES College of Architecture, Chembur, Mumbai.",exact name
 MHT CET,Home University,"CTES College of Architecture, Chembur, Mumbai.",mhtcet:3478,,"CTES College of Architecture, Chembur, Mumbai.",exact name
 MHT CET,Other than Home University,"CTES College of Architecture, Chembur, Mumbai.",mhtcet:3478,,"CTES College of Architecture, Chembur, Mumbai.",exact name
+MHT CET,Any,"CTES College of Architecture, Chembur, Mumbai.",mhtcet:3478,,"CTES College of Architecture, Chembur, Mumbai.",exact name
+MHT CET,All India,"Vishwaniketan College of Architecture, Art & Design, Khalapur",mhtcet:3483,C-55803,"Vishwaniketan College of Architecture, Art & Design, Khalapur",exact name
 MHT CET,Home University,"Vishwaniketan College of Architecture, Art & Design, Khalapur",mhtcet:3483,C-55803,"Vishwaniketan College of Architecture, Art & Design, Khalapur",exact name
 MHT CET,Other than Home University,"Vishwaniketan College of Architecture, Art & Design, Khalapur",mhtcet:3483,C-55803,"Vishwaniketan College of Architecture, Art & Design, Khalapur",exact name
+MHT CET,All India,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",mhtcet:3484,C-55804,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",exact name
 MHT CET,Home University,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",mhtcet:3484,C-55804,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",exact name
 MHT CET,Any,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",mhtcet:3484,C-55804,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",exact name
 MHT CET,Other than Home University,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",mhtcet:3484,C-55804,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",exact name
+MHT CET,All India,"School of Environment and Architecture, Borivali",mhtcet:3488,C-58655,"School of Environment and Architecture, Borivali",exact name
 MHT CET,Home University,"School of Environment and Architecture, Borivali",mhtcet:3488,C-58655,"School of Environment and Architecture, Borivali",exact name
 MHT CET,Other than Home University,"School of Environment and Architecture, Borivali",mhtcet:3488,C-58655,"School of Environment and Architecture, Borivali",exact name
+MHT CET,Any,"School of Environment and Architecture, Borivali",mhtcet:3488,C-58655,"School of Environment and Architecture, Borivali",exact name
+MHT CET,All India,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",mhtcet:3495,C-59918,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",exact name
 MHT CET,Home University,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",mhtcet:3495,C-59918,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",exact name
 MHT CET,Other than Home University,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",mhtcet:3495,C-59918,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",exact name
+MHT CET,Any,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",mhtcet:3495,C-59918,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",exact name
+MHT CET,All India,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",mhtcet:3496,C-60018,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",exact name
 MHT CET,Home University,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",mhtcet:3496,C-60018,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",exact name
 MHT CET,Any,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",mhtcet:3496,C-60018,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",exact name
 MHT CET,Other than Home University,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",mhtcet:3496,C-60018,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",exact name
+MHT CET,All India,"VIVA School of Architecture, Virar",mhtcet:3516,C-45237,"VIVA School of Architecture, Virar",exact name
 MHT CET,Home University,"VIVA School of Architecture, Virar",mhtcet:3516,C-45237,"VIVA School of Architecture, Virar",exact name
 MHT CET,Other than Home University,"VIVA School of Architecture, Virar",mhtcet:3516,C-45237,"VIVA School of Architecture, Virar",exact name
+MHT CET,Any,"VIVA School of Architecture, Virar",mhtcet:3516,C-45237,"VIVA School of Architecture, Virar",exact name
+MHT CET,All India,Anjuman-I-Islam's Kalsekar Technical Campus,mhtcet:3727,,Anjuman-I-Islam's Kalsekar Technical Campus,exact name
 MHT CET,Home University,Anjuman-I-Islam's Kalsekar Technical Campus,mhtcet:3727,,Anjuman-I-Islam's Kalsekar Technical Campus,exact name
 MHT CET,Any,Anjuman-I-Islam's Kalsekar Technical Campus,mhtcet:3727,,Anjuman-I-Islam's Kalsekar Technical Campus,exact name
 MHT CET,Other than Home University,Anjuman-I-Islam's Kalsekar Technical Campus,mhtcet:3727,,Anjuman-I-Islam's Kalsekar Technical Campus,exact name
+MHT CET,All India,"Smt. Manoramabai Mundle College of Architecture, Nagpur",mhtcet:4214,C-59381,"Smt. Manoramabai Mundle College of Architecture, Nagpur",exact name
+MHT CET,Home University,"Smt. Manoramabai Mundle College of Architecture, Nagpur",mhtcet:4214,C-59381,"Smt. Manoramabai Mundle College of Architecture, Nagpur",exact name
+MHT CET,Other than Home University,"Smt. Manoramabai Mundle College of Architecture, Nagpur",mhtcet:4214,C-59381,"Smt. Manoramabai Mundle College of Architecture, Nagpur",exact name
+MHT CET,Any,"Smt. Manoramabai Mundle College of Architecture, Nagpur",mhtcet:4214,C-59381,"Smt. Manoramabai Mundle College of Architecture, Nagpur",exact name
+MHT CET,All India,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",mhtcet:4216,,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",exact name
 MHT CET,Home University,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",mhtcet:4216,,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",exact name
 MHT CET,Any,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",mhtcet:4216,,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",exact name
 MHT CET,Other than Home University,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",mhtcet:4216,,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",exact name
+MHT CET,All India,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",mhtcet:4218,,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",exact name
 MHT CET,Home University,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",mhtcet:4218,,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",exact name
 MHT CET,Other than Home University,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",mhtcet:4218,,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",exact name
+MHT CET,Any,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",mhtcet:4218,,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",exact name
 MHT CET,Home University,"VBSS's, Tulsiramji Gaikwad - Patil College of Architecture, Nagpur.",mhtcet:4635,,"VBSS's, Tulsiramji Gaikwad - Patil College of Architecture, Nagpur.",exact name
 MHT CET,Other than Home University,"VBSS's, Tulsiramji Gaikwad - Patil College of Architecture, Nagpur.",mhtcet:4635,,"VBSS's, Tulsiramji Gaikwad - Patil College of Architecture, Nagpur.",exact name
+MHT CET,All India,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",mhtcet:5158,,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",exact name
 MHT CET,Home University,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",mhtcet:5158,,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",exact name
 MHT CET,Other than Home University,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",mhtcet:5158,,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",exact name
+MHT CET,Any,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",mhtcet:5158,,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",exact name
+MHT CET,All India,"MET's School of Architecture & Interior Design, Govardhan, Nashik",mhtcet:5445,C-58896,"MET's School of Architecture & Interior Design, Govardhan, Nashik",exact name
 MHT CET,Home University,"MET's School of Architecture & Interior Design, Govardhan, Nashik",mhtcet:5445,C-58896,"MET's School of Architecture & Interior Design, Govardhan, Nashik",exact name
 MHT CET,Other than Home University,"MET's School of Architecture & Interior Design, Govardhan, Nashik",mhtcet:5445,C-58896,"MET's School of Architecture & Interior Design, Govardhan, Nashik",exact name
+MHT CET,Any,"MET's School of Architecture & Interior Design, Govardhan, Nashik",mhtcet:5445,C-58896,"MET's School of Architecture & Interior Design, Govardhan, Nashik",exact name
+MHT CET,All India,"Ramesh Phirodia College of Architecture, Ahmednagar",mhtcet:5457,C-58822,"Ramesh Phirodia College of Architecture, Ahmednagar",exact name
 MHT CET,Home University,"Ramesh Phirodia College of Architecture, Ahmednagar",mhtcet:5457,C-58822,"Ramesh Phirodia College of Architecture, Ahmednagar",exact name
 MHT CET,Other than Home University,"Ramesh Phirodia College of Architecture, Ahmednagar",mhtcet:5457,C-58822,"Ramesh Phirodia College of Architecture, Ahmednagar",exact name
+MHT CET,Any,"Ramesh Phirodia College of Architecture, Ahmednagar",mhtcet:5457,C-58822,"Ramesh Phirodia College of Architecture, Ahmednagar",exact name
 MHT CET,Home University,Adsul Architecture College,mhtcet:5673,,Adsul Architecture College,exact name
 MHT CET,Other than Home University,Adsul Architecture College,mhtcet:5673,,Adsul Architecture College,exact name
 MHT CET,Home University,"B.K.P.S. College of Architecture, Pune",mhtcet:6009,C-35439,"B.K.P.S. College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"B.K.P.S. College of Architecture, Pune",mhtcet:6009,C-35439,"B.K.P.S. College of Architecture, Pune",exact name
+MHT CET,Any,"B.K.P.S. College of Architecture, Pune",mhtcet:6009,C-35439,"B.K.P.S. College of Architecture, Pune",exact name
+MHT CET,All India,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",mhtcet:6245,,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",exact name
 MHT CET,Home University,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",mhtcet:6245,,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",exact name
 MHT CET,Other than Home University,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",mhtcet:6245,,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",exact name
+MHT CET,All India,"Maharshi Karve Stree Shikshan.Samstha's ,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",mhtcet:6261,,"Maharshi Karve Stree Shikshan.Samstha's,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",exact name
+MHT CET,Home University,"Maharshi Karve Stree Shikshan.Samstha's ,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",mhtcet:6261,,"Maharshi Karve Stree Shikshan.Samstha's,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",exact name
+MHT CET,Other than Home University,"Maharshi Karve Stree Shikshan.Samstha's ,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",mhtcet:6261,,"Maharshi Karve Stree Shikshan.Samstha's,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",exact name
+MHT CET,Any,"Maharshi Karve Stree Shikshan.Samstha's ,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",mhtcet:6261,,"Maharshi Karve Stree Shikshan.Samstha's,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",exact name
+MHT CET,All India,"Sinhgad College of Architecture, Vadgaon (BK), Pune",mhtcet:6263,C-42000,"Sinhgad College of Architecture, Vadgaon (BK), Pune",exact name
 MHT CET,Home University,"Sinhgad College of Architecture, Vadgaon (BK), Pune",mhtcet:6263,C-42000,"Sinhgad College of Architecture, Vadgaon (BK), Pune",exact name
 MHT CET,Other than Home University,"Sinhgad College of Architecture, Vadgaon (BK), Pune",mhtcet:6263,C-42000,"Sinhgad College of Architecture, Vadgaon (BK), Pune",exact name
+MHT CET,Any,"Sinhgad College of Architecture, Vadgaon (BK), Pune",mhtcet:6263,C-42000,"Sinhgad College of Architecture, Vadgaon (BK), Pune",exact name
+MHT CET,All India,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",mhtcet:6264,,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",exact name
 MHT CET,Home University,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",mhtcet:6264,,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",exact name
 MHT CET,Other than Home University,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",mhtcet:6264,,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",exact name
+MHT CET,Any,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",mhtcet:6264,,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",exact name
+MHT CET,All India,"School of Architecture D. Y. Patil College of Engineering & Technology, Kasaba Bavada, Kolhapur",mhtcet:6532,,"School of Architecture D. Y. Patil College of Engineering & Technology, Kasaba Bavada, Kolhapur",exact name
+MHT CET,Any,"School of Architecture D. Y. Patil College of Engineering & Technology, Kasaba Bavada, Kolhapur",mhtcet:6532,,"School of Architecture D. Y. Patil College of Engineering & Technology, Kasaba Bavada, Kolhapur",exact name
+MHT CET,All India,"Marathwada Mitra Mandal's College of Architecture, Pune",mhtcet:6533,C-42112,"Marathwada Mitra Mandal's College of Architecture, Pune",exact name
 MHT CET,Home University,"Marathwada Mitra Mandal's College of Architecture, Pune",mhtcet:6533,C-42112,"Marathwada Mitra Mandal's College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"Marathwada Mitra Mandal's College of Architecture, Pune",mhtcet:6533,C-42112,"Marathwada Mitra Mandal's College of Architecture, Pune",exact name
+MHT CET,Any,"Marathwada Mitra Mandal's College of Architecture, Pune",mhtcet:6533,C-42112,"Marathwada Mitra Mandal's College of Architecture, Pune",exact name
+MHT CET,All India,"Appasaheb Birnale College of Architecture, Sangli",mhtcet:6534,C-11182,"Appasaheb Birnale College of Architecture, Sangli",exact name
 MHT CET,Home University,"Appasaheb Birnale College of Architecture, Sangli",mhtcet:6534,C-11182,"Appasaheb Birnale College of Architecture, Sangli",exact name
 MHT CET,Other than Home University,"Appasaheb Birnale College of Architecture, Sangli",mhtcet:6534,C-11182,"Appasaheb Birnale College of Architecture, Sangli",exact name
+MHT CET,Any,"Appasaheb Birnale College of Architecture, Sangli",mhtcet:6534,C-11182,"Appasaheb Birnale College of Architecture, Sangli",exact name
 MHT CET,Home University,"Shri Siddheshwar Shikshan Mandal's College of Architecture, Solapur",mhtcet:6535,,"Shri Siddheshwar Shikshan Mandal's College of Architecture, Solapur",exact name
+MHT CET,Any,"Shri Siddheshwar Shikshan Mandal's College of Architecture, Solapur",mhtcet:6535,,"Shri Siddheshwar Shikshan Mandal's College of Architecture, Solapur",exact name
+MHT CET,All India,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",mhtcet:6536,,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",exact name
 MHT CET,Home University,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",mhtcet:6536,,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",mhtcet:6536,,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",exact name
+MHT CET,Any,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",mhtcet:6536,,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",exact name
+MHT CET,All India,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",mhtcet:6538,,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",exact name
 MHT CET,Home University,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",mhtcet:6538,,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",mhtcet:6538,,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",exact name
+MHT CET,Any,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",mhtcet:6538,,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",exact name
+MHT CET,All India,"Vidya Pratishthan's School of Architecture, Baramati",mhtcet:6742,C-51481,"Vidya Pratishthan's School of Architecture, Baramati",exact name
 MHT CET,Home University,"Vidya Pratishthan's School of Architecture, Baramati",mhtcet:6742,C-51481,"Vidya Pratishthan's School of Architecture, Baramati",exact name
 MHT CET,Other than Home University,"Vidya Pratishthan's School of Architecture, Baramati",mhtcet:6742,C-51481,"Vidya Pratishthan's School of Architecture, Baramati",exact name
+MHT CET,Any,"Vidya Pratishthan's School of Architecture, Baramati",mhtcet:6742,C-51481,"Vidya Pratishthan's School of Architecture, Baramati",exact name
+MHT CET,All India,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",mhtcet:6818,C-49466,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",exact name
 MHT CET,Home University,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",mhtcet:6818,C-49466,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",exact name
 MHT CET,Other than Home University,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",mhtcet:6818,C-49466,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",exact name
+MHT CET,Any,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",mhtcet:6818,C-49466,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",exact name
+MHT CET,All India,"Anantrao Pawar College of Architecture, Parvati, Pune",mhtcet:6837,C-50008,"Anantrao Pawar College of Architecture, Parvati, Pune",exact name
 MHT CET,Home University,"Anantrao Pawar College of Architecture, Parvati, Pune",mhtcet:6837,C-50008,"Anantrao Pawar College of Architecture, Parvati, Pune",exact name
 MHT CET,Other than Home University,"Anantrao Pawar College of Architecture, Parvati, Pune",mhtcet:6837,C-50008,"Anantrao Pawar College of Architecture, Parvati, Pune",exact name
+MHT CET,Any,"Anantrao Pawar College of Architecture, Parvati, Pune",mhtcet:6837,C-50008,"Anantrao Pawar College of Architecture, Parvati, Pune",exact name
+MHT CET,All India,"S.B. Patil College of Architecture & Design,Nigdi,Pune",mhtcet:6840,,"S.B. Patil College of Architecture & Design,Nigdi,Pune",exact name
 MHT CET,Home University,"S.B. Patil College of Architecture & Design,Nigdi,Pune",mhtcet:6840,,"S.B. Patil College of Architecture & Design,Nigdi,Pune",exact name
 MHT CET,Other than Home University,"S.B. Patil College of Architecture & Design,Nigdi,Pune",mhtcet:6840,,"S.B. Patil College of Architecture & Design,Nigdi,Pune",exact name
+MHT CET,Any,"S.B. Patil College of Architecture & Design,Nigdi,Pune",mhtcet:6840,,"S.B. Patil College of Architecture & Design,Nigdi,Pune",exact name
 MHT CET,Home University,"Yashoda College of Architecture, Satara",mhtcet:6880,C-52468,"Yashoda College of Architecture, Satara",exact name
+MHT CET,All India,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",mhtcet:6883,,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",exact name
 MHT CET,Home University,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",mhtcet:6883,,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",mhtcet:6883,,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",exact name
+MHT CET,All India,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",mhtcet:6885,C-56113,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",exact name
 MHT CET,Home University,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",mhtcet:6885,C-56113,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",exact name
 MHT CET,Other than Home University,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",mhtcet:6885,C-56113,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",exact name
+MHT CET,Any,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",mhtcet:6885,C-56113,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",exact name
+MHT CET,All India,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",mhtcet:6895,C-55806,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",exact name
 MHT CET,Home University,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",mhtcet:6895,C-55806,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",exact name
 MHT CET,Other than Home University,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",mhtcet:6895,C-55806,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",exact name
+MHT CET,All India,"Shri. Shivaji Maratha Society's College of Architecture, Pune",mhtcet:6896,C-56077,"Shri. Shivaji Maratha Society's College of Architecture, Pune",exact name
 MHT CET,Home University,"Shri. Shivaji Maratha Society's College of Architecture, Pune",mhtcet:6896,C-56077,"Shri. Shivaji Maratha Society's College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"Shri. Shivaji Maratha Society's College of Architecture, Pune",mhtcet:6896,C-56077,"Shri. Shivaji Maratha Society's College of Architecture, Pune",exact name
+MHT CET,Any,"Shri. Shivaji Maratha Society's College of Architecture, Pune",mhtcet:6896,C-56077,"Shri. Shivaji Maratha Society's College of Architecture, Pune",exact name
+MHT CET,All India,"Pune District Education Association's College of Architecture, Akurdi",mhtcet:6897,C-58226,"Pune District Education Association's College of Architecture, Akurdi",exact name
 MHT CET,Home University,"Pune District Education Association's College of Architecture, Akurdi",mhtcet:6897,C-58226,"Pune District Education Association's College of Architecture, Akurdi",exact name
 MHT CET,Other than Home University,"Pune District Education Association's College of Architecture, Akurdi",mhtcet:6897,C-58226,"Pune District Education Association's College of Architecture, Akurdi",exact name
+MHT CET,Any,"Pune District Education Association's College of Architecture, Akurdi",mhtcet:6897,C-58226,"Pune District Education Association's College of Architecture, Akurdi",exact name
+MHT CET,All India,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",mhtcet:6919,,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",exact name
 MHT CET,Home University,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",mhtcet:6919,,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",exact name
 MHT CET,Other than Home University,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",mhtcet:6919,,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",exact name
+MHT CET,All India,"Solapur Education Society's College of Architecture, Solapur",mhtcet:6920,C-61443,"Solapur Education Society's College of Architecture, Solapur",exact name
 MHT CET,Home University,"Solapur Education Society's College of Architecture, Solapur",mhtcet:6920,C-61443,"Solapur Education Society's College of Architecture, Solapur",exact name
+MHT CET,All India,"Tatyasaheb Kore College of Architecture, Warnanagar",mhtcet:6959,,"Tatyasaheb Kore College of Architecture, Warnanagar",exact name
 MHT CET,Home University,"Tatyasaheb Kore College of Architecture, Warnanagar",mhtcet:6959,,"Tatyasaheb Kore College of Architecture, Warnanagar",exact name
 MHT CET,Other than Home University,"Tatyasaheb Kore College of Architecture, Warnanagar",mhtcet:6959,,"Tatyasaheb Kore College of Architecture, Warnanagar",exact name
+MHT CET,Any,"Tatyasaheb Kore College of Architecture, Warnanagar",mhtcet:6959,,"Tatyasaheb Kore College of Architecture, Warnanagar",exact name
+MHT CET,Any,SUMANBAI BENGAL MAHILA MAHAVIDYALAY,mhtcet:02774,,SUMANBAI BENGAL MAHILA MAHAVIDYALAY,exact name
 WBJEE,West Bengal,Jadavpur University,wbjee:jadavpur university,U-0575,Jadavpur University,exact name
 WBJEE,West Bengal,University Of Calcutta,wbjee:university calcutta,U-0570,University Of Calcutta,exact name
 WBJEE,West Bengal,"UNIVERSITY OF KALYANI, KALYANI",wbjee:university kalyani kalyani,U-0576,"UNIVERSITY OF KALYANI, KALYANI",exact name

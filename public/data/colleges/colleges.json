@@ -58121,9 +58121,9 @@
   "state": "Maharashtra",
   "state_is_inferred": false,
   "district": "Mumbai",
-  "kind": "Un-Aided Autonomous",
-  "management": "Private-Unaided",
-  "ownership": "Private",
+  "kind": "Government-Aided Autonomous",
+  "management": "Govt-Aided",
+  "ownership": "Government-aided",
   "disciplines": [
    "Pharmacy"
   ],
@@ -91771,9 +91771,9 @@
   "state": "Maharashtra",
   "state_is_inferred": false,
   "district": "Sangli",
-  "kind": "Un-Aided Autonomous",
-  "management": "Private-Unaided",
-  "ownership": "Private",
+  "kind": "Government-Aided Autonomous",
+  "management": "Govt-Aided",
+  "ownership": "Government-aided",
   "disciplines": [
    "Engineering"
   ],
@@ -91785,7 +91785,7 @@
   ],
   "counselling": "MHT-CET CAP (State CET Cell)",
   "programs": {
-   "count": 6,
+   "count": 8,
    "degrees": [
     "B.E. / B.Tech"
    ],
@@ -91797,6 +91797,14 @@
      "indicative_closing_rank": 26771,
      "indicative_opening_rank": 26771,
      "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Artificial Intelligence and Machine Learning",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 34589,
+     "indicative_opening_rank": 34589,
+     "career_id": "artificial-intelligence-and-data-science"
     },
     {
      "branch": "Electrical Engineering",
@@ -91818,9 +91826,17 @@
      "branch": "Civil Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 76421,
+     "indicative_opening_rank": 76421,
+     "career_id": "civil-engineering"
+    },
+    {
+     "branch": "Robotics and Automation",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 90313,
      "indicative_opening_rank": 90313,
-     "career_id": "civil-engineering"
+     "career_id": "robotics-engineering"
     },
     {
      "branch": "Mechanical Engineering",
@@ -118276,7 +118292,7 @@
      "years": 4,
      "degree": "B.Pharm",
      "indicative_closing_rank": 51364,
-     "indicative_opening_rank": 43802,
+     "indicative_opening_rank": 29689,
      "career_id": "pharmacy"
     }
    ],
@@ -122230,8 +122246,8 @@
      "branch": "Architecture",
      "years": 5,
      "degree": "B.Arch",
-     "indicative_closing_rank": 2730,
-     "indicative_opening_rank": 2730,
+     "indicative_closing_rank": 2936,
+     "indicative_opening_rank": 2936,
      "career_id": "architecture"
     }
    ],
@@ -142504,18 +142520,42 @@
   ],
   "counselling": "MHT-CET CAP (State CET Cell)",
   "programs": {
-   "count": 1,
+   "count": 4,
    "degrees": [
     "B.E. / B.Tech"
    ],
    "list": [
     {
-     "branch": "Artificial Intelligence and Data Science",
+     "branch": "Information Technology",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 27452,
+     "indicative_opening_rank": 27452,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Artificial Intelligence and Machine Learning",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 42532,
+     "indicative_opening_rank": 42532,
+     "career_id": "artificial-intelligence-and-data-science"
+    },
+    {
+     "branch": "Electronics and Telecommunication Engg",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 50090,
+     "indicative_opening_rank": 41929,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "Computer Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 121220,
      "indicative_opening_rank": 121220,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "computer-science-information-technology"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
@@ -160317,7 +160357,7 @@
   ],
   "counselling": "MHT-CET CAP (State CET Cell)",
   "programs": {
-   "count": 1,
+   "count": 3,
    "degrees": [
     "B.E. / B.Tech"
    ],
@@ -160326,9 +160366,25 @@
      "branch": "Mechanical Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 113721,
+     "indicative_opening_rank": 113721,
+     "career_id": "mechanical-mechatronics-engineering"
+    },
+    {
+     "branch": "Electronics and Telecommunication Engg",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 146812,
+     "indicative_opening_rank": 34172,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "Computer Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 177842,
      "indicative_opening_rank": 177842,
-     "career_id": "mechanical-mechatronics-engineering"
+     "career_id": "computer-science-information-technology"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
@@ -173321,7 +173377,7 @@
      "years": 4,
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 116088,
-     "indicative_opening_rank": 48571,
+     "indicative_opening_rank": 81104,
      "career_id": "computer-science-information-technology"
     },
     {
@@ -173337,7 +173393,7 @@
      "years": 4,
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 147340,
-     "indicative_opening_rank": 87941,
+     "indicative_opening_rank": 137722,
      "career_id": "mechanical-mechatronics-engineering"
     },
     {
@@ -173345,7 +173401,7 @@
      "years": 4,
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 155606,
-     "indicative_opening_rank": 78736,
+     "indicative_opening_rank": 147313,
      "career_id": "electrical-electronics-communications-engineering"
     },
     {
@@ -173353,7 +173409,7 @@
      "years": 4,
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 158318,
-     "indicative_opening_rank": 106251,
+     "indicative_opening_rank": 137731,
      "career_id": "electrical-electronics-communications-engineering"
     },
     {
@@ -189865,6 +189921,7 @@
   "management": "Private-Unaided",
   "ownership": "Private",
   "disciplines": [
+   "Architecture",
    "Design",
    "Engineering"
   ],
@@ -189876,8 +189933,9 @@
   ],
   "counselling": "MHT-CET CAP (State CET Cell)",
   "programs": {
-   "count": 12,
+   "count": 13,
    "degrees": [
+    "B.Arch",
     "B.Des",
     "B.E. / B.Tech"
    ],
@@ -189889,6 +189947,14 @@
      "indicative_closing_rank": 188,
      "indicative_opening_rank": 188,
      "career_id": "design"
+    },
+    {
+     "branch": "Architecture",
+     "years": 5,
+     "degree": "B.Arch",
+     "indicative_closing_rank": 2156,
+     "indicative_opening_rank": 1574,
+     "career_id": "architecture"
     },
     {
      "branch": "Agricultural Engineering",
@@ -233953,7 +234019,7 @@
      "years": 5,
      "degree": "B.Arch",
      "indicative_closing_rank": 1032,
-     "indicative_opening_rank": 1032,
+     "indicative_opening_rank": 514,
      "career_id": "architecture"
     }
    ],
@@ -287663,18 +287729,50 @@
   ],
   "counselling": "MHT-CET CAP (State CET Cell)",
   "programs": {
-   "count": 1,
+   "count": 5,
    "degrees": [
     "B.E. / B.Tech"
    ],
    "list": [
     {
-     "branch": "Artificial Intelligence and Machine Learning",
+     "branch": "Mechanical Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 12540,
+     "indicative_opening_rank": 12540,
+     "career_id": "mechanical-mechatronics-engineering"
+    },
+    {
+     "branch": "Computer Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 53468,
+     "indicative_opening_rank": 53468,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Information Technology",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 76106,
+     "indicative_opening_rank": 76106,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Electronics and Telecommunication Engg",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 165668,
+     "indicative_opening_rank": 165668,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "Instrumentation and Control Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 201843,
-     "indicative_opening_rank": 7356,
-     "career_id": "artificial-intelligence-and-data-science"
+     "indicative_opening_rank": 201843,
+     "career_id": "instrumentation-engineering"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
@@ -292905,6 +293003,63 @@
   }
  },
  {
+  "college_id": "mhtcet:6261",
+  "aishe_code": null,
+  "name": "Maharshi Karve Stree Shikshan.Samstha's,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",
+  "display_name": "Maharshi Karve Stree Shikshan.Samstha's,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",
+  "state": "Maharashtra",
+  "state_is_inferred": false,
+  "district": null,
+  "kind": "Un-Aided",
+  "management": "Private-Unaided",
+  "ownership": "Private",
+  "disciplines": [
+   "Architecture"
+  ],
+  "year_established": null,
+  "website": null,
+  "university": "Savitribai Phule Pune University",
+  "entrance_exams": [
+   "MHT CET"
+  ],
+  "counselling": "MHT-CET CAP (State CET Cell)",
+  "programs": {
+   "count": 1,
+   "degrees": [
+    "B.Arch"
+   ],
+   "list": [
+    {
+     "branch": "Architecture",
+     "years": 5,
+     "degree": "B.Arch",
+     "indicative_closing_rank": 1907,
+     "indicative_opening_rank": 1371,
+     "career_id": "architecture"
+    }
+   ],
+   "source": "MHT-CET CAP 2025, rounds 1-4",
+   "rank_note": "Indicative open-category MHT-CET state merit rank."
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "State CET Cell, Maharashtra 2025",
+   "programs": "MHT-CET CAP 2025, rounds 1-4",
+   "ranking": null,
+   "placement": null,
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "uptac:mahatama gandhi mission college engineering technology gauta",
   "aishe_code": "C-46279",
   "name": "Mahatama Gandhi Mission College of Engineering & Technology, Gautam Buddh Nagar",
@@ -293538,8 +293693,8 @@
      "branch": "Architecture",
      "years": 5,
      "degree": "B.Arch",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 1491,
+     "indicative_opening_rank": 518,
      "career_id": "architecture"
     }
    ],
@@ -311103,9 +311258,9 @@
   "state": "Maharashtra",
   "state_is_inferred": false,
   "district": "Nashik",
-  "kind": "Un-Aided",
-  "management": "Private-Unaided",
-  "ownership": "Private",
+  "kind": "Government-Aided",
+  "management": "Govt-Aided",
+  "ownership": "Government-aided",
   "disciplines": [
    "Pharmacy"
   ],
@@ -337925,9 +338080,9 @@
   "state": "Maharashtra",
   "state_is_inferred": false,
   "district": "Mumbai",
-  "kind": "Un-Aided Linguistic Minority - Sindhi",
-  "management": "Private-Minority",
-  "ownership": "Private",
+  "kind": "Government-Aided Linguistic Minority - Sindhi",
+  "management": "Govt-Aided",
+  "ownership": "Government-aided",
   "disciplines": [
    "Pharmacy"
   ],
@@ -347078,9 +347233,9 @@
   "state": "Maharashtra",
   "state_is_inferred": false,
   "district": "Mumbai",
-  "kind": "Un-Aided",
-  "management": "Private-Unaided",
-  "ownership": "Private",
+  "kind": "Government-Aided",
+  "management": "Govt-Aided",
+  "ownership": "Government-aided",
   "disciplines": [
    "Architecture"
   ],
@@ -378035,6 +378190,63 @@
   }
  },
  {
+  "college_id": "mhtcet:02774",
+  "aishe_code": null,
+  "name": "SUMANBAI BENGAL MAHILA MAHAVIDYALAY",
+  "display_name": "SUMANBAI BENGAL MAHILA MAHAVIDYALAY",
+  "state": "Maharashtra",
+  "state_is_inferred": false,
+  "district": null,
+  "kind": "Un-Aided",
+  "management": "Private-Unaided",
+  "ownership": "Private",
+  "disciplines": [
+   "Design"
+  ],
+  "year_established": null,
+  "website": null,
+  "university": null,
+  "entrance_exams": [
+   "MHT CET"
+  ],
+  "counselling": "MHT-CET CAP (State CET Cell)",
+  "programs": {
+   "count": 1,
+   "degrees": [
+    "B.Des"
+   ],
+   "list": [
+    {
+     "branch": "Interior Design",
+     "years": 4,
+     "degree": "B.Des",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": null
+    }
+   ],
+   "source": "MHT-CET CAP 2025, rounds 1-4",
+   "rank_note": "Indicative open-category MHT-CET state merit rank."
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "State CET Cell, Maharashtra 2025",
+   "programs": "MHT-CET CAP 2025, rounds 1-4",
+   "ranking": null,
+   "placement": null,
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "tg-eapcet:SRIW",
   "aishe_code": "C-19954",
   "name": "SUMATHI REDDY INST OF TECHNOLOGY FOR WOMEN",
@@ -383141,7 +383353,7 @@
      "years": 4,
      "degree": "B.Pharm",
      "indicative_closing_rank": 13670,
-     "indicative_opening_rank": 26,
+     "indicative_opening_rank": 8942,
      "career_id": "pharmacy"
     }
    ],
@@ -388933,6 +389145,63 @@
      "indicative_closing_rank": 36708,
      "indicative_opening_rank": 36708,
      "career_id": "pharmacy"
+    }
+   ],
+   "source": "MHT-CET CAP 2025, rounds 1-4",
+   "rank_note": "Indicative open-category MHT-CET state merit rank."
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "State CET Cell, Maharashtra 2025",
+   "programs": "MHT-CET CAP 2025, rounds 1-4",
+   "ranking": null,
+   "placement": null,
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "mhtcet:6532",
+  "aishe_code": null,
+  "name": "School of Architecture D. Y. Patil College of Engineering & Technology, Kasaba Bavada, Kolhapur",
+  "display_name": "School of Architecture D. Y. Patil College of Engineering & Technology, Kasaba Bavada, Kolhapur",
+  "state": "Maharashtra",
+  "state_is_inferred": false,
+  "district": "Kolhapur",
+  "kind": "Un-Aided-Autonomous",
+  "management": "Private-Unaided",
+  "ownership": "Private",
+  "disciplines": [
+   "Architecture"
+  ],
+  "year_established": null,
+  "website": null,
+  "university": "Shivaji University",
+  "entrance_exams": [
+   "MHT CET"
+  ],
+  "counselling": "MHT-CET CAP (State CET Cell)",
+  "programs": {
+   "count": 1,
+   "degrees": [
+    "B.Arch"
+   ],
+   "list": [
+    {
+     "branch": "Architecture",
+     "years": 5,
+     "degree": "B.Arch",
+     "indicative_closing_rank": 2136,
+     "indicative_opening_rank": 2136,
+     "career_id": "architecture"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
@@ -396552,7 +396821,7 @@
      "years": 5,
      "degree": "B.Arch",
      "indicative_closing_rank": 2899,
-     "indicative_opening_rank": 965,
+     "indicative_opening_rank": 648,
      "career_id": "architecture"
     }
    ],
@@ -397419,17 +397688,49 @@
   ],
   "counselling": "MHT-CET CAP (State CET Cell)",
   "programs": {
-   "count": 1,
+   "count": 5,
    "degrees": [
     "B.E. / B.Tech"
    ],
    "list": [
     {
+     "branch": "Computer Science and Engineering (Artificial Intelligence and Data Science)",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 119673,
+     "indicative_opening_rank": 119673,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Electronics and Telecommunication Engg",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 136060,
+     "indicative_opening_rank": 136060,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
      "branch": "Electronics and Computer Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 158113,
+     "indicative_opening_rank": 158113,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "Computer Science and Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 201285,
      "indicative_opening_rank": 103651,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Electrical Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
      "career_id": "electrical-electronics-communications-engineering"
     }
    ],
@@ -402596,63 +402897,6 @@
   }
  },
  {
-  "college_id": "mhtcet:1116",
-  "aishe_code": null,
-  "name": "Shri Shivaji Education Society's College of Engineering and Technology, Akola",
-  "display_name": "Shri Shivaji Education Society's College of Engineering and Technology, Akola",
-  "state": "Maharashtra",
-  "state_is_inferred": false,
-  "district": "Akola",
-  "kind": "Un-Aided",
-  "management": "Private-Unaided",
-  "ownership": "Private",
-  "disciplines": [
-   "Architecture"
-  ],
-  "year_established": null,
-  "website": null,
-  "university": "Sant Gadge Baba Amravati University",
-  "entrance_exams": [
-   "MHT CET"
-  ],
-  "counselling": "MHT-CET CAP (State CET Cell)",
-  "programs": {
-   "count": 1,
-   "degrees": [
-    "B.Arch"
-   ],
-   "list": [
-    {
-     "branch": "Architecture",
-     "years": 5,
-     "degree": "B.Arch",
-     "indicative_closing_rank": 3121,
-     "indicative_opening_rank": 3121,
-     "career_id": "architecture"
-    }
-   ],
-   "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "State CET Cell, Maharashtra 2025",
-   "programs": "MHT-CET CAP 2025, rounds 1-4",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
   "college_id": "mhtcet:01116",
   "aishe_code": null,
   "name": "Shri Shivaji Education Society's College of Engineering and Technology, Akola",
@@ -402664,6 +402908,7 @@
   "management": "Private-Unaided",
   "ownership": "Private",
   "disciplines": [
+   "Architecture",
    "Engineering"
   ],
   "year_established": null,
@@ -402674,11 +402919,20 @@
   ],
   "counselling": "MHT-CET CAP (State CET Cell)",
   "programs": {
-   "count": 5,
+   "count": 6,
    "degrees": [
+    "B.Arch",
     "B.E. / B.Tech"
    ],
    "list": [
+    {
+     "branch": "Architecture",
+     "years": 5,
+     "degree": "B.Arch",
+     "indicative_closing_rank": 3121,
+     "indicative_opening_rank": 3121,
+     "career_id": "architecture"
+    },
     {
      "branch": "Chemical Engineering",
      "years": 4,
@@ -410860,6 +411114,63 @@
    "ranking": null,
    "placement": null,
    "accreditation": null
+  }
+ },
+ {
+  "college_id": "mhtcet:4214",
+  "aishe_code": "C-59381",
+  "name": "Smt. Manoramabai Mundle College of Architecture, Nagpur",
+  "display_name": "Smt. Manoramabai Mundle College of Architecture, Nagpur",
+  "state": "Maharashtra",
+  "state_is_inferred": false,
+  "district": "Nagpur",
+  "kind": "Un-Aided",
+  "management": "Private-Unaided",
+  "ownership": "Private",
+  "disciplines": [
+   "Architecture"
+  ],
+  "year_established": 1993,
+  "website": "www.smmca.edu.in",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University",
+  "entrance_exams": [
+   "MHT CET"
+  ],
+  "counselling": "MHT-CET CAP (State CET Cell)",
+  "programs": {
+   "count": 1,
+   "degrees": [
+    "B.Arch"
+   ],
+   "list": [
+    {
+     "branch": "Architecture",
+     "years": 5,
+     "degree": "B.Arch",
+     "indicative_closing_rank": 2252,
+     "indicative_opening_rank": 2252,
+     "career_id": "architecture"
+    }
+   ],
+   "source": "MHT-CET CAP 2025, rounds 1-4",
+   "rank_note": "Indicative open-category MHT-CET state merit rank."
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": "B++",
+   "cgpa": 2.96,
+   "cycle": 1,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "State CET Cell, Maharashtra 2025",
+   "programs": "MHT-CET CAP 2025, rounds 1-4",
+   "ranking": null,
+   "placement": null,
+   "accreditation": "NAAC"
   }
  },
  {
@@ -427310,18 +427621,42 @@
   ],
   "counselling": "MHT-CET CAP (State CET Cell)",
   "programs": {
-   "count": 1,
+   "count": 4,
    "degrees": [
     "B.E. / B.Tech"
    ],
    "list": [
     {
-     "branch": "Mechanical Engineering",
+     "branch": "Computer Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 42622,
+     "indicative_opening_rank": 28558,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Computer Science and Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 46737,
+     "indicative_opening_rank": 31603,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Computer Science and Engineering(Artificial Intelligence and Machine Learning)",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 50713,
+     "indicative_opening_rank": 32929,
+     "career_id": "artificial-intelligence-and-data-science"
+    },
+    {
+     "branch": "Information Technology",
      "years": 4,
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 55916,
-     "indicative_opening_rank": 28558,
-     "career_id": "mechanical-mechatronics-engineering"
+     "indicative_opening_rank": 46281,
+     "career_id": "computer-science-information-technology"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
@@ -435580,8 +435915,8 @@
      "branch": "Architecture",
      "years": 5,
      "degree": "B.Arch",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 1821,
+     "indicative_opening_rank": 274,
      "career_id": "architecture"
     }
    ],
@@ -445105,18 +445440,58 @@
   ],
   "counselling": "MHT-CET CAP (State CET Cell)",
   "programs": {
-   "count": 1,
+   "count": 6,
    "degrees": [
     "B.E. / B.Tech"
    ],
    "list": [
     {
-     "branch": "Computer Science and Engineering",
+     "branch": "Computer Science and Technology",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 104892,
+     "indicative_opening_rank": 104892,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Data Science",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 105041,
+     "indicative_opening_rank": 105041,
+     "career_id": "artificial-intelligence-and-data-science"
+    },
+    {
+     "branch": "Computer Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 143563,
+     "indicative_opening_rank": 143563,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Electronics and Communication Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 150718,
+     "indicative_opening_rank": 52608,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "Information Technology",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 168637,
+     "indicative_opening_rank": 38369,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Artificial Intelligence",
      "years": 4,
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 197898,
-     "indicative_opening_rank": 40039,
-     "career_id": "computer-science-information-technology"
+     "indicative_opening_rank": 42689,
+     "career_id": "artificial-intelligence-and-data-science"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
@@ -466178,7 +466553,7 @@
      "years": 4,
      "degree": "B.Pharm",
      "indicative_closing_rank": 35603,
-     "indicative_opening_rank": 35603,
+     "indicative_opening_rank": 32298,
      "career_id": "pharmacy"
     }
    ],

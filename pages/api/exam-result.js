@@ -127,6 +127,34 @@ export default async function handler(req, res) {
     }
   }
 
+  // MHT CET: a percentile in place of the rank (see mhtCetConfig)
+  const percentile = Array.isArray(req.query.percentile)
+    ? req.query.percentile[0]
+    : req.query.percentile;
+  if (percentile !== undefined && percentile !== "") {
+    if (!config.percentileInput) {
+      return res
+        .status(400)
+        .json({ error: `${exam} does not take a percentile.` });
+    }
+    const value = Number(percentile);
+    if (Number.isNaN(value) || value < 0 || value > 100) {
+      return res
+        .status(400)
+        .json({ error: "Please enter a percentile between 0 and 100." });
+    }
+    const stream = Array.isArray(req.query.stream)
+      ? req.query.stream[0]
+      : req.query.stream;
+    if (!(config.percentileStreams || []).includes(stream)) {
+      return res.status(400).json({
+        error: `Percentile works for ${(config.percentileStreams || []).join(
+          " and "
+        )} only. Enter your merit rank instead.`,
+      });
+    }
+  }
+
   // Check for required parameters
   for (const field of config.fields) {
     if (exam === "JoSAA" && field.name === "preferHomeState") {
@@ -150,7 +178,8 @@ export default async function handler(req, res) {
     !req.query.rank &&
     !req.query.mainRank &&
     !req.query.advRank &&
-    !req.query.scores;
+    !req.query.scores &&
+    !req.query.percentile;
   // configs read query.view to skip their rank filter
   const filterQuery = { ...req.query, view: fullList ? "full" : undefined };
 

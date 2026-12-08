@@ -894,6 +894,23 @@ def build_mhtcet(client):
       AND p.median_salary IS NOT NULL AND p.median_salary > 0
       AND p.graduated_on_time IS NOT NULL AND p.graduated_on_time > 0
     """).to_dataframe()
+
+    # One card per institute. The architecture CAP numbers institutes with 4
+    # digits, the other CAPs with 5; where the zero-padded code is the same
+    # institute (same printed name), its B.Arch programme joins that card
+    # instead of making a second one: 1116 (Shri Shivaji, Akola) and 2113
+    # (G. S. Mandal's MIT, Aurangabad).
+    def _key(name):
+        return re.sub(r"[^a-z0-9]", "", str(name).lower())
+    names = dict(zip(colleges.college_code, colleges.college_name))
+    fold = {c: "0" + c for c in names
+            if len(c) == 4 and "0" + c in names
+            and (_key(names[c]).startswith(_key(names["0" + c]))
+                 or _key(names["0" + c]).startswith(_key(names[c])))}
+    if fold:
+        print(f"  MHT-CET architecture codes folded into their institute's card: {fold}")
+        colleges = colleges[~colleges.college_code.isin(fold)].reset_index(drop=True)
+        programs["college_code"] = programs["college_code"].replace(fold)
     return colleges, programs, nirf_mh, place
 
 
