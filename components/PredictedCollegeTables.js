@@ -303,11 +303,13 @@ const expandedFields = {
     { key: "Quota", label: "Quota Pool" },
     { key: "Home University", label: "Home University" },
     { key: "Closing Rank", label: "Closing Rank" },
-    // N/A for B.Arch / B.Design (other exams) and a few TFWS cells
+    // N/A for B.Arch / B.Design (other exams) and a few TFWS cells. On All
+    // India seats it is the JEE Main, NEET or MHT CET percentile of the last
+    // student admitted, so the exam is named.
     {
       key: "Closing Percentile",
-      label: "Closing MHT CET Percentile",
-      format: (value) => Number(value).toFixed(2),
+      label: "Closing Percentile",
+      format: (value, item) => mhtCetPercentile(value, item),
     },
     { key: "Year", label: "Cutoff Year" },
     { key: "Round", label: "Round That Set Cutoff" },
@@ -366,6 +368,16 @@ const neetCollegeTypeFromSeatType = (seatType) => {
 const SALARY_HELP_TEXT =
   "Reported to NIRF for the whole college, not for individual branches";
 
+// MHT CET closing percentile. State-quota seats print the MHT CET percentile;
+// All India seats (students from outside Maharashtra) print the percentile of
+// whichever exam the last admitted student was ranked on, so name it there.
+const mhtCetPercentile = (value, item) => {
+  if (value === null || value === undefined || value === "") return "N/A";
+  const exam = item && item["Score Exam"];
+  const n = Number(value).toFixed(2);
+  return exam ? `${n} (${exam.replace("MHT-CET", "MHT CET")})` : n;
+};
+
 // New ExpandedRow component
 const ExpandedRowComponent = ({ item, fields, exam, colSpan, asCard }) => {
   const getFieldValue = (item, field) => {
@@ -377,7 +389,7 @@ const ExpandedRowComponent = ({ item, fields, exam, colSpan, asCard }) => {
         value !== undefined &&
         String(value).trim() !== ""
       ) {
-        return format ? format(value) : String(value);
+        return format ? format(value, item) : String(value);
       }
       return "N/A";
     }
@@ -1075,10 +1087,7 @@ const PredictedCollegesTable = ({
       {
         key: "closing_percentile",
         label: "Closing Percentile",
-        format: (value) =>
-          value === null || value === undefined || value === ""
-            ? "N/A"
-            : Number(value).toFixed(2),
+        format: (value, item) => mhtCetPercentile(value, item),
       },
       // Seat code, not the collapsed bucket. One college+program legitimately
       // appears several times (GOBCS / LOBCS / GSEBCS ... all roll up to "OBC"),
@@ -1835,7 +1844,7 @@ const PredictedCollegesTable = ({
     // or state portal); the link below goes to the matched college card
     const rawValue = transformedItem[column.key];
     if (column.format) {
-      return column.format(rawValue);
+      return column.format(rawValue, transformedItem);
     }
     if (rawValue === 0) return 0;
     return rawValue || "N/A";

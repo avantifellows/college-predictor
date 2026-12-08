@@ -22,7 +22,7 @@ const SEARCH_ALIASES = {
   neet: "medical mbbs bds dental aiq mcc",
   kcet: "karnataka kea engineering",
   mhtcet:
-    "maharashtra mht cet mht-cet mhtcet cap engineering pharmacy architecture b.arch bdesign b.design percentile merit score cutoff",
+    "maharashtra mht cet mht-cet mhtcet cap engineering pharmacy architecture b.arch bdesign b.design percentile merit score cutoff all india seats out of state jee main neet",
   tgeapcet: "telangana eapcet eamcet engineering",
   gujcet: "gujarat acpc engineering pharmacy",
   tnea: "tamil nadu anna university engineering",
