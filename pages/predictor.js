@@ -106,9 +106,18 @@ const STREAM_ALIASES = {
   Pharma: "Pharmacy",
   "Veterinary Science": "Agriculture",
 };
+const IMPLIED_FIELDS = ["program", "stream", "courseType"];
+// "Edit inputs" links back with the form's value (?stream=Pharmacy); the
+// route names that stream "Pharma". A name that is already a route stream
+// stays as it is (Agriculture is one, as well as Veterinary Science's alias).
+const routeStreamOf = (value, examsById) => {
+  if (!value) return value;
+  const v = String(value);
+  if (allStreams(examsById || {}).includes(v)) return v;
+  return Object.keys(STREAM_ALIASES).find((k) => STREAM_ALIASES[k] === v) || v;
+};
 const impliedOption = (field, stream) => {
-  if (!field || !["program", "stream", "courseType"].includes(field.name))
-    return null;
+  if (!field || !IMPLIED_FIELDS.includes(field.name)) return null;
   const want = STREAM_ALIASES[stream] || stream;
   return (
     (field.options || [])
@@ -197,7 +206,7 @@ const ExamForm = () => {
       String(key),
       examsById,
       router.query.examId,
-      router.query.stream
+      routeStreamOf(router.query.stream, examsById)
     );
     if (!route) return;
     setStream(route.stream);
@@ -228,6 +237,20 @@ const ExamForm = () => {
     ]) {
       if (q[name] !== undefined && q[name] !== "")
         restored[name] = String(q[name]);
+    }
+    // MHT CET's form field is also called "stream", so a deep link's route
+    // stream (?stream=Pharma) lands in it too. A value that is not one of the
+    // field's options would match no row: keep the option the stream implied.
+    for (const field of examConfigs[key].fields || []) {
+      if (
+        restored[field.name] !== undefined &&
+        IMPLIED_FIELDS.includes(field.name) &&
+        !(field.options || []).some(
+          (o) => (typeof o === "string" ? o : o.label) === restored[field.name]
+        )
+      ) {
+        delete restored[field.name];
+      }
     }
     if (Object.keys(restored).length) {
       setFormData((prev) => ({ ...prev, ...restored }));
