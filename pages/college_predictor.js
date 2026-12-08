@@ -304,7 +304,8 @@ const CollegePredictor = () => {
     !queryObject.rank &&
     !queryObject.mainRank &&
     !queryObject.advRank &&
-    !queryObject.scores;
+    !queryObject.scores &&
+    !queryObject.percentile;
   // "Based on JoSAA 2025 round 5 official data" (utils/dataSource)
   const sourceLine = dataSourceLine(queryObject.exam, fullData);
 

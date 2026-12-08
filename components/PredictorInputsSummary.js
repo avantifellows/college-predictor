@@ -75,6 +75,12 @@ const PredictorInputsSummary = ({ query }) => {
           )
           .join(", "),
       });
+  } else if (query.percentile && config.percentileInput) {
+    scores.push({
+      key: "percentile",
+      label: shortLabel(config.percentileInput.label),
+      value: query.percentile,
+    });
   } else if (query.rank) {
     scores.push({
       key: "rank",

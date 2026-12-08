@@ -755,6 +755,15 @@ export const mhtCetConfig = {
     "Enter Your Merit Rank",
     "Enter your MHT CET rank (or B.Arch/B.Design merit no.)"
   ),
+  // Students get their MHT CET result as a percentile; the merit rank only
+  // comes weeks later with the state merit list. The CET Cell prints the
+  // percentile of the last admitted candidate under every engineering and
+  // pharmacy cutoff ("Closing Percentile"), so a percentile compares directly,
+  // with no conversion. B.Arch and B.Design rank on other exams, so they stay
+  // rank-only. The form offers Rank / Percentile for the streams below and
+  // submits `percentile` instead of `rank`.
+  percentileInput: decimalInput("Enter Your MHT CET Percentile", "e.g., 92.35"),
+  percentileStreams: ["Engineering", "Pharmacy"],
   fields: [
     {
       // Maharashtra runs a separate CAP per stream and the merit lists are NOT
@@ -966,6 +975,17 @@ export const mhtCetConfig = {
         }
       }
       return true;
+    },
+    // A seat is within reach when the last candidate admitted had a
+    // percentile at or below the student's. Rows with no printed percentile
+    // (B.Arch, B.Design, a few TFWS cells) cannot be compared and are left out.
+    (item) => {
+      if (query.view === "full" || !query.percentile) return true;
+      const userPercentile = parseFloat(query.percentile);
+      const closing = item["Closing Percentile"];
+      if (closing === null || closing === undefined || isNaN(userPercentile))
+        return false;
+      return Number(closing) <= userPercentile;
     },
   ],
   getSort: () => [["Closing Rank", "ASC"]],

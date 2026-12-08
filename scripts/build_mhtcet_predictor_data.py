@@ -1,12 +1,14 @@
 """
 Build public/data/MHTCET/mhtcet_data.json for the college predictor.
 
-Source: the per-stream closing-rank CSVs produced by state_MH.py /
-state_MH_arch.py in the futures-v2 repo — the same files that feed
-external_data_sources/mhtcet/ and BigQuery. One source of truth, two consumers.
+Source: the per-stream closing-rank CSVs that external_data_sources/mhtcet/
+parses from the CET Cell's CAP PDFs (scripts/parse_cap_pdfs.py,
+parse_arch_pdfs.py) — the same files that feed BigQuery
+(external_data_sources.mhtcet_fact_cutoffs). One source of truth, two
+consumers.
 
     python3 scripts/build_mhtcet_predictor_data.py \
-        --src /path/to/futures-v2/state_cet/scrape/extracted_data
+        --src /path/to/external_data_sources/mhtcet/raw
 
 What this replaces: the previous mhtcet_data.json was the 2024 cycle,
 engineering-only, with no year column. This build is 2025-26 and adds the
@@ -38,6 +40,45 @@ from pathlib import Path
 import pandas as pd
 
 REPO = Path(__file__).resolve().parent.parent
+
+# A letter after the 10-digit choice code marks a separate list of the course
+# (legend on the CET Cell cutoff pages: "L - Regional Language, F - Female,
+# T - TFWS, U - UnAided, K - Konkan"). Each is its own course with its own
+# cutoffs, so it gets its own name here; without it the same Institute +
+# Program would show twice with different ranks.
+# Title case to match names the CET Cell already prints that way, e.g.
+# "Computer Engineering (Regional Language)".
+CHOICE_CODE_SUFFIX = {
+    "F": "Female Only",
+    "U": "Un-Aided",
+    "K": "Konkan",
+    "L": "Regional Language",
+}
+
+# Streams whose bracketed cutoff figure is the MHT-CET percentile. B.Design's
+# is a MAH-B.Design CET / UCEED score and architecture's a merit score out of
+# 200 — not percentiles, so they get no "Closing Percentile".
+PERCENTILE_STREAMS = {"engineering", "pharmacy"}
+
+
+def choice_code_letters(branch_code: str) -> str:
+    code = str(branch_code)
+    return code[10:] if len(code) > 10 else ""
+
+
+def program_name(branch_name: str, branch_code: str) -> str:
+    """'Computer Engineering' or 'Computer Engineering (Female Only)'.
+
+    The tag goes at the END: pages/compare.js matches a branch by name prefix.
+    A tag the printed name already carries is not added twice.
+    """
+    name = str(branch_name).strip()
+    tags = [CHOICE_CODE_SUFFIX[ch] for ch in choice_code_letters(branch_code)
+            if ch in CHOICE_CODE_SUFFIX
+            and CHOICE_CODE_SUFFIX[ch].lower() not in name.lower()]
+    return f"{name} ({', '.join(tags)})" if tags else name
+
+
 OUT_PATH = REPO / "public" / "data" / "MHTCET" / "mhtcet_data.json"
 
 # Stream -> (source CSV prefix, label shown in the UI)
@@ -139,11 +180,7 @@ def build(src: Path) -> list[dict]:
         if not path.exists():
             print(f"  ! missing, skipping: {path.name}")
             continue
-        df = pd.read_csv(path, dtype={"college_code": "string"})
-
-        # The architecture parser names its raw reservation column seat_type.
-        if "category_raw" not in df.columns and "seat_type" in df.columns:
-            df = df.rename(columns={"seat_type": "category_raw"})
+        df = pd.read_csv(path, dtype={"college_code": "string", "branch_code": "string"})
 
         df["sub_pool"] = df["sub_pool"].fillna("").astype(str)
         n_before = len(df)
@@ -153,14 +190,18 @@ def build(src: Path) -> list[dict]:
             if cat is None:
                 continue
             flag = str(r.sub_pool)
+            female_course = "F" in choice_code_letters(r.branch_code)
             records.append({
                 "Institute": str(r.college_name).strip(),
-                "Academic Program Name": str(r.branch_name).strip(),
+                "Academic Program Name": program_name(r.branch_name, r.branch_code),
                 "Category": cat,
                 # G = General is gender-NEUTRAL (open to all, women included);
                 # L = Ladies is female-reserved. Maharashtra's 30% female quota
                 # is horizontal, so a female candidate is eligible for both.
-                "Gender": "Female-Only" if r.gender == "Girls" else "Gender-Neutral",
+                # Every seat of a female-only course (choice code ending F) is
+                # female-only, its G seats included.
+                "Gender": ("Female-Only" if r.gender == "Girls" or female_course
+                           else "Gender-Neutral"),
                 "Defense": "Yes" if flag.startswith("DEF") else "No",
                 "PWD": "Yes" if flag.startswith("PWD") else "No",
                 # Which candidate can take this seat. The CET Cell's section
@@ -189,6 +230,15 @@ def build(src: Path) -> list[dict]:
                 ),
                 "Category_Key": str(r.category_raw),
                 "Closing Rank": str(int(r.closing_rank)),
+                # The MHT-CET percentile the CET Cell printed with the closing
+                # rank — what a student knows from their result card weeks
+                # before a merit rank exists. Engineering and pharmacy only;
+                # null where the PDF printed none (a few TFWS cells).
+                "Closing Percentile": (
+                    float(r.closing_score)
+                    if stream in PERCENTILE_STREAMS and pd.notna(r.closing_score)
+                    else None
+                ),
                 "Stream": label,
                 "Year": 2025,
                 # Which CAP round actually set this closing rank. The cutoff is
@@ -207,7 +257,7 @@ def build(src: Path) -> list[dict]:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--src", required=True, type=Path,
-                    help="futures-v2 state_cet/scrape/extracted_data directory")
+                    help="external_data_sources/mhtcet/raw (the parsed per-stream CSVs)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 

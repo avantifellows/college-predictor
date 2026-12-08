@@ -75,6 +75,11 @@ const normalizePrimaryInputValue = (exam, value, formData = null) => {
   return String(Math.floor(numericValue));
 };
 
+// MHT CET engineering / pharmacy also take the MHT CET percentile
+const takesPercentile = (config, stream) =>
+  !!config?.percentileInput &&
+  (config.percentileStreams || []).includes(stream);
+
 const getCleanQueryEntries = (data) =>
   Object.entries(data).filter(
     ([, value]) => value !== undefined && value !== null && value !== ""
@@ -138,6 +143,9 @@ const ExamForm = () => {
   // JoSAA: how the student gives each score
   const [mainKind, setMainKind] = useState("rank"); // rank | marks | percentile
   const [advKind, setAdvKind] = useState("rank"); // rank | marks
+  // MHT CET engineering / pharmacy: merit rank or MHT CET percentile
+  // (config.percentileInput); the percentile is submitted as `percentile`
+  const [scoreKind, setScoreKind] = useState("rank"); // rank | percentile
   const [marksInput, setMarksInput] = useState("");
   const [marksError, setMarksError] = useState("");
   const [percentileInput, setPercentileInput] = useState("");
@@ -212,6 +220,7 @@ const ExamForm = () => {
       "scores",
       "mainMarks",
       "mainPercentile",
+      "percentile",
       "advMarks",
       "physicsMarks",
       "chemistryMarks",
@@ -235,8 +244,14 @@ const ExamForm = () => {
       setAdvKind("marks");
       setAdvMarksInput(restored.advMarks);
     }
+    if (restored.percentile) setScoreKind("percentile");
     if (q.view === "full") setView("full");
-    else if (restored.mainRank || restored.rank || restored.scores) {
+    else if (
+      restored.mainRank ||
+      restored.rank ||
+      restored.scores ||
+      restored.percentile
+    ) {
       setView("mine");
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -312,6 +327,16 @@ const ExamForm = () => {
       }
     }
 
+    // B.Arch / B.Design take no percentile: back to the rank
+    if (
+      newFormData.percentile !== undefined &&
+      !takesPercentile(examConfigs[selectedExam], newFormData.stream)
+    ) {
+      delete newFormData.percentile;
+      setScoreKind("rank");
+      setPrimaryInputError("");
+    }
+
     // Re-validate the primary input against the newly selected options.
     const currentPrimaryValue =
       selectedExam === "JoSAA" ? newFormData.mainRank : newFormData.rank;
@@ -365,6 +390,8 @@ const ExamForm = () => {
   };
 
   const primaryInputConfig = getPrimaryInputConfig(selectedExam);
+  const offersPercentile = takesPercentile(config, formData.stream);
+  const usesPercentile = offersPercentile && scoreKind === "percentile";
 
   const handleRankChange = (e) => {
     const enteredRank = normalizePrimaryInputValue(
@@ -391,6 +418,28 @@ const ExamForm = () => {
 
     setPrimaryInputError(validationError);
     setFormData(newFormData);
+  };
+
+  const handlePercentileChange = (e) => {
+    const value = e.target.value;
+    const n = Number(value);
+    setPrimaryInputError(
+      value === "" || (!Number.isNaN(n) && n >= 0 && n <= 100)
+        ? ""
+        : "Please enter a percentile between 0 and 100."
+    );
+    setFormData((prev) => ({ ...prev, rank: "", percentile: value }));
+  };
+
+  const handleScoreKindChange = (kind) => {
+    if (kind === scoreKind) return;
+    setScoreKind(kind);
+    setPrimaryInputError("");
+    setFormData((prev) => {
+      const next = { ...prev, rank: "" };
+      delete next.percentile;
+      return next;
+    });
   };
 
   const handleAdvancedRankChange = (e) => {
@@ -521,6 +570,14 @@ const ExamForm = () => {
       );
     }
 
+    if (usesPercentile) {
+      return (
+        !!primaryInputError ||
+        !formData.percentile ||
+        hasMissingConfiguredFields()
+      );
+    }
+
     // For all other exams
     return (
       !!primaryInputError ||
@@ -550,6 +607,7 @@ const ExamForm = () => {
     setView(null);
     setMainKind("rank");
     setAdvKind("rank");
+    setScoreKind("rank");
     setAdvMarksInput("");
     setAdvMarksError("");
     setEstimatedAdvRank(null);
@@ -1133,6 +1191,56 @@ const ExamForm = () => {
     // NEET is rank-only for now (see handleExamChange); the marks estimator
     // in handleNeetEstimateRank is kept for when it is re-enabled.
     const isScore = /score|marks/i.test(primaryInputConfig.label);
+    if (offersPercentile) {
+      const pct = config.percentileInput;
+      return (
+        <div className="col-span-full text-left">
+          {renderKindToggle(
+            [
+              ["rank", "Merit Rank"],
+              ["percentile", "MHT CET Percentile"],
+            ],
+            scoreKind,
+            handleScoreKindChange
+          )}
+          {scoreKind === "percentile"
+            ? renderFormCard(
+                "percentileInput",
+                pct.label,
+                <input
+                  type="number"
+                  step={pct.step}
+                  min={pct.min}
+                  max={pct.max}
+                  value={formData.percentile || ""}
+                  onChange={handlePercentileChange}
+                  onKeyDown={blockNumberKeys(true)}
+                  className={inputClass(primaryInputError)}
+                  placeholder={pct.placeholder}
+                />,
+                "Your percentile from the MHT CET result. Colleges are matched on the percentile of the last student admitted.",
+                primaryInputError
+              )
+            : renderFormCard(
+                "primaryInput",
+                "Enter Your MHT CET Merit Rank",
+                <input
+                  type="number"
+                  step={primaryInputConfig.step}
+                  min={primaryInputConfig.min}
+                  max={primaryInputConfig.max}
+                  value={formData.rank || ""}
+                  onChange={handleRankChange}
+                  onKeyDown={blockNumberKeys(false)}
+                  className={inputClass(primaryInputError)}
+                  placeholder="Your rank on the state merit list"
+                />,
+                "Don't have your merit rank yet? Choose MHT CET Percentile.",
+                primaryInputError
+              )}
+        </div>
+      );
+    }
     return renderFormCard(
       "primaryInput",
       primaryInputConfig.label,
@@ -1157,6 +1265,8 @@ const ExamForm = () => {
   // input, a rank or a score
   const mineLabel = isJosaa
     ? "Colleges for my score"
+    : offersPercentile
+    ? "Colleges for my rank or percentile"
     : config?.scoreInput ||
       selectedExam === "TNEA" ||
       /score|marks/i.test(primaryInputConfig.label)
