@@ -159,6 +159,7 @@ def candidate_region(quota: str) -> str:
     "Any"                        State Level — any Maharashtra candidate
     "Home University"            only candidates OF THE COLLEGE'S OWN university
     "Other than Home University" only candidates from a DIFFERENT university
+    "All India"                  All India seats: candidates from outside Maharashtra
 
     Note the first two are not answerable by a yes/no question: whether a
     "Home University" seat is yours depends on which university the college
@@ -167,6 +168,13 @@ def candidate_region(quota: str) -> str:
     Home University.
     """
     q = str(quota).strip()
+    # All India seats (B.Arch: "All India", "Minority → All India",
+    # "Maharashtra State → All India") are filled off the All India merit
+    # list, a different number space from the Maharashtra list a state
+    # candidate's merit number is on. Kept apart so the form shows them only
+    # to candidates from outside Maharashtra (see mhtCetConfig.getFilters).
+    if q.split("→")[-1].strip() == "All India":
+        return "All India"
     if q.startswith("State Level"):
         return "Any"
     if q.endswith("Home") and "Other" not in q.split("→")[-1]:

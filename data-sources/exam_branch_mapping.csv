@@ -1324,7 +1324,7 @@ KEAM,Robotics and Artificial Intelligence,Robotics and Artificial Intelligence,A
 MHT-CET,5G,5G,ELEC,Electrical / Electronics / Communications Engineering,18,1,taxonomy alias row
 MHT-CET,Aeronautical Engineering,Aeronautical Engineering,AERO,Aerospace Engineering,74,4,taxonomy alias row
 MHT-CET,Agricultural Engineering,Agricultural Engineering,AGRIENG,Agricultural Engineering,15,1,taxonomy alias row
-MHT-CET,Architecture,Architecture,ARCH,Architecture,961,55,taxonomy alias row
+MHT-CET,Architecture,Architecture,ARCH,Architecture,977,57,taxonomy alias row
 MHT-CET,Artificial Intelligence,Artificial Intelligence,AIML,Artificial Intelligence / Machine Learning / Data Science,208,13,taxonomy alias row
 MHT-CET,Artificial Intelligence (AI) and Data Science,Artificial Intelligence (AI) and Data Science,AIML,Artificial Intelligence / Machine Learning / Data Science,1117,42,taxonomy alias row
 MHT-CET,Artificial Intelligence and Data Science,Artificial Intelligence and Data Science,AIML,Artificial Intelligence / Machine Learning / Data Science,2133,88,taxonomy alias row
@@ -1404,7 +1404,7 @@ MHT-CET,Surface Coating Technology,Surface Coating Technology,OILPAINTTECH,"Oil,
 MHT-CET,Textile Engineering / Technology,Textile Engineering / Technology,TEXTILE,Textile Engineering,4,1,taxonomy alias row
 MHT-CET,Textile Technology,Textile Technology,TEXTILE,Textile Engineering,58,3,taxonomy alias row
 MHT-CET,VLSI,VLSI,ELEC,Electrical / Electronics / Communications Engineering,21,1,taxonomy alias row
-MHT-CET,Architecture (Female Only),Architecture (Female Only),ARCH,Architecture,51,2,choice-code variant of Architecture (Dec 2026)
+MHT-CET,Architecture (Female Only),Architecture (Female Only),ARCH,Architecture,46,2,choice-code variant of Architecture (Dec 2026)
 MHT-CET,Architecture (Un-Aided),Architecture (Un-Aided),ARCH,Architecture,20,1,choice-code variant of Architecture (Dec 2026)
 MHT-CET,Artificial Intelligence (Female Only),Artificial Intelligence (Female Only),AIML,Artificial Intelligence / Machine Learning / Data Science,16,1,choice-code variant of Artificial Intelligence (Dec 2026)
 MHT-CET,Artificial Intelligence and Machine Learning (Female Only),Artificial Intelligence and Machine Learning (Female Only),AIML,Artificial Intelligence / Machine Learning / Data Science,20,1,choice-code variant of Artificial Intelligence and Machine Learning (Dec 2026)

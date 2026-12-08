@@ -941,7 +941,8 @@ export const mhtCetConfig = {
         ? item.Gender === "Female-Only" || item.Gender === "Gender-Neutral"
         : item.Gender === "Gender-Neutral",
     // Home-region eligibility. `item.State` says who a seat is open to
-    // ("Any" = State Level, "Home University", "Other than Home University")
+    // ("Any" = State Level, "Home University", "Other than Home University",
+    // "All India" = B.Arch All India seats)
     // and `item["Home University"]` says which university the college belongs
     // to. A seat is reachable when:
     //
@@ -954,6 +955,11 @@ export const mhtCetConfig = {
     (item) => {
       if (!query.homeState) return true;
       const seatFor = item.State;
+      // B.Arch All India seats rank on the All India merit list, not the
+      // Maharashtra one: only an out-of-state candidate's number compares.
+      if (seatFor === "All India") {
+        return query.homeState === "Outside Maharashtra";
+      }
       if (seatFor === "Any") return true;
       const collegeUni = item["Home University"];
       if (!collegeUni || collegeUni === "Autonomous Institute") return true;
