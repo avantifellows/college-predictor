@@ -21,7 +21,8 @@ const SEARCH_ALIASES = {
   josaa: "jee main mains advanced iit nit iiit gfti btech engineering",
   neet: "medical mbbs bds dental aiq mcc",
   kcet: "karnataka kea engineering",
-  mhtcet: "maharashtra cet engineering pharmacy architecture",
+  mhtcet:
+    "maharashtra mht cet mht-cet mhtcet cap engineering pharmacy architecture b.arch bdesign b.design percentile merit score cutoff",
   tgeapcet: "telangana eapcet eamcet engineering",
   gujcet: "gujarat acpc engineering pharmacy",
   tnea: "tamil nadu anna university engineering",

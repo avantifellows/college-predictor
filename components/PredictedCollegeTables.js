@@ -303,6 +303,12 @@ const expandedFields = {
     { key: "Quota", label: "Quota Pool" },
     { key: "Home University", label: "Home University" },
     { key: "Closing Rank", label: "Closing Rank" },
+    // N/A for B.Arch / B.Design (other exams) and a few TFWS cells
+    {
+      key: "Closing Percentile",
+      label: "Closing MHT CET Percentile",
+      format: (value) => Number(value).toFixed(2),
+    },
     { key: "Year", label: "Cutoff Year" },
     { key: "Round", label: "Round That Set Cutoff" },
   ],
