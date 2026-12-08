@@ -4,13 +4,13 @@ import { Pool } from "pg";
 // by db-service: priv/repo/migrations/20261208090000_create_futures_student_tables.exs).
 // Every row belongs to one af-db user and is deleted with them:
 //
-//   futures_student_answers    Get started answers (class, stream, state, exams)
-//   futures_student_activity   what the student really did, one row per action
-//                              ("predictor:JoSAA", "career:doctor", ...) with
-//                              first_at; together these are answers.used
-//   futures_student_bookmark   a bookmarked college / career / exam / scholarship
-//   futures_student_plan       Student Corner plans: career → exam → college (→ branch)
-//   futures_student_quiz       latest career quiz result the student chose to save
+//   futures_student_profiles             Get started answers (class, stream, state, exams)
+//   futures_student_activity             what the student really did, one row per action
+//                                        ("predictor:JoSAA", "career:doctor", ...) with
+//                                        first_done_at; together these are answers.used
+//   futures_student_bookmarks            a bookmarked college / career / exam / scholarship
+//   futures_student_plans                Student Corner plans: career → exam → college (→ branch)
+//   futures_student_career_quiz_results  latest career quiz result the student chose to save
 //
 // Rows carry only shared ids (AISHE code, career_id, exam_id) plus a label for
 // display. No personal data beyond the af-db user id.
@@ -83,36 +83,36 @@ const ref = (id, label) => (id ? { id, label } : null);
 export async function loadAll(userId) {
   const [answers, activity, stars, plans, quiz] = await Promise.all([
     query(
-      `SELECT student_class, stream, state, exams, skipped
-         FROM futures_student_answers WHERE user_id = $1`,
+      `SELECT student_class, stream, state, target_exams, skipped
+         FROM futures_student_profiles WHERE user_id = $1`,
       [userId]
     ),
     query(
       `SELECT action FROM futures_student_activity WHERE user_id = $1
-        ORDER BY coalesce(first_at, inserted_at), id`,
+        ORDER BY coalesce(first_done_at, inserted_at), id`,
       [userId]
     ),
     query(
-      `SELECT kind, ref_id, label, extra, inserted_at
-         FROM futures_student_bookmark WHERE user_id = $1
+      `SELECT item_type, item_id, label, extra, inserted_at
+         FROM futures_student_bookmarks WHERE user_id = $1
         ORDER BY inserted_at DESC, id DESC`,
       [userId]
     ),
     query(
-      `SELECT * FROM futures_student_plan WHERE user_id = $1 ORDER BY position`,
+      `SELECT * FROM futures_student_plans WHERE user_id = $1 ORDER BY position`,
       [userId]
     ),
     query(
-      `SELECT quiz_version, answers, profile, top_careers, updated_at
-         FROM futures_student_quiz WHERE user_id = $1`,
+      `SELECT quiz_version, answers, interest_profile, top_careers, updated_at
+         FROM futures_student_career_quiz_results WHERE user_id = $1`,
       [userId]
     ),
   ]);
 
   const byKind = Object.fromEntries(STAR_KINDS.map((k) => [k, []]));
   for (const s of stars.rows)
-    byKind[s.kind]?.push({
-      id: s.ref_id,
+    byKind[s.item_type]?.push({
+      id: s.item_id,
       label: s.label,
       extra: s.extra || null,
       saved_at: iso(s.inserted_at),
@@ -125,7 +125,7 @@ export async function loadAll(userId) {
           cls: a.student_class || undefined,
           stream: a.stream || undefined,
           state: a.state || undefined,
-          exams: a.exams?.length ? a.exams : undefined,
+          exams: a.target_exams?.length ? a.target_exams : undefined,
           skipped: a.skipped || undefined,
           used: activity.rows.map((r) => r.action),
         }).filter(([, v]) => v !== undefined)
@@ -139,7 +139,7 @@ export async function loadAll(userId) {
       ? {
           quiz_version: q.quiz_version,
           answers: q.answers,
-          profile: q.profile,
+          profile: q.interest_profile,
           top_careers: q.top_careers,
           saved_at: iso(q.updated_at),
         }
@@ -158,15 +158,15 @@ export async function loadAll(userId) {
 export async function setStar(userId, { kind, id, label, extra, on }) {
   if (!on) {
     await query(
-      `DELETE FROM futures_student_bookmark
-        WHERE user_id = $1 AND kind = $2 AND ref_id = $3`,
+      `DELETE FROM futures_student_bookmarks
+        WHERE user_id = $1 AND item_type = $2 AND item_id = $3`,
       [userId, kind, id]
     );
     return;
   }
   const { rows } = await query(
-    `SELECT count(*)::int AS n, bool_or(ref_id = $3) AS has
-       FROM futures_student_bookmark WHERE user_id = $1 AND kind = $2`,
+    `SELECT count(*)::int AS n, bool_or(item_id = $3) AS has
+       FROM futures_student_bookmarks WHERE user_id = $1 AND item_type = $2`,
     [userId, kind, id]
   );
   if (rows[0].n >= STAR_LIMIT && !rows[0].has) {
@@ -175,9 +175,9 @@ export async function setStar(userId, { kind, id, label, extra, on }) {
     throw err;
   }
   await query(
-    `INSERT INTO futures_student_bookmark (user_id, kind, ref_id, label, extra)
+    `INSERT INTO futures_student_bookmarks (user_id, item_type, item_id, label, extra)
      VALUES ($1, $2, $3, $4, $5)
-     ON CONFLICT (user_id, kind, ref_id)
+     ON CONFLICT (user_id, item_type, item_id)
      DO UPDATE SET label = EXCLUDED.label, extra = EXCLUDED.extra, updated_at = now()`,
     [
       userId,
@@ -232,14 +232,14 @@ export function cleanPlans(list) {
 export async function savePlans(userId, plans) {
   await transaction(async (db) => {
     await db.query(
-      `DELETE FROM futures_student_plan
+      `DELETE FROM futures_student_plans
         WHERE user_id = $1 AND NOT (plan_key = ANY($2::text[]))`,
       [userId, plans.map((p) => p.id)]
     );
     for (const [position, p] of plans.entries()) {
       const career = p.career === "any" ? null : p.career;
       await db.query(
-        `INSERT INTO futures_student_plan
+        `INSERT INTO futures_student_plans
            (user_id, position, plan_key, career_id, career_label, career_is_any,
             exam_id, exam_label, college_id, college_label, branch)
          VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11)
@@ -313,13 +313,13 @@ export function cleanQuiz(q) {
 
 export async function saveQuiz(userId, quiz) {
   await query(
-    `INSERT INTO futures_student_quiz
-       (user_id, quiz_version, answers, profile, top_careers)
+    `INSERT INTO futures_student_career_quiz_results
+       (user_id, quiz_version, answers, interest_profile, top_careers)
      VALUES ($1, $2, $3, $4, $5)
      ON CONFLICT (user_id) DO UPDATE SET
        quiz_version = EXCLUDED.quiz_version,
        answers = EXCLUDED.answers,
-       profile = EXCLUDED.profile,
+       interest_profile = EXCLUDED.interest_profile,
        top_careers = EXCLUDED.top_careers,
        updated_at = now()`,
     [
@@ -340,14 +340,14 @@ export { cleanAnswers as cleanOnboarding } from "../onboarding";
 export async function saveOnboarding(userId, answers) {
   await transaction(async (db) => {
     await db.query(
-      `INSERT INTO futures_student_answers
-         (user_id, student_class, stream, state, exams, skipped)
+      `INSERT INTO futures_student_profiles
+         (user_id, student_class, stream, state, target_exams, skipped)
        VALUES ($1, $2, $3, $4, $5, $6)
        ON CONFLICT (user_id) DO UPDATE SET
          student_class = EXCLUDED.student_class,
          stream = EXCLUDED.stream,
          state = EXCLUDED.state,
-         exams = EXCLUDED.exams,
+         target_exams = EXCLUDED.target_exams,
          skipped = EXCLUDED.skipped,
          updated_at = now()`,
       [
@@ -361,7 +361,7 @@ export async function saveOnboarding(userId, answers) {
     );
     if (answers.used?.length)
       await db.query(
-        `INSERT INTO futures_student_activity (user_id, action, first_at)
+        `INSERT INTO futures_student_activity (user_id, action, first_done_at)
          SELECT $1, action, now() FROM unnest($2::text[]) AS action
          ON CONFLICT (user_id, action) DO NOTHING`,
         [userId, answers.used]
@@ -373,11 +373,11 @@ export async function saveOnboarding(userId, answers) {
 export async function deleteAll(userId) {
   await transaction(async (db) => {
     for (const table of [
-      "futures_student_answers",
+      "futures_student_profiles",
       "futures_student_activity",
-      "futures_student_bookmark",
-      "futures_student_plan",
-      "futures_student_quiz",
+      "futures_student_bookmarks",
+      "futures_student_plans",
+      "futures_student_career_quiz_results",
     ])
       await db.query(`DELETE FROM ${table} WHERE user_id = $1`, [userId]);
   });

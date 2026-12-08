@@ -12,7 +12,7 @@
 // back, and prints what it would copy. Safe to run again: it only fills
 // gaps, so anything a student saved on af-db after the switch wins.
 //   answers, quiz          inserted if the student has none yet
-//   activity               every DynamoDB `used` action, first_at NULL (no dates were kept)
+//   activity               every DynamoDB `used` action, first_done_at NULL (no dates were kept)
 //   stars                  inserted with their DynamoDB created_at, if not already there
 //   plans                  inserted only if the student has no plans on af-db
 //   pathway (old version)  its career, colleges and exams become stars
@@ -96,10 +96,10 @@ async function copyStudent(db, uid, list) {
   const star = async (kind, id, label, extra, at) => {
     if (!STAR_KINDS.includes(kind) || !isRefId(id)) return bump("skipped star");
     const r = await db.query(
-      `INSERT INTO futures_student_bookmark
-         (user_id, kind, ref_id, label, extra, inserted_at, updated_at)
+      `INSERT INTO futures_student_bookmarks
+         (user_id, item_type, item_id, label, extra, inserted_at, updated_at)
        VALUES ($1, $2, $3, $4, $5, $6, $6)
-       ON CONFLICT (user_id, kind, ref_id) DO NOTHING`,
+       ON CONFLICT (user_id, item_type, item_id) DO NOTHING`,
       [uid, kind, id, cleanLabel(label), extra || null, at]
     );
     bump("stars", r.rowCount);
@@ -114,8 +114,8 @@ async function copyStudent(db, uid, list) {
         continue;
       }
       const r = await db.query(
-        `INSERT INTO futures_student_answers
-           (user_id, student_class, stream, state, exams, skipped, inserted_at, updated_at)
+        `INSERT INTO futures_student_profiles
+           (user_id, student_class, stream, state, target_exams, skipped, inserted_at, updated_at)
          VALUES ($1, $2, $3, $4, $5, $6, $7, $7)
          ON CONFLICT (user_id) DO NOTHING`,
         [
@@ -133,7 +133,7 @@ async function copyStudent(db, uid, list) {
       if (dropped > 0) bump("skipped actions", dropped);
       if (a.used?.length) {
         const r2 = await db.query(
-          `INSERT INTO futures_student_activity (user_id, action, first_at)
+          `INSERT INTO futures_student_activity (user_id, action, first_done_at)
            SELECT $1, action, NULL FROM unnest($2::text[]) AS action
            ON CONFLICT (user_id, action) DO NOTHING`,
           [uid, a.used]
@@ -149,14 +149,14 @@ async function copyStudent(db, uid, list) {
         continue;
       }
       const has = await db.query(
-        `SELECT 1 FROM futures_student_plan WHERE user_id = $1 LIMIT 1`,
+        `SELECT 1 FROM futures_student_plans WHERE user_id = $1 LIMIT 1`,
         [uid]
       );
       if (has.rowCount) continue;
       for (const [position, p] of plans.entries()) {
         const career = p.career === "any" ? null : p.career;
         await db.query(
-          `INSERT INTO futures_student_plan
+          `INSERT INTO futures_student_plans
              (user_id, position, plan_key, career_id, career_label, career_is_any,
               exam_id, exam_label, college_id, college_label, branch,
               inserted_at, updated_at)
@@ -185,8 +185,8 @@ async function copyStudent(db, uid, list) {
         continue;
       }
       const r = await db.query(
-        `INSERT INTO futures_student_quiz
-           (user_id, quiz_version, answers, profile, top_careers, inserted_at, updated_at)
+        `INSERT INTO futures_student_career_quiz_results
+           (user_id, quiz_version, answers, interest_profile, top_careers, inserted_at, updated_at)
          VALUES ($1, $2, $3, $4, $5, $6, $6)
          ON CONFLICT (user_id) DO NOTHING`,
         [
