@@ -7,7 +7,7 @@ import { Pool } from "pg";
 //   futures_student_profiles             Get started answers (class, stream, state, exams)
 //   futures_student_activity             what the student really did, one row per action
 //                                        ("predictor:JoSAA", "career:doctor", ...) with
-//                                        first_done_at; together these are answers.used
+//                                        first_done_at and last_done_at; together `used`
 //   futures_student_bookmarks            a bookmarked college / career / exam / scholarship
 //   futures_student_plans                Student Corner plans: career → exam → college (→ branch)
 //   futures_student_career_quiz_results  latest career quiz result the student chose to save
@@ -26,7 +26,7 @@ export const PLAN_LIMIT = 10;
 const globalForDb = globalThis;
 function pool() {
   if (!globalForDb.futuresDb) {
-    globalForDb.futuresDb = new Pool({
+    const p = new Pool({
       host: process.env.FUTURES_DB_HOST,
       port: Number(process.env.FUTURES_DB_PORT) || 5432,
       user: process.env.FUTURES_DB_USER,
@@ -36,33 +36,57 @@ function pool() {
         process.env.FUTURES_DB_SSL === "false"
           ? false
           : { rejectUnauthorized: false },
-      // each server instance keeps a few connections; the role's own
-      // connection limit caps them all together
-      max: 3,
+      // One connection per server instance: Amplify runs one request per
+      // instance, and every request here needs only one (loadAll runs its
+      // queries in turn). The role's connection limit (50) caps all the
+      // instances together.
+      max: 1,
       idleTimeoutMillis: 10_000,
       connectionTimeoutMillis: 5000,
       statement_timeout: 10_000,
       idle_in_transaction_session_timeout: 10_000,
     });
+    // an idle connection the server dropped: the pool replaces it; without
+    // a listener Node treats it as an uncaught exception
+    p.on("error", (e) =>
+      console.error(`futures db: idle connection lost: ${e.code || e.message}`)
+    );
+    globalForDb.futuresDb = p;
   }
   return globalForDb.futuresDb;
 }
 
 const query = (text, params) => pool().query(text, params);
 
-async function transaction(fn) {
+async function withClient(fn) {
   const client = await pool().connect();
   try {
-    await client.query("BEGIN");
-    const out = await fn(client);
-    await client.query("COMMIT");
-    return out;
-  } catch (e) {
-    await client.query("ROLLBACK").catch(() => {});
-    throw e;
+    return await fn(client);
   } finally {
     client.release();
   }
+}
+
+// One student's saves change one at a time: every write transaction first
+// takes a lock on the student (released at COMMIT), so two tabs saving plans
+// at once wait for each other instead of one failing (a unique clash or a
+// deadlock), and two bookmark adds can't both pass the limit check.
+async function transaction(userId, fn) {
+  return withClient(async (client) => {
+    try {
+      await client.query("BEGIN");
+      await client.query(
+        `SELECT pg_advisory_xact_lock(hashtext('futures_student'), ($1::bigint % 2147483647)::int)`,
+        [userId]
+      );
+      const out = await fn(client);
+      await client.query("COMMIT");
+      return out;
+    } catch (e) {
+      await client.query("ROLLBACK").catch(() => {});
+      throw e;
+    }
+  });
 }
 
 // ids are short and plain: AISHE codes (C-36143), card ids (mhtcet:06156),
@@ -73,41 +97,61 @@ export const isRefId = (v) => typeof v === "string" && ID_RE.test(v);
 // long enough for every real name (the longest college name is 202
 // characters); the id check (scripts/check-ids.js) fails a build that adds a
 // longer one
+// Cut by character, not UTF-16 unit, so an emoji is never split in half (a
+// half emoji is refused by Postgres in a jsonb column), and drop NUL and
+// unpaired surrogates, which Postgres refuses in text and jsonb.
 const cleanText = (v, max = 300) =>
-  typeof v === "string" ? v.replace(/\s+/g, " ").trim().slice(0, max) : null;
+  typeof v === "string"
+    ? Array.from(
+        v
+          .replace(
+            /\u0000|[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/g,
+            ""
+          )
+          .replace(/\s+/g, " ")
+          .trim()
+      )
+        .slice(0, max)
+        .join("")
+        .trim()
+    : null;
 
 const iso = (t) => (t ? new Date(t).toISOString() : null);
 const ref = (id, label) => (id ? { id, label } : null);
 
 /** Everything saved for a student, shaped for the site. */
 export async function loadAll(userId) {
-  const [answers, activity, stars, plans, quiz] = await Promise.all([
-    query(
-      `SELECT student_class, stream, state, target_exams, skipped
-         FROM futures_student_profiles WHERE user_id = $1`,
-      [userId]
-    ),
-    query(
-      `SELECT action FROM futures_student_activity WHERE user_id = $1
-        ORDER BY coalesce(first_done_at, inserted_at), id`,
-      [userId]
-    ),
-    query(
-      `SELECT item_type, item_id, label, extra, inserted_at
-         FROM futures_student_bookmarks WHERE user_id = $1
-        ORDER BY inserted_at DESC, id DESC`,
-      [userId]
-    ),
-    query(
-      `SELECT * FROM futures_student_plans WHERE user_id = $1 ORDER BY position`,
-      [userId]
-    ),
-    query(
-      `SELECT quiz_version, answers, interest_profile, top_careers, updated_at
-         FROM futures_student_career_quiz_results WHERE user_id = $1`,
-      [userId]
-    ),
-  ]);
+  // one connection, the five queries in turn (see the pool's `max`)
+  const [answers, activity, stars, plans, quiz] = await withClient(
+    async (db) => [
+      await db.query(
+        `SELECT student_class, stream, state, target_exams, skipped
+           FROM futures_student_profiles WHERE user_id = $1`,
+        [userId]
+      ),
+      await db.query(
+        `SELECT action FROM futures_student_activity WHERE user_id = $1
+          ORDER BY coalesce(first_done_at, inserted_at), id`,
+        [userId]
+      ),
+      await db.query(
+        `SELECT item_type, item_id, label, extra, inserted_at
+           FROM futures_student_bookmarks WHERE user_id = $1
+          ORDER BY inserted_at DESC, id DESC`,
+        [userId]
+      ),
+      await db.query(
+        `SELECT * FROM futures_student_plans WHERE user_id = $1 ORDER BY position`,
+        [userId]
+      ),
+      await db.query(
+        `SELECT quiz_version, answers, interest_profile, top_careers, updated_at
+           FROM futures_student_career_quiz_results WHERE user_id = $1`,
+        [userId]
+      ),
+    ]
+  );
+  const used = activity.rows.map((r) => r.action);
 
   const byKind = Object.fromEntries(STAR_KINDS.map((k) => [k, []]));
   for (const s of stars.rows)
@@ -127,13 +171,15 @@ export async function loadAll(userId) {
           state: a.state || undefined,
           exams: a.target_exams?.length ? a.target_exams : undefined,
           skipped: a.skipped || undefined,
-          used: activity.rows.map((r) => r.action),
+          used,
         }).filter(([, v]) => v !== undefined)
       )
     : null;
 
   const q = quiz.rows[0];
   return {
+    // every action, also for a student who never went through Get started
+    used,
     stars: byKind,
     quiz: q
       ? {
@@ -164,34 +210,36 @@ export async function setStar(userId, { kind, id, label, extra, on }) {
     );
     return;
   }
-  const { rows } = await query(
-    `SELECT count(*)::int AS n, bool_or(item_id = $3) AS has
-       FROM futures_student_bookmarks WHERE user_id = $1 AND item_type = $2`,
-    [userId, kind, id]
-  );
-  if (rows[0].n >= STAR_LIMIT && !rows[0].has) {
-    const err = new Error(`You can save up to ${STAR_LIMIT}.`);
-    err.status = 409;
-    throw err;
-  }
-  await query(
-    `INSERT INTO futures_student_bookmarks (user_id, item_type, item_id, label, extra)
+  await transaction(userId, async (db) => {
+    const { rows } = await db.query(
+      `SELECT count(*)::int AS n, bool_or(item_id = $3) AS has
+         FROM futures_student_bookmarks WHERE user_id = $1 AND item_type = $2`,
+      [userId, kind, id]
+    );
+    if (rows[0].n >= STAR_LIMIT && !rows[0].has) {
+      const err = new Error(`You can save up to ${STAR_LIMIT}.`);
+      err.status = 409;
+      throw err;
+    }
+    await db.query(
+      `INSERT INTO futures_student_bookmarks (user_id, item_type, item_id, label, extra)
      VALUES ($1, $2, $3, $4, $5)
      ON CONFLICT (user_id, item_type, item_id)
      DO UPDATE SET label = EXCLUDED.label, extra = EXCLUDED.extra, updated_at = now()`,
-    [
-      userId,
-      kind,
-      id,
-      cleanText(label),
-      extra && typeof extra === "object" ? cleanExtra(extra) : null,
-    ]
-  );
+      [
+        userId,
+        kind,
+        id,
+        cleanText(label),
+        extra && typeof extra === "object" ? cleanExtra(extra) : null,
+      ]
+    );
+  });
 }
 
 // extra: a few known fields only (a college card's AISHE code, a
 // scholarship's deadline), never free text from the page
-function cleanExtra(extra) {
+export function cleanExtra(extra) {
   const out = {};
   if (isRefId(extra.aishe_code)) out.aishe_code = extra.aishe_code;
   const deadline = cleanText(extra.deadline, 40);
@@ -230,7 +278,7 @@ export function cleanPlans(list) {
 // The whole list each time: plans no longer in it go, the rest are updated
 // in place (keyed by their id, so a plan keeps its first-saved date).
 export async function savePlans(userId, plans) {
-  await transaction(async (db) => {
+  await transaction(userId, async (db) => {
     await db.query(
       `DELETE FROM futures_student_plans
         WHERE user_id = $1 AND NOT (plan_key = ANY($2::text[]))`,
@@ -295,7 +343,7 @@ export function cleanQuiz(q) {
     quiz_version: cleanText(String(q.quiz_version || ""), 20),
     answers: {
       ratings,
-      tieIds: (q.answers?.tieIds || [])
+      tieIds: (Array.isArray(q.answers?.tieIds) ? q.answers.tieIds : [])
         .map(num)
         .filter((x) => x !== null)
         .slice(0, 20),
@@ -335,21 +383,31 @@ export async function saveQuiz(userId, quiz) {
 /** Get started: the answers that shape the homepage plan. */
 export { cleanAnswers as cleanOnboarding } from "../onboarding";
 
-// The answers are replaced; `used` only ever adds: an action stays done (and
+// Saved when the student finishes Get started (`answered`) or skips it. The
+// answers are replaced, with one exception: a skip with nothing answered
+// never replaces answers already saved (it can only come from a page that
+// had not loaded them). `used` only ever adds: an action stays done (and
 // keeps the date it was first done) even if a later save leaves it out.
-export async function saveOnboarding(userId, answers) {
-  await transaction(async (db) => {
+export async function saveOnboarding(
+  userId,
+  answers,
+  { answered = false } = {}
+) {
+  await transaction(userId, async (db) => {
     await db.query(
       `INSERT INTO futures_student_profiles
-         (user_id, student_class, stream, state, target_exams, skipped)
-       VALUES ($1, $2, $3, $4, $5, $6)
+         (user_id, student_class, stream, state, target_exams, skipped, answered_at)
+       VALUES ($1, $2, $3, $4, $5, $6, CASE WHEN $7 THEN now() END)
        ON CONFLICT (user_id) DO UPDATE SET
          student_class = EXCLUDED.student_class,
          stream = EXCLUDED.stream,
          state = EXCLUDED.state,
          target_exams = EXCLUDED.target_exams,
          skipped = EXCLUDED.skipped,
-         updated_at = now()`,
+         answered_at = coalesce(EXCLUDED.answered_at, futures_student_profiles.answered_at),
+         updated_at = now()
+       WHERE NOT (EXCLUDED.skipped AND EXCLUDED.student_class IS NULL
+                  AND futures_student_profiles.student_class IS NOT NULL)`,
       [
         userId,
         answers.cls || null,
@@ -357,21 +415,41 @@ export async function saveOnboarding(userId, answers) {
         answers.state || null,
         answers.exams || [],
         answers.skipped === true,
+        answered === true,
       ]
     );
     if (answers.used?.length)
       await db.query(
-        `INSERT INTO futures_student_activity (user_id, action, first_done_at)
-         SELECT $1, action, now() FROM unnest($2::text[]) AS action
+        `INSERT INTO futures_student_activity (user_id, action, first_done_at, last_done_at)
+         SELECT $1, action, now(), now() FROM unnest($2::text[]) AS action
          ON CONFLICT (user_id, action) DO NOTHING`,
         [userId, answers.used]
       );
   });
 }
 
+// the same format as answers.used (utils/onboarding.js) and the table's CHECK
+const ACTION_RE = /^[a-z-]{1,20}(:[A-Za-z0-9 .-]{1,100})?$/;
+export const isAction = (v) => typeof v === "string" && ACTION_RE.test(v);
+
+/**
+ * Something the student did ("career:doctor"), once per page visit: added
+ * the first time, its last_done_at moved on after that. It never creates a
+ * profile row, so a student who has not been through Get started (or has no
+ * class) is still counted.
+ */
+export async function recordUse(userId, action) {
+  await query(
+    `INSERT INTO futures_student_activity (user_id, action, first_done_at, last_done_at)
+     VALUES ($1, $2, now(), now())
+     ON CONFLICT (user_id, action) DO UPDATE SET last_done_at = now()`,
+    [userId, action]
+  );
+}
+
 /** "Delete my saved data": every row the student has. */
 export async function deleteAll(userId) {
-  await transaction(async (db) => {
+  await transaction(userId, async (db) => {
     for (const table of [
       "futures_student_profiles",
       "futures_student_activity",

@@ -11,13 +11,18 @@ frontend:
         # futures_app Postgres role on af-db (it can reach only the
         # futures_student_* tables) and the secret that signs the session
         # cookie.
+        # A missing value fails the build here, instead of a green build whose
+        # every save fails. Next expands "$" in .env files, so each "$" is
+        # written escaped (generate the values from letters and digits anyway).
+        # FUTURES_DB_PORT is optional (5432).
         - |
-          echo "FUTURES_DB_HOST=$FUTURES_DB_HOST" >> .env.production
-          echo "FUTURES_DB_PORT=$FUTURES_DB_PORT" >> .env.production
-          echo "FUTURES_DB_NAME=$FUTURES_DB_NAME" >> .env.production
-          echo "FUTURES_DB_USER=$FUTURES_DB_USER" >> .env.production
-          echo "FUTURES_DB_PASSWORD=$FUTURES_DB_PASSWORD" >> .env.production
-          echo "FUTURES_SESSION_SECRET=$FUTURES_SESSION_SECRET" >> .env.production
+          for v in FUTURES_DB_HOST FUTURES_DB_NAME FUTURES_DB_USER FUTURES_DB_PASSWORD FUTURES_SESSION_SECRET; do
+            if [ -z "${!v}" ]; then echo "Amplify environment variable $v is not set"; exit 1; fi
+          done
+          for v in FUTURES_DB_HOST FUTURES_DB_PORT FUTURES_DB_NAME FUTURES_DB_USER FUTURES_DB_PASSWORD FUTURES_SESSION_SECRET; do
+            val="${!v}"
+            printf '%s=%s\n' "$v" "${val//\$/\\\$}" >> .env.production
+          done
     build:
       commands:
         - npm run build

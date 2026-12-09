@@ -125,6 +125,8 @@ export default function StudentCorner() {
     profile,
     signedIn,
     loaded,
+    loadFailed,
+    reload,
     stars,
     quiz,
     onboarding,
@@ -377,7 +379,22 @@ export default function StudentCorner() {
               </div>
 
               {!loaded ? (
-                <p className="mt-6 text-sm text-[#7a635d]">Loading…</p>
+                <p className="mt-6 text-sm text-[#7a635d]">
+                  {loadFailed ? (
+                    <>
+                      Couldn&apos;t load your saved things.{" "}
+                      <button
+                        type="button"
+                        onClick={reload}
+                        className="font-bold text-[#B52326] underline"
+                      >
+                        Try again
+                      </button>
+                    </>
+                  ) : (
+                    "Loading…"
+                  )}
+                </p>
               ) : view === "plans" ? (
                 <div className="mt-5">
                   <PlanChains

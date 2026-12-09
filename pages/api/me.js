@@ -5,8 +5,10 @@ import {
   cleanPlans,
   cleanQuiz,
   deleteAll,
+  isAction,
   isRefId,
   loadAll,
+  recordUse,
   saveOnboarding,
   savePlans,
   saveQuiz,
@@ -18,7 +20,9 @@ import {
 //   GET                                   { profile, stars, quiz, onboarding, plans }
 //   POST { action: "star", kind, id, label, extra, on }
 //   POST { action: "quiz", quiz }
-//   POST { action: "onboarding", onboarding }   Get started answers
+//   POST { action: "onboarding", onboarding, answered }   Get started answers
+//                                         (answered: the student finished it)
+//   POST { action: "use", use }           something the student did ("career:doctor")
 //   POST { action: "plans", plans }       Student Corner plans, in order
 //   DELETE                                delete everything saved
 export default async function handler(req, res) {
@@ -57,8 +61,16 @@ export default async function handler(req, res) {
     if (body.action === "onboarding") {
       const onboarding = cleanOnboarding(body.onboarding);
       if (!onboarding) return res.status(400).json({ error: "Bad answers" });
-      await saveOnboarding(uid, onboarding);
+      await saveOnboarding(uid, onboarding, {
+        answered: body.answered === true,
+      });
       return res.status(200).json({ onboarding });
+    }
+    if (body.action === "use") {
+      if (!isAction(body.use))
+        return res.status(400).json({ error: "Unknown action" });
+      await recordUse(uid, body.use);
+      return res.status(200).json({ ok: true });
     }
     if (body.action === "plans") {
       const plans = cleanPlans(body.plans);
@@ -68,6 +80,13 @@ export default async function handler(req, res) {
     }
     return res.status(400).json({ error: "Unknown action" });
   } catch (e) {
+    // what failed and why (Postgres code, constraint), never what was saved
+    if (!e.status)
+      console.error(
+        `api/me ${req.method} ${req.body?.action || ""} failed: ${
+          e.code || ""
+        } ${e.constraint || ""} ${e.message}`
+      );
     return res
       .status(e.status || 500)
       .json({ error: e.status ? e.message : "Could not save right now" });

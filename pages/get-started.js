@@ -16,6 +16,7 @@ import {
   withAnswer,
 } from "../utils/onboarding";
 import useGetStarted from "../utils/useGetStarted";
+import { useStudentData } from "../utils/studentData";
 import { previousPage } from "../utils/navHistory";
 
 const Dropdown = dynamic(() => import("../components/dropdown"), {
@@ -90,6 +91,7 @@ function Option({ label, sub, on, onPick }) {
 export default function GetStarted() {
   const router = useRouter();
   const { answers, save } = useGetStarted();
+  const { loadFailed, reload } = useStudentData();
   const [draft, setDraft] = useState(null);
 
   // start from what we already know (saved answers or the Avanti profile)
@@ -122,7 +124,7 @@ export default function GetStarted() {
 
   const finish = (a) => {
     // what the student has already done stays done (a.used)
-    save({ ...a, skipped: undefined });
+    save({ ...a, skipped: undefined }, { answered: true });
     router.push("/");
   };
   const advance = (a) => {
@@ -153,8 +155,11 @@ export default function GetStarted() {
     } else if (from) router.back();
     else router.push("/");
   };
+  // only once the saved answers are here: a skip before they load would
+  // save over them
   const skip = () => {
-    const a = draft || {};
+    if (!draft) return;
+    const a = draft;
     // nothing answered: the homepage's "I want to …" chooser; otherwise a
     // plan from what was answered (no exam yet: interests first)
     if (a.cls) return finish(a);
@@ -237,7 +242,8 @@ export default function GetStarted() {
             <button
               type="button"
               onClick={skip}
-              className="hover:text-[#B52326]"
+              disabled={!draft}
+              className="hover:text-[#B52326] disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:text-inherit"
             >
               Skip
             </button>
@@ -263,7 +269,23 @@ export default function GetStarted() {
           {Q.sub ? (
             <p className="mt-1 text-sm text-[#7a635d]">{Q.sub}</p>
           ) : null}
-          <div className="mt-5 flex flex-col gap-3">{body}</div>
+          <div className="mt-5 flex flex-col gap-3">
+            {body ||
+              (loadFailed ? (
+                <p className="text-sm text-[#7a635d]">
+                  Couldn&apos;t load your saved answers.{" "}
+                  <button
+                    type="button"
+                    onClick={reload}
+                    className="font-bold text-[#B52326] underline"
+                  >
+                    Try again
+                  </button>
+                </p>
+              ) : (
+                <p className="text-sm text-[#7a635d]">Loading…</p>
+              ))}
+          </div>
           {draft ? (
             <button
               type="button"
