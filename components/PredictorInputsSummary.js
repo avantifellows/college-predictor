@@ -75,6 +75,19 @@ const PredictorInputsSummary = ({ query }) => {
           )
           .join(", "),
       });
+  } else if (query.percentile && config.percentileInput) {
+    // MHT CET from outside Maharashtra: the percentile is JEE Main / NEET
+    const oosExam =
+      config.outOfState && query.homeState === config.outOfState.homeState
+        ? config.outOfState.percentileExam[query.stream]
+        : null;
+    scores.push({
+      key: "percentile",
+      label: oosExam
+        ? `${oosExam} Percentile`
+        : shortLabel(config.percentileInput.label),
+      value: query.percentile,
+    });
   } else if (query.rank) {
     scores.push({
       key: "rank",

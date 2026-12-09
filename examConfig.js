@@ -755,6 +755,32 @@ export const mhtCetConfig = {
     "Enter Your Merit Rank",
     "Enter your MHT CET rank (or B.Arch/B.Design merit no.)"
   ),
+  // Students get their MHT CET result as a percentile; the merit rank only
+  // comes weeks later with the state merit list. The CET Cell prints the
+  // percentile of the last admitted candidate under every engineering and
+  // pharmacy cutoff ("Closing Percentile"), so a percentile compares directly,
+  // with no conversion. B.Arch and B.Design rank on other exams, so they stay
+  // rank-only. The form offers Rank / Percentile for the streams below and
+  // submits `percentile` instead of `rank`.
+  percentileInput: decimalInput("Enter Your MHT CET Percentile", "e.g., 92.35"),
+  percentileStreams: ["Engineering", "Pharmacy"],
+  // A student from outside Maharashtra can take only the All India seats,
+  // filled off the CET Cell's All India merit list. That list puts every
+  // JEE Main candidate ahead of every MHT CET one in engineering, and NEET
+  // ahead of MHT CET in pharmacy, so the percentile they compare is their
+  // JEE Main (engineering) or NEET (pharmacy) one, and the rank is their All
+  // India merit number. pages/predictor.js swaps these labels in when the
+  // home region below is "Outside Maharashtra".
+  outOfState: {
+    homeState: "Outside Maharashtra",
+    rankToggle: "All India Merit No.",
+    rankPlaceholder: "Your number on the All India merit list",
+    rankHelper:
+      "Students from outside Maharashtra can only take the All India seats, which are filled on the CET Cell's All India merit list.",
+    percentileExam: { Engineering: "JEE Main", Pharmacy: "NEET" },
+    percentileHelper: (exam) =>
+      `Your ${exam} percentile. On the All India merit list ${exam} candidates come before MHT CET candidates. If you only took MHT CET, use your All India merit number instead.`,
+  },
   fields: [
     {
       // Maharashtra runs a separate CAP per stream and the merit lists are NOT
@@ -904,6 +930,11 @@ export const mhtCetConfig = {
         "rank on the B.Arch merit list (from NATA or JEE Main Paper 2 and Class 12 marks), not an MHT-CET rank",
     },
     { key: "B.Design", value: "ranked on MAH-B.Design CET, not MHT-CET" },
+    {
+      key: "Outside Maharashtra",
+      value:
+        "only All India seats, ranked on the All India merit list (JEE Main before MHT CET)",
+    },
   ],
   getDataPath: () => {
     return path.join(
@@ -916,7 +947,11 @@ export const mhtCetConfig = {
   },
   getFilters: (query) => [
     (item) => !query.stream || item.Stream === query.stream,
+    // All India seats carry no reservation: every out-of-state candidate
+    // competes for them whatever their category, PWD or defence status (the
+    // homeState filter below shows them only to out-of-state candidates).
     (item) => {
+      if (item.State === "All India") return true;
       if (query.category === "TFWS") {
         return item.Category_Key === "TFWS";
       }
@@ -932,7 +967,8 @@ export const mhtCetConfig = {
         ? item.Gender === "Female-Only" || item.Gender === "Gender-Neutral"
         : item.Gender === "Gender-Neutral",
     // Home-region eligibility. `item.State` says who a seat is open to
-    // ("Any" = State Level, "Home University", "Other than Home University")
+    // ("Any" = State Level, "Home University", "Other than Home University",
+    // "All India" = All India seats, for candidates from outside Maharashtra)
     // and `item["Home University"]` says which university the college belongs
     // to. A seat is reachable when:
     //
@@ -942,21 +978,29 @@ export const mhtCetConfig = {
     //
     // Colleges with no home university published (Autonomous / Deemed / SNDT,
     // ~99.7% State Level) have no home quota, so they stay visible either way.
+    //
+    // A candidate from outside Maharashtra is not a Maharashtra candidate at
+    // all: State Level and Home / Other-than-Home seats are not theirs (an
+    // "Other than Home University" seat is for a Maharashtra student from a
+    // different university region). They get the All India seats only, and
+    // Maharashtra students never get those — the All India merit list is a
+    // different number space from the state one.
     (item) => {
       if (!query.homeState) return true;
       const seatFor = item.State;
+      const outOfState = query.homeState === "Outside Maharashtra";
+      if (seatFor === "All India" || outOfState) {
+        return seatFor === "All India" && outOfState;
+      }
       if (seatFor === "Any") return true;
       const collegeUni = item["Home University"];
       if (!collegeUni || collegeUni === "Autonomous Institute") return true;
-      // Not from Maharashtra: only the out-of-region pools are open.
-      if (query.homeState === "Outside Maharashtra") {
-        return seatFor === "Other than Home University";
-      }
       const isMyRegion = collegeUni === query.homeState;
       return seatFor === "Home University" ? isMyRegion : !isMyRegion;
     },
-    (item) => item.PWD === query.isPWD,
-    (item) => item.Defense === query.isDefenseWard,
+    (item) => item.State === "All India" || item.PWD === query.isPWD,
+    (item) =>
+      item.State === "All India" || item.Defense === query.isDefenseWard,
     (item) => {
       if (query.rank) {
         const closingRank = parseInt(item["Closing Rank"], 10);
@@ -966,6 +1010,27 @@ export const mhtCetConfig = {
         }
       }
       return true;
+    },
+    // A seat is within reach when the last candidate admitted had a
+    // percentile at or below the student's. Rows with no printed percentile
+    // (B.Arch, B.Design, a few TFWS cells) cannot be compared and are left out.
+    //
+    // All India seats (out-of-state candidates, whose percentile is JEE Main
+    // or NEET — see outOfState above): the All India list ranks JEE Main /
+    // NEET candidates ahead of every MHT CET candidate, so a seat whose last
+    // admission was an MHT CET candidate ("Score Exam") was open to every
+    // JEE Main / NEET candidate who wanted it. Otherwise compare percentiles:
+    // JEE Main and NEET candidates sit on one list in percentile order.
+    (item) => {
+      if (query.view === "full" || !query.percentile) return true;
+      const userPercentile = parseFloat(query.percentile);
+      if (item.State === "All India" && item["Score Exam"] === "MHT-CET") {
+        return !isNaN(userPercentile);
+      }
+      const closing = item["Closing Percentile"];
+      if (closing === null || closing === undefined || isNaN(userPercentile))
+        return false;
+      return Number(closing) <= userPercentile;
     },
   ],
   getSort: () => [["Closing Rank", "ASC"]],

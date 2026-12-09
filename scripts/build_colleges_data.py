@@ -860,13 +860,20 @@ def build_mhtcet(client):
     # one indicative rank per branch: open category, all-gender seats, the
     # LOOSEST closing across quotas (state level / home / other) — the easier
     # door, comparable across colleges and never overstating difficulty.
-    # Opening rides on the same row so the pair is one real quota.
+    # Opening rides on the same row so the pair is one real quota. The All
+    # India pools ('All India', 'Minority → All India', 'Maharashtra State →
+    # All India') are left out: their ranks are All India merit numbers, a
+    # different list, and a converted GOPENO seat would otherwise read as the
+    # loosest state rank. sub_pool = '' keeps PWD / defence seats (GEN with a
+    # horizontal flag) out of an "open-category" figure; the tie-break makes
+    # the pick reproducible.
     programs = client.query(f"""
     SELECT college_code, stream, branch_name,
            ARRAY_AGG(
-             IF(category = 'GEN' AND gender = 'All',
+             IF(category = 'GEN' AND gender = 'All' AND sub_pool = ''
+                AND NOT ENDS_WITH(quota, 'All India'),
                 STRUCT(opening_rank, closing_rank, quota), NULL)
-             IGNORE NULLS ORDER BY closing_rank DESC LIMIT 1
+             IGNORE NULLS ORDER BY closing_rank DESC, quota, opening_rank LIMIT 1
            )[SAFE_OFFSET(0)] AS best
     FROM {T}
     WHERE year = (SELECT MAX(year) FROM {T})
@@ -894,6 +901,23 @@ def build_mhtcet(client):
       AND p.median_salary IS NOT NULL AND p.median_salary > 0
       AND p.graduated_on_time IS NOT NULL AND p.graduated_on_time > 0
     """).to_dataframe()
+
+    # One card per institute. The architecture CAP numbers institutes with 4
+    # digits, the other CAPs with 5; where the zero-padded code is the same
+    # institute (same printed name), its B.Arch programme joins that card
+    # instead of making a second one: 1116 (Shri Shivaji, Akola) and 2113
+    # (G. S. Mandal's MIT, Aurangabad).
+    def _key(name):
+        return re.sub(r"[^a-z0-9]", "", str(name).lower())
+    names = dict(zip(colleges.college_code, colleges.college_name))
+    fold = {c: "0" + c for c in names
+            if len(c) == 4 and "0" + c in names
+            and (_key(names[c]).startswith(_key(names["0" + c]))
+                 or _key(names["0" + c]).startswith(_key(names[c])))}
+    if fold:
+        print(f"  MHT-CET architecture codes folded into their institute's card: {fold}")
+        colleges = colleges[~colleges.college_code.isin(fold)].reset_index(drop=True)
+        programs["college_code"] = programs["college_code"].replace(fold)
     return colleges, programs, nirf_mh, place
 
 

@@ -3390,9 +3390,9 @@ MHT CET,Any,"Shri Sant Gajanan Maharaj College of Engineering,Shegaon",mhtcet:01
 MHT CET,Any,"Prof. Ram Meghe Institute of Technology & Research, Amravati",mhtcet:01105,C-43072,"Prof. Ram Meghe Institute of Technology & Research, Amravati",exact name
 MHT CET,Any,"P. R. Pote Patil College of Engineering & Management, Amravati",mhtcet:01107,C-43031,"P. R. Pote Patil College of Engineering & Management, Amravati",exact name
 MHT CET,Any,"Sipna Shikshan Prasarak Mandal College of Engineering & Technology, Amravati",mhtcet:01114,,"Sipna Shikshan Prasarak Mandal College of Engineering & Technology, Amravati",exact name
-MHT CET,Home University,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",,,,none
-MHT CET,Other than Home University,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",,,,none
-MHT CET,Any,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",,,,none
+MHT CET,Home University,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",mhtcet:01116,,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",exact name
+MHT CET,Other than Home University,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",mhtcet:01116,,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",exact name
+MHT CET,Any,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",mhtcet:01116,,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",exact name
 MHT CET,Home University,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",mhtcet:01117,,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",exact name
 MHT CET,Other than Home University,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",mhtcet:01117,,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",exact name
 MHT CET,Any,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",mhtcet:01117,,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",exact name
@@ -4271,6 +4271,359 @@ MHT CET,Home University,MES MUKUNDDAS LOHIA COLLEGE OF ENGINEERING,mhtcet:16357,
 MHT CET,Other than Home University,MES MUKUNDDAS LOHIA COLLEGE OF ENGINEERING,mhtcet:16357,C-75768,MES MUKUNDDAS LOHIA COLLEGE OF ENGINEERING,exact name
 MHT CET,Any,MES MUKUNDDAS LOHIA COLLEGE OF ENGINEERING,mhtcet:16357,C-75768,MES MUKUNDDAS LOHIA COLLEGE OF ENGINEERING,exact name
 MHT CET,Any,"Zeal College of Engineering & Research, Induri, Pune (Off Campus-Induri)",mhtcet:16361,,"Zeal College of Engineering & Research, Induri, Pune (Off Campus-Induri)",exact name
+MHT CET,All India,"Sant Gadge Baba Amravati University,Amravati",mhtcet:01005,U-0324,"Sant Gadge Baba Amravati University,Amravati",exact name
+MHT CET,All India,"Shri Sant Gajanan Maharaj College of Engineering,Shegaon",mhtcet:01101,,"Shri Sant Gajanan Maharaj College of Engineering,Shegaon",exact name
+MHT CET,All India,"Prof. Ram Meghe Institute of Technology & Research, Amravati",mhtcet:01105,C-43072,"Prof. Ram Meghe Institute of Technology & Research, Amravati",exact name
+MHT CET,All India,"P. R. Pote Patil College of Engineering & Management, Amravati",mhtcet:01107,C-43031,"P. R. Pote Patil College of Engineering & Management, Amravati",exact name
+MHT CET,All India,"Sipna Shikshan Prasarak Mandal College of Engineering & Technology, Amravati",mhtcet:01114,,"Sipna Shikshan Prasarak Mandal College of Engineering & Technology, Amravati",exact name
+MHT CET,All India,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",mhtcet:01116,,"Shri Shivaji Education Society's College of Engineering and Technology, Akola",exact name
+MHT CET,All India,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",mhtcet:01117,,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",exact name
+MHT CET,All India,ANURADHA COLLEGE OF ENGINEERING & TECHNOLOGY,mhtcet:01119,C-43097,ANURADHA COLLEGE OF ENGINEERING & TECHNOLOGY,exact name
+MHT CET,All India,"Jawaharlal Darda Institute of Engineering and Technology, Yavatmal",mhtcet:01120,C-43070,"Jawaharlal Darda Institute of Engineering and Technology, Yavatmal",exact name
+MHT CET,All India,"Shri Hanuman Vyayam Prasarak Mandals College of Engineering & Technology, Amravati",mhtcet:01121,,"Shri Hanuman Vyayam Prasarak Mandals College of Engineering & Technology, Amravati",exact name
+MHT CET,All India,"Dr.Rajendra Gode Institute of Technology & Research, Amravati",mhtcet:01123,C-43132,"Dr.Rajendra Gode Institute of Technology & Research, Amravati",exact name
+MHT CET,All India,"Dwarka Bahu Uddeshiya Gramin Vikas Foundation, Rajarshi Shahu College of Engineering, Buldhana",mhtcet:01125,,"Dwarka Bahu Uddeshiya Gramin Vikas Foundation, Rajarshi Shahu College of Engineering, Buldhana",exact name
+MHT CET,All India,"Takshashila Institute of Engineering & Technology, Darapur, Amravati",mhtcet:01126,C-43134,"Takshashila Institute of Engineering & Technology, Darapur, Amravati",exact name
+MHT CET,All India,"Jagadambha Bahuuddeshiya Gramin Vikas Sanstha's Jagdambha College of Engineering and Technology, Yavatmal",mhtcet:01127,,"Jagadambha Bahuuddeshiya Gramin Vikas Sanstha's Jagdambha College of Engineering and Technology, Yavatmal",exact name
+MHT CET,All India,"Prof Ram Meghe College of Engineering and Management, Badnera",mhtcet:01128,C-43184,"Prof Ram Meghe College of Engineering and Management, Badnera",exact name
+MHT CET,All India,"Vision Buldhana Educational & Welfare Society's Pankaj Laddhad Institute of Technology & Management Studies, Yelgaon",mhtcet:01130,,"Vision Buldhana Educational & Welfare Society's Pankaj Laddhad Institute of Technology & Management Studies, Yelgaon",exact name
+MHT CET,All India,"Sanmati Engineering College, Sawargaon Barde, Washim",mhtcet:01180,,"Sanmati Engineering College, Sawargaon Barde, Washim",exact name
+MHT CET,All India,"Padmashri Dr. V.B. Kolte College of Engineering, Malkapur, Buldhana",mhtcet:01182,C-42916,"Padmashri Dr. V.B. Kolte College of Engineering, Malkapur, Buldhana",exact name
+MHT CET,All India,"Mauli Group of Institutions, College of Engineering and Technology, Shegaon.",mhtcet:01265,,"Mauli Group of Institutions, College of Engineering and Technology, Shegaon.",exact name
+MHT CET,All India,"Siddhivinayak Technical Campus, School of Engineering & Research Technology, Shirasgon, Nile",mhtcet:01268,C-42830,"Siddhivinayak Technical Campus, School of Engineering & Research Technology, Shirasgon, Nile",exact name
+MHT CET,All India,"Manav School of Engineering & Technology, Gut No. 1035 Nagpur Surat Highway, NH No. 6 Tal.Vyala, Balapur, Akola, 444302",mhtcet:01276,C-51570,"Manav School of Engineering & Technology, Gut No. 1035 Nagpur Surat Highway, NH No. 6 Tal.Vyala, Balapur, Akola, 444302",exact name
+MHT CET,All India,"Institute of Chemical Technology, Mumbai Marathwada off campus, Jalna",mhtcet:02032,U-0308,"Institute of Chemical Technology, Mumbai Marathwada off campus, Jalna",exact name
+MHT CET,All India,"Everest Education Society, Group of Institutions (Integrated Campus), Ohar",mhtcet:02111,,"Everest Education Society, Group of Institutions (Integrated Campus), Ohar",exact name
+MHT CET,All India,"Shree Yash Pratishthan, Shreeyash College of Engineering and Technology, Aurangabad",mhtcet:02112,,"Shree Yash Pratishthan, Shreeyash College of Engineering and Technology, Aurangabad",exact name
+MHT CET,All India,"G. S. Mandal's Maharashtra Institute of Technology, Aurangabad",mhtcet:02113,,"G. S. Mandal's Maharashtra Institute of Technology, Aurangabad",exact name
+MHT CET,All India,"Deogiri Institute of Engineering and Management Studies, Aurangabad",mhtcet:02114,C-34671,"Deogiri Institute of Engineering and Management Studies, Aurangabad",exact name
+MHT CET,All India,"Matoshri Pratishan's Group of Institutions (Integrated Campus), Kupsarwadi , Nanded",mhtcet:02116,,"Matoshri Pratishan's Group of Institutions (Integrated Campus), Kupsarwadi, Nanded",exact name
+MHT CET,All India,"Mahatma Gandhi Missions College of Engineering, Hingoli Rd, Nanded.",mhtcet:02127,,"Mahatma Gandhi Missions College of Engineering, Hingoli Rd, Nanded.",exact name
+MHT CET,All India,"M.S. Bidve Engineering College, Latur",mhtcet:02129,C-7593,"M.S. Bidve Engineering College, Latur",exact name
+MHT CET,All India,"Terna Public Charitable Trust's College of Engineering, Osmanabad",mhtcet:02130,C-34508,"Terna Public Charitable Trust's College of Engineering, Osmanabad",exact name
+MHT CET,All India,"Shree Tuljabhavani College of Engineering, Tuljapur",mhtcet:02131,,"Shree Tuljabhavani College of Engineering, Tuljapur",exact name
+MHT CET,All India,"Mahatma Basaweshwar Education Society's College of Engineering, Ambejogai",mhtcet:02133,C-34360,"Mahatma Basaweshwar Education Society's College of Engineering, Ambejogai",exact name
+MHT CET,All India,"Peoples Education Society's College of Engineering, Aurangabad",mhtcet:02134,,"Peoples Education Society's College of Engineering, Aurangabad",exact name
+MHT CET,All India,"Hi-Tech Institute of Technology, Aurangabad",mhtcet:02135,,"Hi-Tech Institute of Technology, Aurangabad",exact name
+MHT CET,All India,"Aditya Engineering College , Beed",mhtcet:02136,,"Aditya Engineering College, Beed",exact name
+MHT CET,All India,"Nagnathappa Halge Engineering College, Parli, Beed",mhtcet:02137,,"Nagnathappa Halge Engineering College, Parli, Beed",exact name
+MHT CET,All India,"Matsyodari Shikshan Sansatha's College of Engineering and Technology, Jalna",mhtcet:02138,C-34516,"Matsyodari Shikshan Sansatha's College of Engineering and Technology, Jalna",exact name
+MHT CET,All India,"Adarsh Shikshan Prasarak Mandal's K. T. Patil College of Engineering and Technology, Osmanabad",mhtcet:02146,C-34488,"Adarsh Shikshan Prasarak Mandal's K. T. Patil College of Engineering and Technology, Osmanabad",exact name
+MHT CET,All India,"Vishweshwarayya Institute Of Engineering And Technology, Almala, Tq. Ausa, Dist. Latur",mhtcet:02189,,"Vishweshwarayya Institute Of Engineering And Technology, Almala, Tq. Ausa, Dist. Latur",exact name
+MHT CET,All India,"Aurangabad College of Engineering, Naygaon Savangi, Aurangabad",mhtcet:02250,C-51464,"Aurangabad College of Engineering, Naygaon Savangi, Aurangabad",exact name
+MHT CET,All India,"Marathwada Shikshan Prasarak Mandal's Shri Shivaji Institute of Engineering and Management Studies, Parbhani",mhtcet:02252,,"Marathwada Shikshan Prasarak Mandal's Shri Shivaji Institute of Engineering and Management Studies, Parbhani",exact name
+MHT CET,All India,"Vilasrao Deshmukh Foundation Group of Institutions, Latur",mhtcet:02254,C-7289,"Vilasrao Deshmukh Foundation Group of Institutions, Latur",exact name
+MHT CET,All India,"Mitthulalji Sarada Institute Of Technology, Nalwandi Road, Beed",mhtcet:02282,,"Mitthulalji Sarada Institute Of Technology, Nalwandi Road, Beed",exact name
+MHT CET,All India,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED.,mhtcet:02508,,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED.,exact name
+MHT CET,All India,International Centre Of Excellence In Engineering and Management (ICEEM),mhtcet:02516,,International Centre Of Excellence In Engineering and Management (ICEEM),exact name
+MHT CET,All India,"STMEI's Sandipani Technical Campus-Faculty of Engineering, Latur.",mhtcet:02522,C-45177,"STMEI's Sandipani Technical Campus-Faculty of Engineering, Latur.",exact name
+MHT CET,All India,"CSMSS Chh. Shahu College of Engineering, Aurangabad",mhtcet:02533,C-51494,"CSMSS Chh. Shahu College of Engineering, Aurangabad",exact name
+MHT CET,All India,"Eaglewood Polytechnic Institute, A.P Phulepimpalgaon",mhtcet:02634,S-22707,"Eaglewood Polytechnic Institute, A.P Phulepimpalgaon",exact name
+MHT CET,All India,"Jijau Institute of Engineering Technology and Management, Khandgaon (Bendri), Taluka Naigaon, District Nanded",mhtcet:02637,C-74697,"Jijau Institute of Engineering Technology and Management, Khandgaon (Bendri), Taluka Naigaon, District Nanded",exact name
+MHT CET,All India,Dr. V.K. Patil College of Engineering & Technology,mhtcet:02641,C-72068,Dr. V.K. Patil College of Engineering & Technology,exact name
+MHT CET,All India,Mangaldeep College of Engineering,mhtcet:02666,C-75022,Mangaldeep College of Engineering,exact name
+MHT CET,All India,Sant Eknath College of Engineering,mhtcet:02758,,Sant Eknath College of Engineering,exact name
+MHT CET,All India,"Shetkari Shikshan Prasarak Mandal's Mahesh Institute of Engineering and Technology , Ashti",mhtcet:02770,C-75465,"Shetkari Shikshan Prasarak Mandal's Mahesh Institute of Engineering and Technology, Ashti",exact name
+MHT CET,All India,Amolak College of Engineering Kada,mhtcet:02771,,Amolak College of Engineering Kada,exact name
+MHT CET,All India,JSPM College of Engineering,mhtcet:02772,C-76551,JSPM College of Engineering,exact name
+MHT CET,All India,CDS College of Engineering,mhtcet:02777,C-77080,CDS College of Engineering,exact name
+MHT CET,All India,NKSPT INSTITUTE OF ENGINEERING AND TECHNOLOGY PATHIKAR CAMPUS,mhtcet:02779,,NKSPT INSTITUTE OF ENGINEERING AND TECHNOLOGY PATHIKAR CAMPUS,exact name
+MHT CET,All India,Svkm's Shri Bhagubhai Mafatlal Polytechnic & College of Engineering,mhtcet:03025,C-73595,Svkm's Shri Bhagubhai Mafatlal Polytechnic & College of Engineering,exact name
+MHT CET,All India,"Institute of Chemical Technology, Matunga, Mumbai",mhtcet:03036,U-0308,"Institute of Chemical Technology, Matunga, Mumbai",exact name
+MHT CET,All India,"Manjara Charitable Trust's Rajiv Gandhi Institute of Technology, Mumbai",mhtcet:03135,C-33792,"Manjara Charitable Trust's Rajiv Gandhi Institute of Technology, Mumbai",exact name
+MHT CET,All India,"Vidyalankar Institute of Technology,Wadala, Mumbai",mhtcet:03139,C-33588,"Vidyalankar Institute of Technology,Wadala, Mumbai",exact name
+MHT CET,All India,"Thakur Shyamnarayan Engineering College, Mumbai",mhtcet:03143,C-72853,"Thakur Shyamnarayan Engineering College, Mumbai",exact name
+MHT CET,All India,"Jawahar Education Society's Annasaheb Chudaman Patil College of Engineering,Kharghar, Navi Mumbai",mhtcet:03146,,"Jawahar Education Society's Annasaheb Chudaman Patil College of Engineering,Kharghar, Navi Mumbai",exact name
+MHT CET,All India,"Saraswati Education Society, Yadavrao Tasgaonkar Institute of Engineering & Technology, Karjat",mhtcet:03147,,"Saraswati Education Society, Yadavrao Tasgaonkar Institute of Engineering & Technology, Karjat",exact name
+MHT CET,All India,"Mahavir Education Trust's Shah & Anchor Kutchhi Engineering College, Mumbai",mhtcet:03148,,"Mahavir Education Trust's Shah & Anchor Kutchhi Engineering College, Mumbai",exact name
+MHT CET,All India,"Saraswati Education Society's Saraswati College of Engineering,Kharghar Navi Mumbai",mhtcet:03154,C-33575,"Saraswati Education Society's Saraswati College of Engineering,Kharghar Navi Mumbai",exact name
+MHT CET,All India,"M.G.M.'s College of Engineering and Technology, Kamothe, Navi Mumbai",mhtcet:03175,,"M.G.M.'s College of Engineering and Technology, Kamothe, Navi Mumbai",exact name
+MHT CET,All India,"Thakur College of Engineering and Technology, Kandivali, Mumbai",mhtcet:03176,C-33525,"Thakur College of Engineering and Technology, Kandivali, Mumbai",exact name
+MHT CET,All India,"Thadomal Shahani Engineering College, Bandra, Mumbai",mhtcet:03182,C-33681,"Thadomal Shahani Engineering College, Bandra, Mumbai",exact name
+MHT CET,All India,"Anjuman-I-Islam's M.H. Saboo Siddik College of Engineering, Byculla, Mumbai",mhtcet:03183,,"Anjuman-I-Islam's M.H. Saboo Siddik College of Engineering, Byculla, Mumbai",exact name
+MHT CET,All India,"Fr. Conceicao Rodrigues College of Engineering, Bandra,Mumbai",mhtcet:03184,,"Fr. Conceicao Rodrigues College of Engineering, Bandra,Mumbai",exact name
+MHT CET,All India,"Vivekanand Education Society's Institute of Technology, Chembur, Mumbai",mhtcet:03185,C-33895,"Vivekanand Education Society's Institute of Technology, Chembur, Mumbai",exact name
+MHT CET,All India,"N.Y.S.S.'s Datta Meghe College of Engineering, Airoli, Navi Mumbai",mhtcet:03187,C-34200,"N.Y.S.S.'s Datta Meghe College of Engineering, Airoli, Navi Mumbai",exact name
+MHT CET,All India,"Vasantdada Patil Pratishthan's College Of Engineering and Visual Arts, Sion, Mumbai",mhtcet:03188,C-33885,"Vasantdada Patil Pratishthan's College Of Engineering and Visual Arts, Sion, Mumbai",exact name
+MHT CET,All India,"Bharati Vidyapeeth College of Engineering, Navi Mumbai",mhtcet:03189,,"Bharati Vidyapeeth College of Engineering, Navi Mumbai",exact name
+MHT CET,All India,"Terna Engineering College, Nerul, Navi Mumbai",mhtcet:03190,,"Terna Engineering College, Nerul, Navi Mumbai",exact name
+MHT CET,All India,"Smt. Indira Gandhi College of Engineering, Navi Mumbai",mhtcet:03192,C-33687,"Smt. Indira Gandhi College of Engineering, Navi Mumbai",exact name
+MHT CET,All India,"Shivajirao S. Jondhale College of Engineering, Dombivali,Mumbai",mhtcet:03193,C-34225,"Shivajirao S. Jondhale College of Engineering, Dombivali,Mumbai",exact name
+MHT CET,All India,"Vidyavardhini's College of Engineering and Technology, Vasai",mhtcet:03194,C-34211,"Vidyavardhini's College of Engineering and Technology, Vasai",exact name
+MHT CET,All India,"Lokmanya Tilak College of Engineering, Kopar Khairane, Navi Mumbai",mhtcet:03196,,"Lokmanya Tilak College of Engineering, Kopar Khairane, Navi Mumbai",exact name
+MHT CET,All India,"Agnel Charities' FR. C. Rodrigues Institute of Technology, Vashi, Navi Mumbai",mhtcet:03197,,"Agnel Charities' FR. C. Rodrigues Institute of Technology, Vashi, Navi Mumbai",exact name
+MHT CET,All India,"Konkan Gyanpeeth College of Engineering, Karjat",mhtcet:03198,,"Konkan Gyanpeeth College of Engineering, Karjat",exact name
+MHT CET,All India,"Shri Vile Parle Kelvani Mandal's Dwarkadas J. Sanghvi College of Engineering, Vile Parle,Mumbai",mhtcet:03199,C-33777,"Shri Vile Parle Kelvani Mandal's Dwarkadas J. Sanghvi College of Engineering, Vile Parle,Mumbai",exact name
+MHT CET,All India,"Hope Foundation and research center's Finolex Academy of Management and Technology, Ratnagiri",mhtcet:03200,,"Hope Foundation and research center's Finolex Academy of Management and Technology, Ratnagiri",exact name
+MHT CET,All India,"Rizvi Education Society's Rizvi College of Engineering, Bandra,Mumbai",mhtcet:03201,,"Rizvi Education Society's Rizvi College of Engineering, Bandra,Mumbai",exact name
+MHT CET,All India,Rajendra Mane College of Engineering & Technology Ambav Deorukh,mhtcet:03202,,Rajendra Mane College of Engineering & Technology Ambav Deorukh,exact name
+MHT CET,All India,"Atharva College of Engineering,Malad(West),Mumbai",mhtcet:03203,,"Atharva College of Engineering,Malad(West),Mumbai",exact name
+MHT CET,All India,"St. Francis Institute of Technology,Borivali, Mumbai",mhtcet:03204,C-33882,"St. Francis Institute of Technology,Borivali, Mumbai",exact name
+MHT CET,All India,"S.S.P.M.'s College of Engineering, Kankavli",mhtcet:03206,,"S.S.P.M.'s College of Engineering, Kankavli",exact name
+MHT CET,All India,"Mahatma Education Society's Pillai College of Engineering, New Panvel",mhtcet:03207,C-33505,"Mahatma Education Society's Pillai College of Engineering, New Panvel",exact name
+MHT CET,All India,"Don Bosco Institute of Technology, Mumbai",mhtcet:03208,,"Don Bosco Institute of Technology, Mumbai",exact name
+MHT CET,All India,K J Somaiya Institute of Technology,mhtcet:03209,C-34048,K J Somaiya Institute of Technology,exact name
+MHT CET,All India,"Excelsior Education Society's K.C. College of Engineering and Management Studies and Research, Kopri, Thane (E)",mhtcet:03210,,"Excelsior Education Society's K.C. College of Engineering and Management Studies and Research, Kopri, Thane (E)",exact name
+MHT CET,All India,"S.I.E.S. Graduate School of Technology, Nerul, Navi Mumbai",mhtcet:03211,C-33861,"S.I.E.S. Graduate School of Technology, Nerul, Navi Mumbai",exact name
+MHT CET,All India,"Watumull Institute of Engineering & Technology, Ulhasnagar",mhtcet:03212,C-34118,"Watumull Institute of Engineering & Technology, Ulhasnagar",exact name
+MHT CET,All India,"Xavier Institute Of Engineering C/O Xavier Technical Institute,Mahim,Mumbai",mhtcet:03214,,"Xavier Institute Of Engineering C/O Xavier Technical Institute,Mahim,Mumbai",exact name
+MHT CET,All India,"Bhartiya Vidya Bhavan's Sardar Patel Institute of Technology , Andheri, Mumbai",mhtcet:03215,C-33773,"Bhartiya Vidya Bhavan's Sardar Patel Institute of Technology, Andheri, Mumbai",exact name
+MHT CET,All India,"Gharda Foundation's Gharda Institute of Technology,Khed, Ratnagiri",mhtcet:03216,,"Gharda Foundation's Gharda Institute of Technology,Khed, Ratnagiri",exact name
+MHT CET,All India,"Vighnaharata Trust's Shivajirao S. Jondhale College of Engineering & Technology, Shahapur, Asangaon, Dist Thane",mhtcet:03217,,"Vighnaharata Trust's Shivajirao S. Jondhale College of Engineering & Technology, Shahapur, Asangaon, Dist Thane",exact name
+MHT CET,All India,"Aldel Education Trust's St. John College of Engineering & Management, Vevoor, Palghar",mhtcet:03218,C-33765,"Aldel Education Trust's St. John College of Engineering & Management, Vevoor, Palghar",exact name
+MHT CET,All India,"Koti Vidya Charitable Trust's Smt. Alamuri Ratnamala Institute of Engineering and Technology, Sapgaon, Tal. Shahapur",mhtcet:03219,,"Koti Vidya Charitable Trust's Smt. Alamuri Ratnamala Institute of Engineering and Technology, Sapgaon, Tal. Shahapur",exact name
+MHT CET,All India,Yadavrao Tasgaonkar College of Engineering & Management,mhtcet:03220,C-33958,Yadavrao Tasgaonkar College of Engineering & Management,exact name
+MHT CET,All India,"Vishnu Waman Thakur Charitable Trust's VIVA Institute of Technology, Virar",mhtcet:03221,,"Vishnu Waman Thakur Charitable Trust's VIVA Institute of Technology, Virar",exact name
+MHT CET,All India,"Haji Jamaluddin Thim Trust's Theem College of Engineering, At. Villege Betegaon, Boisar",mhtcet:03222,,"Haji Jamaluddin Thim Trust's Theem College of Engineering, At. Villege Betegaon, Boisar",exact name
+MHT CET,All India,"Mahatma Education Society's Pillai HOC College of Engineering & Technology, Tal. Khalapur. Dist. Raigad",mhtcet:03223,C-34105,"Mahatma Education Society's Pillai HOC College of Engineering & Technology, Tal. Khalapur. Dist. Raigad",exact name
+MHT CET,All India,"Leela Education Society, G.V. Acharya Institute of Engineering and Technology, Shelu, Karjat",mhtcet:03224,C-33928,"Leela Education Society, G.V. Acharya Institute of Engineering and Technology, Shelu, Karjat",exact name
+MHT CET,All India,"Vidya Prasarak Mandal's College of Engineering, Thane",mhtcet:03257,,"Vidya Prasarak Mandal's College of Engineering, Thane",exact name
+MHT CET,All India,Pravin Rohidas Patil College of Engineering & Technology,mhtcet:03277,C-70515,Pravin Rohidas Patil College of Engineering & Technology,exact name
+MHT CET,All India,"Bharat College of Engineering, Kanhor, Badlapur(W)",mhtcet:03351,,"Bharat College of Engineering, Kanhor, Badlapur(W)",exact name
+MHT CET,All India,"Dilkap Research Institute Of Engineering and Management Studies, At.Mamdapur, Post- Neral, Tal- Karjat, Mumbai",mhtcet:03353,,"Dilkap Research Institute Of Engineering and Management Studies, At.Mamdapur, Post- Neral, Tal- Karjat, Mumbai",exact name
+MHT CET,All India,"Shree L.R. Tiwari College of Engineering, Mira Road, Mumbai",mhtcet:03423,C-46313,"Shree L.R. Tiwari College of Engineering, Mira Road, Mumbai",exact name
+MHT CET,All India,"B.R. Harne College of Engineering & Technology, Karav, Tal-Ambernath.",mhtcet:03436,,"B.R. Harne College of Engineering & Technology, Karav, Tal-Ambernath.",exact name
+MHT CET,All India,"Anjuman-I-Islam's Kalsekar Technical Campus, Panvel",mhtcet:03439,,"Anjuman-I-Islam's Kalsekar Technical Campus, Panvel",exact name
+MHT CET,All India,"Metropolitan Institute of Technology & Management, Sukhalwad, Sindhudurg.",mhtcet:03440,,"Metropolitan Institute of Technology & Management, Sukhalwad, Sindhudurg.",exact name
+MHT CET,All India,"Vishwatmak Jangli Maharaj Ashram Trust (Kokamthan), Atma Malik Institute Of Technology & Research",mhtcet:03445,C-45231,"Vishwatmak Jangli Maharaj Ashram Trust (Kokamthan), Atma Malik Institute Of Technology & Research",exact name
+MHT CET,All India,"G.M.Vedak Institute of Technology, Tala, Raigad.",mhtcet:03447,,"G.M.Vedak Institute of Technology, Tala, Raigad.",exact name
+MHT CET,All India,"VPM's Maharshi Parshuram College of Engineering, Velneshwar, Ratnagiri.",mhtcet:03462,C-45220,"VPM's Maharshi Parshuram College of Engineering, Velneshwar, Ratnagiri.",exact name
+MHT CET,All India,"Ideal Institute of Technology, Wada, Dist.Thane",mhtcet:03465,C-48550,"Ideal Institute of Technology, Wada, Dist.Thane",exact name
+MHT CET,All India,"Vishwaniketan's Institute of Management Entrepreneurship and Engineering Technology(i MEET), Khalapur Dist Raigad",mhtcet:03467,C-48544,"Vishwaniketan's Institute of Management Entrepreneurship and Engineering Technology(i MEET), Khalapur Dist Raigad",exact name
+MHT CET,All India,YASHWANTRAO BHONSALE INSTITUTE OF TECHNOLOGY,mhtcet:03470,C-70670,YASHWANTRAO BHONSALE INSTITUTE OF TECHNOLOGY,exact name
+MHT CET,All India,"New Horizon Institute of Technology & Management, Thane",mhtcet:03471,,"New Horizon Institute of Technology & Management, Thane",exact name
+MHT CET,All India,"A. P. Shah Institute of Technology, Thane",mhtcet:03475,C-50450,"A. P. Shah Institute of Technology, Thane",exact name
+MHT CET,All India,"Chhartrapati Shivaji Maharaj Institute of Technology, Shedung, Panvel",mhtcet:03477,,"Chhartrapati Shivaji Maharaj Institute of Technology, Shedung, Panvel",exact name
+MHT CET,All India,"Indala College Of Engineering, Bapsai Tal.Kalyan",mhtcet:03503,C-62632,"Indala College Of Engineering, Bapsai Tal.Kalyan",exact name
+MHT CET,All India,Devi Mahalaxmi College of Engineering and Technology,mhtcet:03546,C-73341,Devi Mahalaxmi College of Engineering and Technology,exact name
+MHT CET,All India,Navjeevan Education Society's College of Engineering,mhtcet:03723,C-76030,Navjeevan Education Society's College of Engineering,exact name
+MHT CET,All India,Thakur Shree DPS College of Engineering & Management,mhtcet:03724,C-75217,Thakur Shree DPS College of Engineering & Management,exact name
+MHT CET,All India,"MAEER's Maharashtra Institute of Technology, Thane",mhtcet:03725,C-75392,"MAEER's Maharashtra Institute of Technology, Thane",exact name
+MHT CET,All India,Imperial College of Engineering,mhtcet:03726,C-75368,Imperial College of Engineering,exact name
+MHT CET,All India,"Kavi Kulguru Institute of Technology & Science, Ramtek",mhtcet:04104,C-18777,"Kavi Kulguru Institute of Technology & Science, Ramtek",exact name
+MHT CET,All India,"Ankush Shikshan Sanstha's G.H.Raisoni College of Engineering, Nagpur",mhtcet:04116,C-18817,"Ankush Shikshan Sanstha's G.H.Raisoni College of Engineering, Nagpur",exact name
+MHT CET,All India,"Bapurao Deshmukh College of Engineering, Sevagram",mhtcet:04118,,"Bapurao Deshmukh College of Engineering, Sevagram",exact name
+MHT CET,All India,"Lokmanya Tilak Jankalyan Shikshan Sanstha, Priyadarshani College of Engineering, Nagpur",mhtcet:04123,,"Lokmanya Tilak Jankalyan Shikshan Sanstha, Priyadarshani College of Engineering, Nagpur",exact name
+MHT CET,All India,"Sanmarg Shikshan Sanstha's Smt. Radhikatai Pandav College of Engineering, Nagpur",mhtcet:04133,,"Sanmarg Shikshan Sanstha's Smt. Radhikatai Pandav College of Engineering, Nagpur",exact name
+MHT CET,All India,"Guru Nanak Institute of Engineering & Technology,Kalmeshwar, Nagpur",mhtcet:04134,C-18601,"Guru Nanak Institute of Engineering & Technology,Kalmeshwar, Nagpur",exact name
+MHT CET,All India,"Amar Seva Mandal's Shree Govindrao Vanjari College of Engineering & Technology, Nagpur",mhtcet:04135,,"Amar Seva Mandal's Shree Govindrao Vanjari College of Engineering & Technology, Nagpur",exact name
+MHT CET,All India,"Sir Shantilal Badjate Charitable Trust's S. B. Jain Institute of technology, Management & Research, Nagpur",mhtcet:04137,,"Sir Shantilal Badjate Charitable Trust's S. B. Jain Institute of technology, Management & Research, Nagpur",exact name
+MHT CET,All India,"Jaidev Education Society, J D College of Engineering and Management, Nagpur",mhtcet:04138,,"Jaidev Education Society, J D College of Engineering and Management, Nagpur",exact name
+MHT CET,All India,"Samridhi Sarwajanik Charitable Trust, Jhulelal Institute of Technology, Nagpur",mhtcet:04139,,"Samridhi Sarwajanik Charitable Trust, Jhulelal Institute of Technology, Nagpur",exact name
+MHT CET,All India,"Shriram Gram Vikas Shikshan Sanstha, Vilasrao Deshmukh College of Engineering and Technology, Nagpur",mhtcet:04141,,"Shriram Gram Vikas Shikshan Sanstha, Vilasrao Deshmukh College of Engineering and Technology, Nagpur",exact name
+MHT CET,All India,"G H Raisoni College of Engineering & Management, Nagpur",mhtcet:04142,C-18860,"G H Raisoni College of Engineering & Management, Nagpur",exact name
+MHT CET,All India,"Sanmarg Shikshan Sanstha, Mandukarrao Pandav College of Engineering, Bhandara",mhtcet:04143,,"Sanmarg Shikshan Sanstha, Mandukarrao Pandav College of Engineering, Bhandara",exact name
+MHT CET,All India,"Shri. Sai Shikshan Sanstha, Nagpur Institute of Technology, Nagpur",mhtcet:04144,,"Shri. Sai Shikshan Sanstha, Nagpur Institute of Technology, Nagpur",exact name
+MHT CET,All India,"Wainganga College of Engineering and Management, Dongargaon, Nagpur",mhtcet:04145,C-18810,"Wainganga College of Engineering and Management, Dongargaon, Nagpur",exact name
+MHT CET,All India,"K.D.K. College of Engineering, Nagpur",mhtcet:04147,C-18630,"K.D.K. College of Engineering, Nagpur",exact name
+MHT CET,All India,"Tulsiramji Gaikwad Patil College of Engineering & Technology, Nagpur",mhtcet:04151,C-18670,"Tulsiramji Gaikwad Patil College of Engineering & Technology, Nagpur",exact name
+MHT CET,All India,Rajiv Gandhi College of Engineering Research & Technology Chandrapur,mhtcet:04163,,Rajiv Gandhi College of Engineering Research & Technology Chandrapur,exact name
+MHT CET,All India,"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur",mhtcet:04167,C-18254,"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur",exact name
+MHT CET,All India,"Anjuman College of Engineering & Technology, Nagpur",mhtcet:04172,C-18770,"Anjuman College of Engineering & Technology, Nagpur",exact name
+MHT CET,All India,"ST. Vincent Pallotti College of Engineering & Technology, Nagpur",mhtcet:04174,C-18657,"ST. Vincent Pallotti College of Engineering & Technology, Nagpur",exact name
+MHT CET,All India,"JMSS Shri Shankarprasad Agnihotri College of Engineering, Wardha",mhtcet:04175,,"JMSS Shri Shankarprasad Agnihotri College of Engineering, Wardha",exact name
+MHT CET,All India,"Priyadarshini Bhagwati College of Engineering, Harpur Nagar, Umred Road,Nagpur",mhtcet:04177,C-18500,"Priyadarshini Bhagwati College of Engineering, Harpur Nagar, Umred Road,Nagpur",exact name
+MHT CET,All India,"Swaminarayan Siddhanta Institute Of Technology, Nagpur",mhtcet:04181,C-18476,"Swaminarayan Siddhanta Institute Of Technology, Nagpur",exact name
+MHT CET,All India,"Krushi Jivan Vikas Pratishthan, Ballarpur Institute of Technology, Mouza Bamni",mhtcet:04188,,"Krushi Jivan Vikas Pratishthan, Ballarpur Institute of Technology, Mouza Bamni",exact name
+MHT CET,All India,"M.D. Yergude Memorial Shikshan Prasarak Mandal's Shri Sai College of Engineering & Technology, Bhadrawati",mhtcet:04190,,"M.D. Yergude Memorial Shikshan Prasarak Mandal's Shri Sai College of Engineering & Technology, Bhadrawati",exact name
+MHT CET,All India,"Maitraya Education Society, Nagarjuna Institute of Engineering Technology & Management, Nagpur",mhtcet:04192,C-18934,"Maitraya Education Society, Nagarjuna Institute of Engineering Technology & Management, Nagpur",exact name
+MHT CET,All India,"K.D.M. Education Society, Vidharbha Institute of Technology,Umred Road ,Nagpur",mhtcet:04193,,"K.D.M. Education Society, Vidharbha Institute of Technology,Umred Road,Nagpur",exact name
+MHT CET,All India,"Gurunanak Educational Society's Gurunanak Institute of Technology, Nagpur",mhtcet:04196,,"Gurunanak Educational Society's Gurunanak Institute of Technology, Nagpur",exact name
+MHT CET,All India,"Jai Mahakali Shikshan Sanstha, Agnihotri College of Engineering, Sindhi(Meghe)",mhtcet:04197,,"Jai Mahakali Shikshan Sanstha, Agnihotri College of Engineering, Sindhi(Meghe)",exact name
+MHT CET,All India,"Gondia Education Society's Manoharbhai Patel Institute Of Engineering & Technology, Shahapur, Bhandara",mhtcet:04302,,"Gondia Education Society's Manoharbhai Patel Institute Of Engineering & Technology, Shahapur, Bhandara",exact name
+MHT CET,All India,"Cummins College of Engineering For Women, Sukhali (Gupchup), Tal. Hingna Hingna Nagpur",mhtcet:04304,C-18376,"Cummins College of Engineering For Women, Sukhali (Gupchup), Tal. Hingna Hingna Nagpur",exact name
+MHT CET,All India,"Suryodaya College of Engineering & Technology, Nagpur",mhtcet:04613,C-18449,"Suryodaya College of Engineering & Technology, Nagpur",exact name
+MHT CET,All India,"R.V. Parankar College of Engineering & Technology, Arvi, Dist Wardha",mhtcet:04648,C-58222,"R.V. Parankar College of Engineering & Technology, Arvi, Dist Wardha",exact name
+MHT CET,All India,"Bajaj Institute of Technology, Wardha",mhtcet:04649,C-58531,"Bajaj Institute of Technology, Wardha",exact name
+MHT CET,All India,"Karanjekar College of Engineering & Management, Sakoli",mhtcet:04679,C-71290,"Karanjekar College of Engineering & Management, Sakoli",exact name
+MHT CET,All India,"Somayya Institute of Technology, Chandrapur",mhtcet:04703,C-73816,"Somayya Institute of Technology, Chandrapur",exact name
+MHT CET,All India,"Shri Shivaji Vidya Prasarak Sanstha's Late Bapusaheb Shivaji Rao Deore College of Engineering,Dhule",mhtcet:05103,,"Shri Shivaji Vidya Prasarak Sanstha's Late Bapusaheb Shivaji Rao Deore College of Engineering,Dhule",exact name
+MHT CET,All India,"Shramsadhana Bombay Trust, College of Engineering & Technology, Jalgaon",mhtcet:05104,,"Shramsadhana Bombay Trust, College of Engineering & Technology, Jalgaon",exact name
+MHT CET,All India,"Khandesh College Education Society's College Of Engineering And Management, Jalgaon",mhtcet:05106,C-8815,"Khandesh College Education Society's College Of Engineering And Management, Jalgaon",exact name
+MHT CET,All India,"Maratha Vidya Prasarak Samaj's Karmaveer Adv. Baburao Ganpatrao Thakare College Of Engineering, Nashik",mhtcet:05108,C-41622,"Maratha Vidya Prasarak Samaj's Karmaveer Adv. Baburao Ganpatrao Thakare College Of Engineering, Nashik",exact name
+MHT CET,All India,"Sandip Foundation, Sandip Institute of Technology and Research Centre, Mahiravani, Nashik",mhtcet:05109,,"Sandip Foundation, Sandip Institute of Technology and Research Centre, Mahiravani, Nashik",exact name
+MHT CET,All India,"K. K. Wagh Institute of Engineering Education and Research, Nashik",mhtcet:05121,,"K. K. Wagh Institute of Engineering Education and Research, Nashik",exact name
+MHT CET,All India,"Jagadamba Education Soc. Nashik's S.N.D. College of Engineering & Reserch, Babulgaon",mhtcet:05124,,"Jagadamba Education Soc. Nashik's S.N.D. College of Engineering & Reserch, Babulgaon",exact name
+MHT CET,All India,"Pravara Rural Education Society's Sir Visvesvaraya Institute of Technology, Chincholi Dist. Nashik",mhtcet:05125,C-41381,"Pravara Rural Education Society's Sir Visvesvaraya Institute of Technology, Chincholi Dist. Nashik",exact name
+MHT CET,All India,"Brahma Valley College of Engineering & Research, Trimbakeshwar, Nashik",mhtcet:05130,,"Brahma Valley College of Engineering & Research, Trimbakeshwar, Nashik",exact name
+MHT CET,All India,"Pravara Rural College of Engineering, Loni, Pravaranagar, Ahmednagar.",mhtcet:05139,C-41639,"Pravara Rural College of Engineering, Loni, Pravaranagar, Ahmednagar.",exact name
+MHT CET,All India,"MET Bhujbal Knowledge City MET League's Engineering College, Adgaon, Nashik.",mhtcet:05151,,"MET Bhujbal Knowledge City MET League's Engineering College, Adgaon, Nashik.",exact name
+MHT CET,All India,"G H Raisoni College of Engineering and Management, Jalgaon",mhtcet:05152,C-8991,"G H Raisoni College of Engineering and Management, Jalgaon",exact name
+MHT CET,All India,"Sanjivani Rural Education Society's Sanjivani College of Engineering, Kopargaon",mhtcet:05160,,"Sanjivani Rural Education Society's Sanjivani College of Engineering, Kopargaon",exact name
+MHT CET,All India,"Dr. Vithalrao Vikhe Patil College of Engineering, Ahmednagar",mhtcet:05161,,"Dr. Vithalrao Vikhe Patil College of Engineering, Ahmednagar",exact name
+MHT CET,All India,"Amrutvahini Sheti & Shikshan Vikas Sanstha's Amrutvahini College of Engineering, Sangamner",mhtcet:05162,C-41515,"Amrutvahini Sheti & Shikshan Vikas Sanstha's Amrutvahini College of Engineering, Sangamner",exact name
+MHT CET,All India,"P.S.G.V.P. Mandal's D.N. Patel College of Engineering, Shahada, Dist. Nandurbar",mhtcet:05164,,"P.S.G.V.P. Mandal's D.N. Patel College of Engineering, Shahada, Dist. Nandurbar",exact name
+MHT CET,All India,"T.M.E. Society's J.T.Mahajan College of Engineering, Faizpur",mhtcet:05168,,"T.M.E. Society's J.T.Mahajan College of Engineering, Faizpur",exact name
+MHT CET,All India,"Nagaon Education Society's Gangamai College of Engineering, Nagaon, Tal Dist Dhule",mhtcet:05169,,"Nagaon Education Society's Gangamai College of Engineering, Nagaon, Tal Dist Dhule",exact name
+MHT CET,All India,"Hindi Seva Mandal's Shri Sant Gadgebaba College of Engineering & Technology, Bhusawal",mhtcet:05170,C-8830,"Hindi Seva Mandal's Shri Sant Gadgebaba College of Engineering & Technology, Bhusawal",exact name
+MHT CET,All India,"Godavari Foundation's Godavari College Of Engineering, Jalgaon",mhtcet:05171,,"Godavari Foundation's Godavari College Of Engineering, Jalgaon",exact name
+MHT CET,All India,"R. C. Patel Institute of Technology, Shirpur",mhtcet:05172,C-8838,"R. C. Patel Institute of Technology, Shirpur",exact name
+MHT CET,All India,"SNJB's Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik)",mhtcet:05173,,"SNJB's Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik)",exact name
+MHT CET,All India,"Matoshri College of Engineering and Research Centre, Eklahare, Nashik",mhtcet:05177,,"Matoshri College of Engineering and Research Centre, Eklahare, Nashik",exact name
+MHT CET,All India,"Vishwabharati Academy's College of Engineering, Ahmednagar",mhtcet:05179,C-41587,"Vishwabharati Academy's College of Engineering, Ahmednagar",exact name
+MHT CET,All India,"Gokhale Education Society's, R.H. Sapat College of Engineering, Management Studies and Research, Nashik",mhtcet:05181,C-41645,"Gokhale Education Society's, R.H. Sapat College of Engineering, Management Studies and Research, Nashik",exact name
+MHT CET,All India,"Kalyani Charitable Trust, Late Gambhirrao Natuba Sapkal College of Engineering, Anjaneri, Trimbakeshwar Road, Nashik",mhtcet:05182,,"Kalyani Charitable Trust, Late Gambhirrao Natuba Sapkal College of Engineering, Anjaneri, Trimbakeshwar Road, Nashik",exact name
+MHT CET,All India,"Amruta Vaishnavi Education & Welfare Trust's Shatabdi Institute of Engineering & Research, Agaskhind Tal. Sinnar",mhtcet:05184,C-51085,"Amruta Vaishnavi Education & Welfare Trust's Shatabdi Institute of Engineering & Research, Agaskhind Tal. Sinnar",exact name
+MHT CET,All India,"SMT. SHARCHCHANDRIKA SURESH PATIL INSTITUTE OF TECHNOLOGY (ENGINEERING & POLYTECHNIC), CHOPDA",mhtcet:05223,,"SMT. SHARCHCHANDRIKA SURESH PATIL INSTITUTE OF TECHNOLOGY (ENGINEERING & POLYTECHNIC), CHOPDA",exact name
+MHT CET,All India,JAMIA INSTITUTE OF TECHNOLOGY,mhtcet:05239,C-50940,JAMIA INSTITUTE OF TECHNOLOGY,exact name
+MHT CET,All India,"MET's Institute of Technology Polytechnic, Bhujbal Knowledge City, Adgaon Nashik",mhtcet:05244,,"MET's Institute of Technology Polytechnic, Bhujbal Knowledge City, Adgaon Nashik",exact name
+MHT CET,All India,"Trimurti Shikshan Prasarak Mandal, Trimurti Institute Of Technology, Paladhi Bk, Jalgaon",mhtcet:05249,,"Trimurti Shikshan Prasarak Mandal, Trimurti Institute Of Technology, Paladhi Bk, Jalgaon",exact name
+MHT CET,All India,Matoshri Aasarabai Institute of Technology and Research Centre,mhtcet:05256,,Matoshri Aasarabai Institute of Technology and Research Centre,exact name
+MHT CET,All India,"Matoshri Education Soceity, Matoshri Institute Of Technology, Dhanore, Nashik",mhtcet:05263,,"Matoshri Education Soceity, Matoshri Institute Of Technology, Dhanore, Nashik",exact name
+MHT CET,All India,"Hon. Shri. Babanrao Pachpute Vichardhara Trust, Group of Institutions (Integrated Campus)-Parikrama, Kashti Shrigondha,",mhtcet:05303,,"Hon. Shri. Babanrao Pachpute Vichardhara Trust, Group of Institutions (Integrated Campus)-Parikrama, Kashti Shrigondha,",exact name
+MHT CET,All India,"PUNE VIDYARTHI GRIHA’S COLLEGE OF ENGINEERING & SHRIKRUSHNA S. DHAMANKAR INSTITUTE OF MANAGEMENT, NASHIK",mhtcet:05330,C-51605,"PUNE VIDYARTHI GRIHA’S COLLEGE OF ENGINEERING & SHRIKRUSHNA S. DHAMANKAR INSTITUTE OF MANAGEMENT, NASHIK",exact name
+MHT CET,All India,"Sandip Foundation's, Sandip Institute of Engineering & Management, Nashik",mhtcet:05331,,"Sandip Foundation's, Sandip Institute of Engineering & Management, Nashik",exact name
+MHT CET,All India,"Vardhaman Education & Welfare Society, Ahinsa Institute of Technology, Post. Dondaicha, Dhule",mhtcet:05365,C-70668,"Vardhaman Education & Welfare Society, Ahinsa Institute of Technology, Post. Dondaicha, Dhule",exact name
+MHT CET,All India,"Kedareshwar Gramin Vikas Pratishthan, Samajbhushan Eknathrao Dhakane College, of Engineering, Shevgaon",mhtcet:05370,,"Kedareshwar Gramin Vikas Pratishthan, Samajbhushan Eknathrao Dhakane College, of Engineering, Shevgaon",exact name
+MHT CET,All India,"Adsul's Technical Campus, Chas Dist. Ahmednagar",mhtcet:05380,,"Adsul's Technical Campus, Chas Dist. Ahmednagar",exact name
+MHT CET,All India,"Shri. Jaykumar Rawal Institute of Technology, Dondaicha.",mhtcet:05381,C-49529,"Shri. Jaykumar Rawal Institute of Technology, Dondaicha.",exact name
+MHT CET,All India,"Ahmednagar Jilha Maratha Vidya Prasarak Samajache, Shri. Chhatrapati Shivaji Maharaj College of Engineering, Nepti",mhtcet:05382,,"Ahmednagar Jilha Maratha Vidya Prasarak Samajache, Shri. Chhatrapati Shivaji Maharaj College of Engineering, Nepti",exact name
+MHT CET,All India,"K.V.N. Naik S. P. Sansth's Loknete Gopinathji Munde Institute of Engineering Education & Research, Nashik.",mhtcet:05390,C-41603,"K.V.N. Naik S. P. Sansth's Loknete Gopinathji Munde Institute of Engineering Education & Research, Nashik.",exact name
+MHT CET,All India,Ashok Institute of Engineering & Technology,mhtcet:05395,C-76339,Ashok Institute of Engineering & Technology,exact name
+MHT CET,All India,"College of Engineering and Technology ,North Maharashtra Knowledge City, Jalgaon",mhtcet:05396,,"College of Engineering and Technology,North Maharashtra Knowledge City, Jalgaon",exact name
+MHT CET,All India,"Sanghavi College of Engineering, Varvandi, Nashik.",mhtcet:05399,,"Sanghavi College of Engineering, Varvandi, Nashik.",exact name
+MHT CET,All India,"Jawahar Education Society's Institute of Technology, Management & Research, Nashik.",mhtcet:05401,,"Jawahar Education Society's Institute of Technology, Management & Research, Nashik.",exact name
+MHT CET,All India,"Vidya Niketan College of Engineering, Bota Sangamner",mhtcet:05408,S-18955,"Vidya Niketan College of Engineering, Bota Sangamner",exact name
+MHT CET,All India,"Rajiv Gandhi College of Engineering, At Post Karjule Hariya Tal.Parner, Dist.Ahmednagar",mhtcet:05409,C-18207,"Rajiv Gandhi College of Engineering, At Post Karjule Hariya Tal.Parner, Dist.Ahmednagar",exact name
+MHT CET,All India,"Maulana Mukhtar Ahmad Nadvi Technical Campus, Malegaon.",mhtcet:05411,,"Maulana Mukhtar Ahmad Nadvi Technical Campus, Malegaon.",exact name
+MHT CET,All India,"Nikam Institute of Technology(Polytechnic),Dhule",mhtcet:05414,C-76546,"Nikam Institute of Technology(Polytechnic),Dhule",exact name
+MHT CET,All India,"Guru Gobind Singh College of Engineering & Research Centre, Nashik.",mhtcet:05418,,"Guru Gobind Singh College of Engineering & Research Centre, Nashik.",exact name
+MHT CET,All India,"R.C. Patel College of Engineering and Polytechnic, Shirpur",mhtcet:05433,C-74475,"R.C. Patel College of Engineering and Polytechnic, Shirpur",exact name
+MHT CET,All India,"P.G. College of Engineering & Technology, Nandurbar",mhtcet:05497,C-72512,"P.G. College of Engineering & Technology, Nandurbar",exact name
+MHT CET,All India,"Shri Swami Samarth Institute of Management and Technology, Malwadi-Bota",mhtcet:05509,C-72326,"Shri Swami Samarth Institute of Management and Technology, Malwadi-Bota",exact name
+MHT CET,All India,"MKD Institute of Technology, Nadurbar",mhtcet:05513,C-73342,"MKD Institute of Technology, Nadurbar",exact name
+MHT CET,All India,"Shri Vile Parle Kelavani Mandal's College of Engineering, Shirpur",mhtcet:05545,C-73549,"Shri Vile Parle Kelavani Mandal's College of Engineering, Shirpur",exact name
+MHT CET,All India,VAMANRAO ITHAPE COLLEGE OF ENGINEERING AND MANAGEMENT,mhtcet:05597,,VAMANRAO ITHAPE COLLEGE OF ENGINEERING AND MANAGEMENT,exact name
+MHT CET,All India,"Walchand College of Engineering, Sangli",mhtcet:06007,C-11015,"Walchand College of Engineering, Sangli",exact name
+MHT CET,All India,"TSSMS's Pd. Vasantdada Patil Institute of Technology, Bavdhan, Pune",mhtcet:06122,,"TSSMS's Pd. Vasantdada Patil Institute of Technology, Bavdhan, Pune",exact name
+MHT CET,All India,"Genba Sopanrao Moze Trust Parvatibai Genba Moze College of Engineering,Wagholi, Pune",mhtcet:06138,,"Genba Sopanrao Moze Trust Parvatibai Genba Moze College of Engineering,Wagholi, Pune",exact name
+MHT CET,All India,"Progressive Education Society's Modern College of Engineering, Pune",mhtcet:06139,C-41767,"Progressive Education Society's Modern College of Engineering, Pune",exact name
+MHT CET,All India,"Jaywant Shikshan Prasarak Mandal's,Rajarshi Shahu College of Engineering, Tathawade, Pune",mhtcet:06141,,"Jaywant Shikshan Prasarak Mandal's,Rajarshi Shahu College of Engineering, Tathawade, Pune",exact name
+MHT CET,All India,"Genba Sopanrao Moze College of Engineering, Baner-Balewadi, Pune",mhtcet:06144,,"Genba Sopanrao Moze College of Engineering, Baner-Balewadi, Pune",exact name
+MHT CET,All India,"JSPM'S Jaywantrao Sawant College of Engineering,Pune",mhtcet:06145,C-42216,"JSPM'S Jaywantrao Sawant College of Engineering,Pune",exact name
+MHT CET,All India,"MIT Academy of Engineering,Alandi, Pune",mhtcet:06146,C-41725,"MIT Academy of Engineering,Alandi, Pune",exact name
+MHT CET,All India,"Siddhant College of Engineering, A/p Sudumbare, Tal.Maval, Dist-Pune",mhtcet:06149,,"Siddhant College of Engineering, A/p Sudumbare, Tal.Maval, Dist-Pune",exact name
+MHT CET,All India,"G.H.Raisoni College of Engineering & Management, Wagholi, Pune",mhtcet:06155,C-41913,"G.H.Raisoni College of Engineering & Management, Wagholi, Pune",exact name
+MHT CET,All India,"Marathwada Mitra Mandal's College of Engineering, Karvenagar, Pune",mhtcet:06156,C-41309,"Marathwada Mitra Mandal's College of Engineering, Karvenagar, Pune",exact name
+MHT CET,All India,"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",mhtcet:06175,C-41991,"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",exact name
+MHT CET,All India,"Sinhgad College of Engineering, Vadgaon (BK), Pune",mhtcet:06177,,"Sinhgad College of Engineering, Vadgaon (BK), Pune",exact name
+MHT CET,All India,"Sinhgad Technical Education Society's Smt. Kashibai Navale College of Engineering,Vadgaon,Pune",mhtcet:06178,C-41958,"Sinhgad Technical Education Society's Smt. Kashibai Navale College of Engineering,Vadgaon,Pune",exact name
+MHT CET,All India,"Indira College of Engineering & Management, Pune",mhtcet:06179,C-41944,"Indira College of Engineering & Management, Pune",exact name
+MHT CET,All India,"Sinhgad Technical Education Society, Sinhgad Institute of Technology and Science, Narhe (Ambegaon)",mhtcet:06182,,"Sinhgad Technical Education Society, Sinhgad Institute of Technology and Science, Narhe (Ambegaon)",exact name
+MHT CET,All India,"Al-Ameen Educational and Medical Foundation, College of Engineering, Koregaon, Bhima",mhtcet:06183,,"Al-Ameen Educational and Medical Foundation, College of Engineering, Koregaon, Bhima",exact name
+MHT CET,All India,"K. J.'s Educational Institut Trinity College of Engineering and Research, Pisoli, Haveli",mhtcet:06184,C-41957,"K. J.'s Educational Institut Trinity College of Engineering and Research, Pisoli, Haveli",exact name
+MHT CET,All India,Sinhgad Institute of Technology,mhtcet:06185,,Sinhgad Institute of Technology,exact name
+MHT CET,All India,"Sinhgad Academy of Engineering, Kondhwa (BK) Kondhwa-Saswad Road, Pune",mhtcet:06187,,"Sinhgad Academy of Engineering, Kondhwa (BK) Kondhwa-Saswad Road, Pune",exact name
+MHT CET,All India,"Marathwada Mitra Mandal's Institute of Technology, Lohgaon, Pune",mhtcet:06203,C-41943,"Marathwada Mitra Mandal's Institute of Technology, Lohgaon, Pune",exact name
+MHT CET,All India,"Pune District Education Association's College of Engineering, Manjari(Bk), Hadapsar, Pune",mhtcet:06206,,"Pune District Education Association's College of Engineering, Manjari(Bk), Hadapsar, Pune",exact name
+MHT CET,All India,"Dr. D. Y. Patil Unitech Society's Dr. D. Y. Patil Institute of Technology, Pimpri, Pune",mhtcet:06207,C-42227,"Dr. D. Y. Patil Unitech Society's Dr. D. Y. Patil Institute of Technology, Pimpri, Pune",exact name
+MHT CET,All India,"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",mhtcet:06214,,"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",exact name
+MHT CET,All India,"Shri. Balasaheb Mane Shikshan Prasarak Mandal's, Ashokrao Mane Group of Institutions",mhtcet:06217,C-74734,"Shri. Balasaheb Mane Shikshan Prasarak Mandal's, Ashokrao Mane Group of Institutions",exact name
+MHT CET,All India,"KSGBS's Bharat- Ratna Indira Gandhi College of Engineering, Kegaon, Solapur",mhtcet:06219,,"KSGBS's Bharat- Ratna Indira Gandhi College of Engineering, Kegaon, Solapur",exact name
+MHT CET,All India,"SVERI's College of Engineering, Pandharpur",mhtcet:06220,,"SVERI's College of Engineering, Pandharpur",exact name
+MHT CET,All India,"Dattajirao Kadam Technical Education Society's Textile & Engineering Institute, Ichalkaranji.",mhtcet:06222,S-15635,"Dattajirao Kadam Technical Education Society's Textile & Engineering Institute, Ichalkaranji.",exact name
+MHT CET,All India,"Pradnya Niketan Education Society's Nagesh Karajagi Orchid College of Engineering & Technology, Solapur",mhtcet:06223,C-15688,"Pradnya Niketan Education Society's Nagesh Karajagi Orchid College of Engineering & Technology, Solapur",exact name
+MHT CET,All India,"D.Y. Patil College of Engineering and Technology, Kolhapur",mhtcet:06250,C-11125,"D.Y. Patil College of Engineering and Technology, Kolhapur",exact name
+MHT CET,All India,"Walchand Institute of Technology, Solapur",mhtcet:06265,C-15788,"Walchand Institute of Technology, Solapur",exact name
+MHT CET,All India,"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",mhtcet:06267,C-10996,"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",exact name
+MHT CET,All India,"Tatyasaheb Kore Institute of Engineering and Technology, Warananagar",mhtcet:06268,C-11167,"Tatyasaheb Kore Institute of Engineering and Technology, Warananagar",exact name
+MHT CET,All India,"Shetkari Shikshan Mandal's Pad. Vasantraodada Patil Institute of Technology, Budhgaon, Sangli",mhtcet:06269,,"Shetkari Shikshan Mandal's Pad. Vasantraodada Patil Institute of Technology, Budhgaon, Sangli",exact name
+MHT CET,All India,"Rayat Shikshan Sanstha's Karmaveer Bhaurao Patil College of Engineering, Satara",mhtcet:06270,C-11018,"Rayat Shikshan Sanstha's Karmaveer Bhaurao Patil College of Engineering, Satara",exact name
+MHT CET,All India,Pune Institute of Computer Technology,mhtcet:06271,C-42072,Pune Institute of Computer Technology,exact name
+MHT CET,All India,"Dr. D. Y. Patil Pratishthan's D.Y.Patil College of Engineering Akurdi, Pune",mhtcet:06272,C-41513,"Dr. D. Y. Patil Pratishthan's D.Y.Patil College of Engineering Akurdi, Pune",exact name
+MHT CET,All India,"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",mhtcet:06273,C-41351,"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",exact name
+MHT CET,All India,"PVG's College of Engineering, Technology & Management",mhtcet:06274,C-42143,"PVG's College of Engineering, Technology & Management",exact name
+MHT CET,All India,"Shivnagar Vidya Prasarak Mandal's College of Engineering, Malegaon-Baramati",mhtcet:06275,,"Shivnagar Vidya Prasarak Mandal's College of Engineering, Malegaon-Baramati",exact name
+MHT CET,All India,"MKSSS's Cummins College of Engineering for Women, Karvenagar,Pune",mhtcet:06276,,"MKSSS's Cummins College of Engineering for Women, Karvenagar,Pune",exact name
+MHT CET,All India,"Dr. J. J. Magdum Charitable Trust's Dr. J.J. Magdum College of Engineering, Jaysingpur",mhtcet:06277,,"Dr. J. J. Magdum Charitable Trust's Dr. J.J. Magdum College of Engineering, Jaysingpur",exact name
+MHT CET,All India,"All India Shri Shivaji Memorial Society's College of Engineering, Pune",mhtcet:06278,C-41227,"All India Shri Shivaji Memorial Society's College of Engineering, Pune",exact name
+MHT CET,All India,"Modern Education Society's Wadia College of Engineering, Pune",mhtcet:06281,C-41607,"Modern Education Society's Wadia College of Engineering, Pune",exact name
+MHT CET,All India,"All India Shri Shivaji Memorial Society's Institute of Information Technology,Pune",mhtcet:06282,C-41410,"All India Shri Shivaji Memorial Society's Institute of Information Technology,Pune",exact name
+MHT CET,All India,"Annasaheb Dange College of Engineering and Technology, Ashta, Sangli",mhtcet:06283,C-11099,"Annasaheb Dange College of Engineering and Technology, Ashta, Sangli",exact name
+MHT CET,All India,"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",mhtcet:06284,C-41689,"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",exact name
+MHT CET,All India,"Bharati Vidyapeeth's College of Engineering for Women, Katraj, Dhankawadi, Pune",mhtcet:06285,C-41377,"Bharati Vidyapeeth's College of Engineering for Women, Katraj, Dhankawadi, Pune",exact name
+MHT CET,All India,"Bharati Vidyapeeth's College of Engineering, Kolhapur",mhtcet:06288,C-11135,"Bharati Vidyapeeth's College of Engineering, Kolhapur",exact name
+MHT CET,All India,"Kai Amdar Bramhadevdada Mane Shikshan & Samajik Prathistan's Bramhadevdada Mane Institute of Technology, Solapur",mhtcet:06293,,"Kai Amdar Bramhadevdada Mane Shikshan & Samajik Prathistan's Bramhadevdada Mane Institute of Technology, Solapur",exact name
+MHT CET,All India,"Zeal Education Society's Zeal College of Engineering & Reserch, Narhe, Pune",mhtcet:06298,C-41988,"Zeal Education Society's Zeal College of Engineering & Reserch, Narhe, Pune",exact name
+MHT CET,All India,"Dr. Ashok Gujar Technical Institute's Dr. Daulatrao Aher College of Engineering, Karad",mhtcet:06303,C-11008,"Dr. Ashok Gujar Technical Institute's Dr. Daulatrao Aher College of Engineering, Karad",exact name
+MHT CET,All India,"Loknete Hanumantrao Charitable Trust's Adarsh Institute of Technology and Research Centre, Vita,Sangli",mhtcet:06304,,"Loknete Hanumantrao Charitable Trust's Adarsh Institute of Technology and Research Centre, Vita,Sangli",exact name
+MHT CET,All India,"Late Narayandas Bhawandas Chhabada Institute of Engineering & Technology, Satara",mhtcet:06305,C-11033,"Late Narayandas Bhawandas Chhabada Institute of Engineering & Technology, Satara",exact name
+MHT CET,All India,"Dhole Patil Education Society, Dhole Patil College of Engineering, Wagholi, Tal. Haveli",mhtcet:06307,C-41485,"Dhole Patil Education Society, Dhole Patil College of Engineering, Wagholi, Tal. Haveli",exact name
+MHT CET,All India,"Shanti Education Society, A.G. Patil Institute of Technology, Soregaon, Solapur(North)",mhtcet:06308,,"Shanti Education Society, A.G. Patil Institute of Technology, Soregaon, Solapur(North)",exact name
+MHT CET,All India,"Nutan Maharashtra Vidya Prasarak Mandal, Nutan Maharashtra Institute of Engineering &Technology, Talegaon station, Pune",mhtcet:06310,,"Nutan Maharashtra Vidya Prasarak Mandal, Nutan Maharashtra Institute of Engineering &Technology, Talegaon station, Pune",exact name
+MHT CET,All India,"Jayawant Shikshan Prasarak Mandal, Bhivarabai Sawant Institute of Technology & Research, Wagholi",mhtcet:06311,,"Jayawant Shikshan Prasarak Mandal, Bhivarabai Sawant Institute of Technology & Research, Wagholi",exact name
+MHT CET,All India,"Jaywant College of Engineering & Polytechnic , Kille Macchindragad Tal. Walva District- Sangali",mhtcet:06313,,"Jaywant College of Engineering & Polytechnic, Kille Macchindragad Tal. Walva District- Sangali",exact name
+MHT CET,All India,Sanjeevan Group of Institutions,mhtcet:06315,,Sanjeevan Group of Institutions,exact name
+MHT CET,All India,"Sharad Institute of Technology College of Engineering, Yadrav(Ichalkaranji)",mhtcet:06317,C-11110,"Sharad Institute of Technology College of Engineering, Yadrav(Ichalkaranji)",exact name
+MHT CET,All India,"Shahajirao Patil Vikas Pratishthan, S.B.Patil College of Engineering, Vangali, Tal. Indapur",mhtcet:06319,,"Shahajirao Patil Vikas Pratishthan, S.B.Patil College of Engineering, Vangali, Tal. Indapur",exact name
+MHT CET,All India,"K.J.'s Educational Institute's K.J.College of Engineering & Management Research, Pisoli",mhtcet:06320,C-42081,"K.J.'s Educational Institute's K.J.College of Engineering & Management Research, Pisoli",exact name
+MHT CET,All India,"Vidya Vikas Pratishthan Institute of Engineering and Technology, Solapur",mhtcet:06321,,"Vidya Vikas Pratishthan Institute of Engineering and Technology, Solapur",exact name
+MHT CET,All India,"Shree Gajanan Maharaj Shikshan Prasarak Manda'l Sharadchandra Pawar College of Engineering, Dumbarwadi",mhtcet:06322,,"Shree Gajanan Maharaj Shikshan Prasarak Manda'l Sharadchandra Pawar College of Engineering, Dumbarwadi",exact name
+MHT CET,All India,Rajgad Technical Campus,mhtcet:06324,,Rajgad Technical Campus,exact name
+MHT CET,All India,"Alard Charitable Trust's Alard College of Engineering and Management, Pune",mhtcet:06325,C-42123,"Alard Charitable Trust's Alard College of Engineering and Management, Pune",exact name
+MHT CET,All India,Karmayogi Institute of Technology,mhtcet:06326,,Karmayogi Institute of Technology,exact name
+MHT CET,All India,"NEW INSTITUTE OF TECHNOLOGY,KOLHAPUR",mhtcet:06402,S-2130,"NEW INSTITUTE OF TECHNOLOGY,KOLHAPUR",exact name
+MHT CET,All India,"Shriram Institute Of Engineering & Technology, (Poly), Paniv",mhtcet:06444,S-2189,"Shriram Institute Of Engineering & Technology, (Poly), Paniv",exact name
+MHT CET,All India,"Shree Santkrupa Shikshan Sanstha, Shree Santkrupa Institute Of Engineering & Technology, Karad",mhtcet:06466,,"Shree Santkrupa Shikshan Sanstha, Shree Santkrupa Institute Of Engineering & Technology, Karad",exact name
+MHT CET,All India,"Swami Vivekanand Institute Of Technology, Solapur",mhtcet:06467,,"Swami Vivekanand Institute Of Technology, Solapur",exact name
+MHT CET,All India,"Swami Vivekananda Shikshan Sanstha, Dr. Bapuji Salunkhe Institute Of Engineering & Technology,Kolhapur",mhtcet:06468,,"Swami Vivekananda Shikshan Sanstha, Dr. Bapuji Salunkhe Institute Of Engineering & Technology,Kolhapur",exact name
+MHT CET,All India,"Samarth Education Trust's Arvind Gavali College Of Engineering Panwalewadi, Varye,Satara.",mhtcet:06545,S-14181,"Samarth Education Trust's Arvind Gavali College Of Engineering Panwalewadi, Varye,Satara.",exact name
+MHT CET,All India,"Jaihind College Of Engineering,Kuran",mhtcet:06609,C-44591,"Jaihind College Of Engineering,Kuran",exact name
+MHT CET,All India,ISBM College Of Engineering Pune,mhtcet:06622,,ISBM College Of Engineering Pune,exact name
+MHT CET,All India,"Universal College of Engineering & Research, Sasewadi",mhtcet:06625,,"Universal College of Engineering & Research, Sasewadi",exact name
+MHT CET,All India,"Dattakala Group Of Institutions, Swami - Chincholi Tal. Daund Dist. Pune",mhtcet:06628,C-44576,"Dattakala Group Of Institutions, Swami - Chincholi Tal. Daund Dist. Pune",exact name
+MHT CET,All India,Navsahyadri Education Society's Group of Institutions,mhtcet:06632,C-47553,Navsahyadri Education Society's Group of Institutions,exact name
+MHT CET,All India,"KJEI's Trinity Academy of Engineering, Yewalewadi, Pune",mhtcet:06634,,"KJEI's Trinity Academy of Engineering, Yewalewadi, Pune",exact name
+MHT CET,All India,Samarth College of Engineering and Management,mhtcet:06635,,Samarth College of Engineering and Management,exact name
+MHT CET,All India,"N. B. Navale Sinhgad College of Engineering, Kegaon, solapur",mhtcet:06640,,"N. B. Navale Sinhgad College of Engineering, Kegaon, solapur",exact name
+MHT CET,All India,"S K N Sinhgad College of Engineering, Korti Tal. Pandharpur Dist Solapur",mhtcet:06643,,"S K N Sinhgad College of Engineering, Korti Tal. Pandharpur Dist Solapur",exact name
+MHT CET,All India,"Shri. Ambabai Talim Sanstha's Sanjay Bhokare Group of Institutes, Miraj",mhtcet:06644,S-15381,"Shri. Ambabai Talim Sanstha's Sanjay Bhokare Group of Institutes, Miraj",exact name
+MHT CET,All India,"TSSM's Bhivarabai Sawant College of Engineering and Research, Narhe, Pune",mhtcet:06649,C-44585,"TSSM's Bhivarabai Sawant College of Engineering and Research, Narhe, Pune",exact name
+MHT CET,All India,"APPASAHEB ALIAS SA.RE.PATIL INSTITUTE OF TECHNOLOGY, Dattanagar Tal-Shirol, Dist Kolhapur",mhtcet:06714,,"APPASAHEB ALIAS SA.RE.PATIL INSTITUTE OF TECHNOLOGY, Dattanagar Tal-Shirol, Dist Kolhapur",exact name
+MHT CET,All India,Babasaheb Phadtare Engineering & Technology Kalamb-Walchandnagar Tal Indapur Dist Pune,mhtcet:06715,,Babasaheb Phadtare Engineering & Technology Kalamb-Walchandnagar Tal Indapur Dist Pune,exact name
+MHT CET,All India,"Ajeenkya DY Patil School of Engineering, Lohegaon, Pune",mhtcet:06732,C-46648,"Ajeenkya DY Patil School of Engineering, Lohegaon, Pune",exact name
+MHT CET,All India,"International Institute of Information Technology (I²IT), Pune.",mhtcet:06754,C-41681,"International Institute of Information Technology (I²IT), Pune.",exact name
+MHT CET,All India,"JSPM Narhe Technical Campus, Pune.",mhtcet:06755,,"JSPM Narhe Technical Campus, Pune.",exact name
+MHT CET,All India,"Fabtech Technical Campus College of Engineering and Research, Sangola",mhtcet:06756,C-49336,"Fabtech Technical Campus College of Engineering and Research, Sangola",exact name
+MHT CET,All India,"Yashoda Technical Campus, Wadhe, Satara.",mhtcet:06757,C-11075,"Yashoda Technical Campus, Wadhe, Satara.",exact name
+MHT CET,All India,"Sahyadri Valley College of Engineering & Technology, Rajuri, Pune.",mhtcet:06758,,"Sahyadri Valley College of Engineering & Technology, Rajuri, Pune.",exact name
+MHT CET,All India,"Shree Ramchandra College of Engineering, Lonikand,Pune",mhtcet:06759,,"Shree Ramchandra College of Engineering, Lonikand,Pune",exact name
+MHT CET,All India,"Nanasaheb Mahadik College of Engineering,Walwa, Sangli.",mhtcet:06762,C-11074,"Nanasaheb Mahadik College of Engineering,Walwa, Sangli.",exact name
+MHT CET,All India,Phaltan Education Society's College of Engineering Thakurki Tal- Phaltan Dist-Satara,mhtcet:06766,S-15168,Phaltan Education Society's College of Engineering Thakurki Tal- Phaltan Dist-Satara,exact name
+MHT CET,All India,"Suman Ramesh Tulsiani Technical Campus: Faculty of Engineering, Kamshet,Pune.",mhtcet:06767,S-15828,"Suman Ramesh Tulsiani Technical Campus: Faculty of Engineering, Kamshet,Pune.",exact name
+MHT CET,All India,"P.K. Technical Campus, Pune.",mhtcet:06768,C-45889,"P.K. Technical Campus, Pune.",exact name
+MHT CET,All India,"Rasiklal M. Dhariwal Sinhgad Technical Institutes Campus, Warje, Pune.",mhtcet:06769,,"Rasiklal M. Dhariwal Sinhgad Technical Institutes Campus, Warje, Pune.",exact name
+MHT CET,All India,"SKN Sinhgad Institute of Technology & Science, Kusgaon(BK),Pune.",mhtcet:06770,,"SKN Sinhgad Institute of Technology & Science, Kusgaon(BK),Pune.",exact name
+MHT CET,All India,"Flora Institute of Technology, Khopi, Near Khed Shivapur Toll Plaza, Pune",mhtcet:06771,,"Flora Institute of Technology, Khopi, Near Khed Shivapur Toll Plaza, Pune",exact name
+MHT CET,All India,"NBN Sinhgad Technical Institutes Campus, Pune",mhtcet:06772,,"NBN Sinhgad Technical Institutes Campus, Pune",exact name
+MHT CET,All India,"D.Y.Patil Education Society's,D.Y.Patil Technical Campus, Faculty of Engineering & Faculty of Management,Talsande,Kolhapur.",mhtcet:06780,,"D.Y.Patil Education Society's,D.Y.Patil Technical Campus, Faculty of Engineering & Faculty of Management,Talsande,Kolhapur.",exact name
+MHT CET,All India,"Bhagwant Institute of Technology, Barshi",mhtcet:06781,C-48493,"Bhagwant Institute of Technology, Barshi",exact name
+MHT CET,All India,"Sahakar Maharshee Shankarrao Mohite Patil Institute of Technology & Research, Akluj",mhtcet:06782,,"Sahakar Maharshee Shankarrao Mohite Patil Institute of Technology & Research, Akluj",exact name
+MHT CET,All India,"Anantrao Pawar College of Engineering & Research, Pune",mhtcet:06794,C-41484,"Anantrao Pawar College of Engineering & Research, Pune",exact name
+MHT CET,All India,"Shri.Someshwar Shikshan Prasarak Mandal, Sharadchandra Pawar College of Engineering & Technology, Someshwar Nagar",mhtcet:06795,C-41260,"Shri.Someshwar Shikshan Prasarak Mandal, Sharadchandra Pawar College of Engineering & Technology, Someshwar Nagar",exact name
+MHT CET,All India,"Bharati Vidyapeeth's College of Engineering,Lavale, Pune",mhtcet:06796,C-41597,"Bharati Vidyapeeth's College of Engineering,Lavale, Pune",exact name
+MHT CET,All India,"Dnyanshree Institute Engineering and Technology, Satara",mhtcet:06797,C-48655,"Dnyanshree Institute Engineering and Technology, Satara",exact name
+MHT CET,All India,"Shivganga Charitable Trust, Sangli Vishveshwarya Technical Campus, Faculty of Diploma Engineering, Patgaon, Miraj",mhtcet:06799,S-14071,"Shivganga Charitable Trust, Sangli Vishveshwarya Technical Campus, Faculty of Diploma Engineering, Patgaon, Miraj",exact name
+MHT CET,All India,"Sant Gajanan Maharaj College of Engineering, Gadhinglaj",mhtcet:06803,C-48662,"Sant Gajanan Maharaj College of Engineering, Gadhinglaj",exact name
+MHT CET,All India,"Keystone School of Engineering, Pune",mhtcet:06808,,"Keystone School of Engineering, Pune",exact name
+MHT CET,All India,Sanjay Ghodawat Institute,mhtcet:06811,C-75892,Sanjay Ghodawat Institute,exact name
+MHT CET,All India,"Vidya Prasarini Sabha's College of Engineering & Technology, Lonavala",mhtcet:06815,C-51860,"Vidya Prasarini Sabha's College of Engineering & Technology, Lonavala",exact name
+MHT CET,All India,"Pimpri Chinchwad Education Trust's Pimpri Chinchwad College Of Engineering And Research, Ravet",mhtcet:06822,C-49660,"Pimpri Chinchwad Education Trust's Pimpri Chinchwad College Of Engineering And Research, Ravet",exact name
+MHT CET,All India,"Dr.D.Y.Patil College Of Engineering & Innovation,Talegaon",mhtcet:06834,,"Dr.D.Y.Patil College Of Engineering & Innovation,Talegaon",exact name
+MHT CET,All India,"Dr. D Y Patil Pratishthan's College of Engineering, Kolhapur",mhtcet:06839,,"Dr. D Y Patil Pratishthan's College of Engineering, Kolhapur",exact name
+MHT CET,All India,"Dr. A. D. Shinde College Of Engineering, Tal.Gadhinglaj, Kolhapur",mhtcet:06878,C-50898,"Dr. A. D. Shinde College Of Engineering, Tal.Gadhinglaj, Kolhapur",exact name
+MHT CET,All India,"MAEER's MIT College of Railway Engineering and Research, Jamgaon, Barshi",mhtcet:06901,C-58460,"MAEER's MIT College of Railway Engineering and Research, Jamgaon, Barshi",exact name
+MHT CET,All India,Shree Siddheshwar Women's College Of Engineering Solapur.,mhtcet:06938,C-61653,Shree Siddheshwar Women's College Of Engineering Solapur.,exact name
+MHT CET,All India,"Dr. D.Y. Patil Technical Campus, Varale, Talegaon, Pune",mhtcet:06991,,"Dr. D.Y. Patil Technical Campus, Varale, Talegaon, Pune",exact name
+MHT CET,All India,"Laxminarayan Innovation Technological University, Nagpur",mhtcet:14005,U-1325,"Laxminarayan Innovation Technological University, Nagpur",exact name
+MHT CET,All India,COEP Technological University,mhtcet:16006,U-1257,COEP Technological University,exact name
+MHT CET,All India,"Shri. Anandrao Abitkar College of Engineering, Pal",mhtcet:16121,C-73459,"Shri. Anandrao Abitkar College of Engineering, Pal",exact name
+MHT CET,All India,"Vidya Niketan Institute of Engineering & Technology, Lakhewadi",mhtcet:16351,C-76906,"Vidya Niketan Institute of Engineering & Technology, Lakhewadi",exact name
+MHT CET,All India,"Yashoda Mahadeo Kakade College of Engineering, Talegaon",mhtcet:16352,,"Yashoda Mahadeo Kakade College of Engineering, Talegaon",exact name
+MHT CET,All India,DNYANVILAS COLLEGE OF ENGINEERING,mhtcet:16354,,DNYANVILAS COLLEGE OF ENGINEERING,exact name
+MHT CET,All India,Audyogik Shikshan Mandal's Nextgen Technical Campus,mhtcet:16355,,Audyogik Shikshan Mandal's Nextgen Technical Campus,exact name
+MHT CET,All India,MES MUKUNDDAS LOHIA COLLEGE OF ENGINEERING,mhtcet:16357,C-75768,MES MUKUNDDAS LOHIA COLLEGE OF ENGINEERING,exact name
+MHT CET,All India,"Zeal College of Engineering & Research, Induri, Pune (Off Campus-Induri)",mhtcet:16361,,"Zeal College of Engineering & Research, Induri, Pune (Off Campus-Induri)",exact name
 MHT CET,Home University,"Government College of Pharmacy, Amravati",mhtcet:01003,,"Government College of Pharmacy, Amravati",exact name
 MHT CET,Other than Home University,"Government College of Pharmacy, Amravati",mhtcet:01003,,"Government College of Pharmacy, Amravati",exact name
 MHT CET,Any,"Government College of Pharmacy, Amravati",mhtcet:01003,,"Government College of Pharmacy, Amravati",exact name
@@ -5696,117 +6049,674 @@ MHT CET,Other than Home University,Shri L. D. Aher College of Pharmacy,mhtcet:16
 MHT CET,Home University,Karmayogi Institute of Pharmacy,mhtcet:16347,C-73810,Karmayogi Institute of Pharmacy,exact name
 MHT CET,Other than Home University,Karmayogi Institute of Pharmacy,mhtcet:16347,C-73810,Karmayogi Institute of Pharmacy,exact name
 MHT CET,Any,Karmayogi Institute of Pharmacy,mhtcet:16347,C-73810,Karmayogi Institute of Pharmacy,exact name
+MHT CET,All India,"J.S.P Mandal's Sudhakarrao Naik Institute of Pharmacy, Pusad Dist. Yavatmal",mhtcet:01115,S-1865,"J.S.P Mandal's Sudhakarrao Naik Institute of Pharmacy, Pusad Dist. Yavatmal",exact name
+MHT CET,All India,"Vidya Bharati College of Pharmacy, Amravati",mhtcet:01131,C-43174,"Vidya Bharati College of Pharmacy, Amravati",exact name
+MHT CET,All India,"Anuradha College Of Pharmacy, Chikhli",mhtcet:01133,C-43162,"Anuradha College Of Pharmacy, Chikhli",exact name
+MHT CET,All India,"Yavatmal Zilla Vikas Samitee's Pataldhamal Wadhwani College of Pharmacy, Yavatmal",mhtcet:01134,,"Yavatmal Zilla Vikas Samitee's Pataldhamal Wadhwani College of Pharmacy, Yavatmal",exact name
+MHT CET,All India,"Shri Gurudatta Shikshan Prasarak Sanstha's Institute of Pharmacy, Kaulkhad, Akola",mhtcet:01135,,"Shri Gurudatta Shikshan Prasarak Sanstha's Institute of Pharmacy, Kaulkhad, Akola",exact name
+MHT CET,All India,"Dr. Rajendra Gode College of Pharmacy,Malkapur",mhtcet:01136,C-42873,"Dr. Rajendra Gode College of Pharmacy,Malkapur",exact name
+MHT CET,All India,"Shri Chhatrapati Shahumaharaj Shikshan Santha's Institute Of Pharmacy, Maregaon",mhtcet:01157,S-2146,"Shri Chhatrapati Shahumaharaj Shikshan Santha's Institute Of Pharmacy, Maregaon",exact name
+MHT CET,All India,"Paramhansa Ramkrishna Maunibaba Shikshan Santha's Anuradha College of Pharmacy, Chikhali",mhtcet:01158,S-10265,"Paramhansa Ramkrishna Maunibaba Shikshan Santha's Anuradha College of Pharmacy, Chikhali",exact name
+MHT CET,All India,"Navsanjivan Shikshan Mandal's College of Pharmacy, Dharwa",mhtcet:01159,,"Navsanjivan Shikshan Mandal's College of Pharmacy, Dharwa",exact name
+MHT CET,All India,"Shri.Durgamata Bahuudeshiya Krida and Shaikshanik Sanstha,Ishwar Deshmukh Institute Of Pharmacy, Digras",mhtcet:01160,S-2154,"Shri.Durgamata Bahuudeshiya Krida and Shaikshanik Sanstha,Ishwar Deshmukh Institute Of Pharmacy, Digras",exact name
+MHT CET,All India,"Matoshri Education Society's Satyajeet College of Pharmacy, Khandala, Akola Road Mehkar, Tq. Mehkar, Dist. Buldhana",mhtcet:01161,,"Matoshri Education Society's Satyajeet College of Pharmacy, Khandala, Akola Road Mehkar, Tq. Mehkar, Dist. Buldhana",exact name
+MHT CET,All India,"Shree, Swami Samarth Institute of Pharmacy, at parsodi, Dhamangaon Rly, Dist.Amravati",mhtcet:01164,,"Shree, Swami Samarth Institute of Pharmacy, at parsodi, Dhamangaon Rly, Dist.Amravati",exact name
+MHT CET,All India,"Pataldhamal Wadhwani College of Pharmacy, Yavatmal",mhtcet:01171,C-75521,"Pataldhamal Wadhwani College of Pharmacy, Yavatmal",exact name
+MHT CET,All India,"Vidarbha Institute of Pharmacy, Washim",mhtcet:01264,S-13754,"Vidarbha Institute of Pharmacy, Washim",exact name
+MHT CET,All India,"MUP's College of Pharmacy (B. Pharm), Degaon Tq. Risod Dist. Washim",mhtcet:01270,C-57791,"MUP's College of Pharmacy (B. Pharm), Degaon Tq. Risod Dist. Washim",exact name
+MHT CET,All India,"Rajarshi Shahu College of Pharmacy, Buldhana",mhtcet:01271,,"Rajarshi Shahu College of Pharmacy, Buldhana",exact name
+MHT CET,All India,"Gawande College of Pharmacy, Sakharkherda",mhtcet:01280,,"Gawande College of Pharmacy, Sakharkherda",exact name
+MHT CET,All India,Takshashila Institute of Pharmaceutical Education And Research,mhtcet:01281,,Takshashila Institute of Pharmaceutical Education And Research,exact name
+MHT CET,All India,"Laddhad College of Pharmacy, Yelgaon, Buldhana",mhtcet:01282,C-58819,"Laddhad College of Pharmacy, Yelgaon, Buldhana",exact name
+MHT CET,All India,"P R Pote Patil College of Pharmacy, Amravati",mhtcet:01283,C-58227,"P R Pote Patil College of Pharmacy, Amravati",exact name
+MHT CET,All India,"Dr. Rajendra Gode Institute of Pharmacy, Amravati",mhtcet:01284,C-58461,"Dr. Rajendra Gode Institute of Pharmacy, Amravati",exact name
+MHT CET,All India,"MES College of Pharmacy, Mehkar",mhtcet:01285,,"MES College of Pharmacy, Mehkar",exact name
+MHT CET,All India,"Institute of Pharmacy & Research, Badnera",mhtcet:01286,,"Institute of Pharmacy & Research, Badnera",exact name
+MHT CET,All India,"Jagadambha Institute Of Pharmacy And Research, Kalamb",mhtcet:01290,C-63434,"Jagadambha Institute Of Pharmacy And Research, Kalamb",exact name
+MHT CET,All India,"Shri. Sant Gajanan Maharaj College Of Pharmacy, Buldhana",mhtcet:01291,C-62487,"Shri. Sant Gajanan Maharaj College Of Pharmacy, Buldhana",exact name
+MHT CET,All India,"Dr.R.N.Lahoti Institute Of Pharmaceutical Education And Research Center, Sultanpur",mhtcet:01292,C-62631,"Dr.R.N.Lahoti Institute Of Pharmaceutical Education And Research Center, Sultanpur",exact name
+MHT CET,All India,"Shraddha Institute Of Pharmacy, Washim",mhtcet:01293,,"Shraddha Institute Of Pharmacy, Washim",exact name
+MHT CET,All India,"Samarth College Of Pharmacy, Deulgaon Raja",mhtcet:01294,,"Samarth College Of Pharmacy, Deulgaon Raja",exact name
+MHT CET,All India,"Karmayogi Tatyasaheb Bondre Institute Of Pharmacy, Chikhli",mhtcet:01295,C-62665,"Karmayogi Tatyasaheb Bondre Institute Of Pharmacy, Chikhli",exact name
+MHT CET,All India,"Dr. Rajendra Gode College Of Pharmacy, Amravati",mhtcet:01296,S-19010,"Dr. Rajendra Gode College Of Pharmacy, Amravati",exact name
+MHT CET,All India,"Vidyaniketan College Of Pharmacy, Anjangaon Surji",mhtcet:01297,,"Vidyaniketan College Of Pharmacy, Anjangaon Surji",exact name
+MHT CET,All India,"NK College of Pharmacy, Antraj Khamgaon",mhtcet:01299,C-72625,"NK College of Pharmacy, Antraj Khamgaon",exact name
+MHT CET,All India,"Satpuda Institute of Pharmacy, Shegaon",mhtcet:01303,,"Satpuda Institute of Pharmacy, Shegaon",exact name
+MHT CET,All India,"Mahatma Phule Pharmacy College, Babhulgaon Dist. Akola",mhtcet:01304,,"Mahatma Phule Pharmacy College, Babhulgaon Dist. Akola",exact name
+MHT CET,All India,"Cambridge College of Pharmacy, Yelgaon Dist. Buldhana",mhtcet:01305,C-75355,"Cambridge College of Pharmacy, Yelgaon Dist. Buldhana",exact name
+MHT CET,All India,Sushganga College of Pharmacy,mhtcet:01307,S-22704,Sushganga College of Pharmacy,exact name
+MHT CET,All India,"Late Shri. S. B Purushottam College of Pharmacy, Patur, Dist-Akola",mhtcet:01311,S-23773,"Late Shri. S. B Purushottam College of Pharmacy, Patur, Dist-Akola",exact name
+MHT CET,All India,Savitridevi College of Pharmacy,mhtcet:01343,C-73821,Savitridevi College of Pharmacy,exact name
+MHT CET,All India,"Adarsh Shikshan Prasarak Mandal's Diploma In Pharmacy Institute, Osmanabad",mhtcet:02027,S-1645,"Adarsh Shikshan Prasarak Mandal's Diploma In Pharmacy Institute, Osmanabad",exact name
+MHT CET,All India,"Shree Bhairavnath Nisarg Mandal.'S Diploma In Pharmacy Institute, Hatta, Tal.Basmat",mhtcet:02118,S-18315,"Shree Bhairavnath Nisarg Mandal.'S Diploma In Pharmacy Institute, Hatta, Tal.Basmat",exact name
+MHT CET,All India,"Maharashtra College of Pharmacy, Nilanga",mhtcet:02147,C-7607,"Maharashtra College of Pharmacy, Nilanga",exact name
+MHT CET,All India,"Maulana Azad Education Trust's Y.B.Chavan College of Pharmacy, Aurangabad",mhtcet:02148,C-34531,"Maulana Azad Education Trust's Y.B.Chavan College of Pharmacy, Aurangabad",exact name
+MHT CET,All India,"Sharda Bhavan Education Society's Nanded Pharmacy College, Nanded",mhtcet:02149,,"Sharda Bhavan Education Society's Nanded Pharmacy College, Nanded",exact name
+MHT CET,All India,"Adarsha Shikshan Prasarak Mandal's K.T. Patil College of Pharmacy, Osmanabad",mhtcet:02151,C-34521,"Adarsha Shikshan Prasarak Mandal's K.T. Patil College of Pharmacy, Osmanabad",exact name
+MHT CET,All India,"Shivlingeshwar College of Pharmacy, Almala, Dist. Latur",mhtcet:02152,C-7600,"Shivlingeshwar College of Pharmacy, Almala, Dist. Latur",exact name
+MHT CET,All India,"Yash Institute of Pharmacy, Aurangabad",mhtcet:02153,C-34256,"Yash Institute of Pharmacy, Aurangabad",exact name
+MHT CET,All India,"Shri. Dhaneshwari Manav Vikas Mandal's Dr. Vedprakash Patil Pharmacy, College, Gevrai, Aurangabad.",mhtcet:02154,,"Shri. Dhaneshwari Manav Vikas Mandal's Dr. Vedprakash Patil Pharmacy, College, Gevrai, Aurangabad.",exact name
+MHT CET,All India,"Dayanand Education Society's Dayanand College of Pharmacy, Latur",mhtcet:02156,C-7586,"Dayanand Education Society's Dayanand College of Pharmacy, Latur",exact name
+MHT CET,All India,"Sahyog Sewabhavi Sanstha's Indira College of Pharmacy, Nanded",mhtcet:02157,,"Sahyog Sewabhavi Sanstha's Indira College of Pharmacy, Nanded",exact name
+MHT CET,All India,"Ramchandra Sanskritik Krida Mandal's R.D. Bhakt College of Pharmacy, Jalna",mhtcet:02158,,"Ramchandra Sanskritik Krida Mandal's R.D. Bhakt College of Pharmacy, Jalna",exact name
+MHT CET,All India,Umer Bin Khattab Welfare Trust Vastanvi College of Pharmacy,mhtcet:02201,S-10344,Umer Bin Khattab Welfare Trust Vastanvi College of Pharmacy,exact name
+MHT CET,All India,"Sayli Charitable Trust's College Of Pharmacy, Mitmita, Aurangabad.",mhtcet:02202,S-18078,"Sayli Charitable Trust's College Of Pharmacy, Mitmita, Aurangabad.",exact name
+MHT CET,All India,"Shree Bhairavnath Nisarga Mandal's D. Pharmacy College, Aalani",mhtcet:02219,,"Shree Bhairavnath Nisarga Mandal's D. Pharmacy College, Aalani",exact name
+MHT CET,All India,"Anandgram Krushi Vikas Mandals Late Maharudra Bappa Mote College of Pharmacy, Girwali Tal. Bhoom",mhtcet:02220,S-10356,"Anandgram Krushi Vikas Mandals Late Maharudra Bappa Mote College of Pharmacy, Girwali Tal. Bhoom",exact name
+MHT CET,All India,"Shri Balaji Shikshan Prasarak Mamdal's , B.Pharmacy College, Ambajogai",mhtcet:02251,,"Shri Balaji Shikshan Prasarak Mamdal's, B.Pharmacy College, Ambajogai",exact name
+MHT CET,All India,"Channabasweshwar Pharmacy College ( Degree), Latur",mhtcet:02253,C-7467,"Channabasweshwar Pharmacy College ( Degree), Latur",exact name
+MHT CET,All India,"Oyster Institute of Pharmacy, Aurangabad.",mhtcet:02514,C-50971,"Oyster Institute of Pharmacy, Aurangabad.",exact name
+MHT CET,All India,"Latur College of Pharmacy, Latur",mhtcet:02538,C-73704,"Latur College of Pharmacy, Latur",exact name
+MHT CET,All India,"Rajesh Bhaiyya Tope College of Pharmacy, Aurangabad",mhtcet:02539,,"Rajesh Bhaiyya Tope College of Pharmacy, Aurangabad",exact name
+MHT CET,All India,"Sarswati Institute of Pharmacy, Kurtadi, Hingoli",mhtcet:02541,C-60009,"Sarswati Institute of Pharmacy, Kurtadi, Hingoli",exact name
+MHT CET,All India,"Aditya Pharmacy College, Beed",mhtcet:02543,C-55566,"Aditya Pharmacy College, Beed",exact name
+MHT CET,All India,"Shriganesh Ramchandra Katruwar College of Pharmacy, Manwath",mhtcet:02545,C-69518,"Shriganesh Ramchandra Katruwar College of Pharmacy, Manwath",exact name
+MHT CET,All India,"Late Bhagirathi Yashwantrao Pathrikar College of D.Pharmacy, Pathri",mhtcet:02547,,"Late Bhagirathi Yashwantrao Pathrikar College of D.Pharmacy, Pathri",exact name
+MHT CET,All India,"Swargiya Lilawati Satish Awhad D.Pharmacy College(Minority), Kharab Khandgaon.",mhtcet:02548,,"Swargiya Lilawati Satish Awhad D.Pharmacy College(Minority), Kharab Khandgaon.",exact name
+MHT CET,All India,"Prerana Institute of Pharmacy(D.Pharmacy), Parbhani",mhtcet:02550,S-16612,"Prerana Institute of Pharmacy(D.Pharmacy), Parbhani",exact name
+MHT CET,All India,"Latur College of Pharmacy, Gurunathappa Bavage Knowledge City",mhtcet:02553,C-57752,"Latur College of Pharmacy, Gurunathappa Bavage Knowledge City",exact name
+MHT CET,All India,"Mauli College of Pharmacy(B.Pharm), Tondar, Udgir",mhtcet:02554,C-55760,"Mauli College of Pharmacy(B.Pharm), Tondar, Udgir",exact name
+MHT CET,All India,"Aditya Institute of Pharmacutical, Beed",mhtcet:02555,C-61666,"Aditya Institute of Pharmacutical, Beed",exact name
+MHT CET,All India,"Rajashri Shahu College of Pharmacy, Markhel",mhtcet:02556,,"Rajashri Shahu College of Pharmacy, Markhel",exact name
+MHT CET,All India,"Kandhar College of Pharmacy, Kandhar",mhtcet:02559,C-72031,"Kandhar College of Pharmacy, Kandhar",exact name
+MHT CET,All India,"Anand Charitable Sanstha's College of Pharmaceutical Science & Research, Ashti",mhtcet:02560,S-10347,"Anand Charitable Sanstha's College of Pharmaceutical Science & Research, Ashti",exact name
+MHT CET,All India,"Rajesh Bhaiyya Tope College of B Pharmacy, Nipani, Aurangbad",mhtcet:02561,C-56861,"Rajesh Bhaiyya Tope College of B Pharmacy, Nipani, Aurangbad",exact name
+MHT CET,All India,"Shri Sai Janvikas Pratisthan's R.P. College of Pharmacy, Osmanabad",mhtcet:02563,,"Shri Sai Janvikas Pratisthan's R.P. College of Pharmacy, Osmanabad",exact name
+MHT CET,All India,"Shri. Dhaneshwari Manav Vikas Mandal's S.V.P. College of Pharmacy, Hingoli",mhtcet:02564,,"Shri. Dhaneshwari Manav Vikas Mandal's S.V.P. College of Pharmacy, Hingoli",exact name
+MHT CET,All India,"Usha Dwarkadas Pathrikar Institute of Pharmacy, Dongargaon Kawad",mhtcet:02565,S-16829,"Usha Dwarkadas Pathrikar Institute of Pharmacy, Dongargaon Kawad",exact name
+MHT CET,All India,"Yashodeep Institute of Pharmacy, Pimpalgaon Pandhari, Aurangabad.",mhtcet:02567,C-60595,"Yashodeep Institute of Pharmacy, Pimpalgaon Pandhari, Aurangabad.",exact name
+MHT CET,All India,"Shreeyash Institute of Pharmaceutical Education & Research, Aurangabad",mhtcet:02572,C-58534,"Shreeyash Institute of Pharmaceutical Education & Research, Aurangabad",exact name
+MHT CET,All India,"Durgamata Institute of Pharmacy, Darmapuri, Parbhani",mhtcet:02574,C-58512,"Durgamata Institute of Pharmacy, Darmapuri, Parbhani",exact name
+MHT CET,All India,"Gurukrupa Sevabhavi Sanstha's Gurukrupa Institute of Pharmacy(B.Pharm), Majalegaon, Beed",mhtcet:02575,,"Gurukrupa Sevabhavi Sanstha's Gurukrupa Institute of Pharmacy(B.Pharm), Majalegaon, Beed",exact name
+MHT CET,All India,"VSS Institute of Pharmacy, Badnapur",mhtcet:02576,,"VSS Institute of Pharmacy, Badnapur",exact name
+MHT CET,All India,"Dayanand Education Society's Dayanand Institute of Pharmacy, Latur",mhtcet:02577,C-60322,"Dayanand Education Society's Dayanand Institute of Pharmacy, Latur",exact name
+MHT CET,All India,"Godavari Institute of Pharmacy, Kolpa, Tal. & Dist. Latur",mhtcet:02578,C-62472,"Godavari Institute of Pharmacy, Kolpa, Tal. & Dist. Latur",exact name
+MHT CET,All India,"D.K. Patil Institute of Pharmacy, Loha, Nanded",mhtcet:02579,C-65640,"D.K. Patil Institute of Pharmacy, Loha, Nanded",exact name
+MHT CET,All India,"Shri.Ramkrishna Paramhans college of Pharmacy, (D.Pharm), Hasnapur, Parbhani",mhtcet:02580,S-16848,"Shri.Ramkrishna Paramhans college of Pharmacy, (D.Pharm), Hasnapur, Parbhani",exact name
+MHT CET,All India,"Radheya Charitable Trusts D B College of Pharmacy And Research, Mahalangra, Taluka Chakur",mhtcet:02581,,"Radheya Charitable Trusts D B College of Pharmacy And Research, Mahalangra, Taluka Chakur",exact name
+MHT CET,All India,"Swami Vivekanand College of Pharmacy, Udgir",mhtcet:02583,C-60347,"Swami Vivekanand College of Pharmacy, Udgir",exact name
+MHT CET,All India,"Srinath College of Pharmacy, Aurangabad",mhtcet:02584,C-60669,"Srinath College of Pharmacy, Aurangabad",exact name
+MHT CET,All India,"Balwantrao Chavan College of Pharmacy Naigaon(BZ), Nanded",mhtcet:02585,C-61698,"Balwantrao Chavan College of Pharmacy Naigaon(BZ), Nanded",exact name
+MHT CET,All India,"Shri. Goraksha College of Pharmacy & Research Centre, Khamgaon, Aurangabad",mhtcet:02586,,"Shri. Goraksha College of Pharmacy & Research Centre, Khamgaon, Aurangabad",exact name
+MHT CET,All India,"Nandkumar Shinde College of Pharmacy, Vaijapur",mhtcet:02587,C-60985,"Nandkumar Shinde College of Pharmacy, Vaijapur",exact name
+MHT CET,All India,"Shri Sai College of Pharmacy, Khandala, Vaijapur",mhtcet:02588,,"Shri Sai College of Pharmacy, Khandala, Vaijapur",exact name
+MHT CET,All India,"Shri. Sai Janvikas Pratishthan's OJAS College of Pharmacy, Jalna",mhtcet:02589,,"Shri. Sai Janvikas Pratishthan's OJAS College of Pharmacy, Jalna",exact name
+MHT CET,All India,"DJP's College of Pharmacy, Pohetakli",mhtcet:02590,C-60986,"DJP's College of Pharmacy, Pohetakli",exact name
+MHT CET,All India,"DNYANSADHANA COLLEGE OF PHARMACY, DHARMAPURI PATI, PARBHANI",mhtcet:02591,C-60683,"DNYANSADHANA COLLEGE OF PHARMACY, DHARMAPURI PATI, PARBHANI",exact name
+MHT CET,All India,"GAJANAN MAHARAJ COLLEGE OF PHARMACY, NIPANI, AURANGABAD",mhtcet:02592,C-60008,"GAJANAN MAHARAJ COLLEGE OF PHARMACY, NIPANI, AURANGABAD",exact name
+MHT CET,All India,"Tatyaraoji More College of Pharmacy, Umerga",mhtcet:02594,S-18309,"Tatyaraoji More College of Pharmacy, Umerga",exact name
+MHT CET,All India,"Institute of Pharmacy, Badnapur",mhtcet:02596,C-74050,"Institute of Pharmacy, Badnapur",exact name
+MHT CET,All India,"MDA School of Pharmacy, Kolpa",mhtcet:02597,,"MDA School of Pharmacy, Kolpa",exact name
+MHT CET,All India,"Shivai Charitable Trust's College of Pharmacy, Koregaonwadi, Umerga",mhtcet:02598,S-17722,"Shivai Charitable Trust's College of Pharmacy, Koregaonwadi, Umerga",exact name
+MHT CET,All India,"Raosaheb Patil Danve College Of Pharmacy, Badnapur",mhtcet:02601,,"Raosaheb Patil Danve College Of Pharmacy, Badnapur",exact name
+MHT CET,All India,"Kishori College Of Pharmacy, Beed",mhtcet:02602,C-61665,"Kishori College Of Pharmacy, Beed",exact name
+MHT CET,All India,"Mangaldeep Institute Of Pharmacy, Aurangabad",mhtcet:02603,C-61658,"Mangaldeep Institute Of Pharmacy, Aurangabad",exact name
+MHT CET,All India,"Nbs Institute Of Pharmacy, Ausa",mhtcet:02604,,"Nbs Institute Of Pharmacy, Ausa",exact name
+MHT CET,All India,"JGVVS's Suyash College Of Pharmacy, Warud, Jafrabad",mhtcet:02605,,"JGVVS's Suyash College Of Pharmacy, Warud, Jafrabad",exact name
+MHT CET,All India,"Shri Sai Institute Of Pharmacy And Research, Aurangabad",mhtcet:02608,C-62630,"Shri Sai Institute Of Pharmacy And Research, Aurangabad",exact name
+MHT CET,All India,Vasant Pharmacy College Kaij,mhtcet:02609,C-75271,Vasant Pharmacy College Kaij,exact name
+MHT CET,All India,"Shivprasad College Of Pharmacy, mukhed",mhtcet:02610,S-18483,"Shivprasad College Of Pharmacy, mukhed",exact name
+MHT CET,All India,"Shrimati Latatai Baburao Patil Institute Of Pharmacy, Khandgaon, Bendri",mhtcet:02612,,"Shrimati Latatai Baburao Patil Institute Of Pharmacy, Khandgaon, Bendri",exact name
+MHT CET,All India,"Valmik Naik College Of Pharmacy, Telwadi, Kannad",mhtcet:02613,C-62999,"Valmik Naik College Of Pharmacy, Telwadi, Kannad",exact name
+MHT CET,All India,"Aurangabad Pharmacy College, Mitmita",mhtcet:02614,S-18479,"Aurangabad Pharmacy College, Mitmita",exact name
+MHT CET,All India,"Shri Amolak Jain Vidya Prasarak Mandal's College Of Pharmaceutical Science & Research Center, At Post Kada, Ashti",mhtcet:02616,C-63004,"Shri Amolak Jain Vidya Prasarak Mandal's College Of Pharmaceutical Science & Research Center, At Post Kada, Ashti",exact name
+MHT CET,All India,"Ismail Mehta College Of Pharmacy, Ambad",mhtcet:02617,C-75093,"Ismail Mehta College Of Pharmacy, Ambad",exact name
+MHT CET,All India,"Shri Sambhaji College Of Pharmacy, Nanded",mhtcet:02618,S-18470,"Shri Sambhaji College Of Pharmacy, Nanded",exact name
+MHT CET,All India,"Shramjivi Shikshan Prasarak Mandals Shramjivi College Of Pharmacy, Umerga",mhtcet:02619,S-18966,"Shramjivi Shikshan Prasarak Mandals Shramjivi College Of Pharmacy, Umerga",exact name
+MHT CET,All India,"Rashtriya College of Pharmacy, Hatnoor, Kannad",mhtcet:02620,,"Rashtriya College of Pharmacy, Hatnoor, Kannad",exact name
+MHT CET,All India,"Madhavrao Patil College of Pharmacy, Murum",mhtcet:02627,,"Madhavrao Patil College of Pharmacy, Murum",exact name
+MHT CET,All India,"Saraswati Institute of Pharmacy, Pangri, Dist.Nanded",mhtcet:02628,C-70009,"Saraswati Institute of Pharmacy, Pangri, Dist.Nanded",exact name
+MHT CET,All India,"Supriya College of Pharmacy, Tembhurni, Taluka Jafrabad, Jalna",mhtcet:02629,C-74669,"Supriya College of Pharmacy, Tembhurni, Taluka Jafrabad, Jalna",exact name
+MHT CET,All India,"Ramesh Patil Institute of Pharmacy, Khandgaon(Bendri)",mhtcet:02630,S-22705,"Ramesh Patil Institute of Pharmacy, Khandgaon(Bendri)",exact name
+MHT CET,All India,"Mahatma Basweshwar College of Pharmacy, Latur",mhtcet:02639,,"Mahatma Basweshwar College of Pharmacy, Latur",exact name
+MHT CET,All India,"Shriram Pratishtan Aditya Institute of Pharmacy, Sailu",mhtcet:02640,,"Shriram Pratishtan Aditya Institute of Pharmacy, Sailu",exact name
+MHT CET,All India,Dr. Narayanrao Chate College of Pharmacy,mhtcet:02645,C-70975,Dr. Narayanrao Chate College of Pharmacy,exact name
+MHT CET,All India,"Bordikar College of Pharmacy, Mathala, Jintur, Dist.Parbhani",mhtcet:02647,S-22079,"Bordikar College of Pharmacy, Mathala, Jintur, Dist.Parbhani",exact name
+MHT CET,All India,Shri. Chhatrapati Shivaji College of Pharmacy,mhtcet:02655,C-72029,Shri. Chhatrapati Shivaji College of Pharmacy,exact name
+MHT CET,All India,Jagdamba Shikshan Prasark Mandal's College of B.Pharmacy & Research Centre,mhtcet:02656,C-71487,Jagdamba Shikshan Prasark Mandal's College of B.Pharmacy & Research Centre,exact name
+MHT CET,All India,"MAEER Pune's Maharashtra Institute of Pharmaceutical sciences, Latur",mhtcet:02661,,"MAEER Pune's Maharashtra Institute of Pharmaceutical sciences, Latur",exact name
+MHT CET,All India,"JSPM's Shivajirao Patil Kavekar College of Pharmacy, Latur",mhtcet:02761,,"JSPM's Shivajirao Patil Kavekar College of Pharmacy, Latur",exact name
+MHT CET,All India,Moreshwar Institute of Pharmaceutical Science and Research,mhtcet:02786,,Moreshwar Institute of Pharmaceutical Science and Research,exact name
+MHT CET,All India,Sant Ramdas College of Pharmacy,mhtcet:02797,,Sant Ramdas College of Pharmacy,exact name
+MHT CET,All India,"Prin. K.M. Kundnani College of Pharmacy, Mumbai",mhtcet:03015,C-33635,"Prin. K.M. Kundnani College of Pharmacy, Mumbai",exact name
+MHT CET,All India,"Bombay College of Pharmacy, Santacruz(E), Mumbai",mhtcet:03016,C-33873,"Bombay College of Pharmacy, Santacruz(E), Mumbai",exact name
+MHT CET,All India,"Shri Angarsiddha Shikshan Prasarak Mandal's Diploma In Pharmacy Institute,Sangulwadi,Tal-Vaibhavwadi",mhtcet:03163,,"Shri Angarsiddha Shikshan Prasarak Mandal's Diploma In Pharmacy Institute,Sangulwadi,Tal-Vaibhavwadi",exact name
+MHT CET,All India,"Indrayani Shikshan Prasarak Mandal Shri Pushpasen Sawant College of Pharmacy, Kudal",mhtcet:03186,S-10378,"Indrayani Shikshan Prasarak Mandal Shri Pushpasen Sawant College of Pharmacy, Kudal",exact name
+MHT CET,All India,"Bharati Vidyapeeth College of Pharmacy, Belapur, Navi Mumbai",mhtcet:03205,,"Bharati Vidyapeeth College of Pharmacy, Belapur, Navi Mumbai",exact name
+MHT CET,All India,"Saraswathi Vidya Bhavan's College of Pharmacy, Dombivli",mhtcet:03225,,"Saraswathi Vidya Bhavan's College of Pharmacy, Dombivli",exact name
+MHT CET,All India,"Mumbai Educational Trust's Institute of Pharmacy, Mumbai",mhtcet:03226,,"Mumbai Educational Trust's Institute of Pharmacy, Mumbai",exact name
+MHT CET,All India,"Shri Vile Parle Kelavani Mandal's Dr. Bhanuben Nanavati College of Pharmacy, Mumbai",mhtcet:03228,C-33877,"Shri Vile Parle Kelavani Mandal's Dr. Bhanuben Nanavati College of Pharmacy, Mumbai",exact name
+MHT CET,All India,"Dr. L. H. Hiranandani College of Pharmacy ,Ulhasnagar",mhtcet:03229,,"Dr. L. H. Hiranandani College of Pharmacy,Ulhasnagar",exact name
+MHT CET,All India,"NCRD's Sterling Institute of Pharmacy, Navi Mumbai",mhtcet:03230,,"NCRD's Sterling Institute of Pharmacy, Navi Mumbai",exact name
+MHT CET,All India,"Oriental College of Pharmacy , Navi Mumbai",mhtcet:03231,,"Oriental College of Pharmacy, Navi Mumbai",exact name
+MHT CET,All India,"Yadavrao Tasgaonkar Institute of Pharmacy,Chandhai, Bhiv-puri Road Station, Tal-Karjat",mhtcet:03232,C-58223,"Yadavrao Tasgaonkar Institute of Pharmacy,Chandhai, Bhiv-puri Road Station, Tal-Karjat",exact name
+MHT CET,All India,"Govindrao Nikam College Of Pharmacy, Sawarde",mhtcet:03233,,"Govindrao Nikam College Of Pharmacy, Sawarde",exact name
+MHT CET,All India,"Maharashtra Education Society's H.K. College of Pharmacy, Jogeshwari, Mumbai",mhtcet:03234,,"Maharashtra Education Society's H.K. College of Pharmacy, Jogeshwari, Mumbai",exact name
+MHT CET,All India,"Gahlot Institute of Pharmacy, Koparkhairane, Navi Mumbai",mhtcet:03235,,"Gahlot Institute of Pharmacy, Koparkhairane, Navi Mumbai",exact name
+MHT CET,All India,"Konkan Gyanpeeth Rahul Dharkar College of Pharmacy & Research Institute, Karjat, Dahivali, Karjat Dist. Raigad",mhtcet:03236,,"Konkan Gyanpeeth Rahul Dharkar College of Pharmacy & Research Institute, Karjat, Dahivali, Karjat Dist. Raigad",exact name
+MHT CET,All India,"Vivekanand Education Society's College of Pharmacy, Chembur, Mumbai",mhtcet:03237,C-33553,"Vivekanand Education Society's College of Pharmacy, Chembur, Mumbai",exact name
+MHT CET,All India,"Adarsh Shikshan Mandal's Ideal College of Pharmacy & Research, Ambernath",mhtcet:03238,,"Adarsh Shikshan Mandal's Ideal College of Pharmacy & Research, Ambernath",exact name
+MHT CET,All India,"Prabhodhan Shikshan Prasarak Sanshta's Indira Institute of Pharmacy, Sadavali",mhtcet:03239,,"Prabhodhan Shikshan Prasarak Sanshta's Indira Institute of Pharmacy, Sadavali",exact name
+MHT CET,All India,"Aldel Education Trust's St. John Institute of Pharmacy and Research, Vevoor, Palghar",mhtcet:03240,C-33911,"Aldel Education Trust's St. John Institute of Pharmacy and Research, Vevoor, Palghar",exact name
+MHT CET,All India,"Vighnarta Trust, Shivajirao Jondhale College of Pharmacy, Shahapur",mhtcet:03241,C-34154,"Vighnarta Trust, Shivajirao Jondhale College of Pharmacy, Shahapur",exact name
+MHT CET,All India,"Shri Rishikesh Shikshan Prasarak Mandal, D.D.Vispute College of Pharmacy & Research Center, (Devad),New Panvel",mhtcet:03242,,"Shri Rishikesh Shikshan Prasarak Mandal, D.D.Vispute College of Pharmacy & Research Center, (Devad),New Panvel",exact name
+MHT CET,All India,"Bhartiya Education Soc.'s Institute of Pharmacy, Velshet, Tal. Roha, Dist. Raigad",mhtcet:03298,,"Bhartiya Education Soc.'s Institute of Pharmacy, Velshet, Tal. Roha, Dist. Raigad",exact name
+MHT CET,All India,"Viva Institute of Pharmacy, Virar(E)",mhtcet:03464,,"Viva Institute of Pharmacy, Virar(E)",exact name
+MHT CET,All India,"Yashwantrao Bhonsale College of Pharmacy, A/P Charathe, Sawantwadi",mhtcet:03480,C-52423,"Yashwantrao Bhonsale College of Pharmacy, A/P Charathe, Sawantwadi",exact name
+MHT CET,All India,"St. Wilfred's Institute of Pharmacy, Panvel",mhtcet:03485,C-56289,"St. Wilfred's Institute of Pharmacy, Panvel",exact name
+MHT CET,All India,"Shree Saraswati Institute of Pharmacy, At Post Tondavali, Kankavali",mhtcet:03486,C-59483,"Shree Saraswati Institute of Pharmacy, At Post Tondavali, Kankavali",exact name
+MHT CET,All India,"Ideal Institute of Pharmacy, Wada",mhtcet:03487,C-60470,"Ideal Institute of Pharmacy, Wada",exact name
+MHT CET,All India,"VP College of Pharmacy, Madkhol, Sawantwadi",mhtcet:03490,C-58621,"VP College of Pharmacy, Madkhol, Sawantwadi",exact name
+MHT CET,All India,"Shri Angarsiddha Shikshan Prasarak Mandal's ASPM College of Pharmacy, Sangulwadi",mhtcet:03493,,"Shri Angarsiddha Shikshan Prasarak Mandal's ASPM College of Pharmacy, Sangulwadi",exact name
+MHT CET,All India,"M.S. College Of Pharmacy, Devghar",mhtcet:03499,,"M.S. College Of Pharmacy, Devghar",exact name
+MHT CET,All India,"Vijayrao Naik College Of Pharmacy, Shirval",mhtcet:03500,C-61654,"Vijayrao Naik College Of Pharmacy, Shirval",exact name
+MHT CET,All India,"Siddhis Institute Of Pharmacy, Nandgaon",mhtcet:03501,C-65647,"Siddhis Institute Of Pharmacy, Nandgaon",exact name
+MHT CET,All India,"Raigad College Of Pharmacy, Mohopre",mhtcet:03504,C-61684,"Raigad College Of Pharmacy, Mohopre",exact name
+MHT CET,All India,"Shri. Pandit Baburao Chaughule College Of Pharmacy, Rahanal",mhtcet:03506,,"Shri. Pandit Baburao Chaughule College Of Pharmacy, Rahanal",exact name
+MHT CET,All India,"B.K. Patil Institute of Pharmacy, Taloja, Panvel",mhtcet:03508,C-71498,"B.K. Patil Institute of Pharmacy, Taloja, Panvel",exact name
+MHT CET,All India,"Indala Institute of Pharmacy, Bapsai, Kalyan",mhtcet:03509,C-64606,"Indala Institute of Pharmacy, Bapsai, Kalyan",exact name
+MHT CET,All India,"Lokmanya Tilak Institute of Pharmacy, Kharghar, Navi Mumbai",mhtcet:03510,C-64054,"Lokmanya Tilak Institute of Pharmacy, Kharghar, Navi Mumbai",exact name
+MHT CET,All India,B.R. Harne College of Pharmacy,mhtcet:03531,C-69843,B.R. Harne College of Pharmacy,exact name
+MHT CET,All India,"Dnyandeep Shikshan Prasarak Mandal's Dnyandeep College of Pharmacy, At, Boraj, Khed",mhtcet:03532,,"Dnyandeep Shikshan Prasarak Mandal's Dnyandeep College of Pharmacy, At, Boraj, Khed",exact name
+MHT CET,All India,"Y.N.P. College of Pharmacy, At Post Asangaon, Dahanu",mhtcet:03533,C-71270,"Y.N.P. College of Pharmacy, At Post Asangaon, Dahanu",exact name
+MHT CET,All India,"Yashodeep College of Pharmacy, At Post Saralgaon, Taluka Murbad",mhtcet:03536,C-71489,"Yashodeep College of Pharmacy, At Post Saralgaon, Taluka Murbad",exact name
+MHT CET,All India,Vaishalitai Jondhale College of Pharmacy,mhtcet:03537,,Vaishalitai Jondhale College of Pharmacy,exact name
+MHT CET,All India,"Saket Institute of Pharmacy, Shahapur",mhtcet:03540,S-22706,"Saket Institute of Pharmacy, Shahapur",exact name
+MHT CET,All India,"AIMS College of Pharmacy, Vadavali, Kalyan",mhtcet:03541,C-71319,"AIMS College of Pharmacy, Vadavali, Kalyan",exact name
+MHT CET,All India,"Bombay Institute of Pharmacy & Research ,Dombivli",mhtcet:03542,C-70514,"Bombay Institute of Pharmacy & Research,Dombivli",exact name
+MHT CET,All India,"St. Wilfred's Institute of Pharmaceutical Science & Research, Mira Road(E), Thane",mhtcet:03543,,"St. Wilfred's Institute of Pharmaceutical Science & Research, Mira Road(E), Thane",exact name
+MHT CET,All India,Siddharth College of Pharmacy & Research Centre,mhtcet:03545,C-74758,Siddharth College of Pharmacy & Research Centre,exact name
+MHT CET,All India,SIES School of Pharmaceutical Science,mhtcet:03710,C-74162,SIES School of Pharmaceutical Science,exact name
+MHT CET,All India,Devi Mahalaxmi College of Pharmacy,mhtcet:03711,C-73351,Devi Mahalaxmi College of Pharmacy,exact name
+MHT CET,All India,Aldel College of Pharmacy & Research,mhtcet:03714,C-74752,Aldel College of Pharmacy & Research,exact name
+MHT CET,All India,Dnyan Ganga College of Pharmacy,mhtcet:03715,C-73516,Dnyan Ganga College of Pharmacy,exact name
+MHT CET,All India,Theem College of Pharmacy & Research,mhtcet:03716,C-74297,Theem College of Pharmacy & Research,exact name
+MHT CET,All India,"Shiv Niketan Trust's Shri. Jagannath Laxmibai Sakharam Shinde College of Pharmacy, Khadavali(E), Taluka. Kalyan, Dist.Thane",mhtcet:03728,,"Shiv Niketan Trust's Shri. Jagannath Laxmibai Sakharam Shinde College of Pharmacy, Khadavali(E), Taluka. Kalyan, Dist.Thane",exact name
+MHT CET,All India,"Shikshan Prasarak Mandal's Smt. Kusumtai Wankhede Institute of Pharmacy, Katol",mhtcet:04020,C-76601,"Shikshan Prasarak Mandal's Smt. Kusumtai Wankhede Institute of Pharmacy, Katol",exact name
+MHT CET,All India,"Institute of Pharmaceutical Education and Research, Borgaon (Meghe), Wardha",mhtcet:04160,C-18462,"Institute of Pharmaceutical Education and Research, Borgaon (Meghe), Wardha",exact name
+MHT CET,All India,"Jay Mahakali Shikshan Sanstha's Agnihotri College of Pharmacy, Wardha",mhtcet:04161,,"Jay Mahakali Shikshan Sanstha's Agnihotri College of Pharmacy, Wardha",exact name
+MHT CET,All India,"S.Patil Shikshan Sanstha's Smt. Kishoritai Bhoyar College of Pharmacy,Kamptee",mhtcet:04199,C-18900,"S.Patil Shikshan Sanstha's Smt. Kishoritai Bhoyar College of Pharmacy,Kamptee",exact name
+MHT CET,All India,"Gondia Education Society Manohar Bhai Patel Institute of Pharmacy, Gondia",mhtcet:04201,,"Gondia Education Society Manohar Bhai Patel Institute of Pharmacy, Gondia",exact name
+MHT CET,All India,"Guru Nanak College of Pharmacy, Nagpur",mhtcet:04202,C-18951,"Guru Nanak College of Pharmacy, Nagpur",exact name
+MHT CET,All India,"Bajiraoji Karanjakar College of Pharmacy, Sakoli , Bhandara",mhtcet:04204,,"Bajiraoji Karanjakar College of Pharmacy, Sakoli, Bhandara",exact name
+MHT CET,All India,"Ravi bahu Uddeshiya Shaikshanik Sanstha's Sonekar College of Pharmacy, Nagpur",mhtcet:04205,,"Ravi bahu Uddeshiya Shaikshanik Sanstha's Sonekar College of Pharmacy, Nagpur",exact name
+MHT CET,All India,"Amar Seva Mandal's, Kamla Nehru College of Pharmacy, Butibori, Nagpur",mhtcet:04206,,"Amar Seva Mandal's, Kamla Nehru College of Pharmacy, Butibori, Nagpur",exact name
+MHT CET,All India,DADASAHEB BALPANDE COLLEGE OF PHARMACY,mhtcet:04207,C-18546,DADASAHEB BALPANDE COLLEGE OF PHARMACY,exact name
+MHT CET,All India,"Shri Sachhidanand Shikshan Sanstha Taywade College of Pharmacy, Nagpur",mhtcet:04208,,"Shri Sachhidanand Shikshan Sanstha Taywade College of Pharmacy, Nagpur",exact name
+MHT CET,All India,"Late Meghraj Ojha Smriti Shikshan Sanstha's, Shree Sainath College of Pharmacy,Nagpur",mhtcet:04209,,"Late Meghraj Ojha Smriti Shikshan Sanstha's, Shree Sainath College of Pharmacy,Nagpur",exact name
+MHT CET,All India,"Shree Tuljabhavani Sevabhavi Saikshanik & Samajik Sanstha, Hi-Tech College of Pharmacy, Morwa, Chandrapur",mhtcet:04210,,"Shree Tuljabhavani Sevabhavi Saikshanik & Samajik Sanstha, Hi-Tech College of Pharmacy, Morwa, Chandrapur",exact name
+MHT CET,All India,"Mahila Vikas Sanstha, Dr. R.G. Bhoyar Institute of Pharmaceutical Education & Research, Wardha",mhtcet:04213,,"Mahila Vikas Sanstha, Dr. R.G. Bhoyar Institute of Pharmaceutical Education & Research, Wardha",exact name
+MHT CET,All India,"Shri Bhawabhuti Shikshan Sanstha's Shri Laxmanrao Mankar Institute Of Pharmacy, Amgoan",mhtcet:04261,S-2144,"Shri Bhawabhuti Shikshan Sanstha's Shri Laxmanrao Mankar Institute Of Pharmacy, Amgoan",exact name
+MHT CET,All India,"S.K.B.College of Pharmacy, Gada, Kamptee",mhtcet:04263,,"S.K.B.College of Pharmacy, Gada, Kamptee",exact name
+MHT CET,All India,"Lokmanya Tilak Jankalyan Shikshan Sanstha's Priyadarshini J. L. college of pharmacy, Nagpur",mhtcet:04265,,"Lokmanya Tilak Jankalyan Shikshan Sanstha's Priyadarshini J. L. college of pharmacy, Nagpur",exact name
+MHT CET,All India,"Shri.Sadashivrao Patil Shikshan Sanstha's Anurag College Of Pharmacy , Warathi, Bhandara",mhtcet:04269,,"Shri.Sadashivrao Patil Shikshan Sanstha's Anurag College Of Pharmacy, Warathi, Bhandara",exact name
+MHT CET,All India,"Backward Class Youth Relief Committee's KDK College of Pharmacy & Research Institute, Nagpur",mhtcet:04270,,"Backward Class Youth Relief Committee's KDK College of Pharmacy & Research Institute, Nagpur",exact name
+MHT CET,All India,"Jai Mahakali Shikshan Sanstha's Agnihotri Institute of Diploma in Pharmacy, Wardha",mhtcet:04271,S-1856,"Jai Mahakali Shikshan Sanstha's Agnihotri Institute of Diploma in Pharmacy, Wardha",exact name
+MHT CET,All India,"Bhausaheb Mulak Charitable Trust 'S Bhausaheb Mulak College Of D. Pharmacy, Umred, Nagpur",mhtcet:04272,S-1706,"Bhausaheb Mulak Charitable Trust 'S Bhausaheb Mulak College Of D. Pharmacy, Umred, Nagpur",exact name
+MHT CET,All India,"Abhinav Bahuuddeshiya's Siddhivinayak College Of Pharmacy, Warora, Dist. Chandrapur",mhtcet:04274,S-10454,"Abhinav Bahuuddeshiya's Siddhivinayak College Of Pharmacy, Warora, Dist. Chandrapur",exact name
+MHT CET,All India,"Young Engineers Education Society's Maharashtra Institute Of Pharmacy, Betada, Bramhapuri, Chandrapur",mhtcet:04278,S-2256,"Young Engineers Education Society's Maharashtra Institute Of Pharmacy, Betada, Bramhapuri, Chandrapur",exact name
+MHT CET,All India,"Sanmarg Shikshan Sanstha's K.R.Pandav Institute Of Pharmacy, Nagpur",mhtcet:04279,S-2074,"Sanmarg Shikshan Sanstha's K.R.Pandav Institute Of Pharmacy, Nagpur",exact name
+MHT CET,All India,"Krushna Sahyogi Tantra Shikshan Sanstha's Chatrapati Shivaji College Of Pharmacy, Devari, Tal. Devari, Dist.Gondiya",mhtcet:04280,,"Krushna Sahyogi Tantra Shikshan Sanstha's Chatrapati Shivaji College Of Pharmacy, Devari, Tal. Devari, Dist.Gondiya",exact name
+MHT CET,All India,"Swa. Madhukarrao Deshmukh Education Society, Shree Sadguru Datta Institute of Pharmacy, Bhajapur",mhtcet:04283,S-2203,"Swa. Madhukarrao Deshmukh Education Society, Shree Sadguru Datta Institute of Pharmacy, Bhajapur",exact name
+MHT CET,All India,"Maharashtra Institute of Pharmacy (Betada), Brambhapuri",mhtcet:04643,C-46490,"Maharashtra Institute of Pharmacy (Betada), Brambhapuri",exact name
+MHT CET,All India,"P.R.Patil Institute of Pharmacy, Talegaon(SP),Wardha",mhtcet:04650,C-60434,"P.R.Patil Institute of Pharmacy, Talegaon(SP),Wardha",exact name
+MHT CET,All India,"Central India College of Pharmacy, Nagpur",mhtcet:04651,S-17716,"Central India College of Pharmacy, Nagpur",exact name
+MHT CET,All India,"Mouda College of Pharmacy, Mauda Nagpur",mhtcet:04652,S-19129,"Mouda College of Pharmacy, Mauda Nagpur",exact name
+MHT CET,All India,"NEW MONTFORT INSTITUTE OF PHARMACY, ASHTI",mhtcet:04654,C-60430,"NEW MONTFORT INSTITUTE OF PHARMACY, ASHTI",exact name
+MHT CET,All India,"Nagpur College Of Pharmacy, Hingana",mhtcet:04656,C-63367,"Nagpur College Of Pharmacy, Hingana",exact name
+MHT CET,All India,"Dr Arun Motghare College Of Pharmacy, Pauni",mhtcet:04658,C-63426,"Dr Arun Motghare College Of Pharmacy, Pauni",exact name
+MHT CET,All India,"Shri Sai College Of Pharmacy, Mouda",mhtcet:04659,C-63429,"Shri Sai College Of Pharmacy, Mouda",exact name
+MHT CET,All India,"Gondia College Of Pharmacy, Chulod",mhtcet:04660,,"Gondia College Of Pharmacy, Chulod",exact name
+MHT CET,All India,"Maharashtra College of Pharmacy, At Khamari, Gondia",mhtcet:04664,C-71705,"Maharashtra College of Pharmacy, At Khamari, Gondia",exact name
+MHT CET,All India,"Adarsh Institute of Pharmacy, Nagpur",mhtcet:04665,C-71143,"Adarsh Institute of Pharmacy, Nagpur",exact name
+MHT CET,All India,"J.V.Institute of Pharmacy, Khamona",mhtcet:04669,,"J.V.Institute of Pharmacy, Khamona",exact name
+MHT CET,All India,"Tulsiramji Gaikwad-Patil College of Pharmacy, Mohagaon, Nagpur",mhtcet:04673,,"Tulsiramji Gaikwad-Patil College of Pharmacy, Mohagaon, Nagpur",exact name
+MHT CET,All India,"Dnyandeep College of Pharmacy, Ramtek",mhtcet:04677,S-26185,"Dnyandeep College of Pharmacy, Ramtek",exact name
+MHT CET,All India,"The Royal Gondwana College of Pharmacy, Nagpur",mhtcet:04680,C-71271,"The Royal Gondwana College of Pharmacy, Nagpur",exact name
+MHT CET,All India,St. Paul College of Pharmacy,mhtcet:04682,C-74791,St. Paul College of Pharmacy,exact name
+MHT CET,All India,Dr. K.R. College of Pharmacy & Research,mhtcet:04685,,Dr. K.R. College of Pharmacy & Research,exact name
+MHT CET,All India,Manwatkar College of Pharmacy (D.Pharm),mhtcet:04688,,Manwatkar College of Pharmacy (D.Pharm),exact name
+MHT CET,All India,Dr. Babasaheb Ambedkar College Brambhapuri (D.Pharm),mhtcet:04690,,Dr. Babasaheb Ambedkar College Brambhapuri (D.Pharm),exact name
+MHT CET,All India,"Shri. Gurudev Institute of Pharmaceutical Education & Research, Temni Road, Chulod, District Gondia",mhtcet:04692,C-71400,"Shri. Gurudev Institute of Pharmaceutical Education & Research, Temni Road, Chulod, District Gondia",exact name
+MHT CET,All India,"K.C. Bajaj College of Pharmacy & Research, Jaripatka, Nagpur",mhtcet:04693,C-73947,"K.C. Bajaj College of Pharmacy & Research, Jaripatka, Nagpur",exact name
+MHT CET,All India,"National College of Pharmacy, Nagpur",mhtcet:04694,C-72627,"National College of Pharmacy, Nagpur",exact name
+MHT CET,All India,"Chandrapur College of Pharmacy, Chandrapur",mhtcet:04695,C-72629,"Chandrapur College of Pharmacy, Chandrapur",exact name
+MHT CET,All India,"Prabhat Institute of Pharmacy, Rui, Bramhapuri, Chandrapur",mhtcet:04698,C-74658,"Prabhat Institute of Pharmacy, Rui, Bramhapuri, Chandrapur",exact name
+MHT CET,All India,"Ekdant College of Pharmacy, Umred",mhtcet:04749,S-26028,"Ekdant College of Pharmacy, Umred",exact name
+MHT CET,All India,"Tulaskar College of Pharmacy, Hinganghat, Wardha",mhtcet:04751,C-73729,"Tulaskar College of Pharmacy, Hinganghat, Wardha",exact name
+MHT CET,All India,Pearl College of D & B Pharmacy,mhtcet:04753,C-73145,Pearl College of D & B Pharmacy,exact name
+MHT CET,All India,Somayya Institute of Pharmacy,mhtcet:04756,C-73815,Somayya Institute of Pharmacy,exact name
+MHT CET,All India,"NDMVP Samaj's College of Pharmacy, Nashik",mhtcet:05005,,"NDMVP Samaj's College of Pharmacy, Nashik",exact name
+MHT CET,All India,"Mahatma Gandhi Vidya Mandir's Pharmacy College, Panchavati, Nashik",mhtcet:05154,C-41939,"Mahatma Gandhi Vidya Mandir's Pharmacy College, Panchavati, Nashik",exact name
+MHT CET,All India,"Dhulia Charitable Society's Annasaheb Ramesh Ajmera College of Pharmacy, Nagaon",mhtcet:05155,,"Dhulia Charitable Society's Annasaheb Ramesh Ajmera College of Pharmacy, Nagaon",exact name
+MHT CET,All India,"Pravara Rural Education Society's Pravara Rural College of Pharmacy,Pravararanagar",mhtcet:05185,C-41297,"Pravara Rural Education Society's Pravara Rural College of Pharmacy,Pravararanagar",exact name
+MHT CET,All India,"R. C. Patel Institute of Pharmaceutical Education and Research, Shirpur",mhtcet:05186,C-8993,"R. C. Patel Institute of Pharmaceutical Education and Research, Shirpur",exact name
+MHT CET,All India,"MGSM's Smt. Sharadchandrika Suresh Patil College of Pharmacy, Chopda",mhtcet:05187,,"MGSM's Smt. Sharadchandrika Suresh Patil College of Pharmacy, Chopda",exact name
+MHT CET,All India,"P.S.G.V.P.M.'s College of Pharmacy, Shahada",mhtcet:05189,,"P.S.G.V.P.M.'s College of Pharmacy, Shahada",exact name
+MHT CET,All India,"Tapi Valley Education Society's Hon'ble Loksevak Madhukarrao Chaudhari College of Pharmacy, Faizpur",mhtcet:05190,,"Tapi Valley Education Society's Hon'ble Loksevak Madhukarrao Chaudhari College of Pharmacy, Faizpur",exact name
+MHT CET,All India,"Dr. Vithalrao Vikhe Patil Foundation's College of Pharmacy, Ahmednagar",mhtcet:05191,C-41577,"Dr. Vithalrao Vikhe Patil Foundation's College of Pharmacy, Ahmednagar",exact name
+MHT CET,All India,"SNJB's Shriman Sureshdada Jain College of Pharmacy, Neminagar, Chandwad, Nashik",mhtcet:05192,,"SNJB's Shriman Sureshdada Jain College of Pharmacy, Neminagar, Chandwad, Nashik",exact name
+MHT CET,All India,Mula Education Society's College of Pharmacy.Sonai,mhtcet:05193,C-42215,Mula Education Society's College of Pharmacy.Sonai,exact name
+MHT CET,All India,"Amrutvahini College of Pharmacy, Sangamner",mhtcet:05194,,"Amrutvahini College of Pharmacy, Sangamner",exact name
+MHT CET,All India,"Sanjivani Rural Education Society's Sanjivani College of Pharmaceutical & Research, Kopargaon",mhtcet:05195,,"Sanjivani Rural Education Society's Sanjivani College of Pharmaceutical & Research, Kopargaon",exact name
+MHT CET,All India,"H. R. Patel Institute of Phamaceutical Educatiion & Research ,Shirpur, Dhule",mhtcet:05196,,"H. R. Patel Institute of Phamaceutical Educatiion & Research,Shirpur, Dhule",exact name
+MHT CET,All India,"Jagdamba Education Soceity,S.N.D. College of Pharmacy Babhulgaon, Nashik",mhtcet:05197,,"Jagdamba Education Soceity,S.N.D. College of Pharmacy Babhulgaon, Nashik",exact name
+MHT CET,All India,"S.M.B.T. College Of Pharmacy Nandi Hills,Dhamangaon, Nashik.",mhtcet:05198,,"S.M.B.T. College Of Pharmacy Nandi Hills,Dhamangaon, Nashik.",exact name
+MHT CET,All India,"Shri Sureshdada Jain Institute Of Pharmaceutical Education and Research,Jamner Dist- Jalgaon",mhtcet:05199,,"Shri Sureshdada Jain Institute Of Pharmaceutical Education and Research,Jamner Dist- Jalgaon",exact name
+MHT CET,All India,"Shellino Education Society's Arunamai College of Pharmacy, Mamurabad, Jalgaon.",mhtcet:05200,C-8852,"Shellino Education Society's Arunamai College of Pharmacy, Mamurabad, Jalgaon.",exact name
+MHT CET,All India,Pravara Rural Education Society's College of Pharmacy (For Women) Chincholi Dist Nashik,mhtcet:05201,,Pravara Rural Education Society's College of Pharmacy (For Women) Chincholi Dist Nashik,exact name
+MHT CET,All India,"Nasik Gramin Shikshan Prasarak Mandal's College of Pharmacy, Anjneri , Nashik-Trimbak Road, Nashik",mhtcet:05202,,"Nasik Gramin Shikshan Prasarak Mandal's College of Pharmacy, Anjneri, Nashik-Trimbak Road, Nashik",exact name
+MHT CET,All India,"K.B.H.S.S. Trust's Institute of Pharmacy, Malegaon Camp, Malegaon, Nashik",mhtcet:05203,,"K.B.H.S.S. Trust's Institute of Pharmacy, Malegaon Camp, Malegaon, Nashik",exact name
+MHT CET,All India,"Nagaon Education Society Gangamai College of Pharmacy, Nagaon,Dhule",mhtcet:05204,,"Nagaon Education Society Gangamai College of Pharmacy, Nagaon,Dhule",exact name
+MHT CET,All India,"MGVM's Samajshri Prashantdada Hiray College of Pharmacy, Malegaon Camp, Malegaon",mhtcet:05205,,"MGVM's Samajshri Prashantdada Hiray College of Pharmacy, Malegaon Camp, Malegaon",exact name
+MHT CET,All India,"Kisan Vidya Prasarak's K.V.P.S. Institute of Pharmaceutical Education, Boradi, Shirpur, Dhule",mhtcet:05206,,"Kisan Vidya Prasarak's K.V.P.S. Institute of Pharmaceutical Education, Boradi, Shirpur, Dhule",exact name
+MHT CET,All India,"MET's, Institute of Pharmacy,Bhujbal Knowledge City, Metleague Colleges, Adgaon, Nashik",mhtcet:05207,,"MET's, Institute of Pharmacy,Bhujbal Knowledge City, Metleague Colleges, Adgaon, Nashik",exact name
+MHT CET,All India,"Royal College of Pharmacetical Education & Research, Sione, Khrud, Malegaon",mhtcet:05208,,"Royal College of Pharmacetical Education & Research, Sione, Khrud, Malegaon",exact name
+MHT CET,All India,"Kai Yashodabai Dagadu Saraf Charitable Trust's College of Pharmacy, Sakegaon",mhtcet:05209,,"Kai Yashodabai Dagadu Saraf Charitable Trust's College of Pharmacy, Sakegaon",exact name
+MHT CET,All India,"Kalyani Charitable Trust, Ravindra Gambhirrao Sapkal College of Pharmacy, Anjaneri Tal. Trimbakeshwar Dist. Nashik",mhtcet:05210,,"Kalyani Charitable Trust, Ravindra Gambhirrao Sapkal College of Pharmacy, Anjaneri Tal. Trimbakeshwar Dist. Nashik",exact name
+MHT CET,All India,"Shri. Vivekanand Nursing Home Trust, College of Pharmacy, Rahuri Factory, Ahmednagar",mhtcet:05211,,"Shri. Vivekanand Nursing Home Trust, College of Pharmacy, Rahuri Factory, Ahmednagar",exact name
+MHT CET,All India,"Shri. Gurudatta Shikshan Sansthas Loknete Dr. J.D. Pawar College of Pharmacy, Manur",mhtcet:05212,C-44581,"Shri. Gurudatta Shikshan Sansthas Loknete Dr. J.D. Pawar College of Pharmacy, Manur",exact name
+MHT CET,All India,"Adivasi Seva Samiti's Institute of Industrial & Pharmaceutical Technology, Nashik",mhtcet:05264,S-1930,"Adivasi Seva Samiti's Institute of Industrial & Pharmaceutical Technology, Nashik",exact name
+MHT CET,All India,"Kisan Vidya Prasarak Sanstha's Maharani Ahilyabai Holkar College of Pharmacy, Shingave Shivar, Shirpur",mhtcet:05267,,"Kisan Vidya Prasarak Sanstha's Maharani Ahilyabai Holkar College of Pharmacy, Shingave Shivar, Shirpur",exact name
+MHT CET,All India,"Nandurbar Taluka Vidhayak Sanstha's Institute of Pharmacy,Nandurbar",mhtcet:05272,,"Nandurbar Taluka Vidhayak Sanstha's Institute of Pharmacy,Nandurbar",exact name
+MHT CET,All India,"Nashik District Maratha Vidya Prasarak Samaj's Institute Of Pharmaceutical Sciences, Adgaon, Nashik",mhtcet:05274,,"Nashik District Maratha Vidya Prasarak Samaj's Institute Of Pharmaceutical Sciences, Adgaon, Nashik",exact name
+MHT CET,All India,"Khandesh Education Society’s Late Shri Pandharinath Chhagansheth Bhandarkar College of D. Pharmacy and Late Prof R .K. Kele College of B. Pharmacy, Amalner",mhtcet:05276,,"Khandesh Education Society’s Late Shri Pandharinath Chhagansheth Bhandarkar College of D. Pharmacy and Late Prof R .K. Kele College of B. Pharmacy, Amalner",exact name
+MHT CET,All India,"The Shirpur Education Society's R.C.Patel Institute Of Pharmacy, Shirpur",mhtcet:05278,S-18007,"The Shirpur Education Society's R.C.Patel Institute Of Pharmacy, Shirpur",exact name
+MHT CET,All India,"Jagdamba Education Society's S.N.D. Institute of Pharmacy,Yeola",mhtcet:05279,C-75204,"Jagdamba Education Society's S.N.D. Institute of Pharmacy,Yeola",exact name
+MHT CET,All India,"Mahavir Institute Of Pharmacy, Nashik",mhtcet:05281,,"Mahavir Institute Of Pharmacy, Nashik",exact name
+MHT CET,All India,"Jamia Isalamia Isha-atul Uloom's Ali-Allana College of Pharmacy, Akkalkuwa",mhtcet:05282,,"Jamia Isalamia Isha-atul Uloom's Ali-Allana College of Pharmacy, Akkalkuwa",exact name
+MHT CET,All India,"Jijamata Foundation's Shree. P.E. (Tatya) Patil Institute of Pharmacy, Jalgaon",mhtcet:05283,,"Jijamata Foundation's Shree. P.E. (Tatya) Patil Institute of Pharmacy, Jalgaon",exact name
+MHT CET,All India,"Swami Vivekanand Sanstha's Insttitute Of Pharmacy, Malegaon",mhtcet:05286,,"Swami Vivekanand Sanstha's Insttitute Of Pharmacy, Malegaon",exact name
+MHT CET,All India,"Amrutvahini Sheti & Shikshan Vikas Sanstha`S Amrutwahini Institute Of Pharmacy, Sangamner",mhtcet:05287,,"Amrutvahini Sheti & Shikshan Vikas Sanstha`S Amrutwahini Institute Of Pharmacy, Sangamner",exact name
+MHT CET,All India,"Matoshri Education Society's M. A. B. D. Institute of Pharmaceutical Education and Research, Babhulgaon, Tal. Yeola, Dist. Nashik",mhtcet:05292,C-72873,"Matoshri Education Society's M. A. B. D. Institute of Pharmaceutical Education and Research, Babhulgaon, Tal. Yeola, Dist. Nashik",exact name
+MHT CET,All India,"Nagaon Education Soc., Gangamai Institute of Pharmacy, Nagaon, Dist. Dhule",mhtcet:05293,C-76672,"Nagaon Education Soc., Gangamai Institute of Pharmacy, Nagaon, Dist. Dhule",exact name
+MHT CET,All India,"Godavari Shikshan Mandal's Asian Institute of Pharmacy, Nashik.",mhtcet:05294,S-1773,"Godavari Shikshan Mandal's Asian Institute of Pharmacy, Nashik.",exact name
+MHT CET,All India,"Shraddha Rural Medical Social Welfare & Education's Sahakar Maharshi Kisanrao Varal Patil College Of Pharmacy, Nighoj, Tal.Parner, Dist. Ahmednagar",mhtcet:05300,,"Shraddha Rural Medical Social Welfare & Education's Sahakar Maharshi Kisanrao Varal Patil College Of Pharmacy, Nighoj, Tal.Parner, Dist. Ahmednagar",exact name
+MHT CET,All India,"Sandip Institute of Pharmaceutical Science, Nashik.",mhtcet:05391,,"Sandip Institute of Pharmaceutical Science, Nashik.",exact name
+MHT CET,All India,"Matoshri College of Pharmacy, Eklahare, Nashik",mhtcet:05405,,"Matoshri College of Pharmacy, Eklahare, Nashik",exact name
+MHT CET,All India,"J.E.S.S. College of Pharmacy, Nandurbar",mhtcet:05407,,"J.E.S.S. College of Pharmacy, Nandurbar",exact name
+MHT CET,All India,"Gokhale Education Society's Sir Dr. M.S.Gosavi College of Pharmaceutical Education & Research, Nashik",mhtcet:05410,C-42134,"Gokhale Education Society's Sir Dr. M.S.Gosavi College of Pharmaceutical Education & Research, Nashik",exact name
+MHT CET,All India,"Abasaheb Kakade College of B Pharmacy, At.Bodhegaon, Shevgaon, Ahmednagar",mhtcet:05416,,"Abasaheb Kakade College of B Pharmacy, At.Bodhegaon, Shevgaon, Ahmednagar",exact name
+MHT CET,All India,"Pravara Rural Education Society's College of PHarmacy (D.Pharm), Chincholi",mhtcet:05421,,"Pravara Rural Education Society's College of PHarmacy (D.Pharm), Chincholi",exact name
+MHT CET,All India,"Pratibhatai Pawer College of Pharmacy, Shrirampur",mhtcet:05424,S-16072,"Pratibhatai Pawer College of Pharmacy, Shrirampur",exact name
+MHT CET,All India,"Pravara Rural Education Society's Institute of Pharmacy, Loni Kd",mhtcet:05425,S-16687,"Pravara Rural Education Society's Institute of Pharmacy, Loni Kd",exact name
+MHT CET,All India,"R.G.Sapkal Institute of Pharmacy, Anjaneri",mhtcet:05427,S-16591,"R.G.Sapkal Institute of Pharmacy, Anjaneri",exact name
+MHT CET,All India,"Ahinsa Institute of Pharmacy, Dondaicha",mhtcet:05428,S-15983,"Ahinsa Institute of Pharmacy, Dondaicha",exact name
+MHT CET,All India,Nimgaon Gramin Shikshan Prasarak Mandal's Institute of Pharmacy D.Pharmacy,mhtcet:05429,C-75321,Nimgaon Gramin Shikshan Prasarak Mandal's Institute of Pharmacy D.Pharmacy,exact name
+MHT CET,All India,"Swami Institute of Pharmacy, Abhona",mhtcet:05430,S-15380,"Swami Institute of Pharmacy, Abhona",exact name
+MHT CET,All India,"Prof. Ravindra Nikam College of Pharmacy, Gondur, Dhule",mhtcet:05435,,"Prof. Ravindra Nikam College of Pharmacy, Gondur, Dhule",exact name
+MHT CET,All India,"Trimurti Institute of Pharmacy, Paldhi (BK), Jalgaon",mhtcet:05437,S-16520,"Trimurti Institute of Pharmacy, Paldhi (BK), Jalgaon",exact name
+MHT CET,All India,"Dr Naikwadi College of D Pharmacy, Jamgaon Sinnar",mhtcet:05439,C-60982,"Dr Naikwadi College of D Pharmacy, Jamgaon Sinnar",exact name
+MHT CET,All India,"Shaineshwar Shikshan Prasarak Mandal's College of D. Pharmacy, Laling, Dhule",mhtcet:05440,S-16068,"Shaineshwar Shikshan Prasarak Mandal's College of D. Pharmacy, Laling, Dhule",exact name
+MHT CET,All India,"MET's Institute of D. Pharmacy, Adgaon, Nashik",mhtcet:05442,,"MET's Institute of D. Pharmacy, Adgaon, Nashik",exact name
+MHT CET,All India,"Divine College of Pharmacy, Satana",mhtcet:05443,C-55802,"Divine College of Pharmacy, Satana",exact name
+MHT CET,All India,"Matoshri Miratai Aher College of Pharmacy, Karjule Harya Taluka Parner",mhtcet:05446,C-58513,"Matoshri Miratai Aher College of Pharmacy, Karjule Harya Taluka Parner",exact name
+MHT CET,All India,"K. K. Wagh College of Pharmacy, Nashik",mhtcet:05450,C-58510,"K. K. Wagh College of Pharmacy, Nashik",exact name
+MHT CET,All India,"Dr. N.J. Paulbudhe College of Pharmacy, Ahmednagar",mhtcet:05451,,"Dr. N.J. Paulbudhe College of Pharmacy, Ahmednagar",exact name
+MHT CET,All India,"Shantiniketan College of Pharmacy, Ahmednagar",mhtcet:05454,C-62662,"Shantiniketan College of Pharmacy, Ahmednagar",exact name
+MHT CET,All India,"Shram Sadhana Bombay Trust's Institute of Pharmacy, Bambhori, Jalgaon",mhtcet:05455,S-17153,"Shram Sadhana Bombay Trust's Institute of Pharmacy, Bambhori, Jalgaon",exact name
+MHT CET,All India,"SHRI GULABRAO DEOKAR COLLEGE OF PHARMACY,SHIRSOLY ROAD, JALGAON",mhtcet:05459,C-61127,"SHRI GULABRAO DEOKAR COLLEGE OF PHARMACY,SHIRSOLY ROAD, JALGAON",exact name
+MHT CET,All India,"Dr. Kolpe Institute of Pharmacy, Kolpewadi",mhtcet:05460,S-17710,"Dr. Kolpe Institute of Pharmacy, Kolpewadi",exact name
+MHT CET,All India,"Arihant College of Pharmacy, Ahmednagar",mhtcet:05461,C-61656,"Arihant College of Pharmacy, Ahmednagar",exact name
+MHT CET,All India,"Dharmaraj Shaikshanik Pratishthan's College of Pharmacy, Walki, Ahmednagar",mhtcet:05462,C-62658,"Dharmaraj Shaikshanik Pratishthan's College of Pharmacy, Walki, Ahmednagar",exact name
+MHT CET,All India,"K. K. Wagh Institute of Pharmacy A/P Chandori Tal. Nifad, Dist Nashik, Village- Pimpalas-422301",mhtcet:05463,,"K. K. Wagh Institute of Pharmacy A/P Chandori Tal. Nifad, Dist Nashik, Village- Pimpalas-422301",exact name
+MHT CET,All India,"Shiva Trust, Shivajirao Pawar College of Pharmacy, At-Pachegaon, Tq.Newsa, Ahmednagar",mhtcet:05466,,"Shiva Trust, Shivajirao Pawar College of Pharmacy, At-Pachegaon, Tq.Newsa, Ahmednagar",exact name
+MHT CET,All India,"Shastry Institute of Pharmacy, Erandol",mhtcet:05467,S-18075,"Shastry Institute of Pharmacy, Erandol",exact name
+MHT CET,All India,"Matoshri Education Society's Matoshri Institute of Pharmacy, Dhanore",mhtcet:05468,S-18081,"Matoshri Education Society's Matoshri Institute of Pharmacy, Dhanore",exact name
+MHT CET,All India,"P. G. College Of Pharmaceutical Science And Research, Chaupale",mhtcet:05469,C-61444,"P. G. College Of Pharmaceutical Science And Research, Chaupale",exact name
+MHT CET,All India,"Sumantai Institute Of Pharmacy, Bamrud(Kh)",mhtcet:05472,S-19014,"Sumantai Institute Of Pharmacy, Bamrud(Kh)",exact name
+MHT CET,All India,Kvn Naik S P Santha's Institute Of Pharmaceutical Education And Research Nashik,mhtcet:05474,,Kvn Naik S P Santha's Institute Of Pharmaceutical Education And Research Nashik,exact name
+MHT CET,All India,"Jmct Institute Of Pharmacy, Nashik",mhtcet:05476,,"Jmct Institute Of Pharmacy, Nashik",exact name
+MHT CET,All India,"Rashtrasant Janardhan Swami College Of Pharmacy, Kokamthan",mhtcet:05477,C-61692,"Rashtrasant Janardhan Swami College Of Pharmacy, Kokamthan",exact name
+MHT CET,All India,"Rashtriya Shikshan Mandal N N Sattha College Of Pharmacy, Ahmednagar",mhtcet:05478,C-61807,"Rashtriya Shikshan Mandal N N Sattha College Of Pharmacy, Ahmednagar",exact name
+MHT CET,All India,"Ashvin College of Pharmacy, Manchi Hill",mhtcet:05479,C-63420,"Ashvin College of Pharmacy, Manchi Hill",exact name
+MHT CET,All India,"Matoshri Radha College Of D.Pharmacy, Virgaon",mhtcet:05480,S-18461,"Matoshri Radha College Of D.Pharmacy, Virgaon",exact name
+MHT CET,All India,"Mrs. Saraswati Wani College Of D. Pharmacy, At Ganegaon",mhtcet:05481,S-18491,"Mrs. Saraswati Wani College Of D. Pharmacy, At Ganegaon",exact name
+MHT CET,All India,Dr Ithape Institute Of D Pharmacy Sangamner,mhtcet:05482,,Dr Ithape Institute Of D Pharmacy Sangamner,exact name
+MHT CET,All India,"Aditya Institute of Pharmacy, Chalisgaon",mhtcet:05486,C-74661,"Aditya Institute of Pharmacy, Chalisgaon",exact name
+MHT CET,All India,"Shree Panchavati Education Society's Shrimati Narmadaben Popatlal Thakkar Institute of Pharmacy, Nashik",mhtcet:05488,,"Shree Panchavati Education Society's Shrimati Narmadaben Popatlal Thakkar Institute of Pharmacy, Nashik",exact name
+MHT CET,All India,"Shatabdi Institute of Pharmacy, Bamdod, Nandurbar",mhtcet:05491,,"Shatabdi Institute of Pharmacy, Bamdod, Nandurbar",exact name
+MHT CET,All India,"DK Auti College Of Pharmacy, A/P Taluka Parner, District Ahmednagar",mhtcet:05492,C-70885,"DK Auti College Of Pharmacy, A/P Taluka Parner, District Ahmednagar",exact name
+MHT CET,All India,Varad College of Pharmacy,mhtcet:05493,S-21761,Varad College of Pharmacy,exact name
+MHT CET,All India,"Swaddharak Vidhyarthi Sanstha's Dadasaheb Rawal Pharmacy College, (Mandal) Dondaicha",mhtcet:05495,,"Swaddharak Vidhyarthi Sanstha's Dadasaheb Rawal Pharmacy College, (Mandal) Dondaicha",exact name
+MHT CET,All India,"D.B. Patil College of Pharmacy, Parola",mhtcet:05500,,"D.B. Patil College of Pharmacy, Parola",exact name
+MHT CET,All India,"Indubai Bhadane Pratishthan's College of Pharmacy, Borkund, Dhule",mhtcet:05503,C-71808,"Indubai Bhadane Pratishthan's College of Pharmacy, Borkund, Dhule",exact name
+MHT CET,All India,"P. V. Belhekar College of Pharmacy, Bhanshiware",mhtcet:05507,C-74320,"P. V. Belhekar College of Pharmacy, Bhanshiware",exact name
+MHT CET,All India,"Hon. Tukaramsheth S. Baviskar Institute of Pharmaceutical Education & Research, Dahiwad, Shirpur",mhtcet:05514,C-71204,"Hon. Tukaramsheth S. Baviskar Institute of Pharmaceutical Education & Research, Dahiwad, Shirpur",exact name
+MHT CET,All India,Wani College of Pharmacy,mhtcet:05515,S-22065,Wani College of Pharmacy,exact name
+MHT CET,All India,Sakeshwar College of Pharmacy,mhtcet:05517,,Sakeshwar College of Pharmacy,exact name
+MHT CET,All India,Shri. Sai Samarth Pharmacy College & Research Centre,mhtcet:05518,C-76725,Shri. Sai Samarth Pharmacy College & Research Centre,exact name
+MHT CET,All India,Ashok College of Pharmacy,mhtcet:05519,C-75255,Ashok College of Pharmacy,exact name
+MHT CET,All India,OBVS Nikam College of Pharmacy,mhtcet:05520,,OBVS Nikam College of Pharmacy,exact name
+MHT CET,All India,Adsul College of Pharmacy,mhtcet:05522,,Adsul College of Pharmacy,exact name
+MHT CET,All India,"Loknete Appasaheb Rajale College of Pharmacy, Adinathnagar",mhtcet:05523,C-72116,"Loknete Appasaheb Rajale College of Pharmacy, Adinathnagar",exact name
+MHT CET,All India,MKD College of Pharmacy,mhtcet:05531,C-71262,MKD College of Pharmacy,exact name
+MHT CET,All India,Shinde Institute of Pharmacy & Research,mhtcet:05536,C-74674,Shinde Institute of Pharmacy & Research,exact name
+MHT CET,All India,Hon. Shri Shankarrao Takekar Institute of Pharmaceutical Sciences and Research,mhtcet:05538,C-74444,Hon. Shri Shankarrao Takekar Institute of Pharmaceutical Sciences and Research,exact name
+MHT CET,All India,"Shri. Laxmanrao Tryambakrao Nakade Pharmacy College, Dhorjalgaon-NE",mhtcet:05540,C-73943,"Shri. Laxmanrao Tryambakrao Nakade Pharmacy College, Dhorjalgaon-NE",exact name
+MHT CET,All India,"Trimurti Gramin Pharmacy College, Khadke",mhtcet:05541,C-74921,"Trimurti Gramin Pharmacy College, Khadke",exact name
+MHT CET,All India,"Matoshri College of Pharmacy, Mhasrul",mhtcet:05653,,"Matoshri College of Pharmacy, Mhasrul",exact name
+MHT CET,All India,Dr.Bhanudas Dere College of Pharmacy,mhtcet:05657,C-74980,Dr.Bhanudas Dere College of Pharmacy,exact name
+MHT CET,All India,G.D. Burkule Institute of Research & Education in Pharmaceutical Sciences,mhtcet:05658,,G.D. Burkule Institute of Research & Education in Pharmaceutical Sciences,exact name
+MHT CET,All India,"Shri Vile Parle Kelavani Mandal's College of Pharmacy, Shirpur",mhtcet:05664,,"Shri Vile Parle Kelavani Mandal's College of Pharmacy, Shirpur",exact name
+MHT CET,All India,"Biyani Pharmacy College, Bhusawal",mhtcet:05677,C-76515,"Biyani Pharmacy College, Bhusawal",exact name
+MHT CET,All India,"Bharati Vidyapeeth's College of Pharmacy, Kolhapur",mhtcet:06256,C-11091,"Bharati Vidyapeeth's College of Pharmacy, Kolhapur",exact name
+MHT CET,All India,"Rajgad Dnyanpeeth's College of Pharmacy, Bhor",mhtcet:06257,C-41335,"Rajgad Dnyanpeeth's College of Pharmacy, Bhor",exact name
+MHT CET,All India,"Siddhant College of Pharmacy, Sudumbre",mhtcet:06258,,"Siddhant College of Pharmacy, Sudumbre",exact name
+MHT CET,All India,"Shri Balasaheb Mane Shikshan Prasarak Mandal's Ashokrao Mane College of Pharmacy,Peth Vadgaon, Kolhapur",mhtcet:06355,,"Shri Balasaheb Mane Shikshan Prasarak Mandal's Ashokrao Mane College of Pharmacy,Peth Vadgaon, Kolhapur",exact name
+MHT CET,All India,"Tatyasaheb Kore College of Pharmacy, Warananagar",mhtcet:06356,C-11103,"Tatyasaheb Kore College of Pharmacy, Warananagar",exact name
+MHT CET,All India,"Sinhgad College of Pharmacy, Vadgaon, Pune",mhtcet:06358,,"Sinhgad College of Pharmacy, Vadgaon, Pune",exact name
+MHT CET,All India,"Vishal Institute of Pharmaceutical Education & Research, Ale, (Alephata), Dist. Pune",mhtcet:06361,,"Vishal Institute of Pharmaceutical Education & Research, Ale, (Alephata), Dist. Pune",exact name
+MHT CET,All India,"Sinhgad Technical Education Society, Smt. Kashibai Navale College of Pharmacy, Kondhwa,(Bk.), Pune",mhtcet:06362,,"Sinhgad Technical Education Society, Smt. Kashibai Navale College of Pharmacy, Kondhwa,(Bk.), Pune",exact name
+MHT CET,All India,"Sinhgad Institute of Pharmacy, Narhe(Ambegaon), Pune",mhtcet:06363,,"Sinhgad Institute of Pharmacy, Narhe(Ambegaon), Pune",exact name
+MHT CET,All India,"Progressive Education Society's Modern College of Pharmacy, Moshi, Pune",mhtcet:06364,,"Progressive Education Society's Modern College of Pharmacy, Moshi, Pune",exact name
+MHT CET,All India,"Shree Gajanan Maharaj Shikshan Prasarak Mandal Sharadchandra Pawar College of Pharmacy, At Dumbaarwadi (Otur)",mhtcet:06365,,"Shree Gajanan Maharaj Shikshan Prasarak Mandal Sharadchandra Pawar College of Pharmacy, At Dumbaarwadi (Otur)",exact name
+MHT CET,All India,"Rajarshi Shahu College of Pharmacy & Research, Tathawade, Pune",mhtcet:06367,,"Rajarshi Shahu College of Pharmacy & Research, Tathawade, Pune",exact name
+MHT CET,All India,"Shri Chatrapati Sambhaji Shikshan Sanstha's Sitabai Thite College of Pharmarcy, Shirur, (Ghodnadi). Pune",mhtcet:06368,,"Shri Chatrapati Sambhaji Shikshan Sanstha's Sitabai Thite College of Pharmarcy, Shirur, (Ghodnadi). Pune",exact name
+MHT CET,All India,"Rameshwar Maulee Pratishthan's Bhalchandra College of Pharmacy, Gorhe (KD), Pune",mhtcet:06369,,"Rameshwar Maulee Pratishthan's Bhalchandra College of Pharmacy, Gorhe (KD), Pune",exact name
+MHT CET,All India,"Progressive Education Society's Modern College of Pharmacy, Nigdi, Pune",mhtcet:06370,,"Progressive Education Society's Modern College of Pharmacy, Nigdi, Pune",exact name
+MHT CET,All India,"Dr. D.Y. Patil College of Pharmacy , Akurdi, Pune",mhtcet:06371,,"Dr. D.Y. Patil College of Pharmacy, Akurdi, Pune",exact name
+MHT CET,All India,"Poona District Education Association's Seth Govind Raghunath Sable College of Pharmacy , Saswad, Pune",mhtcet:06372,,"Poona District Education Association's Seth Govind Raghunath Sable College of Pharmacy, Saswad, Pune",exact name
+MHT CET,All India,"All India Shri Shivaji Memorial Society's College of Pharmacy, Pune",mhtcet:06376,C-41628,"All India Shri Shivaji Memorial Society's College of Pharmacy, Pune",exact name
+MHT CET,All India,"SVPM'S College of Pharmacy, Malegaon(BK) Baramati, Pune",mhtcet:06377,,"SVPM'S College of Pharmacy, Malegaon(BK) Baramati, Pune",exact name
+MHT CET,All India,"Sinhgad Technical Education Society's Sinhgad Institute of Pharmaceutical Sciences , Lonavala",mhtcet:06378,C-41581,"Sinhgad Technical Education Society's Sinhgad Institute of Pharmaceutical Sciences, Lonavala",exact name
+MHT CET,All India,"Marathwada Mitra Mandal's College of Pharmacy,Thergaon( Kalewadi) ,Pune",mhtcet:06380,C-41451,"Marathwada Mitra Mandal's College of Pharmacy,Thergaon( Kalewadi),Pune",exact name
+MHT CET,All India,"Abhinav Education Society, College of Pharmacy, Haveli, Pune",mhtcet:06381,,"Abhinav Education Society, College of Pharmacy, Haveli, Pune",exact name
+MHT CET,All India,"Rajamata Jijau Shiksan Prasark Mandal College of Pharmacy, Dudul Gaon, Pune",mhtcet:06382,,"Rajamata Jijau Shiksan Prasark Mandal College of Pharmacy, Dudul Gaon, Pune",exact name
+MHT CET,All India,"Kasturi Shikshan Sansthas College of Pharmacy, Shikrapur",mhtcet:06383,C-74655,"Kasturi Shikshan Sansthas College of Pharmacy, Shikrapur",exact name
+MHT CET,All India,"Genba Education Trust, Genba Sopanrao Moze College of Pharmacy, Wagholi",mhtcet:06384,,"Genba Education Trust, Genba Sopanrao Moze College of Pharmacy, Wagholi",exact name
+MHT CET,All India,"Poona District Education Association, Shankarrao Ursal College of Pharmaceutical Sciences & Research Centre, Kharadi, Tal: Haveli",mhtcet:06385,,"Poona District Education Association, Shankarrao Ursal College of Pharmaceutical Sciences & Research Centre, Kharadi, Tal: Haveli",exact name
+MHT CET,All India,"Jayawantrao Sawant College of Pharmacy & Research, Hadapsar, Pune",mhtcet:06387,,"Jayawantrao Sawant College of Pharmacy & Research, Hadapsar, Pune",exact name
+MHT CET,All India,"Shri Appasaheb Birnale College of Pharmacy, Sangli",mhtcet:06388,S-10797,"Shri Appasaheb Birnale College of Pharmacy, Sangli",exact name
+MHT CET,All India,"K.E. Socities. Rajarambapu College of Pharmacy, Kasegaon, Sangli",mhtcet:06389,,"K.E. Socities. Rajarambapu College of Pharmacy, Kasegaon, Sangli",exact name
+MHT CET,All India,"Meruling Shikshan Sansthas College of Pharmacy, Jawalwadi",mhtcet:06390,,"Meruling Shikshan Sansthas College of Pharmacy, Jawalwadi",exact name
+MHT CET,All India,"Gaurishankar Educational and Charitable Trust's Gourishankar Institute of Pharmaceutical & Education Research, Limb, Satara",mhtcet:06391,,"Gaurishankar Educational and Charitable Trust's Gourishankar Institute of Pharmaceutical & Education Research, Limb, Satara",exact name
+MHT CET,All India,"Samarth Education Trust Arvind Gavali college of Pharmacy, Satara",mhtcet:06393,,"Samarth Education Trust Arvind Gavali college of Pharmacy, Satara",exact name
+MHT CET,All India,"Shree Santkrupa College of Pharmacy, Ghogaon,Satara",mhtcet:06394,C-11047,"Shree Santkrupa College of Pharmacy, Ghogaon,Satara",exact name
+MHT CET,All India,"Gourishankar Education Society's Satara College of Pharmacy, Satara",mhtcet:06395,,"Gourishankar Education Society's Satara College of Pharmacy, Satara",exact name
+MHT CET,All India,"Swargeeya Sanjibhai Rupjibhai Memorial Trust S.S.R. College of Pharmacy, Silvassa",mhtcet:06396,,"Swargeeya Sanjibhai Rupjibhai Memorial Trust S.S.R. College of Pharmacy, Silvassa",exact name
+MHT CET,All India,"Shri. Vitthal Edu. & Research's College of Pharmacy, Gopalpur, Pandharpur",mhtcet:06397,,"Shri. Vitthal Edu. & Research's College of Pharmacy, Gopalpur, Pandharpur",exact name
+MHT CET,All India,"Shikshan & Krishi Vikas Pratishtan's Sahyadri College of Pharmacy, Methavade, Ta.:Sangola, Dist.: Solapur",mhtcet:06398,,"Shikshan & Krishi Vikas Pratishtan's Sahyadri College of Pharmacy, Methavade, Ta.:Sangola, Dist.: Solapur",exact name
+MHT CET,All India,"Shikshan Prasarak Mandal's College of Pharmacy, Akluj",mhtcet:06399,S-15170,"Shikshan Prasarak Mandal's College of Pharmacy, Akluj",exact name
+MHT CET,All India,"D.S.T.S.Mandal's College of Pharmacy, Solapur",mhtcet:06400,,"D.S.T.S.Mandal's College of Pharmacy, Solapur",exact name
+MHT CET,All India,Dr. J. J. Magdum Charitable Trust's Dr. J.J. Magdum Pharmacy College,mhtcet:06483,S-10799,Dr. J. J. Magdum Charitable Trust's Dr. J.J. Magdum Pharmacy College,exact name
+MHT CET,All India,Mayani Bhag Shikshan Prasark Mandal's College Of Pharmacy (D.Pharm.) Mayani Tal-Khatav Dist-Satara,mhtcet:06488,S-1953,Mayani Bhag Shikshan Prasark Mandal's College Of Pharmacy (D.Pharm.) Mayani Tal-Khatav Dist-Satara,exact name
+MHT CET,All India,"Shri Y.S.P.Mandal's Vasantidevi Patil Institute of Pharmacy , Kodoli, Dist.Kolhapur",mhtcet:06491,S-2187,"Shri Y.S.P.Mandal's Vasantidevi Patil Institute of Pharmacy, Kodoli, Dist.Kolhapur",exact name
+MHT CET,All India,"Shri Dhanlaxmi Foundation, Karad's Late Adv. Dadasaheb Chavan Memorial Institute of Pharmacy, Malwadi-Masur",mhtcet:06501,S-2153,"Shri Dhanlaxmi Foundation, Karad's Late Adv. Dadasaheb Chavan Memorial Institute of Pharmacy, Malwadi-Masur",exact name
+MHT CET,All India,"Shree Ambabai Talim Sanstha's Diploma In Pharmacy ,Wanlesswadi, Miraj, Sangli",mhtcet:06503,S-2117,"Shree Ambabai Talim Sanstha's Diploma In Pharmacy,Wanlesswadi, Miraj, Sangli",exact name
+MHT CET,All India,"Yashoda Shikshan Prasarak mandal's Sojar College of Pharmacy, Khandvi, Barshi, Solapur",mhtcet:06504,S-10807,"Yashoda Shikshan Prasarak mandal's Sojar College of Pharmacy, Khandvi, Barshi, Solapur",exact name
+MHT CET,All India,Walwa Taluka Education Societys S D Patil Institute of Pharmacy Urun Islampur,mhtcet:06509,,Walwa Taluka Education Societys S D Patil Institute of Pharmacy Urun Islampur,exact name
+MHT CET,All India,"Shriram Shikshan Sanstha's College of Pharmacy, Paniv, Malshiras, Dist. Solapur",mhtcet:06510,S-10811,"Shriram Shikshan Sanstha's College of Pharmacy, Paniv, Malshiras, Dist. Solapur",exact name
+MHT CET,All India,"Krishna Charitable Trust's Krishna College of Pharmacy, Malkapur, Karad.",mhtcet:06516,,"Krishna Charitable Trust's Krishna College of Pharmacy, Malkapur, Karad.",exact name
+MHT CET,All India,"Sant Gajanan Maharaj College of Pharmacy, Gadhinglaj",mhtcet:06616,C-11194,"Sant Gajanan Maharaj College of Pharmacy, Gadhinglaj",exact name
+MHT CET,All India,"Adarsh College of Pharmacy, Vita Dist. Sangli",mhtcet:06820,C-48661,"Adarsh College of Pharmacy, Vita Dist. Sangli",exact name
+MHT CET,All India,"Shri.Jain Vidyaparasark Mandal's Rasiklal M. Dhariwal Institute of Pharmceutical Education & Research, Pune.",mhtcet:06823,C-50791,"Shri.Jain Vidyaparasark Mandal's Rasiklal M. Dhariwal Institute of Pharmceutical Education & Research, Pune.",exact name
+MHT CET,All India,"Womens College of Pharmacy,Peth Vadgaon, Tq - Hatkanangale",mhtcet:06829,C-61655,"Womens College of Pharmacy,Peth Vadgaon, Tq - Hatkanangale",exact name
+MHT CET,All India,"Dattakala College of Pharmacy, Chincholi, Daund",mhtcet:06833,C-49797,"Dattakala College of Pharmacy, Chincholi, Daund",exact name
+MHT CET,All India,"Gandhi Natha Rangji College of Diploma Pharmacy, Solapur",mhtcet:06835,S-14583,"Gandhi Natha Rangji College of Diploma Pharmacy, Solapur",exact name
+MHT CET,All India,"Loknete Shri. Dadapatil Pharate College of Pharmacy, At Post Manadavgan Pharata, Tal.Shirur, Dist. Pune",mhtcet:06879,C-52684,"Loknete Shri. Dadapatil Pharate College of Pharmacy, At Post Manadavgan Pharata, Tal.Shirur, Dist. Pune",exact name
+MHT CET,All India,"Nootan College of Pharmacy, Kavathe-mahankal, Sangli",mhtcet:06886,C-75362,"Nootan College of Pharmacy, Kavathe-mahankal, Sangli",exact name
+MHT CET,All India,"Teerthankar Education Society's Dr. Shivajirao Kadam College of B.Pharmacy, Kasbe Digraj Sangli",mhtcet:06890,S-17261,"Teerthankar Education Society's Dr. Shivajirao Kadam College of B.Pharmacy, Kasbe Digraj Sangli",exact name
+MHT CET,All India,"Eklavya College of Pharmacy, Tasgaon , Sangli",mhtcet:06891,S-16085,"Eklavya College of Pharmacy, Tasgaon, Sangli",exact name
+MHT CET,All India,"Sant Dnyaneshwar Shikshan Sanstha, Annasaheb Dange College of B.Pharmacy, Ashta, Sangli",mhtcet:06893,,"Sant Dnyaneshwar Shikshan Sanstha, Annasaheb Dange College of B.Pharmacy, Ashta, Sangli",exact name
+MHT CET,All India,"Yashwant Redekar College Of Pharmacy B. Pharm. And D. Pharm., Nesari",mhtcet:06900,C-61697,"Yashwant Redekar College Of Pharmacy B. Pharm. And D. Pharm., Nesari",exact name
+MHT CET,All India,Indrayani Vidya Mandir's Krishnarao Bhegade Institute of Pharamaceutical Education & Research,mhtcet:06902,C-58517,Indrayani Vidya Mandir's Krishnarao Bhegade Institute of Pharamaceutical Education & Research,exact name
+MHT CET,All India,"Anandi Pharmacy College, Kalambe Tarf Kale",mhtcet:06904,C-60012,"Anandi Pharmacy College, Kalambe Tarf Kale",exact name
+MHT CET,All India,"Navsahyadri Institute of Pharmacy, Naigaon( Nasarapur), Pune",mhtcet:06905,C-58820,"Navsahyadri Institute of Pharmacy, Naigaon( Nasarapur), Pune",exact name
+MHT CET,All India,"Delight College of Pharmacy, Koregaon Bhima",mhtcet:06906,C-61606,"Delight College of Pharmacy, Koregaon Bhima",exact name
+MHT CET,All India,"Sarogini College of Pharmacy, Kolhapur",mhtcet:06907,,"Sarogini College of Pharmacy, Kolhapur",exact name
+MHT CET,All India,"Ashokrao Mane Institute of Pharmaceutical Science and Research, Save",mhtcet:06908,,"Ashokrao Mane Institute of Pharmaceutical Science and Research, Save",exact name
+MHT CET,All India,"Y.D. Mane Institute of Pharmacy, Kagal, Kolhapur",mhtcet:06909,S-16886,"Y.D. Mane Institute of Pharmacy, Kagal, Kolhapur",exact name
+MHT CET,All India,"Samarth Institute of Pharmacy, Belhe , Junnar",mhtcet:06910,C-62154,"Samarth Institute of Pharmacy, Belhe, Junnar",exact name
+MHT CET,All India,"Dattakala Institute of Pharmaceutical Science and Research, Swami Chincholi, Daund, Pune",mhtcet:06914,C-60003,"Dattakala Institute of Pharmaceutical Science and Research, Swami Chincholi, Daund, Pune",exact name
+MHT CET,All India,"DNYANVILAS COLLEGE OF PHARMACY, DUDULGAON TAl HAVELI DIST PUNE",mhtcet:06915,C-59834,"DNYANVILAS COLLEGE OF PHARMACY, DUDULGAON TAl HAVELI DIST PUNE",exact name
+MHT CET,All India,"Padmini College of Pharmacy, Atpadi, Sangli",mhtcet:06923,,"Padmini College of Pharmacy, Atpadi, Sangli",exact name
+MHT CET,All India,S.S.P Shikshan Sansthas Siddhi College Of Pharmacy,mhtcet:06927,C-61609,S.S.P Shikshan Sansthas Siddhi College Of Pharmacy,exact name
+MHT CET,All India,"Delonix Society's Baramati College Of Pharmacy, Barhanpur",mhtcet:06930,C-61604,"Delonix Society's Baramati College Of Pharmacy, Barhanpur",exact name
+MHT CET,All India,"Samarth College Of Pharmacy, A/P Belhe, Bangarwadi",mhtcet:06931,,"Samarth College Of Pharmacy, A/P Belhe, Bangarwadi",exact name
+MHT CET,All India,Dr Bapuji Salunkhe Institute Of Pharmacy Miraj,mhtcet:06932,,Dr Bapuji Salunkhe Institute Of Pharmacy Miraj,exact name
+MHT CET,All India,Pune District Education Associations College Of Pharmacy Hadapsar Pune,mhtcet:06934,,Pune District Education Associations College Of Pharmacy Hadapsar Pune,exact name
+MHT CET,All India,"Lokmangal College Of Pharmacy, Wadala",mhtcet:06935,,"Lokmangal College Of Pharmacy, Wadala",exact name
+MHT CET,All India,Krishna Foundations Jaywant Institute Of Pharmacy Wathar Tal Karad.,mhtcet:06936,C-74667,Krishna Foundations Jaywant Institute Of Pharmacy Wathar Tal Karad.,exact name
+MHT CET,All India,"Fabtech College Of Pharmacy, Sangola",mhtcet:06937,C-61611,"Fabtech College Of Pharmacy, Sangola",exact name
+MHT CET,All India,"School of Pharmacy and Research Centre, Baramati",mhtcet:06942,C-62859,"School of Pharmacy and Research Centre, Baramati",exact name
+MHT CET,All India,"Vidya Niketan College Of Pharmacy, Lakhewadi",mhtcet:06943,,"Vidya Niketan College Of Pharmacy, Lakhewadi",exact name
+MHT CET,All India,Mandesh Institute Of Pharmaceutical Science And Research Centre Mhaswad,mhtcet:06951,C-64322,Mandesh Institute Of Pharmaceutical Science And Research Centre Mhaswad,exact name
+MHT CET,All India,Mahadev Kanchan College Of Pharmaceutical Education And Research,mhtcet:06952,C-62454,Mahadev Kanchan College Of Pharmaceutical Education And Research,exact name
+MHT CET,All India,"Shri Ganpati Institute of Pharmaceutical Sciences and Research, Tembhurni",mhtcet:06954,C-67066,"Shri Ganpati Institute of Pharmaceutical Sciences and Research, Tembhurni",exact name
+MHT CET,All India,Trinity College Of Pharmacy Pune,mhtcet:06956,C-61356,Trinity College Of Pharmacy Pune,exact name
+MHT CET,All India,"Ashokrao Mane Institute Of Pharmacy Ambap, Hatkanangle",mhtcet:06957,C-61688,"Ashokrao Mane Institute Of Pharmacy Ambap, Hatkanangle",exact name
+MHT CET,All India,"Genesis Institute Of Pharmacy, Radhanagari",mhtcet:06958,S-19013,"Genesis Institute Of Pharmacy, Radhanagari",exact name
+MHT CET,All India,"Lokmanya Tilak Institute of Pharmaceutical Sciences, Pune",mhtcet:06961,,"Lokmanya Tilak Institute of Pharmaceutical Sciences, Pune",exact name
+MHT CET,All India,"Late Laxmibai Phadtare College of Pharmacy, Kalamb",mhtcet:06962,,"Late Laxmibai Phadtare College of Pharmacy, Kalamb",exact name
+MHT CET,All India,"Amepurva Forum's Nirant Institute of Pharmacy. Boramani, Solapur",mhtcet:06964,C-73278,"Amepurva Forum's Nirant Institute of Pharmacy. Boramani, Solapur",exact name
+MHT CET,All India,"Shivraj College of Pharmacy, Gadhinglaj",mhtcet:06965,C-76674,"Shivraj College of Pharmacy, Gadhinglaj",exact name
+MHT CET,All India,Jaihind College of Pharmacy,mhtcet:06980,C-70598,Jaihind College of Pharmacy,exact name
+MHT CET,All India,Vitthal Pratishthan College of Pharmacy,mhtcet:06981,C-70639,Vitthal Pratishthan College of Pharmacy,exact name
+MHT CET,All India,"New College of Pharmacy, Kolhapur",mhtcet:06982,C-70848,"New College of Pharmacy, Kolhapur",exact name
+MHT CET,All India,"VPS College of Pharmacy, Waksai, Lonavala",mhtcet:06985,,"VPS College of Pharmacy, Waksai, Lonavala",exact name
+MHT CET,All India,"Radhabai Shinde College of Pharmacy, Bhadgaon, Kolhapur",mhtcet:06988,C-72847,"Radhabai Shinde College of Pharmacy, Bhadgaon, Kolhapur",exact name
+MHT CET,All India,"SEF’s Suryadatta College of Pharmacy, Healthcare, & Research (SCPHR), Bavdhan, Pune",mhtcet:06989,,"SEF’s Suryadatta College of Pharmacy, Healthcare, & Research (SCPHR), Bavdhan, Pune",exact name
+MHT CET,All India,Chetana College of Pharmacy,mhtcet:16103,,Chetana College of Pharmacy,exact name
+MHT CET,All India,"Bharati Vidyapeeth College of Pharmacy, Palus",mhtcet:16104,C-70636,"Bharati Vidyapeeth College of Pharmacy, Palus",exact name
+MHT CET,All India,"YSPM's Yashoda College of Pharmacy, Satara",mhtcet:16107,C-73325,"YSPM's Yashoda College of Pharmacy, Satara",exact name
+MHT CET,All India,Dalit Mitra Kadam Guruji College of Pharmacy,mhtcet:16109,,Dalit Mitra Kadam Guruji College of Pharmacy,exact name
+MHT CET,All India,"S.B. Patil College of Pharmacy, Indapur",mhtcet:16110,,"S.B. Patil College of Pharmacy, Indapur",exact name
+MHT CET,All India,"Rajmata Ahilyadevi Charitable Foundation, SVS College of Pharmaceutical Education & Research, Tembhurni, Tal.Mandha District Solapur",mhtcet:16111,,"Rajmata Ahilyadevi Charitable Foundation, SVS College of Pharmaceutical Education & Research, Tembhurni, Tal.Mandha District Solapur",exact name
+MHT CET,All India,"Dr. Ashok Gujar Institute of Pharmacy, Vidyanagar Extn. Banawadi, Tal-Karad Dist-Satata",mhtcet:16112,C-70491,"Dr. Ashok Gujar Institute of Pharmacy, Vidyanagar Extn. Banawadi, Tal-Karad Dist-Satata",exact name
+MHT CET,All India,Late Shree Fakirbhai Pansare Education Foundation College of Pharmacy,mhtcet:16116,C-70624,Late Shree Fakirbhai Pansare Education Foundation College of Pharmacy,exact name
+MHT CET,All India,Dr.B.B.Khaladkar College of Pharmacy,mhtcet:16335,C-73957,Dr.B.B.Khaladkar College of Pharmacy,exact name
+MHT CET,All India,"Chandrabhaga College of Pharmacy,Katphal,Baramati",mhtcet:16336,,"Chandrabhaga College of Pharmacy,Katphal,Baramati",exact name
+MHT CET,All India,"Anekant Education Society's College of Pharmacy, Baramati",mhtcet:16337,C-73457,"Anekant Education Society's College of Pharmacy, Baramati",exact name
+MHT CET,All India,Priyadarshani Institute of Pharmaceutical Science & Research,mhtcet:16338,,Priyadarshani Institute of Pharmaceutical Science & Research,exact name
+MHT CET,All India,"Jayawant Institute of Pharmaceutical Sciences & Research, Bavdhan, Pune",mhtcet:16339,,"Jayawant Institute of Pharmaceutical Sciences & Research, Bavdhan, Pune",exact name
+MHT CET,All India,"Phaltan Education Soc.,Pharmacy College & Research Centre, Phaltan",mhtcet:16340,,"Phaltan Education Soc.,Pharmacy College & Research Centre, Phaltan",exact name
+MHT CET,All India,"SNBP College of Pharmacy, Chikhali, Pune",mhtcet:16341,C-73244,"SNBP College of Pharmacy, Chikhali, Pune",exact name
+MHT CET,All India,Shri Dhanaji Shelke College of Pharmacy,mhtcet:16343,C-73956,Shri Dhanaji Shelke College of Pharmacy,exact name
+MHT CET,All India,Karmayogi Institute of Pharmacy,mhtcet:16347,C-73810,Karmayogi Institute of Pharmacy,exact name
+MHT CET,All India,"P.R. Patil College of Architecture, Amravati",mhtcet:1289,C-43226,"P.R. Patil College of Architecture, Amravati",exact name
 MHT CET,Home University,"P.R. Patil College of Architecture, Amravati",mhtcet:1289,C-43226,"P.R. Patil College of Architecture, Amravati",exact name
 MHT CET,Other than Home University,"P.R. Patil College of Architecture, Amravati",mhtcet:1289,C-43226,"P.R. Patil College of Architecture, Amravati",exact name
+MHT CET,Any,"P.R. Patil College of Architecture, Amravati",mhtcet:1289,C-43226,"P.R. Patil College of Architecture, Amravati",exact name
+MHT CET,All India,"Sipna School of Planning and Architecture, Amravati",mhtcet:1298,C-61657,"Sipna School of Planning and Architecture, Amravati",exact name
 MHT CET,Home University,"Sipna School of Planning and Architecture, Amravati",mhtcet:1298,C-61657,"Sipna School of Planning and Architecture, Amravati",exact name
 MHT CET,Other than Home University,"Sipna School of Planning and Architecture, Amravati",mhtcet:1298,C-61657,"Sipna School of Planning and Architecture, Amravati",exact name
+MHT CET,Any,"Sipna School of Planning and Architecture, Amravati",mhtcet:1298,C-61657,"Sipna School of Planning and Architecture, Amravati",exact name
+MHT CET,All India,"Dayanand College of Architecture, Latur",mhtcet:2599,C-60988,"Dayanand College of Architecture, Latur",exact name
 MHT CET,Home University,"Dayanand College of Architecture, Latur",mhtcet:2599,C-60988,"Dayanand College of Architecture, Latur",exact name
 MHT CET,Other than Home University,"Dayanand College of Architecture, Latur",mhtcet:2599,C-60988,"Dayanand College of Architecture, Latur",exact name
 MHT CET,Home University,"Rachna Sansad Academy Of Architecture,Mumbai",mhtcet:3018,,"Rachna Sansad Academy Of Architecture,Mumbai",exact name
 MHT CET,Other than Home University,"Rachna Sansad Academy Of Architecture,Mumbai",mhtcet:3018,,"Rachna Sansad Academy Of Architecture,Mumbai",exact name
+MHT CET,Any,"Rachna Sansad Academy Of Architecture,Mumbai",mhtcet:3018,,"Rachna Sansad Academy Of Architecture,Mumbai",exact name
+MHT CET,All India,"Rachna Sansad Academy Of Architecture,Mumbai",mhtcet:3018,,"Rachna Sansad Academy Of Architecture,Mumbai",exact name
 MHT CET,Home University,"Sir J. J. College of Architecture, Mumbai",mhtcet:3019,C-34173,"Sir J. J. College of Architecture, Mumbai",exact name
 MHT CET,Other than Home University,"Sir J. J. College of Architecture, Mumbai",mhtcet:3019,C-34173,"Sir J. J. College of Architecture, Mumbai",exact name
+MHT CET,Any,"Sir J. J. College of Architecture, Mumbai",mhtcet:3019,C-34173,"Sir J. J. College of Architecture, Mumbai",exact name
+MHT CET,All India,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",mhtcet:3244,,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",exact name
 MHT CET,Home University,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",mhtcet:3244,,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",exact name
 MHT CET,Other than Home University,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",mhtcet:3244,,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",exact name
+MHT CET,Any,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",mhtcet:3244,,"Bharati Vidyapeeth's College of Architecture, Belapur, Navi Mumbai",exact name
+MHT CET,All India,"Mahatma Education Society's Pillais College of Architecture, New Panvel",mhtcet:3245,,"Mahatma Education Society's Pillais College of Architecture, New Panvel",exact name
 MHT CET,Any,"Mahatma Education Society's Pillais College of Architecture, New Panvel",mhtcet:3245,,"Mahatma Education Society's Pillais College of Architecture, New Panvel",exact name
+MHT CET,All India,"Rizvi College of Architecture,Bandra(W), Mumbai",mhtcet:3246,,"Rizvi College of Architecture,Bandra(W), Mumbai",exact name
 MHT CET,Home University,"Rizvi College of Architecture,Bandra(W), Mumbai",mhtcet:3246,,"Rizvi College of Architecture,Bandra(W), Mumbai",exact name
 MHT CET,Any,"Rizvi College of Architecture,Bandra(W), Mumbai",mhtcet:3246,,"Rizvi College of Architecture,Bandra(W), Mumbai",exact name
 MHT CET,Other than Home University,"Rizvi College of Architecture,Bandra(W), Mumbai",mhtcet:3246,,"Rizvi College of Architecture,Bandra(W), Mumbai",exact name
+MHT CET,All India,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",mhtcet:3247,C-33517,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",exact name
 MHT CET,Home University,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",mhtcet:3247,C-33517,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",exact name
 MHT CET,Other than Home University,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",mhtcet:3247,C-33517,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",exact name
+MHT CET,Any,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",mhtcet:3247,C-33517,"Kamla Raheja Vidhyanidhi Institute for Architecture and Environmental Studies, Mumbai",exact name
+MHT CET,All India,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",mhtcet:3248,,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",exact name
 MHT CET,Home University,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",mhtcet:3248,,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",exact name
 MHT CET,Other than Home University,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",mhtcet:3248,,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",exact name
+MHT CET,Any,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",mhtcet:3248,,"Late Baliram Hiray S.S. Trust's Dr.Baliram Hiray College of Architecture, Mumbai",exact name
+MHT CET,All India,"Indian Education Society's College of Architecture, Mumbai",mhtcet:3249,C-33789,"Indian Education Society's College of Architecture, Mumbai",exact name
 MHT CET,Home University,"Indian Education Society's College of Architecture, Mumbai",mhtcet:3249,C-33789,"Indian Education Society's College of Architecture, Mumbai",exact name
 MHT CET,Other than Home University,"Indian Education Society's College of Architecture, Mumbai",mhtcet:3249,C-33789,"Indian Education Society's College of Architecture, Mumbai",exact name
+MHT CET,Any,"Indian Education Society's College of Architecture, Mumbai",mhtcet:3249,C-33789,"Indian Education Society's College of Architecture, Mumbai",exact name
+MHT CET,All India,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",mhtcet:3251,,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",exact name
 MHT CET,Home University,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",mhtcet:3251,,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",exact name
 MHT CET,Other than Home University,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",mhtcet:3251,,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",exact name
+MHT CET,Any,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",mhtcet:3251,,"L.S. Raheja School of Architecture, Bandra(E), Mumbai",exact name
+MHT CET,All India,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",mhtcet:3427,C-48371,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",exact name
 MHT CET,Home University,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",mhtcet:3427,C-48371,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",exact name
-MHT CET,Any,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",mhtcet:3427,C-48371,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",exact name
 MHT CET,Other than Home University,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",mhtcet:3427,C-48371,"Mahatma Education Society's Pillai's HOC College of Architecture, Rasayani",exact name
+MHT CET,All India,"St.Wilfreds Institute of Architecture, Panvel",mhtcet:3450,,"St.Wilfreds Institute of Architecture, Panvel",exact name
 MHT CET,Home University,"St.Wilfreds Institute of Architecture, Panvel",mhtcet:3450,,"St.Wilfreds Institute of Architecture, Panvel",exact name
 MHT CET,Other than Home University,"St.Wilfreds Institute of Architecture, Panvel",mhtcet:3450,,"St.Wilfreds Institute of Architecture, Panvel",exact name
+MHT CET,Any,"St.Wilfreds Institute of Architecture, Panvel",mhtcet:3450,,"St.Wilfreds Institute of Architecture, Panvel",exact name
+MHT CET,All India,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",mhtcet:3451,,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",exact name
 MHT CET,Home University,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",mhtcet:3451,,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",exact name
 MHT CET,Any,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",mhtcet:3451,,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",exact name
 MHT CET,Other than Home University,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",mhtcet:3451,,"Lokmanya Tilak Institute of Architecture and Design Studies, Kopar Khairane, Navi Mumbai.",exact name
+MHT CET,All India,"Aditya College of Architecture, Borivali (W), Mumbai",mhtcet:3468,C-48541,"Aditya College of Architecture, Borivali (W), Mumbai",exact name
 MHT CET,Home University,"Aditya College of Architecture, Borivali (W), Mumbai",mhtcet:3468,C-48541,"Aditya College of Architecture, Borivali (W), Mumbai",exact name
 MHT CET,Any,"Aditya College of Architecture, Borivali (W), Mumbai",mhtcet:3468,C-48541,"Aditya College of Architecture, Borivali (W), Mumbai",exact name
 MHT CET,Other than Home University,"Aditya College of Architecture, Borivali (W), Mumbai",mhtcet:3468,C-48541,"Aditya College of Architecture, Borivali (W), Mumbai",exact name
+MHT CET,All India,"Thakur School of Architecture and Planning, Kandivali",mhtcet:3472,C-50312,"Thakur School of Architecture and Planning, Kandivali",exact name
 MHT CET,Any,"Thakur School of Architecture and Planning, Kandivali",mhtcet:3472,C-50312,"Thakur School of Architecture and Planning, Kandivali",exact name
+MHT CET,All India,"CTES College of Architecture, Chembur, Mumbai.",mhtcet:3478,,"CTES College of Architecture, Chembur, Mumbai.",exact name
 MHT CET,Home University,"CTES College of Architecture, Chembur, Mumbai.",mhtcet:3478,,"CTES College of Architecture, Chembur, Mumbai.",exact name
 MHT CET,Other than Home University,"CTES College of Architecture, Chembur, Mumbai.",mhtcet:3478,,"CTES College of Architecture, Chembur, Mumbai.",exact name
+MHT CET,Any,"CTES College of Architecture, Chembur, Mumbai.",mhtcet:3478,,"CTES College of Architecture, Chembur, Mumbai.",exact name
+MHT CET,All India,"Vishwaniketan College of Architecture, Art & Design, Khalapur",mhtcet:3483,C-55803,"Vishwaniketan College of Architecture, Art & Design, Khalapur",exact name
 MHT CET,Home University,"Vishwaniketan College of Architecture, Art & Design, Khalapur",mhtcet:3483,C-55803,"Vishwaniketan College of Architecture, Art & Design, Khalapur",exact name
 MHT CET,Other than Home University,"Vishwaniketan College of Architecture, Art & Design, Khalapur",mhtcet:3483,C-55803,"Vishwaniketan College of Architecture, Art & Design, Khalapur",exact name
+MHT CET,All India,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",mhtcet:3484,C-55804,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",exact name
 MHT CET,Home University,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",mhtcet:3484,C-55804,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",exact name
 MHT CET,Any,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",mhtcet:3484,C-55804,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",exact name
 MHT CET,Other than Home University,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",mhtcet:3484,C-55804,"Smt. K. L. Tiwari College of Architecture, Mira Road, Dist. Thane",exact name
+MHT CET,All India,"School of Environment and Architecture, Borivali",mhtcet:3488,C-58655,"School of Environment and Architecture, Borivali",exact name
 MHT CET,Home University,"School of Environment and Architecture, Borivali",mhtcet:3488,C-58655,"School of Environment and Architecture, Borivali",exact name
 MHT CET,Other than Home University,"School of Environment and Architecture, Borivali",mhtcet:3488,C-58655,"School of Environment and Architecture, Borivali",exact name
+MHT CET,Any,"School of Environment and Architecture, Borivali",mhtcet:3488,C-58655,"School of Environment and Architecture, Borivali",exact name
+MHT CET,All India,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",mhtcet:3495,C-59918,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",exact name
 MHT CET,Home University,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",mhtcet:3495,C-59918,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",exact name
 MHT CET,Other than Home University,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",mhtcet:3495,C-59918,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",exact name
+MHT CET,Any,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",mhtcet:3495,C-59918,"Vasantdada Patil Pratishthan's Manohar Phalke College of Architecture, Sion-Chunabhatti, Mumbai",exact name
+MHT CET,All India,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",mhtcet:3496,C-60018,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",exact name
 MHT CET,Home University,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",mhtcet:3496,C-60018,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",exact name
 MHT CET,Any,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",mhtcet:3496,C-60018,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",exact name
 MHT CET,Other than Home University,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",mhtcet:3496,C-60018,"Vivekanand Education Society's College of Architecture, Chembur, Mumbai",exact name
+MHT CET,All India,"VIVA School of Architecture, Virar",mhtcet:3516,C-45237,"VIVA School of Architecture, Virar",exact name
 MHT CET,Home University,"VIVA School of Architecture, Virar",mhtcet:3516,C-45237,"VIVA School of Architecture, Virar",exact name
 MHT CET,Other than Home University,"VIVA School of Architecture, Virar",mhtcet:3516,C-45237,"VIVA School of Architecture, Virar",exact name
+MHT CET,Any,"VIVA School of Architecture, Virar",mhtcet:3516,C-45237,"VIVA School of Architecture, Virar",exact name
+MHT CET,All India,Anjuman-I-Islam's Kalsekar Technical Campus,mhtcet:3727,,Anjuman-I-Islam's Kalsekar Technical Campus,exact name
 MHT CET,Home University,Anjuman-I-Islam's Kalsekar Technical Campus,mhtcet:3727,,Anjuman-I-Islam's Kalsekar Technical Campus,exact name
 MHT CET,Any,Anjuman-I-Islam's Kalsekar Technical Campus,mhtcet:3727,,Anjuman-I-Islam's Kalsekar Technical Campus,exact name
 MHT CET,Other than Home University,Anjuman-I-Islam's Kalsekar Technical Campus,mhtcet:3727,,Anjuman-I-Islam's Kalsekar Technical Campus,exact name
+MHT CET,All India,"Smt. Manoramabai Mundle College of Architecture, Nagpur",mhtcet:4214,C-59381,"Smt. Manoramabai Mundle College of Architecture, Nagpur",exact name
+MHT CET,Home University,"Smt. Manoramabai Mundle College of Architecture, Nagpur",mhtcet:4214,C-59381,"Smt. Manoramabai Mundle College of Architecture, Nagpur",exact name
+MHT CET,Other than Home University,"Smt. Manoramabai Mundle College of Architecture, Nagpur",mhtcet:4214,C-59381,"Smt. Manoramabai Mundle College of Architecture, Nagpur",exact name
+MHT CET,Any,"Smt. Manoramabai Mundle College of Architecture, Nagpur",mhtcet:4214,C-59381,"Smt. Manoramabai Mundle College of Architecture, Nagpur",exact name
+MHT CET,All India,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",mhtcet:4216,,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",exact name
 MHT CET,Home University,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",mhtcet:4216,,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",exact name
 MHT CET,Any,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",mhtcet:4216,,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",exact name
 MHT CET,Other than Home University,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",mhtcet:4216,,"Lokmanya Tilak Jankalyan Shikshan Sanths's Priyadarshani Institute of Architecture and Design Studies, N",exact name
+MHT CET,All India,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",mhtcet:4218,,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",exact name
 MHT CET,Home University,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",mhtcet:4218,,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",exact name
 MHT CET,Other than Home University,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",mhtcet:4218,,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",exact name
+MHT CET,Any,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",mhtcet:4218,,"Swa. Jagannath Jattewar Shikshan Sanstha's, IDEAS- Institute of Design Education & Architectural studies",exact name
 MHT CET,Home University,"VBSS's, Tulsiramji Gaikwad - Patil College of Architecture, Nagpur.",mhtcet:4635,,"VBSS's, Tulsiramji Gaikwad - Patil College of Architecture, Nagpur.",exact name
 MHT CET,Other than Home University,"VBSS's, Tulsiramji Gaikwad - Patil College of Architecture, Nagpur.",mhtcet:4635,,"VBSS's, Tulsiramji Gaikwad - Patil College of Architecture, Nagpur.",exact name
+MHT CET,All India,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",mhtcet:5158,,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",exact name
 MHT CET,Home University,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",mhtcet:5158,,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",exact name
 MHT CET,Other than Home University,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",mhtcet:5158,,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",exact name
+MHT CET,Any,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",mhtcet:5158,,"Maratha Vidya Prasarak Samaj's Sharadchandraji Pawar College of Architecture, Nashik.",exact name
+MHT CET,All India,"MET's School of Architecture & Interior Design, Govardhan, Nashik",mhtcet:5445,C-58896,"MET's School of Architecture & Interior Design, Govardhan, Nashik",exact name
 MHT CET,Home University,"MET's School of Architecture & Interior Design, Govardhan, Nashik",mhtcet:5445,C-58896,"MET's School of Architecture & Interior Design, Govardhan, Nashik",exact name
 MHT CET,Other than Home University,"MET's School of Architecture & Interior Design, Govardhan, Nashik",mhtcet:5445,C-58896,"MET's School of Architecture & Interior Design, Govardhan, Nashik",exact name
+MHT CET,Any,"MET's School of Architecture & Interior Design, Govardhan, Nashik",mhtcet:5445,C-58896,"MET's School of Architecture & Interior Design, Govardhan, Nashik",exact name
+MHT CET,All India,"Ramesh Phirodia College of Architecture, Ahmednagar",mhtcet:5457,C-58822,"Ramesh Phirodia College of Architecture, Ahmednagar",exact name
 MHT CET,Home University,"Ramesh Phirodia College of Architecture, Ahmednagar",mhtcet:5457,C-58822,"Ramesh Phirodia College of Architecture, Ahmednagar",exact name
 MHT CET,Other than Home University,"Ramesh Phirodia College of Architecture, Ahmednagar",mhtcet:5457,C-58822,"Ramesh Phirodia College of Architecture, Ahmednagar",exact name
+MHT CET,Any,"Ramesh Phirodia College of Architecture, Ahmednagar",mhtcet:5457,C-58822,"Ramesh Phirodia College of Architecture, Ahmednagar",exact name
 MHT CET,Home University,Adsul Architecture College,mhtcet:5673,,Adsul Architecture College,exact name
 MHT CET,Other than Home University,Adsul Architecture College,mhtcet:5673,,Adsul Architecture College,exact name
 MHT CET,Home University,"B.K.P.S. College of Architecture, Pune",mhtcet:6009,C-35439,"B.K.P.S. College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"B.K.P.S. College of Architecture, Pune",mhtcet:6009,C-35439,"B.K.P.S. College of Architecture, Pune",exact name
+MHT CET,Any,"B.K.P.S. College of Architecture, Pune",mhtcet:6009,C-35439,"B.K.P.S. College of Architecture, Pune",exact name
+MHT CET,All India,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",mhtcet:6245,,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",exact name
 MHT CET,Home University,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",mhtcet:6245,,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",exact name
 MHT CET,Other than Home University,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",mhtcet:6245,,"Dr. D. Y. Patil School Of Architecture, Varale,Talegaon, Pune",exact name
+MHT CET,All India,"Maharshi Karve Stree Shikshan.Samstha's ,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",mhtcet:6261,,"Maharshi Karve Stree Shikshan.Samstha's,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",exact name
+MHT CET,Home University,"Maharshi Karve Stree Shikshan.Samstha's ,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",mhtcet:6261,,"Maharshi Karve Stree Shikshan.Samstha's,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",exact name
+MHT CET,Other than Home University,"Maharshi Karve Stree Shikshan.Samstha's ,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",mhtcet:6261,,"Maharshi Karve Stree Shikshan.Samstha's,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",exact name
+MHT CET,Any,"Maharshi Karve Stree Shikshan.Samstha's ,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",mhtcet:6261,,"Maharshi Karve Stree Shikshan.Samstha's,Dr. Bhanuben Nanavati College of Architecture for Women, Karven",exact name
+MHT CET,All India,"Sinhgad College of Architecture, Vadgaon (BK), Pune",mhtcet:6263,C-42000,"Sinhgad College of Architecture, Vadgaon (BK), Pune",exact name
 MHT CET,Home University,"Sinhgad College of Architecture, Vadgaon (BK), Pune",mhtcet:6263,C-42000,"Sinhgad College of Architecture, Vadgaon (BK), Pune",exact name
 MHT CET,Other than Home University,"Sinhgad College of Architecture, Vadgaon (BK), Pune",mhtcet:6263,C-42000,"Sinhgad College of Architecture, Vadgaon (BK), Pune",exact name
+MHT CET,Any,"Sinhgad College of Architecture, Vadgaon (BK), Pune",mhtcet:6263,C-42000,"Sinhgad College of Architecture, Vadgaon (BK), Pune",exact name
+MHT CET,All India,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",mhtcet:6264,,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",exact name
 MHT CET,Home University,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",mhtcet:6264,,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",exact name
 MHT CET,Other than Home University,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",mhtcet:6264,,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",exact name
+MHT CET,Any,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",mhtcet:6264,,"Shree Prince Shivaji Maratha Boarding's College of Architecture, Kolhapur",exact name
+MHT CET,All India,"School of Architecture D. Y. Patil College of Engineering & Technology, Kasaba Bavada, Kolhapur",mhtcet:6532,,"School of Architecture D. Y. Patil College of Engineering & Technology, Kasaba Bavada, Kolhapur",exact name
+MHT CET,Any,"School of Architecture D. Y. Patil College of Engineering & Technology, Kasaba Bavada, Kolhapur",mhtcet:6532,,"School of Architecture D. Y. Patil College of Engineering & Technology, Kasaba Bavada, Kolhapur",exact name
+MHT CET,All India,"Marathwada Mitra Mandal's College of Architecture, Pune",mhtcet:6533,C-42112,"Marathwada Mitra Mandal's College of Architecture, Pune",exact name
 MHT CET,Home University,"Marathwada Mitra Mandal's College of Architecture, Pune",mhtcet:6533,C-42112,"Marathwada Mitra Mandal's College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"Marathwada Mitra Mandal's College of Architecture, Pune",mhtcet:6533,C-42112,"Marathwada Mitra Mandal's College of Architecture, Pune",exact name
+MHT CET,Any,"Marathwada Mitra Mandal's College of Architecture, Pune",mhtcet:6533,C-42112,"Marathwada Mitra Mandal's College of Architecture, Pune",exact name
+MHT CET,All India,"Appasaheb Birnale College of Architecture, Sangli",mhtcet:6534,C-11182,"Appasaheb Birnale College of Architecture, Sangli",exact name
 MHT CET,Home University,"Appasaheb Birnale College of Architecture, Sangli",mhtcet:6534,C-11182,"Appasaheb Birnale College of Architecture, Sangli",exact name
 MHT CET,Other than Home University,"Appasaheb Birnale College of Architecture, Sangli",mhtcet:6534,C-11182,"Appasaheb Birnale College of Architecture, Sangli",exact name
+MHT CET,Any,"Appasaheb Birnale College of Architecture, Sangli",mhtcet:6534,C-11182,"Appasaheb Birnale College of Architecture, Sangli",exact name
 MHT CET,Home University,"Shri Siddheshwar Shikshan Mandal's College of Architecture, Solapur",mhtcet:6535,,"Shri Siddheshwar Shikshan Mandal's College of Architecture, Solapur",exact name
+MHT CET,Any,"Shri Siddheshwar Shikshan Mandal's College of Architecture, Solapur",mhtcet:6535,,"Shri Siddheshwar Shikshan Mandal's College of Architecture, Solapur",exact name
+MHT CET,All India,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",mhtcet:6536,,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",exact name
 MHT CET,Home University,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",mhtcet:6536,,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",mhtcet:6536,,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",exact name
+MHT CET,Any,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",mhtcet:6536,,"Vivekanad Institute of Technology Padmbhushan Vasantdada Patil College of Architecture, Pune",exact name
+MHT CET,All India,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",mhtcet:6538,,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",exact name
 MHT CET,Home University,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",mhtcet:6538,,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",mhtcet:6538,,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",exact name
+MHT CET,Any,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",mhtcet:6538,,"Padmashree Dr.D.Y.Patil College of Architecture, Pune",exact name
+MHT CET,All India,"Vidya Pratishthan's School of Architecture, Baramati",mhtcet:6742,C-51481,"Vidya Pratishthan's School of Architecture, Baramati",exact name
 MHT CET,Home University,"Vidya Pratishthan's School of Architecture, Baramati",mhtcet:6742,C-51481,"Vidya Pratishthan's School of Architecture, Baramati",exact name
 MHT CET,Other than Home University,"Vidya Pratishthan's School of Architecture, Baramati",mhtcet:6742,C-51481,"Vidya Pratishthan's School of Architecture, Baramati",exact name
+MHT CET,Any,"Vidya Pratishthan's School of Architecture, Baramati",mhtcet:6742,C-51481,"Vidya Pratishthan's School of Architecture, Baramati",exact name
+MHT CET,All India,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",mhtcet:6818,C-49466,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",exact name
 MHT CET,Home University,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",mhtcet:6818,C-49466,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",exact name
 MHT CET,Other than Home University,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",mhtcet:6818,C-49466,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",exact name
+MHT CET,Any,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",mhtcet:6818,C-49466,"Satish Misal Educational Foundation's BRICK school of Architecture, Pune",exact name
+MHT CET,All India,"Anantrao Pawar College of Architecture, Parvati, Pune",mhtcet:6837,C-50008,"Anantrao Pawar College of Architecture, Parvati, Pune",exact name
 MHT CET,Home University,"Anantrao Pawar College of Architecture, Parvati, Pune",mhtcet:6837,C-50008,"Anantrao Pawar College of Architecture, Parvati, Pune",exact name
 MHT CET,Other than Home University,"Anantrao Pawar College of Architecture, Parvati, Pune",mhtcet:6837,C-50008,"Anantrao Pawar College of Architecture, Parvati, Pune",exact name
+MHT CET,Any,"Anantrao Pawar College of Architecture, Parvati, Pune",mhtcet:6837,C-50008,"Anantrao Pawar College of Architecture, Parvati, Pune",exact name
+MHT CET,All India,"S.B. Patil College of Architecture & Design,Nigdi,Pune",mhtcet:6840,,"S.B. Patil College of Architecture & Design,Nigdi,Pune",exact name
 MHT CET,Home University,"S.B. Patil College of Architecture & Design,Nigdi,Pune",mhtcet:6840,,"S.B. Patil College of Architecture & Design,Nigdi,Pune",exact name
 MHT CET,Other than Home University,"S.B. Patil College of Architecture & Design,Nigdi,Pune",mhtcet:6840,,"S.B. Patil College of Architecture & Design,Nigdi,Pune",exact name
+MHT CET,Any,"S.B. Patil College of Architecture & Design,Nigdi,Pune",mhtcet:6840,,"S.B. Patil College of Architecture & Design,Nigdi,Pune",exact name
 MHT CET,Home University,"Yashoda College of Architecture, Satara",mhtcet:6880,C-52468,"Yashoda College of Architecture, Satara",exact name
+MHT CET,All India,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",mhtcet:6883,,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",exact name
 MHT CET,Home University,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",mhtcet:6883,,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",mhtcet:6883,,"K.J.Education Institute Pune, Trinity College of Architecture, Pune",exact name
+MHT CET,All India,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",mhtcet:6885,C-56113,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",exact name
 MHT CET,Home University,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",mhtcet:6885,C-56113,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",exact name
 MHT CET,Other than Home University,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",mhtcet:6885,C-56113,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",exact name
+MHT CET,Any,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",mhtcet:6885,C-56113,"Sinhgad Technical Education Society's Shrimati Kashibai Navale College of Architecture, Ambegaon(BK)",exact name
+MHT CET,All India,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",mhtcet:6895,C-55806,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",exact name
 MHT CET,Home University,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",mhtcet:6895,C-55806,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",exact name
 MHT CET,Other than Home University,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",mhtcet:6895,C-55806,"Walwa Taluka Education Society's Shri. S. D. Patil College of Architecture, Islampur",exact name
+MHT CET,All India,"Shri. Shivaji Maratha Society's College of Architecture, Pune",mhtcet:6896,C-56077,"Shri. Shivaji Maratha Society's College of Architecture, Pune",exact name
 MHT CET,Home University,"Shri. Shivaji Maratha Society's College of Architecture, Pune",mhtcet:6896,C-56077,"Shri. Shivaji Maratha Society's College of Architecture, Pune",exact name
 MHT CET,Other than Home University,"Shri. Shivaji Maratha Society's College of Architecture, Pune",mhtcet:6896,C-56077,"Shri. Shivaji Maratha Society's College of Architecture, Pune",exact name
+MHT CET,Any,"Shri. Shivaji Maratha Society's College of Architecture, Pune",mhtcet:6896,C-56077,"Shri. Shivaji Maratha Society's College of Architecture, Pune",exact name
+MHT CET,All India,"Pune District Education Association's College of Architecture, Akurdi",mhtcet:6897,C-58226,"Pune District Education Association's College of Architecture, Akurdi",exact name
 MHT CET,Home University,"Pune District Education Association's College of Architecture, Akurdi",mhtcet:6897,C-58226,"Pune District Education Association's College of Architecture, Akurdi",exact name
 MHT CET,Other than Home University,"Pune District Education Association's College of Architecture, Akurdi",mhtcet:6897,C-58226,"Pune District Education Association's College of Architecture, Akurdi",exact name
+MHT CET,Any,"Pune District Education Association's College of Architecture, Akurdi",mhtcet:6897,C-58226,"Pune District Education Association's College of Architecture, Akurdi",exact name
+MHT CET,All India,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",mhtcet:6919,,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",exact name
 MHT CET,Home University,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",mhtcet:6919,,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",exact name
 MHT CET,Other than Home University,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",mhtcet:6919,,"D.Y. Patil Education Society's D.Y. Patil College of Architecture, Talsande, Kolhapur",exact name
+MHT CET,All India,"Solapur Education Society's College of Architecture, Solapur",mhtcet:6920,C-61443,"Solapur Education Society's College of Architecture, Solapur",exact name
 MHT CET,Home University,"Solapur Education Society's College of Architecture, Solapur",mhtcet:6920,C-61443,"Solapur Education Society's College of Architecture, Solapur",exact name
+MHT CET,All India,"Tatyasaheb Kore College of Architecture, Warnanagar",mhtcet:6959,,"Tatyasaheb Kore College of Architecture, Warnanagar",exact name
 MHT CET,Home University,"Tatyasaheb Kore College of Architecture, Warnanagar",mhtcet:6959,,"Tatyasaheb Kore College of Architecture, Warnanagar",exact name
 MHT CET,Other than Home University,"Tatyasaheb Kore College of Architecture, Warnanagar",mhtcet:6959,,"Tatyasaheb Kore College of Architecture, Warnanagar",exact name
+MHT CET,Any,"Tatyasaheb Kore College of Architecture, Warnanagar",mhtcet:6959,,"Tatyasaheb Kore College of Architecture, Warnanagar",exact name
+MHT CET,Any,SUMANBAI BENGAL MAHILA MAHAVIDYALAY,mhtcet:02774,,SUMANBAI BENGAL MAHILA MAHAVIDYALAY,exact name
 WBJEE,West Bengal,Jadavpur University,wbjee:jadavpur university,U-0575,Jadavpur University,exact name
 WBJEE,West Bengal,University Of Calcutta,wbjee:university calcutta,U-0570,University Of Calcutta,exact name
 WBJEE,West Bengal,"UNIVERSITY OF KALYANI, KALYANI",wbjee:university kalyani kalyani,U-0576,"UNIVERSITY OF KALYANI, KALYANI",exact name

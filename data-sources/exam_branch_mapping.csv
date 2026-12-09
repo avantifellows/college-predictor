@@ -423,7 +423,7 @@ KEAM,Robotics and Automation Engineering,Robotics and Automation Engineering,ROB
 KEAM,Safety & Fire Engineering,Safety & Fire Engineering,SAFETYENG,Safety Engineering,89,4,curated mapping (Sep 2026)
 MHT-CET,Civil Engineering (Structural Engineering),Civil Engineering (Structural Engineering),CIVILENG,Civil Engineering,14,1,curated mapping (Sep 2026)
 MHT-CET,Civil Engineering with Computer Application,Civil Engineering with Computer Application,CSIT,Computer Science / Information Technology,4,1,curated mapping (Sep 2026)
-MHT-CET,Computer Engineering (Regional Language),Computer Engineering (Regional Language),CSIT,Computer Science / Information Technology,22,1,curated mapping (Sep 2026)
+MHT-CET,Computer Engineering (Regional Language),Computer Engineering (Regional Language),CSIT,Computer Science / Information Technology,43,2,curated mapping (Sep 2026)
 MHT-CET,Computer Science and Engineering (Artificial Intelligence),Computer Science and Engineering (Artificial Intelligence),AIML,Artificial Intelligence / Machine Learning / Data Science,64,5,curated mapping (Sep 2026)
 MHT-CET,Computer Science and Engineering (Cyber Security),Computer Science and Engineering (Cyber Security),CSIT,Computer Science And Engineering,79,6,curated mapping (Sep 2026)
 MHT-CET,Computer Science and Engineering (Internet of Things and Cyber Security Including Block Chain,Computer Science and Engineering (Internet of Things and Cyber Security Including Block Chain,CSIT,Computer Science And Engineering,178,12,curated mapping (Sep 2026)
@@ -1324,26 +1324,26 @@ KEAM,Robotics and Artificial Intelligence,Robotics and Artificial Intelligence,A
 MHT-CET,5G,5G,ELEC,Electrical / Electronics / Communications Engineering,18,1,taxonomy alias row
 MHT-CET,Aeronautical Engineering,Aeronautical Engineering,AERO,Aerospace Engineering,74,4,taxonomy alias row
 MHT-CET,Agricultural Engineering,Agricultural Engineering,AGRIENG,Agricultural Engineering,15,1,taxonomy alias row
-MHT-CET,Architecture,Architecture,ARCH,Architecture,983,55,taxonomy alias row
+MHT-CET,Architecture,Architecture,ARCH,Architecture,977,57,taxonomy alias row
 MHT-CET,Artificial Intelligence,Artificial Intelligence,AIML,Artificial Intelligence / Machine Learning / Data Science,208,13,taxonomy alias row
 MHT-CET,Artificial Intelligence (AI) and Data Science,Artificial Intelligence (AI) and Data Science,AIML,Artificial Intelligence / Machine Learning / Data Science,1117,42,taxonomy alias row
-MHT-CET,Artificial Intelligence and Data Science,Artificial Intelligence and Data Science,AIML,Artificial Intelligence / Machine Learning / Data Science,2167,89,taxonomy alias row
-MHT-CET,Artificial Intelligence and Machine Learning,Artificial Intelligence and Machine Learning,AIML,Artificial Intelligence / Machine Learning / Data Science,1087,51,taxonomy alias row
+MHT-CET,Artificial Intelligence and Data Science,Artificial Intelligence and Data Science,AIML,Artificial Intelligence / Machine Learning / Data Science,2133,88,taxonomy alias row
+MHT-CET,Artificial Intelligence and Machine Learning,Artificial Intelligence and Machine Learning,AIML,Artificial Intelligence / Machine Learning / Data Science,1064,50,taxonomy alias row
 MHT-CET,Automation and Robotics,Automation and Robotics,ROBOENG,Robotics Engineering,409,16,taxonomy alias row
 MHT-CET,Automobile Engineering,Automobile Engineering,AUTOENG,Automobile Engineering,95,6,taxonomy alias row
 MHT-CET,Bio Medical Engineering,Bio Medical Engineering,BIOMEDENG,Biomedical Engineering,67,3,taxonomy alias row
 MHT-CET,Bio Technology,Bio Technology,BIOTECH,Biotechnology,82,4,taxonomy alias row
 MHT-CET,Chemical Engineering,Chemical Engineering,CHEMENG,Chemical Engineering,652,28,taxonomy alias row
-MHT-CET,Civil Engineering,Civil Engineering,CIVILENG,Civil Engineering,4795,253,taxonomy alias row
+MHT-CET,Civil Engineering,Civil Engineering,CIVILENG,Civil Engineering,4773,253,taxonomy alias row
 MHT-CET,Civil Engineering and Planning,Civil Engineering and Planning,CIVILENG,Civil Engineering,13,1,taxonomy alias row
 MHT-CET,Civil and Environmental Engineering,Civil and Environmental Engineering,CIVILENG,Civil Engineering,64,3,taxonomy alias row
 MHT-CET,Civil and infrastructure Engineering,Civil and infrastructure Engineering,CIVILENG,Civil Engineering,58,2,taxonomy alias row
-MHT-CET,Computer Engineering,Computer Engineering,CSIT,Computer Science / Information Technology,6058,219,taxonomy alias row
+MHT-CET,Computer Engineering,Computer Engineering,CSIT,Computer Science / Information Technology,6057,219,taxonomy alias row
 MHT-CET,Computer Engineering (Software Engineering),Computer Engineering (Software Engineering),CSIT,Computer Science / Information Technology,59,2,taxonomy alias row
 MHT-CET,Computer Science,Computer Science,CSIT,Computer Science / Information Technology,131,5,taxonomy alias row
 MHT-CET,Computer Science and Business Systems,Computer Science and Business Systems,CSIT,Computer Science / Information Technology,82,4,taxonomy alias row
 MHT-CET,Computer Science and Design,Computer Science and Design,CSIT,Computer Science / Information Technology,144,7,taxonomy alias row
-MHT-CET,Computer Science and Engineering,Computer Science and Engineering,CSIT,Computer Science / Information Technology,4178,144,taxonomy alias row
+MHT-CET,Computer Science and Engineering,Computer Science and Engineering,CSIT,Computer Science / Information Technology,4133,143,taxonomy alias row
 MHT-CET,Computer Science and Engineering (Artificial Intelligence and Data Science),Computer Science and Engineering (Artificial Intelligence and Data Science),CSIT,Computer Science / Information Technology,51,3,taxonomy alias row
 MHT-CET,Computer Science and Engineering (IoT),Computer Science and Engineering (IoT),CSIT,Computer Science / Information Technology,46,4,taxonomy alias row
 MHT-CET,Computer Science and Engineering(Data Science),Computer Science and Engineering(Data Science),CSIT,Computer Science / Information Technology,671,37,taxonomy alias row
@@ -1360,23 +1360,23 @@ MHT-CET,Electrical and Computer Engineering,Electrical and Computer Engineering,
 MHT-CET,Electrical and Electronics Engineering,Electrical and Electronics Engineering,ELEC,Electrical / Electronics / Communications Engineering,55,4,taxonomy alias row
 MHT-CET,Electronics Engineering,Electronics Engineering,ELEC,Electrical / Electronics / Communications Engineering,164,7,taxonomy alias row
 MHT-CET,Electronics and Biomedical Engineering,Electronics and Biomedical Engineering,ELEC,Electrical / Electronics / Communications Engineering,27,1,taxonomy alias row
-MHT-CET,Electronics and Computer Engineering,Electronics and Computer Engineering,ELEC,Electrical / Electronics / Communications Engineering,1007,45,taxonomy alias row
+MHT-CET,Electronics and Computer Engineering,Electronics and Computer Engineering,ELEC,Electrical / Electronics / Communications Engineering,970,44,taxonomy alias row
 MHT-CET,Electronics and Computer Science,Electronics and Computer Science,ELEC,Electrical / Electronics / Communications Engineering,277,24,taxonomy alias row
-MHT-CET,Electronics and Telecommunication Engg,Electronics and Telecommunication Engg,ELEC,Electrical / Electronics / Communications Engineering,5261,238,taxonomy alias row
+MHT-CET,Electronics and Telecommunication Engg,Electronics and Telecommunication Engg,ELEC,Electrical / Electronics / Communications Engineering,5262,238,taxonomy alias row
 MHT-CET,Fibres and Textile Processing Technology,Fibres and Textile Processing Technology,TEXTILE,Textile Engineering,14,1,taxonomy alias row
 MHT-CET,Food Engineering,Food Engineering,FOODENG,Food Engineering,9,1,taxonomy alias row
 MHT-CET,Food Engineering and Technology,Food Engineering and Technology,FOODENG,Food Engineering,11,1,taxonomy alias row
 MHT-CET,Food Technology,Food Technology,FOODENG,Food Engineering,148,8,taxonomy alias row
 MHT-CET,Food Technology And Management,Food Technology And Management,FOODENG,Food Engineering,36,1,taxonomy alias row
 MHT-CET,Industrial IoT,Industrial IoT,INDENG,Industrial / Manufacturing / Production Engineering,30,3,taxonomy alias row
-MHT-CET,Information Technology,Information Technology,CSIT,Computer Science / Information Technology,3524,158,taxonomy alias row
+MHT-CET,Information Technology,Information Technology,CSIT,Computer Science / Information Technology,3500,158,taxonomy alias row
 MHT-CET,Instrumentation Engineering,Instrumentation Engineering,INSTRENG,Instrumentation Engineering,180,10,taxonomy alias row
 MHT-CET,Instrumentation and Control Engineering,Instrumentation and Control Engineering,INSTRENG,Instrumentation Engineering,142,6,taxonomy alias row
 MHT-CET,Internet of Things (IoT),Internet of Things (IoT),CSIT,Computer Science / Information Technology,6,1,taxonomy alias row
 MHT-CET,Man Made Textile Technology,Man Made Textile Technology,TEXTILE,Textile Engineering,13,1,taxonomy alias row
 MHT-CET,Manufacturing Science and Engineering,Manufacturing Science and Engineering,INDENG,Industrial / Manufacturing / Production Engineering,24,1,taxonomy alias row
 MHT-CET,Mechanical & Automation Engineering,Mechanical & Automation Engineering,MECHENG,Mechanical / Mechatronics Engineering ,62,4,taxonomy alias row
-MHT-CET,Mechanical Engineering,Mechanical Engineering,MECHENG,Mechanical / Mechatronics Engineering ,5827,297,taxonomy alias row
+MHT-CET,Mechanical Engineering,Mechanical Engineering,MECHENG,Mechanical / Mechatronics Engineering ,5764,295,taxonomy alias row
 MHT-CET,Mechanical Engineering[Sandwich],Mechanical Engineering[Sandwich],MECHENG,Mechanical / Mechatronics Engineering ,17,1,taxonomy alias row
 MHT-CET,Mechatronics Engineering,Mechatronics Engineering,MECHENG,Mechanical / Mechatronics Engineering ,281,12,taxonomy alias row
 MHT-CET,Metallurgy and Material Technology,Metallurgy and Material Technology,MEMS,Metallurgy Engineering And Material Science,25,1,taxonomy alias row
@@ -1390,7 +1390,7 @@ MHT-CET,Paper and Pulp Technology,Paper and Pulp Technology,PAPERENG,Paper And P
 MHT-CET,Petro Chemical Engineering,Petro Chemical Engineering,CHEMENG,Chemical Engineering,37,3,taxonomy alias row
 MHT-CET,Pharmaceutical and Fine Chemical Technology,Pharmaceutical and Fine Chemical Technology,PHARMAENG,Pharmaceutical Engineering,12,1,taxonomy alias row
 MHT-CET,Pharmaceuticals Chemistry and Technology,Pharmaceuticals Chemistry and Technology,PHARMAENG,Pharmaceutical Engineering,13,1,taxonomy alias row
-MHT-CET,Pharmacy,Pharmacy,PHARMA,Pharmacy,11202,522,taxonomy alias row
+MHT-CET,Pharmacy,Pharmacy,PHARMA,Pharmacy,11064,518,taxonomy alias row
 MHT-CET,Plastic Technology,Plastic Technology,POLYMERTECH,Polymer Technology,17,1,taxonomy alias row
 MHT-CET,Plastic and Polymer Engineering,Plastic and Polymer Engineering,POLYMERTECH,Polymer Technology,27,2,taxonomy alias row
 MHT-CET,Polymer Engineering and Technology,Polymer Engineering and Technology,POLYMERTECH,Polymer Technology,10,1,taxonomy alias row
@@ -1404,6 +1404,44 @@ MHT-CET,Surface Coating Technology,Surface Coating Technology,OILPAINTTECH,"Oil,
 MHT-CET,Textile Engineering / Technology,Textile Engineering / Technology,TEXTILE,Textile Engineering,4,1,taxonomy alias row
 MHT-CET,Textile Technology,Textile Technology,TEXTILE,Textile Engineering,58,3,taxonomy alias row
 MHT-CET,VLSI,VLSI,ELEC,Electrical / Electronics / Communications Engineering,21,1,taxonomy alias row
+MHT-CET,Architecture (Female Only),Architecture (Female Only),ARCH,Architecture,46,2,choice-code variant of Architecture (Dec 2026)
+MHT-CET,Architecture (Un-Aided),Architecture (Un-Aided),ARCH,Architecture,20,1,choice-code variant of Architecture (Dec 2026)
+MHT-CET,Artificial Intelligence (Female Only),Artificial Intelligence (Female Only),AIML,Artificial Intelligence / Machine Learning / Data Science,16,1,choice-code variant of Artificial Intelligence (Dec 2026)
+MHT-CET,Artificial Intelligence and Machine Learning (Female Only),Artificial Intelligence and Machine Learning (Female Only),AIML,Artificial Intelligence / Machine Learning / Data Science,20,1,choice-code variant of Artificial Intelligence and Machine Learning (Dec 2026)
+MHT-CET,Artificial Intelligence and Machine Learning (Un-Aided),Artificial Intelligence and Machine Learning (Un-Aided),AIML,Artificial Intelligence / Machine Learning / Data Science,23,1,choice-code variant of Artificial Intelligence and Machine Learning (Dec 2026)
+MHT-CET,Chemical Engineering (Konkan),Chemical Engineering (Konkan),CHEMENG,Chemical Engineering,1,1,choice-code variant of Chemical Engineering (Dec 2026)
+MHT-CET,Civil Engineering (Konkan),Civil Engineering (Konkan),CIVILENG,Civil Engineering,1,1,choice-code variant of Civil Engineering (Dec 2026)
+MHT-CET,Civil Engineering (Regional Language),Civil Engineering (Regional Language),CIVILENG,Civil Engineering,2,1,choice-code variant of Civil Engineering (Dec 2026)
+MHT-CET,Computer Engineering (Female Only),Computer Engineering (Female Only),CSIT,Computer Science / Information Technology,99,4,choice-code variant of Computer Engineering (Dec 2026)
+MHT-CET,Computer Engineering (Konkan),Computer Engineering (Konkan),CSIT,Computer Science / Information Technology,1,1,choice-code variant of Computer Engineering (Dec 2026)
+MHT-CET,Computer Engineering (Un-Aided),Computer Engineering (Un-Aided),CSIT,Computer Science / Information Technology,5,1,choice-code variant of Computer Engineering (Dec 2026)
+MHT-CET,Computer Science and Engineering (Artificial Intelligence and Data Science) (Female Only),Computer Science and Engineering (Artificial Intelligence and Data Science) (Female Only),CSIT,Computer Science / Information Technology,28,1,choice-code variant of Computer Science and Engineering (Artificial Intelligence and Data Science) (Dec 2026)
+MHT-CET,Computer Science and Engineering (Female Only),Computer Science and Engineering (Female Only),CSIT,Computer Science / Information Technology,28,1,choice-code variant of Computer Science and Engineering (Dec 2026)
+MHT-CET,Computer Science and Engineering (Konkan),Computer Science and Engineering (Konkan),CSIT,Computer Science / Information Technology,1,1,choice-code variant of Computer Science and Engineering (Dec 2026)
+MHT-CET,Computer Science and Engineering (Un-Aided),Computer Science and Engineering (Un-Aided),CSIT,Computer Science / Information Technology,33,2,choice-code variant of Computer Science and Engineering (Dec 2026)
+MHT-CET,Computer Science and Engineering(Artificial Intelligence and Machine Learning) (Un-Aided),Computer Science and Engineering(Artificial Intelligence and Machine Learning) (Un-Aided),AIML,Artificial Intelligence / Machine Learning / Data Science,6,1,choice-code variant of Computer Science and Engineering(Artificial Intelligence and Machine Learning) (Dec 2026)
+MHT-CET,Computer Science and Technology (Female Only),Computer Science and Technology (Female Only),CSIT,Computer Science / Information Technology,17,1,choice-code variant of Computer Science and Technology (Dec 2026)
+MHT-CET,Data Science (Female Only),Data Science (Female Only),AIML,Artificial Intelligence / Machine Learning / Data Science,16,1,choice-code variant of Data Science (Dec 2026)
+MHT-CET,Electrical Engineering (Female Only),Electrical Engineering (Female Only),ELEC,Electrical / Electronics / Communications Engineering,14,1,choice-code variant of Electrical Engineering (Dec 2026)
+MHT-CET,Electrical Engineering (Konkan),Electrical Engineering (Konkan),ELEC,Electrical / Electronics / Communications Engineering,1,1,choice-code variant of Electrical Engineering (Dec 2026)
+MHT-CET,Electronics Engineering ( VLSI Design and Technology) (Konkan),Electronics Engineering ( VLSI Design and Technology) (Konkan),ELEC,Electrical / Electronics / Communications Engineering,1,1,choice-code variant of Electronics Engineering ( VLSI Design and Technology) (Dec 2026)
+MHT-CET,Electronics and Communication Engineering (Female Only),Electronics and Communication Engineering (Female Only),ELEC,Electrical / Electronics / Communications Engineering,16,1,choice-code variant of Electronics and Communication Engineering (Dec 2026)
+MHT-CET,Electronics and Computer Engineering (Female Only),Electronics and Computer Engineering (Female Only),ELEC,Electrical / Electronics / Communications Engineering,25,1,choice-code variant of Electronics and Computer Engineering (Dec 2026)
+MHT-CET,Electronics and Telecommunication Engg (Female Only),Electronics and Telecommunication Engg (Female Only),ELEC,Electrical / Electronics / Communications Engineering,92,4,choice-code variant of Electronics and Telecommunication Engg (Dec 2026)
+MHT-CET,Electronics and Telecommunication Engg (Konkan),Electronics and Telecommunication Engg (Konkan),ELEC,Electrical / Electronics / Communications Engineering,1,1,choice-code variant of Electronics and Telecommunication Engg (Dec 2026)
+MHT-CET,Electronics and Telecommunication Engg (Regional Language),Electronics and Telecommunication Engg (Regional Language),ELEC,Electrical / Electronics / Communications Engineering,13,1,choice-code variant of Electronics and Telecommunication Engg (Dec 2026)
+MHT-CET,"Electronics and Telecommunication Engg (Regional Language, Konkan)","Electronics and Telecommunication Engg (Regional Language, Konkan)",ELEC,Electrical / Electronics / Communications Engineering,1,1,choice-code variant of Electronics and Telecommunication Engg (Dec 2026)
+MHT-CET,Information Technology (Female Only),Information Technology (Female Only),CSIT,Computer Science / Information Technology,54,3,choice-code variant of Information Technology (Dec 2026)
+MHT-CET,Information Technology (Konkan),Information Technology (Konkan),CSIT,Computer Science / Information Technology,1,1,choice-code variant of Information Technology (Dec 2026)
+MHT-CET,Information Technology (Un-Aided),Information Technology (Un-Aided),CSIT,Computer Science / Information Technology,30,2,choice-code variant of Information Technology (Dec 2026)
+MHT-CET,Instrumentation and Control Engineering (Female Only),Instrumentation and Control Engineering (Female Only),INSTRENG,Instrumentation Engineering,14,1,choice-code variant of Instrumentation and Control Engineering (Dec 2026)
+MHT-CET,Mechanical Engineering (Female Only),Mechanical Engineering (Female Only),MECHENG,Mechanical / Mechatronics Engineering ,35,2,choice-code variant of Mechanical Engineering (Dec 2026)
+MHT-CET,Mechanical Engineering (Konkan),Mechanical Engineering (Konkan),MECHENG,Mechanical / Mechatronics Engineering ,1,1,choice-code variant of Mechanical Engineering (Dec 2026)
+MHT-CET,Petro Chemical Engineering (Konkan),Petro Chemical Engineering (Konkan),CHEMENG,Chemical Engineering,1,1,choice-code variant of Petro Chemical Engineering (Dec 2026)
+MHT-CET,Pharmacy (Female Only),Pharmacy (Female Only),PHARMA,Pharmacy,60,3,choice-code variant of Pharmacy (Dec 2026)
+MHT-CET,Pharmacy (Un-Aided),Pharmacy (Un-Aided),PHARMA,Pharmacy,66,4,choice-code variant of Pharmacy (Dec 2026)
+MHT-CET,Robotics and Automation (Un-Aided),Robotics and Automation (Un-Aided),ROBOENG,Robotics Engineering,22,1,choice-code variant of Robotics and Automation (Dec 2026)
+MHT-CET,Interior Design (Female Only),Interior Design (Female Only),DESIGN,Design,1,1,"curated mapping (Dec 2026): B.Design, interior design"
 NEET,MBBS,MBBS,MBBS,MBBS,11340,1057,taxonomy alias row
 OJEE,AEROSPACE ENGINEERING,AEROSPACE ENGINEERING,AERO,Aerospace Engineering,9,2,taxonomy alias row
 OJEE,AEROSPACE ENGINEERING - TFW,AEROSPACE ENGINEERING,AERO,Aerospace Engineering,1,1,taxonomy alias row

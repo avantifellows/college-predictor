@@ -1,12 +1,17 @@
 """
 Build public/data/MHTCET/mhtcet_data.json for the college predictor.
 
-Source: the per-stream closing-rank CSVs produced by state_MH.py /
-state_MH_arch.py in the futures-v2 repo — the same files that feed
-external_data_sources/mhtcet/ and BigQuery. One source of truth, two consumers.
+Source: external_data_sources/mhtcet/clean/mhtcet_fact_cutoffs.parquet — the
+validated table that is loaded as-is into BigQuery
+(avantifellows.external_data_sources.mhtcet_fact_cutoffs). Reading the clean
+table, not the parsers' raw CSVs, keeps the app and the warehouse on the same
+rows: build_clean.py's grain and anchor checks have already passed on it.
+One source of truth, two consumers.
 
     python3 scripts/build_mhtcet_predictor_data.py \
-        --src /path/to/futures-v2/state_cet/scrape/extracted_data
+        --src /path/to/external_data_sources/mhtcet/clean/mhtcet_fact_cutoffs.parquet
+
+(or download it: gs://avantifellows-external-data/mhtcet/clean/mhtcet_fact_cutoffs.parquet)
 
 What this replaces: the previous mhtcet_data.json was the 2024 cycle,
 engineering-only, with no year column. This build is 2025-26 and adds the
@@ -38,14 +43,74 @@ from pathlib import Path
 import pandas as pd
 
 REPO = Path(__file__).resolve().parent.parent
+
+# A letter after the 10-digit choice code marks a separate list of the course
+# (legend on the CET Cell cutoff pages: "L - Regional Language, F - Female,
+# T - TFWS, U - UnAided, K - Konkan"). Each is its own course with its own
+# cutoffs, so it gets its own name here; without it the same Institute +
+# Program would show twice with different ranks.
+# Title case to match names the CET Cell already prints that way, e.g.
+# "Computer Engineering (Regional Language)".
+CHOICE_CODE_SUFFIX = {
+    "F": "Female Only",
+    "U": "Un-Aided",
+    "K": "Konkan",
+    "L": "Regional Language",
+}
+
+# Streams whose bracketed cutoff figure is the MHT-CET percentile. B.Design's
+# is a MAH-B.Design CET / UCEED score and architecture's a merit score out of
+# 200 — not percentiles, so they get no "Closing Percentile".
+PERCENTILE_STREAMS = {"engineering", "pharmacy"}
+
+# All India seats (quota "All India" / "Minority → All India" / "Maharashtra
+# State → All India") are the only seats a student from outside Maharashtra
+# can take. They are ranked on the CET Cell's All India merit list, which is
+# tiered by exam: engineering puts every JEE Main candidate (and NEET, for the
+# few courses that take it, on one percentile order) ahead of every MHT-CET
+# candidate; pharmacy puts NEET ahead of MHT-CET. The bracketed figure is the
+# percentile of whichever exam the last admitted candidate was ranked on, so
+# those rows carry "Score Exam" and the percentile filter in examConfig.js
+# applies the tier rule. State-quota rows don't carry the field: theirs is
+# always the MHT-CET percentile.
+SCORE_EXAM = {
+    "JEE Main percentile (NTA score)": "JEE Main",
+    "MHT-CET merit percentile": "MHT-CET",
+    "NEET-UG percentile": "NEET",
+    # 7 engineering CAP IV buckets closed past the end of the percentile list
+    # (the figure printed there is off the percentile scale, so the table ships
+    # none): the bottom of the MHT-CET tier, reachable from either exam above.
+    "none (printed figure is off the percentile scale)": "MHT-CET",
+}
+ALL_INDIA_RANK_BASIS = "CET Cell All India Merit No."
+
+
+def choice_code_letters(branch_code: str) -> str:
+    code = str(branch_code)
+    return code[10:] if len(code) > 10 else ""
+
+
+def program_name(branch_name: str, branch_code: str) -> str:
+    """'Computer Engineering' or 'Computer Engineering (Female Only)'.
+
+    The tag goes at the END: pages/compare.js matches a branch by name prefix.
+    A tag the printed name already carries is not added twice.
+    """
+    name = str(branch_name).strip()
+    tags = [CHOICE_CODE_SUFFIX[ch] for ch in choice_code_letters(branch_code)
+            if ch in CHOICE_CODE_SUFFIX
+            and CHOICE_CODE_SUFFIX[ch].lower() not in name.lower()]
+    return f"{name} ({', '.join(tags)})" if tags else name
+
+
 OUT_PATH = REPO / "public" / "data" / "MHTCET" / "mhtcet_data.json"
 
-# Stream -> (source CSV prefix, label shown in the UI)
+# Stream (as in the clean table) -> label shown in the UI
 STREAMS = {
-    "engineering": ("MH_engg", "Engineering"),
-    "pharmacy": ("MH_pharm", "Pharmacy"),
-    "architecture": ("MH_arch", "Architecture"),
-    "bdesign": ("MH_bdesign", "B.Design"),
+    "engineering": "Engineering",
+    "pharmacy": "Pharmacy",
+    "architecture": "Architecture",
+    "bdesign": "B.Design",
 }
 
 # Canonical category -> the predictor's existing dropdown value. The predictor
@@ -115,6 +180,7 @@ def candidate_region(quota: str) -> str:
     "Any"                        State Level — any Maharashtra candidate
     "Home University"            only candidates OF THE COLLEGE'S OWN university
     "Other than Home University" only candidates from a DIFFERENT university
+    "All India"                  All India seats: candidates from outside Maharashtra
 
     Note the first two are not answerable by a yes/no question: whether a
     "Home University" seat is yours depends on which university the college
@@ -123,6 +189,13 @@ def candidate_region(quota: str) -> str:
     Home University.
     """
     q = str(quota).strip()
+    # All India seats (B.Arch: "All India", "Minority → All India",
+    # "Maharashtra State → All India") are filled off the All India merit
+    # list, a different number space from the Maharashtra list a state
+    # candidate's merit number is on. Kept apart so the form shows them only
+    # to candidates from outside Maharashtra (see mhtCetConfig.getFilters).
+    if q.split("→")[-1].strip() == "All India":
+        return "All India"
     if q.startswith("State Level"):
         return "Any"
     if q.endswith("Home") and "Other" not in q.split("→")[-1]:
@@ -134,33 +207,43 @@ def candidate_region(quota: str) -> str:
 
 def build(src: Path) -> list[dict]:
     records: list[dict] = []
-    for stream, (prefix, label) in STREAMS.items():
-        path = src / f"{prefix}_state_quota_closing_ranks_2025.csv"
-        if not path.exists():
-            print(f"  ! missing, skipping: {path.name}")
-            continue
-        df = pd.read_csv(path, dtype={"college_code": "string"})
+    clean = pd.read_parquet(src)
+    unknown = set(clean["stream"]) - set(STREAMS)
+    if unknown:
+        raise SystemExit(f"Streams not mapped to a UI label: {sorted(unknown)}")
+    for stream, label in STREAMS.items():
+        df = clean[clean["stream"] == stream]
+        if df.empty:
+            raise SystemExit(f"No {stream} rows in {src}")
 
-        # The architecture parser names its raw reservation column seat_type.
-        if "category_raw" not in df.columns and "seat_type" in df.columns:
-            df = df.rename(columns={"seat_type": "category_raw"})
-
-        df["sub_pool"] = df["sub_pool"].fillna("").astype(str)
+        df = df.assign(sub_pool=df["sub_pool"].fillna("").astype(str))
         n_before = len(df)
 
         for r in df.itertuples(index=False):
-            cat = predictor_category(r.category_raw, r.sub_pool)
+            region = candidate_region(r.quota)
+            # An All India seat carries no reservation: any out-of-state
+            # candidate competes for it, whatever their category. A converted
+            # "Maharashtra State → All India" seat keeps the state pool's code
+            # (GSCH …) in Category_Key, and a left-over minority seat "MI",
+            # but neither restricts who takes it.
+            cat = ("Open" if region == "All India"
+                   else predictor_category(r.category_raw, r.sub_pool))
             if cat is None:
                 continue
-            flag = str(r.sub_pool)
-            records.append({
+            flag = "" if region == "All India" else str(r.sub_pool)
+            female_course = "F" in choice_code_letters(r.branch_code)
+            all_india_list = getattr(r, "rank_basis", "") == ALL_INDIA_RANK_BASIS
+            record = {
                 "Institute": str(r.college_name).strip(),
-                "Academic Program Name": str(r.branch_name).strip(),
+                "Academic Program Name": program_name(r.branch_name, r.branch_code),
                 "Category": cat,
                 # G = General is gender-NEUTRAL (open to all, women included);
                 # L = Ladies is female-reserved. Maharashtra's 30% female quota
                 # is horizontal, so a female candidate is eligible for both.
-                "Gender": "Female-Only" if r.gender == "Girls" else "Gender-Neutral",
+                # Every seat of a female-only course (choice code ending F) is
+                # female-only, its G seats included.
+                "Gender": ("Female-Only" if r.gender == "Girls" or female_course
+                           else "Gender-Neutral"),
                 "Defense": "Yes" if flag.startswith("DEF") else "No",
                 "PWD": "Yes" if flag.startswith("PWD") else "No",
                 # Which candidate can take this seat. The CET Cell's section
@@ -178,7 +261,7 @@ def build(src: Path) -> list[dict]:
                 # hid 2,568 they can, and dropped all 18,081 State Level rows
                 # from out-of-region students -- 11,145 seats shown instead of
                 # 28,831. State Level is open to everyone.
-                "State": candidate_region(r.quota),
+                "State": region,
                 "Quota": str(r.quota),
                 # Which university the "Home"/"Other" in Quota is keyed to.
                 # Empty where the CET Cell doesn't publish it (all of B.Design,
@@ -189,6 +272,15 @@ def build(src: Path) -> list[dict]:
                 ),
                 "Category_Key": str(r.category_raw),
                 "Closing Rank": str(int(r.closing_rank)),
+                # The MHT-CET percentile the CET Cell printed with the closing
+                # rank — what a student knows from their result card weeks
+                # before a merit rank exists. Engineering and pharmacy only;
+                # null where the PDF printed none (a few TFWS cells).
+                "Closing Percentile": (
+                    float(r.closing_score)
+                    if stream in PERCENTILE_STREAMS and pd.notna(r.closing_score)
+                    else None
+                ),
                 "Stream": label,
                 "Year": 2025,
                 # Which CAP round actually set this closing rank. The cutoff is
@@ -197,7 +289,12 @@ def build(src: Path) -> list[dict]:
                 # Amogh's feedback: nothing on screen said WHICH cycle or round
                 # this was, and the previous file had no year column at all.
                 "Round": str(getattr(r, "last_round_with_max", "") or ""),
-            })
+            }
+            if all_india_list and stream in PERCENTILE_STREAMS:
+                if r.score_basis not in SCORE_EXAM:
+                    raise SystemExit(f"Unmapped All India score_basis: {r.score_basis!r}")
+                record["Score Exam"] = SCORE_EXAM[r.score_basis]
+            records.append(record)
         kept = len([x for x in records if x["Stream"] == label])
         print(f"  {label:14s} {kept:>6,} rows  (from {n_before:,}; "
               f"{n_before - kept:,} dropped as unmapped category)")
@@ -207,7 +304,7 @@ def build(src: Path) -> list[dict]:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--src", required=True, type=Path,
-                    help="futures-v2 state_cet/scrape/extracted_data directory")
+                    help="external_data_sources/mhtcet/clean/mhtcet_fact_cutoffs.parquet")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
