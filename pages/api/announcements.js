@@ -3,10 +3,14 @@ import path from "path";
 import { normaliseRows, parseCsv, todayIST } from "../../utils/announcements";
 
 // The "Futures Announcements" sheet, published to the web as CSV (File →
-// Share → Publish to web → the Main tab → CSV). Edits there reach the site
-// within CACHE_TTL_MS, with no deploy. Until it is published (or when
-// Google is down) the copy in public/data/announcements stands in.
-const SHEET_CSV_URL = process.env.ANNOUNCEMENTS_CSV_URL || "";
+// Share → Publish to web → the Main tab → CSV, 10 Dec 2026). Edits there
+// reach the site within CACHE_TTL_MS, with no deploy. When Google is down
+// the copy in public/data/announcements stands in. The URL is not a secret
+// (published = public); it lives here because Amplify's env vars don't
+// reach API routes unless amplify.yml writes them out.
+const SHEET_CSV_URL =
+  process.env.ANNOUNCEMENTS_CSV_URL ||
+  "https://docs.google.com/spreadsheets/d/e/2PACX-1vR9jfT8WvuzBxRCB7UDVtHZSdxpfFFRUdFF2dZzQO6u6SDMZCxfmSYfEqpgYPzqqxf4TWte2zuMwUcF/pub?gid=0&single=true&output=csv";
 const CACHE_TTL_MS = 15 * 60 * 1000;
 let cache = { rows: null, fetchedAt: 0, source: null };
 
