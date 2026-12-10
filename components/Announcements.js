@@ -2,7 +2,13 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, ExternalLink, Megaphone } from "lucide-react";
 import { EXAM_KEYS, examsOf } from "../utils/onboarding";
-import { forStudent, isNew, shortDate, todayIST } from "../utils/announcements";
+import {
+  byOrder,
+  forStudent,
+  isNew,
+  shortDate,
+  todayIST,
+} from "../utils/announcements";
 
 // Exam dates, deadlines and new courses from the team's announcements
 // sheet (utils/announcements.js). The homepage shows a student the few that
@@ -93,12 +99,14 @@ export function AnnouncementsCard({ title, items, footer }) {
   const showDate = items.some((n) => n.posted);
   return (
     <div className="overflow-hidden rounded-[18px] border border-[#eaded8] bg-white shadow-[0_10px_28px_rgba(47,35,32,.06)]">
-      <div className="flex items-center gap-2.5 bg-[#2f2320] px-4 py-3.5 text-white sm:px-5">
-        <Megaphone size={20} strokeWidth={2} aria-hidden />
-        <h2 className="text-[19px] font-black tracking-[.01em] text-white">
-          {title}
-        </h2>
-      </div>
+      {title ? (
+        <div className="flex items-center gap-2.5 bg-[#2f2320] px-4 py-3.5 text-white sm:px-5">
+          <Megaphone size={20} strokeWidth={2} aria-hidden />
+          <h2 className="text-[19px] font-black tracking-[.01em] text-white">
+            {title}
+          </h2>
+        </div>
+      ) : null}
       <ul>
         {items.map((n) => (
           <AnnouncementRow key={n.id} n={n} today={today} showDate={showDate} />
@@ -111,10 +119,19 @@ export function AnnouncementsCard({ title, items, footer }) {
 
 const HOME_MAX = 4;
 
-/** The homepage box: this student's most important few, or nothing. */
-export default function AnnouncementsBox({ answers }) {
+/** For a visitor without a plan: what's open to students anywhere. */
+export const generalAnnouncements = (list) =>
+  (list || [])
+    .filter((n) => (n.exam ? n.exam.open : n.feature.toLowerCase() !== "exam"))
+    .sort(byOrder());
+
+/** The homepage box: a student's own most important few (`personal`, they
+ * have a plan), else the ones open to everyone; nothing when there are none. */
+export default function AnnouncementsBox({ answers, personal }) {
   const list = useAnnouncements();
-  const mine = announcementsFor(list, answers);
+  const mine = personal
+    ? announcementsFor(list, answers)
+    : generalAnnouncements(list);
   if (!mine.length) return null;
   return (
     <section>

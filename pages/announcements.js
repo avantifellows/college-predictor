@@ -85,7 +85,7 @@ export default function AnnouncementsPage() {
                   </div>
                 ) : null}
                 {rest.length ? (
-                  <AnnouncementsCard title="Announcements" items={rest} />
+                  <AnnouncementsCard items={rest} />
                 ) : (
                   <p className="rounded-2xl border border-[#eaded8] bg-white p-6 text-center text-sm text-[#6d5550]">
                     {mine.length
