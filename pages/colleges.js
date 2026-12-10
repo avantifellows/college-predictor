@@ -153,6 +153,15 @@ const SORTS = {
   },
 };
 
+// Futures is for Class 11-12 students: a college with no programme to join
+// after Class 12 (an MBA-only IIM, ug_route false) sorts after the rest,
+// except A-Z, so its NIRF Management rank doesn't fill the top of the list
+const sortFn = (key) =>
+  key === "name"
+    ? SORTS.name.fn
+    : (a, b) =>
+        (a.ug_route === false) - (b.ug_route === false) || SORTS[key].fn(a, b);
+
 // Gujarat's nursing & allied colleges admit on Class 12 merit, no exam:
 // a choice of its own, so the exam filter doesn't hide them all
 const CLASS12 = "Class 12 marks";
@@ -333,9 +342,9 @@ const Colleges = () => {
             raw
           ) || (c.aka || []).some((n) => matchesQuery(n, raw))
       );
-      if (byName.length) return byName.sort(SORTS[sortKey].fn);
+      if (byName.length) return byName.sort(sortFn(sortKey));
     }
-    return out.sort(SORTS[sortKey].fn);
+    return out.sort(sortFn(sortKey));
   }, [all, q, state, exam, stream, type, career, careerNamed, sortKey]);
 
   // A link that names one college (a predictor result, a career's college,

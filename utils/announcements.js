@@ -103,6 +103,49 @@ export function resolveExam(text, cards) {
   return starts.length ? starts[0][1].exam_id : null;
 }
 
+// short forms the sheet writes for a college ("IIM Sambalpur"), as the
+// Colleges tab's cards spell them out
+const COLLEGE_SHORT = {
+  iim: "indian institute of management",
+  iit: "indian institute of technology",
+  nit: "national institute of technology",
+  iiit: "indian institute of information technology",
+  iiser: "indian institute of science education and research",
+  aiims: "all india institute of medical sciences",
+};
+const expandShort = (t) =>
+  t
+    .split(" ")
+    .map((w) => COLLEGE_SHORT[w] || w)
+    .join(" ");
+
+/**
+ * The Colleges-tab card a College announcement is about, from its Topic
+ * ("IIM Sambalpur", "IIM Kozhikode – BMS"). `colleges`: [{ name, aka,
+ * href }]. The topic must name a card's whole name, as whole words; the
+ * longest name wins; two cards sharing that name is unsure, so null.
+ */
+export function resolveCollege(text, colleges) {
+  const t = ` ${expandShort(norm(text).replace(/\b20\d\d\b/g, " "))
+    .replace(/\s+/g, " ")
+    .trim()} `;
+  if (!t.trim()) return null;
+  let best = [];
+  let bestLen = 0;
+  for (const c of colleges || []) {
+    for (const n of [c.name, ...(c.aka || [])]) {
+      const k = expandShort(norm(n));
+      // a name of one or two short words ("IIT") says too little
+      if (k.length < 8 || !t.includes(` ${k} `)) continue;
+      if (k.length > bestLen) {
+        best = [c];
+        bestLen = k.length;
+      } else if (k.length === bestLen && !best.includes(c)) best.push(c);
+    }
+  }
+  return best.length === 1 ? best[0] : null;
+}
+
 const MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split(" ");
 
 /** A sheet date ("12/10/2026", "10 Dec 2026", "2026-12-10") as YYYY-MM-DD. */
@@ -137,9 +180,10 @@ const URGENCY = { high: 0, medium: 1, low: 2 };
 /**
  * The sheet's rows -> the announcements to show today: approved, not past
  * their Show until, each with its exam card (id, scope, streams) when it
- * names one. `today` is YYYY-MM-DD (India).
+ * names one, and a College row with its college card ({ name, href }) when
+ * its Topic names one. `today` is YYYY-MM-DD (India).
  */
-export function normaliseRows(rows, cards, today) {
+export function normaliseRows(rows, cards, today, colleges = []) {
   if (!rows.length) return [];
   const head = rows[0].map(norm);
   const col = (...names) => head.findIndex((h) => names.includes(h));
@@ -170,6 +214,8 @@ export function normaliseRows(rows, cards, today) {
       resolveExam(get(r, "exam"), cards) ||
       (norm(feature) === "exam" ? resolveExam(topic, cards) : null);
     const card = examId ? byId.get(examId) : null;
+    const college =
+      norm(feature) === "college" ? resolveCollege(topic, colleges) : null;
     const link = get(r, "link");
     out.push({
       id: `${i + 2}`, // the sheet row
@@ -194,6 +240,7 @@ export function normaliseRows(rows, cards, today) {
             predictor: card.predictor_exam || null,
           }
         : null,
+      college: college ? { name: college.name, href: college.href } : null,
     });
   });
   return out;

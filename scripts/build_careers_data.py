@@ -143,7 +143,10 @@ CAREER_EXAMS = {
     "Indian Air Force Officer": ["nda", "upsc-cds", "afcat"],
     "Indian Air Force Airman (Agniveer Vayu)": ["agniveer-vayu"],
     # undergraduate routes the cutoff tables don't carry
-    "Business Administration (BBA / MBA)": ["cuet-ug", "jipmat", "nmims-npat"],
+    # the IIMs' IPM tests too (the sheet's "IPMAT"); the IIMs themselves
+    # reach the career's college list through their programmes' career_id
+    "Business Administration (BBA / MBA)": ["cuet-ug", "ipm-at-indore-ranchi",
+                                            "ipm-at-rohtak", "jipmat", "nmims-npat"],
     "Philosophy": ["cuet-ug"],
     # ICAI's own levels, after Class 12 (Inter also direct after a degree)
     "Chartered Accountancy (CA)": ["ca-foundation", "ca-inter"],
@@ -517,6 +520,7 @@ ACRONYMS = {
     "spa": "school of planning and architecture",
     "ict": "institute of chemical technology",
     "aiims": "all india institute of medical sciences",
+    "iim": "indian institute of management",
 }
 
 

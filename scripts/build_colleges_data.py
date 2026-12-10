@@ -2028,9 +2028,14 @@ def add_nirf_only_cards(client, rows):
     todo["institute_id"] = todo.latest.map(lambda v: v["institute_id"])
     todo["institute_name"] = todo.latest.map(lambda v: v["institute_name"])
 
-    # 1. existing cards that are this institute, missing only the code
+    # 1. existing cards that are this institute, missing only the code. Only
+    # institutes in an undergraduate list, as for new cards below: a
+    # Management-only institute is a PG business school, and the name
+    # matcher called UPTAC's "Institute of Technology & Management,
+    # Maharajganj" IMT Ghaziabad (S-394) once NIRF's Management ids came in
+    ug = todo[todo.lists.apply(lambda l: bool(set(l) & _UG_NIRF_LISTS))]
     linked = 0
-    for st, g in todo.groupby("state"):
+    for st, g in ug.groupby("state"):
         cards = [x for x in rows if (x.get("state") or "").lower() == str(st).lower()
                  and not x.get("aishe_code") and "(Evening)" not in x["name"]
                  and not x["college_id"].startswith("ndc:")]
@@ -2280,12 +2285,18 @@ NIRF_OLDEST_YEAR = 2018
 
 
 def drop_old_nirf_ranks(rows):
+    """Runs before nirf_from_aishe as well as last: a card whose name
+    matched only a stale rank (CUSB: University #93 in 2016, from NIRF's real
+    2016 lists since Dec 2026) must be free to take a current one by its
+    AISHE code (Law #23, 2025), and must not keep "NIRF 2016" as its source."""
     n = 0
     for r in rows:
         nb = r.get("nirf")
         if nb and nb.get("ranking_year") and nb["ranking_year"] < NIRF_OLDEST_YEAR \
                 and not nb.get("latest_band"):
             r["nirf"] = None
+            if (r.get("data_sources") or {}).get("ranking"):
+                r["data_sources"]["ranking"] = None
             n += 1
     print(f"  NIRF ranks older than {NIRF_OLDEST_YEAR} dropped: {n}")
 
@@ -2726,6 +2737,339 @@ def build_acpmec_rows(client):
     print(f"  ACPMEC: {len(df)} course rows -> {len(out)} cards "
           f"({sum(1 for r in out if len(r['programs']['list']) > 1)} with several courses)")
 
+    return out
+
+
+# ── IIMs (21 Indian Institutes of Management) ──────────────────────────────
+# No counselling table names the IIMs, so they are cards of their own,
+# pinned here: identity from AISHE (the IIMs are universities there, U-1000
+# to U-1019 and U-1283), NIRF's Management list, the MBA's placement (NIRF
+# Management, PG 2-year), and the programmes each IIM's own admission pages
+# state (futures-data/ipm/raw and cat/raw, MANIFEST.csv gives the URLs).
+#
+# NIRF files the IIMs under their OLD AISHE codes (S-8890 for Ahmedabad, not
+# U-1016), so the NIRF suffix is pinned beside the AISHE code. IIM Mumbai
+# was NITIE until 2023: NIRF ranks it under the same code throughout.
+#
+# Admission numbers are never closing ranks. The MBA carries the minimum CAT
+# percentile an IIM will consider for its interview shortlist
+# (cat_fact_cutoffs); the IPM / BMS rows carry the threshold each IIM
+# published (ipm_fact_cutoffs), in its own unit, said in words.
+#
+# Futures is for Class 11-12 students: the after-Class-12 programmes lead a
+# card. The MBA (after a degree) is a `postgrad` programme row, its NIRF
+# placement is `mba_placement`, not `placement`, so no MBA salary reaches
+# the college list's salary column and sorts, compare or the predictor; the
+# card shows both in a lower-key "Later: MBA" part. The 9 IIMs with no
+# after-Class-12 programme carry ug_route False: the list puts them last.
+IIM_PINS = [
+    # card name, AISHE code, NIRF id suffix, cat_fact_cutoffs code, short names
+    ("Indian Institute of Management Ahmedabad", "U-1016", "S-8890", "iima", ["IIM Ahmedabad", "IIMA"]),
+    ("Indian Institute of Management Bangalore", "U-1014", "S-8903", "iimb", ["IIM Bangalore", "IIMB"]),
+    ("Indian Institute of Management Calcutta", "U-1019", "S-8972", "iimc", ["IIM Calcutta", "IIMC"]),
+    ("Indian Institute of Management Lucknow", "U-1008", "S-8959", "iiml", ["IIM Lucknow", "IIML"]),
+    ("Indian Institute of Management Kozhikode", "U-1013", "S-8909", "iimk", ["IIM Kozhikode", "IIMK"]),
+    ("Indian Institute of Management Indore", "U-1012", "S-8918", "iimidr", ["IIM Indore"]),
+    ("Indian Institute of Management Shillong", "U-1011", "S-8937", "iimshillong", ["IIM Shillong"]),
+    ("Indian Institute of Management Rohtak", "U-1015", "S-8895", "iimrohtak", ["IIM Rohtak"]),
+    ("Indian Institute of Management Ranchi", "U-1003", "S-8904", "iimranchi", ["IIM Ranchi"]),
+    ("Indian Institute of Management Raipur", "U-1017", "S-8868", "iimraipur", ["IIM Raipur"]),
+    ("Indian Institute of Management Tiruchirappalli", "U-1000", "S-8948", "iimtrichy", ["IIM Tiruchirappalli", "IIM Trichy"]),
+    ("Indian Institute of Management Udaipur", "U-1010", "S-8942", "iimu", ["IIM Udaipur"]),
+    ("Indian Institute of Management Kashipur", "U-1009", "S-8967", "iimkashipur", ["IIM Kashipur"]),
+    ("Indian Institute of Management Nagpur", "U-1018", "S-15962", "iimnagpur", ["IIM Nagpur"]),
+    ("Indian Institute of Management Visakhapatnam", "U-1007", "U-1007", "iimv", ["IIM Visakhapatnam", "IIM Vizag"]),
+    ("Indian Institute of Management Bodh Gaya", "U-1006", "U-1006", "iimbg", ["IIM Bodh Gaya"]),
+    ("Indian Institute of Management Amritsar", "U-1001", "S-16881", "iimamritsar", ["IIM Amritsar"]),
+    ("Indian Institute of Management Sambalpur", "U-1002", "S-6", "iimsambalpur", ["IIM Sambalpur"]),
+    ("Indian Institute of Management Sirmaur", "U-1005", "S-15911", "iimsirmaur", ["IIM Sirmaur"]),
+    ("Indian Institute of Management Jammu", "U-1004", "U-1004", "iimj", ["IIM Jammu"]),
+    ("Indian Institute of Management Mumbai", "U-1283", "S-8931", "iimmumbai", ["IIM Mumbai", "NITIE Mumbai"]),
+]
+
+_BIZ = "business-administration-bba-mba"
+_IIMB_HOW = ("Needs Maths in Class 12. Interview shortlist on the test; final: 60% test + "
+             "40% interview")
+# Programmes after Class 12, as each IIM's own page or policy states them
+# (name, degree, years, the test it admits on, career, official URL, and
+# `how`: selection in brief, from that page, where it publishes no number).
+# `ipm` names the ipm_fact_cutoffs institute whose published threshold the
+# row shows. Not here: IIM Rohtak's Integrated Programme in Law (a law
+# degree), IIM Sirmaur's online BMS.
+IIM_UG = {
+    "IIM Indore": [dict(branch="Integrated Programme in Management (IPM)",
+                        degree="BA (Foundations of Management) + MBA", years=5,
+                        exam="IPMAT Indore", career=_BIZ, ipm="IIM Indore",
+                        url="https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/")],
+    "IIM Rohtak": [dict(branch="Integrated Programme in Management (IPM)", degree="BBA + MBA",
+                        years=5, exam="IPMAT Rohtak", career=_BIZ, ipm="IIM Rohtak",
+                        url="https://www.iimrohtak.ac.in/ipm-admission.php")],
+    "IIM Ranchi": [dict(branch="Integrated Programme in Management (IPM)", degree="BBA + MBA",
+                        years=5, exam="IPMAT Indore", career=_BIZ, ipm="IIM Ranchi",
+                        url="https://iimranchi.ac.in/ipm/")],
+    "IIM Shillong": [dict(branch="Integrated Program in Management (IPM)", degree="IPM",
+                          years=5, exam="IPMAT Indore", career=_BIZ,
+                          url="https://www.iimshillong.ac.in/ipm/admission-process")],
+    "IIM Amritsar": [dict(branch="Integrated Program in Management (IPM)", degree="MBA (dual degree)",
+                          years=5, exam="IPMAT Indore", career=_BIZ,
+                          url="https://iimamritsar.ac.in/academics/ipm/about-program")],
+    "IIM Bodh Gaya": [dict(branch="Integrated Programme in Management (IPM)", degree="BBA + MBA",
+                           years=5, exam="JIPMAT", career=_BIZ, ipm="IIM Bodh Gaya",
+                           url="https://iimbg.ac.in/programs/ipm/")],
+    "IIM Jammu": [dict(branch="Integrated Program in Management (IPM)", degree="BBA + MBA",
+                       years=5, exam="JIPMAT", career=_BIZ,
+                       url="https://www.iimj.ac.in/programs/ipm/IPM_at_a_glance.php"),
+                  dict(branch="BBA (Hons.), Leh campus", degree="BBA (Hons.)", years=4,
+                       exam="JIPMAT, CUET (UG) or JEE Main", exams=["JIPMAT", "CUET (UG)", "JEE Main"],
+                       how="Merit: 65% test percentile, 15% Class 10, 15% Class 12, 5% gender diversity",
+                       career=_BIZ, url="https://www.iimj.ac.in/programs/bba/bba-admission-policy.php")],
+    "IIM Sambalpur": [dict(branch="B.S. in Data Science & Artificial Intelligence", degree="B.S.",
+                           years=4, exam="JEE Main", career="artificial-intelligence-and-data-science",
+                           how="Interview shortlist on the JEE Main score. Needs Maths in Class 10 and 12, "
+                               "and 60% in Class 10 and 12 (55% for reserved categories)",
+                           url="https://iimsambalpur.ac.in/programmes/bs-data-science-ai"),
+                      dict(branch="B.S. in Management and Public Policy", degree="B.S.",
+                           years=4, exam="IPMAT Indore", career=_BIZ,
+                           how="Interview shortlist on the IPMAT (IIM Indore) score. Needs 60% in "
+                               "Class 10 and 12 (55% for reserved categories)",
+                           url="https://iimsambalpur.ac.in/programmes/bs-management-public-policy")],
+    "IIM Mumbai": [dict(branch="BS in Digital Science and Business Management", degree="BS",
+                        years=4, exam="JEE Main", career=_BIZ,
+                        how="Admission only through JEE Main Paper 1",
+                        url="https://iimmumbai.ac.in/ug-application-procedure")],
+    "IIM Kozhikode": [dict(branch="Bachelor of Management Studies (BMS)", degree="BMS", years=4,
+                           exam="IIMK BMS Aptitude Test", career=_BIZ,
+                           how="Needs 60% in Class 12, any stream. Interview shortlist: 65% test "
+                               "percentile + 35% Class 10 marks",
+                           url="https://iimk.ac.in/uploads/programsmenu/BMS-03%20admission%20policy_27-31_20261125051138.pdf")],
+    "IIM Bangalore": [dict(branch="B.Sc. (Hons) in Economics", degree="B.Sc. (Hons)", years=4,
+                           exam="IIMB UG Admissions Test", career="economics", how=_IIMB_HOW,
+                           url="https://ug.iimb.ac.in/wp-content/uploads/2025/10/UG-Programmes-FAQs.pdf"),
+                      dict(branch="B.Sc. (Hons) in Data Science", degree="B.Sc. (Hons)", years=4,
+                           exam="IIMB UG Admissions Test", career="artificial-intelligence-and-data-science",
+                           how=_IIMB_HOW,
+                           url="https://ug.iimb.ac.in/wp-content/uploads/2025/10/UG-Programmes-FAQs.pdf")],
+    "IIM Sirmaur": [dict(branch="Bachelors in Management Studies (BMS)", degree="BMS", years=4,
+                         exam="IPMAT Indore", career=_BIZ, ipm="IIM Sirmaur",
+                         url="https://admissions.iimsirmaur.ac.in/bms-admissions-policy-2026")],
+}
+# the IPM cut-off rows whose score is the IIM's own weighted sum of the
+# IPMAT Indore section marks (ipm_fact_cutoffs notes)
+_IPM_WEIGHTED = {
+    "IIM Ranchi": "IIM Ranchi's own score: half of Quant (MCQ + short answer) plus half of Verbal raw marks",
+    "IIM Sirmaur": "IIM Sirmaur's own score: 25% Quant MCQ + 25% Quant short answer + 50% Verbal raw marks",
+}
+
+
+def _ipm_note(inst, g):
+    """The General-category threshold an IIM published for its IPM / BMS,
+    in its own unit, or None. Never a closing rank: Indore and Rohtak
+    publish interview-shortlist minimums, Bodh Gaya its offer lists."""
+    g = g[(g.category == "GEN") & g.pool.isin(["all", "gender_neutral"])]
+    if g.empty:
+        return None, None
+    year = int(g.year.max())
+    g = g[g.year == year]
+    src = g.source_url.iloc[0]
+    val = lambda df: int(df.min_marks.iloc[0]) if len(df) and df.min_marks.iloc[0] == df.min_marks.iloc[0] else None
+    if inst == "IIM Indore":
+        s = g[(g.stage == "pi_eligible_pool") & (g.score_type == "raw_marks")].set_index("section").min_marks
+        assert {"quant_sa", "quant_mcq", "verbal"} <= set(s.index), inst
+        return (f"IPMAT Indore {year}, General: to reach the interview, at least "
+                f"{int(s.quant_mcq)} in Quant MCQ, {int(s.quant_sa)} in Quant short answer and "
+                f"{int(s.verbal)} in Verbal (raw marks)", src)
+    if inst == "IIM Rohtak":
+        r = g[(g.stage == "pi_shortlist") & (g.section == "overall") & (g.score_type == "raw_marks")]
+        assert len(r) == 1 and int(r.out_of.iloc[0]) == 480, inst
+        return (f"IPMAT Rohtak {year}, General: {val(r)} of 480 marks to be shortlisted "
+                f"for the interview", src)
+    if inst == "IIM Bodh Gaya":
+        tot = g[(g.section == "overall") & (g.score_type == "raw_marks")]
+        offer = tot[tot.stage == "type_i_offer"]
+        wait = tot[tot.stage == "type_ii_waitlist"]
+        if not len(offer):
+            return None, None
+        assert int(offer.out_of.iloc[0]) == 400, inst
+        note = f"JIPMAT {year}, General: first-list offers from {val(offer)} of 400"
+        if len(wait) and val(wait) is not None:
+            note += f"; waitlist from {val(wait)}"
+        return note, src
+    if inst in _IPM_WEIGHTED:
+        r = g[(g.stage == "pi_shortlist") & (g.score_type == "weighted_raw_marks")]
+        assert len(r) == 1, inst
+        return (f"IPMAT Indore {year}, General: {val(r)} to be shortlisted for the interview "
+                f"({_IPM_WEIGHTED[inst]})", src)
+    raise SystemExit(f"ipm_fact_cutoffs: no rule to word {inst}'s cut-off")
+
+
+def _pct(v):
+    return f"{v:g}"
+
+
+def _cat_note(r):
+    """One CAT row in words: the minimums to be CONSIDERED for interview."""
+    secs = [r.varc_min_pct, r.dilr_min_pct, r.qa_min_pct]
+    have = [s for s in secs if s == s and s is not None]
+    parts = []
+    if r.overall_min_pct == r.overall_min_pct and r.overall_min_pct is not None:
+        parts.append(f"{_pct(r.overall_min_pct)} overall")
+    if have and len(set(have)) == 1 and len(have) == 3:
+        parts.append(f"{_pct(have[0])} in each section")
+    elif have:
+        parts.append(", ".join(f"{lab} {_pct(s)}" for lab, s in zip(("VARC", "DILR", "QA"), secs)
+                               if s == s and s is not None))
+    # a gender-wise table (CAP 2026): the men's row, which is the higher
+    who = "General" if r.gender_pool == "all" else "General, men"
+    via = f", {r.process} joint process" if r.process in ("CAP", "JAP") else ""
+    return (f"Minimum CAT percentile to be considered for interview ({who}, "
+            f"{r.admission_cycle} batch{via}): {'; '.join(parts)}. Not a cut-off for admission.")
+
+
+def build_iim_rows(client):
+    codes = [p[1] for p in IIM_PINS]
+    sufs = [p[2] for p in IIM_PINS]
+    sql_in = lambda xs: ", ".join(f"'{x}'" for x in xs)
+    ident = client.query(f"""
+    SELECT aishe_code, ANY_VALUE(state) AS state, ANY_VALUE(district) AS district,
+           ANY_VALUE(website) AS website, ANY_VALUE(year_of_establishment) AS est,
+           ANY_VALUE(university_type) AS kind
+    FROM `{D}.aishe_dim_universities` WHERE aishe_code IN ({sql_in(codes)})
+    GROUP BY 1""").to_dataframe()
+    ident = {r.aishe_code: r for r in ident.itertuples()}
+    missing = set(codes) - set(ident)
+    assert not missing, f"IIMs missing from aishe_dim_universities: {missing}"
+
+    nirf = client.query(f"""
+    SELECT REGEXP_EXTRACT(institute_id, r'-([A-Z]-[0-9]+)$') AS suf, ranking_year,
+           ANY_VALUE(nirf_rank) AS nirf_rank, ANY_VALUE(overall_score) AS overall_score
+    FROM `{D}.nirf_fact_rankings`
+    WHERE ranking_category = 'Management' AND nirf_rank IS NOT NULL
+      AND STARTS_WITH(institute_id, 'IR-M-')
+      AND REGEXP_EXTRACT(institute_id, r'-([A-Z]-[0-9]+)$') IN ({sql_in(sufs)})
+    GROUP BY 1, 2""").to_dataframe()
+    place = client.query(f"""
+    SELECT REGEXP_EXTRACT(institute_id, r'-([A-Z]-[0-9]+)$') AS suf, edition_year,
+           graduating_academic_year, first_year_intake, graduated_on_time,
+           students_placed, higher_studies_selected, median_salary
+    FROM `{D}.nirf_fact_dcs_placements`
+    WHERE discipline = 'Management' AND program_level = 'PG-2Y' AND NOT superseded
+      AND median_salary > 0 AND graduated_on_time > 0
+      AND REGEXP_EXTRACT(institute_id, r'-([A-Z]-[0-9]+)$') IN ({sql_in(sufs)})
+    QUALIFY ROW_NUMBER() OVER (PARTITION BY institute_id
+                               ORDER BY graduating_academic_year DESC, edition_year DESC) = 1
+    """).to_dataframe()
+    place = {r.suf: r for r in place.itertuples()}
+    ipm = client.query(f"SELECT * FROM `{D}.ipm_fact_cutoffs`").to_dataframe()
+
+    # CAT: General, not PwD, the default seat pool, the flagship MBA; an
+    # IIM's own rows first, its CAP / JAP table for a cycle it has none
+    # (JAP's step-1 registration table is not the shortlist). The latest
+    # cycle each IIM has.
+    cat = client.query(f"""
+    SELECT * FROM `{D}.cat_fact_cutoffs`
+    WHERE category = 'GEN' AND NOT pwd AND sub_pool IS NULL
+      AND gender_pool IN ('all', 'male') AND programme = 'MBA' AND process != 'SAP'
+      AND NOT (institute_code = 'jap' AND stage = 'first_screen')""").to_dataframe()
+    cat_by_code = {}
+    for code in {p[3] for p in IIM_PINS}:
+        own = cat[cat.institute_code == code]
+        joint = cat[cat.institute_code.isin(["cap", "jap"])
+                    & cat.joint_members.fillna("").str.split(",").apply(lambda m: code in m)]
+        joint = joint[~joint.admission_cycle.isin(set(own.admission_cycle))]
+        both = pd.concat([own, joint])
+        if both.empty:
+            continue
+        latest = both[both.admission_cycle == both.admission_cycle.max()]
+        # 'all' over 'male' where a table has both
+        latest = latest.sort_values("gender_pool")
+        assert latest.gender_pool.iloc[0] in ("all", "male"), code
+        cat_by_code[code] = latest.iloc[0]
+
+    out = []
+    for name, aishe, suf, cat_code, aka in IIM_PINS:
+        short = aka[0]
+        a = ident[aishe]
+        lst = []
+        exams = []
+        for p in IIM_UG.get(short, []):
+            note, src = (_ipm_note(p["ipm"], ipm[ipm.institute_name == p["ipm"]])
+                         if p.get("ipm") else (None, None))
+            # no published number: how selection works, as the IIM states it
+            note = note or p.get("how")
+            lst.append({"branch": p["branch"], "years": p["years"], "degree": p["degree"],
+                        "indicative_closing_rank": None, "indicative_opening_rank": None,
+                        "admission": p["exam"], "admission_note": note,
+                        "admission_source": src or p["url"], "career_id": p["career"]})
+            for e in p.get("exams", [p["exam"]]):
+                if e not in exams:
+                    exams.append(e)
+        c = cat_by_code.get(cat_code)
+        lst.append({"branch": "MBA (Post Graduate Programme)", "years": 2, "degree": "MBA",
+                    "postgrad": True,
+                    "indicative_closing_rank": None, "indicative_opening_rank": None,
+                    "admission": "CAT, after a bachelor's degree",
+                    # HOOK: no cat_fact_cutoffs row -> the exam alone
+                    "admission_note": _cat_note(c) if c is not None else None,
+                    "admission_source": c.source_url if c is not None else None,
+                    "career_id": _BIZ})
+
+        g = nirf[nirf.suf == suf].sort_values("ranking_year", ascending=False)
+        nirf_block = None
+        if len(g):
+            top = g.iloc[0]
+            sc = lambda v: round(float(v), 2) if v == v else None
+            nirf_block = {"category": "Management", "rank": int(top.nirf_rank),
+                          "score": sc(top.overall_score), "ranking_year": int(top.ranking_year),
+                          "rank_history": [{"year": int(x.ranking_year), "rank": int(x.nirf_rank),
+                                            "score": sc(x.overall_score)} for x in g.head(6).itertuples()]}
+        pl = None
+        pr = place.get(suf)
+        if pr is not None:
+            grad, placed, higher = int(pr.graduated_on_time), int(pr.students_placed), int(pr.higher_studies_selected)
+            pl = {"median_salary": int(pr.median_salary),
+                  "percentage_placed": round(placed / grad * 100, 1),
+                  "percentage_with_outcome": round(min(100.0, (placed + higher) / grad * 100), 1),
+                  "students_placed": placed, "higher_studies_selected": higher,
+                  # the MBA's first-year intake: MBA seats, not a Class 12 student's
+                  "first_year_intake": int(pr.first_year_intake) if pr.first_year_intake == pr.first_year_intake else None,
+                  "includes_dual_degree": False,
+                  "academic_year": pr.graduating_academic_year, "ranking_year": int(pr.edition_year),
+                  "source": "NIRF Management, PG 2-year (MBA/PGDM)", "is_branch_specific": False}
+        est = a.est
+        out.append({
+            "college_id": "iim:" + short.removeprefix("IIM ").lower().replace(" ", "-"),
+            "aishe_code": aishe, "name": name, "display_name": name,
+            "state": a.state, "state_is_inferred": False, "district": a.district,
+            "kind": a.kind, "management": None, "ownership": "Public",
+            "disciplines": ["Management"],
+            "year_established": int(est) if est == est and est is not None and str(est).isdigit() else None,
+            "website": a.website, "university": None,
+            # the after-Class-12 tests (CAT sits in the MBA row)
+            "entrance_exams": exams,
+            "ug_route": bool(IIM_UG.get(short)),
+            # no predictor runs IIM admissions (CollegeView hides its link)
+            "counselling": "IIM admissions",
+            "programs": {"count": len(lst), "degrees": sorted({p["degree"] for p in lst}), "list": lst,
+                         "source": "Each IIM's admission pages (2026); cut-offs from cat_fact_cutoffs and ipm_fact_cutoffs",
+                         "branch_label": "Programme",
+                         "rank_note": "No closing ranks: the IIMs publish minimum scores to be considered "
+                                      "for interview (and Bodh Gaya its offer lists), not the last rank admitted."},
+            "nirf": nirf_block, "ug_gender": None, "fees": None,
+            # no placement for an after-Class-12 programme: the MBA's sits apart
+            "placement": None, "mba_placement": pl,
+            "naac": {"grade": None, "cgpa": None, "cycle": None, "not_applicable_reason": None},
+            "data_sources": {"identity": "AISHE", "programs": "IIM admission pages and policies",
+                             "ranking": f"NIRF {nirf_block['ranking_year']} (Management)" if nirf_block else None,
+                             "placement": (f"NIRF {pl['ranking_year']} (AY {pl['academic_year']}, MBA)"
+                                           if pl else None),
+                             "accreditation": None},
+            "aka": aka,
+        })
+    print(f"  IIM cards {len(out)}: NIRF {sum(1 for r in out if r['nirf'])}, "
+          f"MBA placement {sum(1 for r in out if r['mba_placement'])}, "
+          f"CAT minimums {sum(1 for r in out if r['programs']['list'][-1]['admission_note'])}, "
+          f"no after-Class-12 route {sum(1 for r in out if not r['ug_route'])}, "
+          f"after-Class-12 programmes {sum(len(IIM_UG.get(r['aka'][0], [])) for r in out)}")
     return out
 
 
@@ -4291,11 +4635,20 @@ def main():
     fill_from_aishe(client, rows)
     merge_duplicate_cards(rows)
     add_nirf_only_cards(client, rows)
+    drop_old_nirf_ranks(rows)
     nirf_from_aishe(client, rows)
     shorten_names(rows)
     warn_shared_aishe(rows)
     drop_old_nirf_ranks(rows)
     keep_former_ids(rows)
+    # the IIMs after every matching pass: pinned cards no other card shares
+    # a source with, so no pass may merge or re-pin them
+    have = {r["college_id"] for r in rows}
+    iim_rows = build_iim_rows(client)
+    assert not have & {r["college_id"] for r in iim_rows}, "an IIM card id is taken"
+    assert not any(r["display_name"].startswith("Indian Institute of Management") for r in rows), \
+        "an IIM card already exists: merge into it"
+    rows += iim_rows
     for x in rows:
         x.pop("_ka_district", None)
     for x in rows:

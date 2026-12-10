@@ -1,6 +1,7 @@
 import fs from "fs/promises";
 import path from "path";
 import { normaliseRows, parseCsv, todayIST } from "../../utils/announcements";
+import { slugMap } from "../../utils/collegesData";
 
 // The "Futures Announcements" sheet, published to the web as CSV (File →
 // Share → Publish to web → the Main tab → CSV, 10 Dec 2026). Edits there
@@ -26,6 +27,27 @@ const examCards = async () => {
     );
   }
   return cards;
+};
+
+// the Colleges tab's names and page addresses, for a College row's
+// "College details" link; read once, and only when a row needs it
+let collegeIndex = null;
+const collegeCards = async () => {
+  if (!collegeIndex) {
+    const all = JSON.parse(
+      await fs.readFile(
+        path.join(ROOT, "public", "data", "colleges", "colleges.json"),
+        "utf8"
+      )
+    );
+    const slugs = slugMap(all);
+    collegeIndex = all.map((c) => ({
+      name: c.display_name,
+      aka: c.aka || [],
+      href: `/colleges/${slugs[c.college_id]}`,
+    }));
+  }
+  return collegeIndex;
 };
 
 const readLocal = async () =>
@@ -78,7 +100,23 @@ async function sheetRows() {
 export default async function handler(req, res) {
   try {
     const { rows, source } = await sheetRows();
-    const announcements = normaliseRows(rows, await examCards(), todayIST());
+    const hasCollegeRow = rows.some((r) =>
+      r.some((x) => /^\s*college\s*$/i.test(x))
+    );
+    let colleges = [];
+    if (hasCollegeRow) {
+      // no college links beats no announcements
+      colleges = await collegeCards().catch((err) => {
+        console.error("Announcements: colleges.json unreadable:", err.message);
+        return [];
+      });
+    }
+    const announcements = normaliseRows(
+      rows,
+      await examCards(),
+      todayIST(),
+      colleges
+    );
     res.setHeader("X-Announcements-Source", source);
     res.setHeader(
       "Cache-Control",
