@@ -2755,6 +2755,13 @@ def build_acpmec_rows(client):
 # percentile an IIM will consider for its interview shortlist
 # (cat_fact_cutoffs); the IPM / BMS rows carry the threshold each IIM
 # published (ipm_fact_cutoffs), in its own unit, said in words.
+#
+# Futures is for Class 11-12 students: the after-Class-12 programmes lead a
+# card. The MBA (after a degree) is a `postgrad` programme row, its NIRF
+# placement is `mba_placement`, not `placement`, so no MBA salary reaches
+# the college list's salary column and sorts, compare or the predictor; the
+# card shows both in a lower-key "Later: MBA" part. The 9 IIMs with no
+# after-Class-12 programme carry ug_route False: the list puts them last.
 IIM_PINS = [
     # card name, AISHE code, NIRF id suffix, cat_fact_cutoffs code, short names
     ("Indian Institute of Management Ahmedabad", "U-1016", "S-8890", "iima", ["IIM Ahmedabad", "IIMA"]),
@@ -2998,13 +3005,13 @@ def build_iim_rows(client):
                     exams.append(e)
         c = cat_by_code.get(cat_code)
         lst.append({"branch": "MBA (Post Graduate Programme)", "years": 2, "degree": "MBA",
+                    "postgrad": True,
                     "indicative_closing_rank": None, "indicative_opening_rank": None,
                     "admission": "CAT, after a bachelor's degree",
                     # HOOK: no cat_fact_cutoffs row -> the exam alone
                     "admission_note": _cat_note(c) if c is not None else None,
                     "admission_source": c.source_url if c is not None else None,
                     "career_id": _BIZ})
-        exams.append("CAT")
 
         g = nirf[nirf.suf == suf].sort_values("ranking_year", ascending=False)
         nirf_block = None
@@ -3023,6 +3030,7 @@ def build_iim_rows(client):
                   "percentage_placed": round(placed / grad * 100, 1),
                   "percentage_with_outcome": round(min(100.0, (placed + higher) / grad * 100), 1),
                   "students_placed": placed, "higher_studies_selected": higher,
+                  # the MBA's first-year intake: MBA seats, not a Class 12 student's
                   "first_year_intake": int(pr.first_year_intake) if pr.first_year_intake == pr.first_year_intake else None,
                   "includes_dual_degree": False,
                   "academic_year": pr.graduating_academic_year, "ranking_year": int(pr.edition_year),
@@ -3036,7 +3044,9 @@ def build_iim_rows(client):
             "disciplines": ["Management"],
             "year_established": int(est) if est == est and est is not None and str(est).isdigit() else None,
             "website": a.website, "university": None,
+            # the after-Class-12 tests (CAT sits in the MBA row)
             "entrance_exams": exams,
+            "ug_route": bool(IIM_UG.get(short)),
             # no predictor runs IIM admissions (CollegeView hides its link)
             "counselling": "IIM admissions",
             "programs": {"count": len(lst), "degrees": sorted({p["degree"] for p in lst}), "list": lst,
@@ -3044,7 +3054,9 @@ def build_iim_rows(client):
                          "branch_label": "Programme",
                          "rank_note": "No closing ranks: the IIMs publish minimum scores to be considered "
                                       "for interview (and Bodh Gaya its offer lists), not the last rank admitted."},
-            "nirf": nirf_block, "ug_gender": None, "fees": None, "placement": pl,
+            "nirf": nirf_block, "ug_gender": None, "fees": None,
+            # no placement for an after-Class-12 programme: the MBA's sits apart
+            "placement": None, "mba_placement": pl,
             "naac": {"grade": None, "cgpa": None, "cycle": None, "not_applicable_reason": None},
             "data_sources": {"identity": "AISHE", "programs": "IIM admission pages and policies",
                              "ranking": f"NIRF {nirf_block['ranking_year']} (Management)" if nirf_block else None,
@@ -3054,8 +3066,9 @@ def build_iim_rows(client):
             "aka": aka,
         })
     print(f"  IIM cards {len(out)}: NIRF {sum(1 for r in out if r['nirf'])}, "
-          f"placement {sum(1 for r in out if r['placement'])}, "
+          f"MBA placement {sum(1 for r in out if r['mba_placement'])}, "
           f"CAT minimums {sum(1 for r in out if r['programs']['list'][-1]['admission_note'])}, "
+          f"no after-Class-12 route {sum(1 for r in out if not r['ug_route'])}, "
           f"after-Class-12 programmes {sum(len(IIM_UG.get(r['aka'][0], [])) for r in out)}")
     return out
 

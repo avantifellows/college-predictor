@@ -451,9 +451,8 @@
   "year_established": 1961,
   "website": "https://www.iima.ac.in",
   "university": null,
-  "entrance_exams": [
-   "CAT"
-  ],
+  "entrance_exams": [],
+  "ug_route": false,
   "counselling": "IIM admissions",
   "programs": {
    "count": 1,
@@ -465,6 +464,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -517,7 +517,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 3100000,
    "percentage_placed": 97.7,
    "percentage_with_outcome": 100.0,
@@ -1120,9 +1121,9 @@
   "website": "www.iimb.ac.in",
   "university": null,
   "entrance_exams": [
-   "IIMB UG Admissions Test",
-   "CAT"
+   "IIMB UG Admissions Test"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 3,
@@ -1157,6 +1158,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -1209,7 +1211,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 3250000,
    "percentage_placed": 100.0,
    "percentage_with_outcome": 100.0,
@@ -3005,9 +3008,9 @@
   "website": "www.iimk.ac.in",
   "university": null,
   "entrance_exams": [
-   "IIMK BMS Aptitude Test",
-   "CAT"
+   "IIMK BMS Aptitude Test"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 2,
@@ -3031,6 +3034,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -3083,7 +3087,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 2700000,
    "percentage_placed": 100.0,
    "percentage_with_outcome": 100.0,
@@ -5101,9 +5106,8 @@
   "year_established": 1984,
   "website": "www.iiml.ac.in",
   "university": null,
-  "entrance_exams": [
-   "CAT"
-  ],
+  "entrance_exams": [],
+  "ug_route": false,
   "counselling": "IIM admissions",
   "programs": {
    "count": 1,
@@ -5115,6 +5119,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -5167,7 +5172,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 3000000,
    "percentage_placed": 100.0,
    "percentage_with_outcome": 100.0,
@@ -9550,9 +9556,9 @@
   "website": "https://www.iimmumbai.ac.in",
   "university": null,
   "entrance_exams": [
-   "JEE Main",
-   "CAT"
+   "JEE Main"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 2,
@@ -9576,6 +9582,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -9628,7 +9635,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 3300000,
    "percentage_placed": 100.0,
    "percentage_with_outcome": 100.0,
@@ -14349,9 +14357,8 @@
   "year_established": 1961,
   "website": "www.iimcal.ac.in",
   "university": null,
-  "entrance_exams": [
-   "CAT"
-  ],
+  "entrance_exams": [],
+  "ug_route": false,
   "counselling": "IIM admissions",
   "programs": {
    "count": 1,
@@ -14363,6 +14370,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -14415,7 +14423,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 3000000,
    "percentage_placed": 100.0,
    "percentage_with_outcome": 100.0,
@@ -15194,9 +15203,9 @@
   "website": "www.iimidr.ac.in",
   "university": null,
   "entrance_exams": [
-   "IPMAT Indore",
-   "CAT"
+   "IPMAT Indore"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 2,
@@ -15220,6 +15229,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -15272,7 +15282,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 2550000,
    "percentage_placed": 99.7,
    "percentage_with_outcome": 100.0,
@@ -21503,9 +21514,8 @@
   "year_established": 2010,
   "website": "www.iimraipur.ac.in",
   "university": null,
-  "entrance_exams": [
-   "CAT"
-  ],
+  "entrance_exams": [],
+  "ug_route": false,
   "counselling": "IIM admissions",
   "programs": {
    "count": 1,
@@ -21517,6 +21527,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -21569,7 +21580,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1750000,
    "percentage_placed": 100.0,
    "percentage_with_outcome": 100.0,
@@ -22270,9 +22282,8 @@
   "year_established": 2011,
   "website": "www.iimtrichy.ac.in",
   "university": null,
-  "entrance_exams": [
-   "CAT"
-  ],
+  "entrance_exams": [],
+  "ug_route": false,
   "counselling": "IIM admissions",
   "programs": {
    "count": 1,
@@ -22284,6 +22295,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -22336,7 +22348,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1810000,
    "percentage_placed": 99.2,
    "percentage_with_outcome": 100.0,
@@ -23762,9 +23775,9 @@
   "website": "www.iimranchi.ac.in",
   "university": null,
   "entrance_exams": [
-   "IPMAT Indore",
-   "CAT"
+   "IPMAT Indore"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 2,
@@ -23788,6 +23801,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -23840,7 +23854,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1800000,
    "percentage_placed": 100.0,
    "percentage_with_outcome": 100.0,
@@ -24344,9 +24359,9 @@
   "website": "www.iimrohtak.ac.in",
   "university": null,
   "entrance_exams": [
-   "IPMAT Rohtak",
-   "CAT"
+   "IPMAT Rohtak"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 2,
@@ -24370,6 +24385,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -24422,7 +24438,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1927000,
    "percentage_placed": 100.0,
    "percentage_with_outcome": 100.0,
@@ -26097,9 +26114,8 @@
   "year_established": 2010,
   "website": "www.iimu.ac.in",
   "university": null,
-  "entrance_exams": [
-   "CAT"
-  ],
+  "entrance_exams": [],
+  "ug_route": false,
   "counselling": "IIM admissions",
   "programs": {
    "count": 1,
@@ -26111,6 +26127,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -26163,7 +26180,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1800000,
    "percentage_placed": 100.0,
    "percentage_with_outcome": 100.0,
@@ -27342,9 +27360,8 @@
   "year_established": 2011,
   "website": "www.iimkashipur.ac.in",
   "university": null,
-  "entrance_exams": [
-   "CAT"
-  ],
+  "entrance_exams": [],
+  "ug_route": false,
   "counselling": "IIM admissions",
   "programs": {
    "count": 1,
@@ -27356,6 +27373,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -27408,7 +27426,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1503084,
    "percentage_placed": 96.9,
    "percentage_with_outcome": 96.9,
@@ -28514,9 +28533,8 @@
   "year_established": 2015,
   "website": "www.iimnagpur.ac.in",
   "university": null,
-  "entrance_exams": [
-   "CAT"
-  ],
+  "entrance_exams": [],
+  "ug_route": false,
   "counselling": "IIM admissions",
   "programs": {
    "count": 1,
@@ -28528,6 +28546,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -28580,7 +28599,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1600000,
    "percentage_placed": 98.5,
    "percentage_with_outcome": 100.0,
@@ -32024,9 +32044,8 @@
   "year_established": 2015,
   "website": "www.iimv.ac.in",
   "university": null,
-  "entrance_exams": [
-   "CAT"
-  ],
+  "entrance_exams": [],
+  "ug_route": false,
   "counselling": "IIM admissions",
   "programs": {
    "count": 1,
@@ -32038,6 +32057,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -32080,7 +32100,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1550000,
    "percentage_placed": 95.5,
    "percentage_with_outcome": 95.9,
@@ -34415,9 +34436,9 @@
   "website": "www.iimbg.ac.in",
   "university": null,
   "entrance_exams": [
-   "JIPMAT",
-   "CAT"
+   "JIPMAT"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 2,
@@ -34441,6 +34462,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -34483,7 +34505,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1300001,
    "percentage_placed": 99.2,
    "percentage_with_outcome": 100.0,
@@ -37530,9 +37553,9 @@
   "university": null,
   "entrance_exams": [
    "JEE Main",
-   "IPMAT Indore",
-   "CAT"
+   "IPMAT Indore"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 3,
@@ -37567,6 +37590,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -37614,7 +37638,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1315000,
    "percentage_placed": 90.1,
    "percentage_with_outcome": 100.0,
@@ -38348,9 +38373,9 @@
   "entrance_exams": [
    "JIPMAT",
    "CUET (UG)",
-   "JEE Main",
-   "CAT"
+   "JEE Main"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 3,
@@ -38386,6 +38411,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -38428,7 +38454,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1500000,
    "percentage_placed": 100.0,
    "percentage_with_outcome": 100.0,
@@ -42061,9 +42088,9 @@
   "website": "www.iimshillong.ac.in",
   "university": null,
   "entrance_exams": [
-   "IPMAT Indore",
-   "CAT"
+   "IPMAT Indore"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 2,
@@ -42087,6 +42114,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -42139,7 +42167,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 2567000,
    "percentage_placed": 100.0,
    "percentage_with_outcome": 100.0,
@@ -51649,9 +51678,9 @@
   "website": "www.iimsirmaur.ac.in",
   "university": null,
   "entrance_exams": [
-   "IPMAT Indore",
-   "CAT"
+   "IPMAT Indore"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 2,
@@ -51675,6 +51704,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -51717,7 +51747,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1298000,
    "percentage_placed": 99.3,
    "percentage_with_outcome": 100.0,
@@ -56796,9 +56827,9 @@
   "website": "www.iimamritsar.ac.in",
   "university": null,
   "entrance_exams": [
-   "IPMAT Indore",
-   "CAT"
+   "IPMAT Indore"
   ],
+  "ug_route": true,
   "counselling": "IIM admissions",
   "programs": {
    "count": 2,
@@ -56822,6 +56853,7 @@
      "branch": "MBA (Post Graduate Programme)",
      "years": 2,
      "degree": "MBA",
+     "postgrad": true,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "admission": "CAT, after a bachelor's degree",
@@ -56869,7 +56901,8 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
+  "placement": null,
+  "mba_placement": {
    "median_salary": 1560000,
    "percentage_placed": 99.6,
    "percentage_with_outcome": 100.0,

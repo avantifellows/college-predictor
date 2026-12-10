@@ -222,10 +222,14 @@ export const NirfCell = ({ nirf }) => (
   </>
 );
 
+// the programmes a student joins after Class 12; an IIM's MBA (after a
+// degree) is flagged postgrad and shown apart, lower down its card
+export const ugPrograms = (c) => c.programs.list.filter((p) => !p.postgrad);
+
 /** Programmes with their closing ranks / seats / CUET scores. */
-export const ProgramsTable = ({ c }) => (
+export const ProgramsTable = ({ c, list = ugPrograms(c) }) => (
   <>
-    {c.programs.count ? (
+    {list.length ? (
       <>
         <div className="rounded-lg border border-[#eaded8] bg-white">
           <table className="w-full text-sm">
@@ -235,22 +239,20 @@ export const ProgramsTable = ({ c }) => (
                   {c.programs.branch_label || "Branch"}
                 </th>
                 <th className="px-2 py-1.5 text-left font-semibold">Degree</th>
-                {valueCols(c.programs.list, c.programs.score_label).map(
-                  (col) => (
-                    <th
-                      key={col.key}
-                      className={`px-2 py-1.5 font-semibold ${
-                        col.key === "admission" ? "text-left" : "text-right"
-                      }`}
-                    >
-                      {col.label}
-                    </th>
-                  )
-                )}
+                {valueCols(list, c.programs.score_label).map((col) => (
+                  <th
+                    key={col.key}
+                    className={`px-2 py-1.5 font-semibold ${
+                      col.key === "admission" ? "text-left" : "text-right"
+                    }`}
+                  >
+                    {col.label}
+                  </th>
+                ))}
               </tr>
             </thead>
             <tbody>
-              {c.programs.list.map((p, i) => (
+              {list.map((p, i) => (
                 <tr
                   key={`${p.branch}-${p.degree}-${i}`}
                   className="border-t border-[#f0e6e1]"
@@ -279,50 +281,48 @@ export const ProgramsTable = ({ c }) => (
                     {p.degree}
                     {p.years ? ` · ${p.years} yr` : ""}
                   </td>
-                  {valueCols(c.programs.list, c.programs.score_label).map(
-                    (col) => (
-                      <td
-                        key={col.key}
-                        className={`px-2 py-1.5 text-[#332724] ${
-                          col.key === "admission"
-                            ? "text-left"
-                            : "text-right tabular-nums"
-                        }`}
-                      >
-                        {col.value(p) ?? <Dash />}
-                        {col.key === "admission" && p.admission_note ? (
-                          <span className="block text-[11px] leading-snug text-[#7a6159]">
-                            {p.admission_note}{" "}
-                            {p.admission_source ? (
-                              <a
-                                href={p.admission_source}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="underline hover:text-[#8f2e31]"
-                              >
-                                Source
-                              </a>
-                            ) : null}
-                          </span>
-                        ) : null}
-                        {col.key === "score" &&
-                        (p.score_max || p.cuet_rule) &&
-                        col.value(p) != null ? (
-                          <span className="text-[#7a6159]">
-                            {" "}
-                            / {p.score_max || courseMax(p.cuet_rule)}
-                          </span>
-                        ) : null}
-                        {/* a rank on its own scale (AIIMS nursing)
+                  {valueCols(list, c.programs.score_label).map((col) => (
+                    <td
+                      key={col.key}
+                      className={`px-2 py-1.5 text-[#332724] ${
+                        col.key === "admission"
+                          ? "text-left"
+                          : "text-right tabular-nums"
+                      }`}
+                    >
+                      {col.value(p) ?? <Dash />}
+                      {col.key === "admission" && p.admission_note ? (
+                        <span className="block text-[11px] leading-snug text-[#7a6159]">
+                          {p.admission_note}{" "}
+                          {p.admission_source ? (
+                            <a
+                              href={p.admission_source}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="underline hover:text-[#8f2e31]"
+                            >
+                              Source
+                            </a>
+                          ) : null}
+                        </span>
+                      ) : null}
+                      {col.key === "score" &&
+                      (p.score_max || p.cuet_rule) &&
+                      col.value(p) != null ? (
+                        <span className="text-[#7a6159]">
+                          {" "}
+                          / {p.score_max || courseMax(p.cuet_rule)}
+                        </span>
+                      ) : null}
+                      {/* a rank on its own scale (AIIMS nursing)
                           names it */}
-                        {col.key === "rank" && p.rank_label ? (
-                          <span className="block text-[11px] text-[#7a6159]">
-                            {p.rank_label}
-                          </span>
-                        ) : null}
-                      </td>
-                    )
-                  )}
+                      {col.key === "rank" && p.rank_label ? (
+                        <span className="block text-[11px] text-[#7a6159]">
+                          {p.rank_label}
+                        </span>
+                      ) : null}
+                    </td>
+                  ))}
                 </tr>
               ))}
             </tbody>
@@ -442,8 +442,6 @@ export const CollegeFacts = ({ c, showAbout = true }) => {
               is only named as the source */}
             {pl.source?.includes("Medical")
               ? "MBBS"
-              : pl.source?.includes("2-year")
-              ? "MBA/PGDM (2-year)"
               : pl.source?.includes("3-year")
               ? "3-year degree"
               : pl.source?.includes("5-year")

@@ -16,6 +16,7 @@ import {
   NirfTrend,
   ProgramsTable,
   fmtFee,
+  ugPrograms,
   fmtSalary,
   nirfListLabel,
 } from "./collegeShared";
@@ -60,10 +61,8 @@ const EXAM_CHIP_HREF = {
   "IPMAT Rohtak": "/exams/ipm-at-rohtak",
   JIPMAT: "/exams/jipmat",
 };
-// tests with no Exams-tab card (that tab is after-Class-12 entrances; CAT
-// is after a degree, the other two are one IIM's own): a plain chip
+// tests with no Exams-tab card (each is one IIM's own): a plain chip
 const NO_EXAM_PAGE = new Set([
-  "CAT",
   "IIMB UG Admissions Test",
   "IIMK BMS Aptitude Test",
 ]);
@@ -109,8 +108,6 @@ const Stat = ({ label, value }) => (
 const cohortOf = (pl) =>
   pl.source?.includes("Medical")
     ? "MBBS"
-    : pl.source?.includes("2-year")
-    ? "MBA/PGDM (2-year)"
     : pl.source?.includes("3-year")
     ? "3-year degree"
     : pl.source?.includes("5-year")
@@ -119,7 +116,57 @@ const cohortOf = (pl) =>
     ? "4- and 5-year"
     : "4-year degree";
 
+// An IIM's MBA: after a degree, so below the after-Class-12 programmes,
+// smaller and folded shut (open on an IIM with nothing after Class 12)
+const LaterMba = ({ c, list }) => {
+  const pl = c.mba_placement;
+  return (
+    <details
+      open={c.ug_route === false}
+      className="group mt-6 rounded-2xl border border-dashed border-[#e3d1cb] bg-[#fdf8f6] p-4 sm:p-5"
+    >
+      <summary className="cursor-pointer select-none text-sm font-bold text-[#5b3a34]">
+        Later: MBA at this IIM{" "}
+        <span className="font-normal text-[#6d5550]">
+          (postgraduate, after a bachelor&apos;s degree)
+        </span>
+      </summary>
+      <div className="mt-3 overflow-x-auto">
+        <ProgramsTable c={c} list={list} />
+      </div>
+      {pl ? (
+        <div className="mt-3 text-sm text-[#5b3a34]">
+          <div className="flex flex-wrap gap-x-5 gap-y-1">
+            <span>
+              Median salary{" "}
+              <b className="tabular-nums">{fmtSalary(pl.median_salary)}</b>
+            </span>
+            {pl.percentage_placed != null ? (
+              <span>
+                Placed in a job{" "}
+                <b className="tabular-nums">{pl.percentage_placed}%</b>
+              </span>
+            ) : null}
+            {pl.first_year_intake != null ? (
+              <span>
+                MBA seats <b className="tabular-nums">{pl.first_year_intake}</b>
+              </span>
+            ) : null}
+          </div>
+          <p className="mt-1 text-xs text-[#6d5550]">
+            2-year MBA graduates, {pl.academic_year} · NIRF {pl.ranking_year}.
+            What MBA students earned, not a figure for a programme you join
+            after Class 12.
+          </p>
+        </div>
+      ) : null}
+    </details>
+  );
+};
+
 export default function CollegeView({ c, back = "/colleges", backSlot }) {
+  const ug = ugPrograms(c);
+  const pg = c.programs.list.filter((p) => p.postgrad);
   const place = c.state
     ? `${c.district ? `${c.district}, ` : ""}${c.state}`
     : null;
@@ -230,13 +277,26 @@ export default function CollegeView({ c, back = "/colleges", backSlot }) {
           </Section>
         ) : null}
 
-        {c.programs.count ? (
-          <Section title={`Programmes offered (${c.programs.count})`}>
+        {ug.length ? (
+          <Section
+            title={`${pg.length ? "After Class 12" : "Programmes offered"} (${
+              ug.length
+            })`}
+          >
             <div className="overflow-x-auto">
-              <ProgramsTable c={c} />
+              <ProgramsTable c={c} list={ug} />
             </div>
           </Section>
+        ) : c.ug_route === false ? (
+          <Section title="After Class 12">
+            <p className="text-sm text-[#5b3a34]">
+              No programme here you can join after Class 12. This IIM admits
+              graduates only, to its MBA.
+            </p>
+          </Section>
         ) : null}
+
+        {pg.length || c.mba_placement ? <LaterMba c={c} list={pg} /> : null}
 
         {c.placement ? (
           <Section title="Placements">
