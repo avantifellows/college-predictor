@@ -232,14 +232,11 @@ export default function Home({ counts }) {
       <div className="min-h-screen bg-[#fdf8f6]">
         {hero}
         <div className="mx-auto flex max-w-[1080px] flex-col gap-12 px-4 pb-16 sm:px-6">
+          {/* exam dates and deadlines for this student's exams, between
+              their plan and the rest of the site */}
+          {hasPlan ? <AnnouncementsBox answers={answers} personal /> : null}
           {/* a student with a plan needs a way around, not the numbers
               that sell the site on a first visit */}
-          {/* exam dates and deadlines: for this student's exams, between
-              their plan and the rest of the site; without a plan, the ones
-              open to everyone, above the numbers */}
-          {answers || !signedIn ? (
-            <AnnouncementsBox answers={answers} personal={hasPlan} />
-          ) : null}
           {hasPlan ? (
             <section>
               <h2 className="mb-2 text-lg font-black text-[#7a635d]">
@@ -263,6 +260,10 @@ export default function Home({ counts }) {
           )}
           {/* the plan already points at the tools that matter */}
           {hasPlan ? null : <Tools />}
+          {/* no plan yet: the announcements open to everyone, last */}
+          {hasPlan || (!answers && signedIn) ? null : (
+            <AnnouncementsBox answers={answers} />
+          )}
         </div>
       </div>
     </>
