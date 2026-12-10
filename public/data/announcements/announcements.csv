@@ -1,12 +1,12 @@
-Feature,Topic,Body,Text,Source Link,Urgency,Approved
-Exam,JEE Main,Application deadline,"JEE Main 2027 : Last date to apply is Nov 22, 2026",https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf,High,Yes
-Exam,JEE Advanced,Exam date announced,"JEE (Advanced) 2027 will be held on May 23, 2027 (Sunday).",https://jeeadv.ac.in/,Low,Yes
-Exam,NDA 1 2027,Application form released,Last Date to Apply: 22 December 2026,https://upsconline.nic.in/,High,Yes
-Exam,NIFT Entrance 2027,Exam date announced,Examination: 10 January 2027,https://exams.nta.nic.in/niftee/,High,Yes
-Career,SSE TECHNICAL ENTRY SCHEME,New course started,Based on JEE MAINS Scores,https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf,High,No
-Exam,MHT CET 2027 – PCM & PCB Examination Dates Announced!,Exam date announced,First Attempt: 16–26 April 2027,https://cetcell.mahacet.org/,High,Yes
-College,IIM Sambalpur,New course started,IIM Sambalpur – BS in Data Science & Artificial Intelligence,https://iimsambalpur.ac.in/,Medium,Yes
-College,IIM Mumbai,New course started,IIM Mumbai – BS in Digital Science & Business Management,https://iimmumbai.ac.in/,Medium,Yes
-College,IIM Kozhikode,New course started,IIM Kozhikode – Bachelor of Management Studies  ,https://www.iimk.ac.in/,Medium,Yes
-Exam,IAT 2027,Exam date announced,IAT 2027,https://www.iiseradmission.in/,High,Yes
-Exam,AIIMS-2027,Exam date announced,AIIMS BSC NURSING -2027,https://www.aiimsexams.ac.in/,High,
+Feature,Topic,Body,Text,Source Link,Urgency,Approved,Exam,Date posted,Show until
+Exam,JEE Main,Application deadline,"JEE Main 2027 : Last date to apply is Nov 22, 2026",https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf,High,Yes,JEE Main,,2026-11-22
+Exam,JEE Advanced,Exam date announced,"JEE (Advanced) 2027 will be held on May 23, 2027 (Sunday).",https://jeeadv.ac.in/,Low,Yes,JEE Advanced,,2027-05-23
+Exam,NDA 1 2027,Application form released,Last Date to Apply: 22 December 2026,https://upsconline.nic.in/,High,Yes,NDA,,2026-12-22
+Exam,NIFT Entrance 2027,Exam date announced,Examination: 10 January 2027,https://exams.nta.nic.in/niftee/,High,Yes,NIFT,,2027-01-10
+Career,SSE TECHNICAL ENTRY SCHEME,New course started,Based on JEE MAINS Scores,https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf,High,No,,,
+Exam,MHT CET 2027 – PCM & PCB Examination Dates Announced!,Exam date announced,First Attempt: 16–26 April 2027,https://cetcell.mahacet.org/,High,Yes,MHT-CET,,2027-04-26
+College,IIM Sambalpur,New course started,IIM Sambalpur – BS in Data Science & Artificial Intelligence,https://iimsambalpur.ac.in/,Medium,Yes,,,
+College,IIM Mumbai,New course started,IIM Mumbai – BS in Digital Science & Business Management,https://iimmumbai.ac.in/,Medium,Yes,,,
+College,IIM Kozhikode,New course started,IIM Kozhikode – Bachelor of Management Studies  ,https://www.iimk.ac.in/,Medium,Yes,,,
+Exam,IAT 2027,Exam date announced,IAT 2027,https://www.iiseradmission.in/,High,Yes,IAT,,
+Exam,AIIMS-2027,Exam date announced,AIIMS BSC NURSING -2027,https://www.aiimsexams.ac.in/,High,,AIIMS-EE,,
