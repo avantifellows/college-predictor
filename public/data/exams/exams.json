@@ -6248,6 +6248,22 @@
    {
     "label": "Business Administration (BBA / MBA)",
     "slug": "business-administration-bba-mba"
+   },
+   {
+    "label": "Finance",
+    "slug": "finance"
+   },
+   {
+    "label": "Marketing Management",
+    "slug": "marketing-management"
+   },
+   {
+    "label": "Human Resources Management",
+    "slug": "human-resources-management"
+   },
+   {
+    "label": "Logistics and Supply Chain Management",
+    "slug": "logistics-and-supply-chain-management"
    }
   ],
   "colleges_link": "/colleges?exam=IPMAT Indore",
@@ -6318,6 +6334,22 @@
    {
     "label": "Business Administration (BBA / MBA)",
     "slug": "business-administration-bba-mba"
+   },
+   {
+    "label": "Finance",
+    "slug": "finance"
+   },
+   {
+    "label": "Marketing Management",
+    "slug": "marketing-management"
+   },
+   {
+    "label": "Human Resources Management",
+    "slug": "human-resources-management"
+   },
+   {
+    "label": "Logistics and Supply Chain Management",
+    "slug": "logistics-and-supply-chain-management"
    }
   ],
   "colleges_link": "/colleges?exam=IPMAT Rohtak",
@@ -7497,6 +7529,22 @@
    {
     "label": "Business Administration (BBA / MBA)",
     "slug": "business-administration-bba-mba"
+   },
+   {
+    "label": "Finance",
+    "slug": "finance"
+   },
+   {
+    "label": "Marketing Management",
+    "slug": "marketing-management"
+   },
+   {
+    "label": "Human Resources Management",
+    "slug": "human-resources-management"
+   },
+   {
+    "label": "Logistics and Supply Chain Management",
+    "slug": "logistics-and-supply-chain-management"
    }
   ],
   "colleges_link": "/colleges?exam=JIPMAT",

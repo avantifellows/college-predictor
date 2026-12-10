@@ -129,6 +129,9 @@ CAREER_BRANCH = {
     # deliberately unmapped: CA, Japanese
 }
 
+# the IIMs' after-Class-12 tests (Exams tab cards)
+IPM_EXAMS = ["ipm-at-indore-ranchi", "ipm-at-rohtak", "jipmat"]
+
 # The armed forces admit through their own exams, which no cutoff table
 # carries: each career lists its entries (Exams tab cards, by exam_id)
 CAREER_EXAMS = {
@@ -147,6 +150,17 @@ CAREER_EXAMS = {
     # reach the career's college list through their programmes' career_id
     "Business Administration (BBA / MBA)": ["cuet-ug", "ipm-at-indore-ranchi",
                                             "ipm-at-rohtak", "jipmat", "nmims-npat"],
+    # the careers an IIM's IPM / MBA leads to, through the same IPM tests.
+    # An exam card shows five careers, in this order, so the four listed
+    # first (after Business Administration) are the ones the IPM-AT and
+    # JIPMAT cards name; the last three keep the chips on their own pages
+    "Finance": IPM_EXAMS,
+    "Marketing Management": IPM_EXAMS,
+    "Human Resources Management": IPM_EXAMS,
+    "Logistics and Supply Chain Management": IPM_EXAMS,
+    "Investment Banking and Fund Management": IPM_EXAMS,
+    "Business Intelligence and Analytics": IPM_EXAMS,
+    "Public Sector and Policy Analysis": IPM_EXAMS,
     "Philosophy": ["cuet-ug"],
     # ICAI's own levels, after Class 12 (Inter also direct after a degree)
     "Chartered Accountancy (CA)": ["ca-foundation", "ca-inter"],
@@ -817,9 +831,17 @@ def main():
         for prog in (col.get("programs") or {}).get("list") or []:
             if prog.get("career_id"):
                 offering[prog["career_id"]].add(col["college_id"])
+    # the IPM-linked management careers list the IIMs too: an IIM programme
+    # carries one career_id (Business Administration), so these careers
+    # name the IIM cards themselves
+    iim_ids = {col["college_id"] for col in tab if col["college_id"].startswith("iim:")}
+    ipm_careers = {nm for nm, ids in CAREER_EXAMS.items()
+                   if ids is IPM_EXAMS}
     for c in cards:
         named = {id_of[x["q"]] for x in (c["college_options"] or []) + (c["top_colleges"] or [])
                  if x.get("q") in id_of}
+        if c["name"] in ipm_careers:
+            named |= iim_ids
         c["college_ids"] = sorted(named) or None
         c["has_colleges"] = bool(named or offering[c["career_id"]])
         # only college_ids reaches the page; the per-college cutoff rows
