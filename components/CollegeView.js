@@ -53,7 +53,22 @@ const predictorHref = (counselling) => {
 
 // counsellings with no exam page (TNEA admits on Class 12 marks): their chip
 // goes to the predictor instead of an empty exam search
-const EXAM_CHIP_HREF = { TNEA: "/predictor?exam=TNEA" };
+const EXAM_CHIP_HREF = {
+  TNEA: "/predictor?exam=TNEA",
+  // the IIMs' tests: the Exams tab names its IPMAT cards differently
+  "IPMAT Indore": "/exams/ipm-at-indore-ranchi",
+  "IPMAT Rohtak": "/exams/ipm-at-rohtak",
+  JIPMAT: "/exams/jipmat",
+};
+// tests with no Exams-tab card (that tab is after-Class-12 entrances; CAT
+// is after a degree, the other two are one IIM's own): a plain chip
+const NO_EXAM_PAGE = new Set([
+  "CAT",
+  "IIMB UG Admissions Test",
+  "IIMK BMS Aptitude Test",
+]);
+// cards no College Predictor covers (the IIMs admit on their own)
+const NO_PREDICTOR = new Set(["IIM admissions"]);
 
 // What a college page shows (pages/colleges/[slug].js loads the data):
 // who it is, a row of fact cards, then exams, programmes, placements,
@@ -94,6 +109,8 @@ const Stat = ({ label, value }) => (
 const cohortOf = (pl) =>
   pl.source?.includes("Medical")
     ? "MBBS"
+    : pl.source?.includes("2-year")
+    ? "MBA/PGDM (2-year)"
     : pl.source?.includes("3-year")
     ? "3-year degree"
     : pl.source?.includes("5-year")
@@ -181,24 +198,35 @@ export default function CollegeView({ c, back = "/colleges", backSlot }) {
         {c.entrance_exams?.length ? (
           <Section title="Entrance exams">
             <div className="flex flex-wrap gap-2">
-              {c.entrance_exams.map((e) => (
-                <Link
-                  key={e}
-                  href={
-                    EXAM_CHIP_HREF[e] || `/exams?q=${encodeURIComponent(e)}`
-                  }
-                  className="rounded-full border border-[#e3d1cb] bg-[#fffdfa] px-3 py-1 text-sm font-semibold text-[#5b3a34] transition hover:border-[#8f2e31] hover:text-[#8f2e31]"
-                >
-                  {e}
-                </Link>
-              ))}
+              {c.entrance_exams.map((e) =>
+                NO_EXAM_PAGE.has(e) ? (
+                  <span
+                    key={e}
+                    className="rounded-full border border-[#e3d1cb] bg-[#fffdfa] px-3 py-1 text-sm font-semibold text-[#5b3a34]"
+                  >
+                    {e}
+                  </span>
+                ) : (
+                  <Link
+                    key={e}
+                    href={
+                      EXAM_CHIP_HREF[e] || `/exams?q=${encodeURIComponent(e)}`
+                    }
+                    className="rounded-full border border-[#e3d1cb] bg-[#fffdfa] px-3 py-1 text-sm font-semibold text-[#5b3a34] transition hover:border-[#8f2e31] hover:text-[#8f2e31]"
+                  >
+                    {e}
+                  </Link>
+                )
+              )}
             </div>
-            <Link
-              href={predictorHref(c.counselling)}
-              className="mt-3 inline-block text-sm font-semibold text-[#8f2e31] hover:underline"
-            >
-              Check your chances in the College Predictor
-            </Link>
+            {NO_PREDICTOR.has(c.counselling) ? null : (
+              <Link
+                href={predictorHref(c.counselling)}
+                className="mt-3 inline-block text-sm font-semibold text-[#8f2e31] hover:underline"
+              >
+                Check your chances in the College Predictor
+              </Link>
+            )}
           </Section>
         ) : null}
 

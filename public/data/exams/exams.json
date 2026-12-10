@@ -6250,7 +6250,7 @@
     "slug": "business-administration-bba-mba"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=IPMAT Indore",
   "applicants": null,
   "vacancies": null
  },
@@ -6320,7 +6320,7 @@
     "slug": "business-administration-bba-mba"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=IPMAT Rohtak",
   "applicants": null,
   "vacancies": null
  },
@@ -7499,7 +7499,7 @@
     "slug": "business-administration-bba-mba"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=JIPMAT",
   "applicants": null,
   "vacancies": null
  },

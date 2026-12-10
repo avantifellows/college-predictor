@@ -45,6 +45,17 @@ export const Dash = () => <span className="text-[#b9a8a2]">—</span>;
 // card mixing annual seats (MBBS) and closing ranks (AIIMS nursing) gets
 // both, so a rank never sits under an "Annual seats" header.
 export const valueCols = (list, scoreLabel = "CUET score") => {
+  // IIM cards: the test each programme admits on and, where the IIM
+  // publishes one, its shortlist or offer threshold in words (never a
+  // closing rank, so never under a "Closing rank" header)
+  if (list.some((p) => p.admission))
+    return [
+      {
+        key: "admission",
+        label: "How to get in",
+        value: (p) => p.admission,
+      },
+    ];
   const score = list.some((p) => p.indicative_min_score != null);
   const rank = list.some((p) => p.indicative_closing_rank != null);
   const seats = list.some((p) => p.seats != null);
@@ -220,13 +231,17 @@ export const ProgramsTable = ({ c }) => (
           <table className="w-full text-sm">
             <thead className="bg-[#f8efec] text-[#5b1f20]">
               <tr>
-                <th className="px-2 py-1.5 text-left font-semibold">Branch</th>
+                <th className="px-2 py-1.5 text-left font-semibold">
+                  {c.programs.branch_label || "Branch"}
+                </th>
                 <th className="px-2 py-1.5 text-left font-semibold">Degree</th>
                 {valueCols(c.programs.list, c.programs.score_label).map(
                   (col) => (
                     <th
                       key={col.key}
-                      className="px-2 py-1.5 text-right font-semibold"
+                      className={`px-2 py-1.5 font-semibold ${
+                        col.key === "admission" ? "text-left" : "text-right"
+                      }`}
                     >
                       {col.label}
                     </th>
@@ -268,9 +283,28 @@ export const ProgramsTable = ({ c }) => (
                     (col) => (
                       <td
                         key={col.key}
-                        className="px-2 py-1.5 text-right tabular-nums text-[#332724]"
+                        className={`px-2 py-1.5 text-[#332724] ${
+                          col.key === "admission"
+                            ? "text-left"
+                            : "text-right tabular-nums"
+                        }`}
                       >
                         {col.value(p) ?? <Dash />}
+                        {col.key === "admission" && p.admission_note ? (
+                          <span className="block text-[11px] leading-snug text-[#7a6159]">
+                            {p.admission_note}{" "}
+                            {p.admission_source ? (
+                              <a
+                                href={p.admission_source}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="underline hover:text-[#8f2e31]"
+                              >
+                                Source
+                              </a>
+                            ) : null}
+                          </span>
+                        ) : null}
                         {col.key === "score" &&
                         (p.score_max || p.cuet_rule) &&
                         col.value(p) != null ? (
@@ -408,6 +442,8 @@ export const CollegeFacts = ({ c, showAbout = true }) => {
               is only named as the source */}
             {pl.source?.includes("Medical")
               ? "MBBS"
+              : pl.source?.includes("2-year")
+              ? "MBA/PGDM (2-year)"
               : pl.source?.includes("3-year")
               ? "3-year degree"
               : pl.source?.includes("5-year")

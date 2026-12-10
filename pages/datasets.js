@@ -44,11 +44,18 @@ const SEARCH_ALIASES = {
   jeeadv: "jee advanced iit marks rank crl obc sc st ews pwd marks vs rank",
   iiser: "iat science bs ms research",
   collegefees: "fees hostel mess tuition cost josaa kcet",
-  nirf: "ranking rankings placement",
+  nirf: "ranking rankings placement management mba iim business school",
   nmc: "mbbs medical seats",
   acpmec:
     "gujarat nursing physiotherapy paramedical optometry dental bds ayurveda bams homoeopathy bhms",
   moe: "board results class 10 12 cbse",
+  // after-graduation and management sets (unused until published)
+  ccmt: "gate mtech m.tech nit iiit postgraduate",
+  gate: "gate graduate aptitude qualifying marks",
+  coap: "gate mtech m.tech iit iisc",
+  psu: "gate psu recruitment powergrid ongc nhpc bhel jobs",
+  ipm: "ipmat jipmat iim integrated bba indore rohtak",
+  cat: "cat iim mba percentile",
 };
 
 const fmtBytes = (b) =>

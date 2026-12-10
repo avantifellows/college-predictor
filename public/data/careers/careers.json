@@ -2503,6 +2503,14 @@
     "href": "/exams/cuet-ug"
    },
    {
+    "label": "IPM-AT (Indore & Ranchi)",
+    "href": "/exams/ipm-at-indore-ranchi"
+   },
+   {
+    "label": "IPM-AT (Rohtak)",
+    "href": "/exams/ipm-at-rohtak"
+   },
+   {
     "label": "JIPMAT",
     "href": "/exams/jipmat"
    },
@@ -2525,14 +2533,14 @@
   ],
   "exam_ids": [
    "cuet-ug",
+   "ipm-at-indore-ranchi",
+   "ipm-at-rohtak",
    "jipmat",
    "nmims-npat",
    "bba-cet-125",
    "set-general",
    "bu-mat",
    "christ-cuet",
-   "ipm-at-indore-ranchi",
-   "ipm-at-rohtak",
    "jmi-et",
    "jsat",
    "kalsee",
@@ -13243,7 +13251,8 @@
   },
   "college_ids": [
    "U-0548",
-   "du:college-of-vocational-studies"
+   "du:college-of-vocational-studies",
+   "iim:rohtak"
   ],
   "has_colleges": true
  },

@@ -79,6 +79,14 @@ export function AnnouncementRow({ n, today, showDate }) {
             Exam details <ArrowRight size={14} />
           </Link>
         ) : null}
+        {n.college ? (
+          <Link
+            href={n.college.href}
+            className="inline-flex items-center gap-1 text-[#B52326] hover:underline"
+          >
+            College details <ArrowRight size={14} />
+          </Link>
+        ) : null}
         {n.link ? (
           <a
             href={n.link}

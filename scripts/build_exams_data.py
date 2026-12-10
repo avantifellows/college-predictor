@@ -43,6 +43,10 @@ SPINE_EXAM_LABEL = {
 }
 # exam labels the Colleges tab filters on
 TAB_EXAMS = {e for c in json.load(open("public/data/colleges/colleges.json")) for e in c["entrance_exams"]}
+# exam cards whose colleges the Colleges tab names under another label: the
+# IIMs' IPM tests (IIM Indore's test admits at Indore, Ranchi, Shillong,
+# Amritsar, Sambalpur and Sirmaur, not only the two this card is named for)
+COLLEGE_CHIP = {"ipm-at-indore-ranchi": "IPMAT Indore", "ipm-at-rohtak": "IPMAT Rohtak"}
 PREDICTOR_TO_FAMILY = {
     "JoSAA": "JoSAA", "KCET": "KCET", "MHT CET": "MHT-CET",
     "TGEAPCET": "TG-EAPCET", "AP EAPCET": "AP-EAPCET", "GUJCET": "GUJCET",
@@ -348,6 +352,8 @@ def main():
             # DU colleges (CUET), the IISERs (IAT) and the AIIMS (nursing)
             # live on the tab too
             card["colleges_link"] = f"/colleges?exam={acro}"
+        elif COLLEGE_CHIP.get(card["exam_id"]) in TAB_EXAMS:
+            card["colleges_link"] = f"/colleges?exam={COLLEGE_CHIP[card['exam_id']]}"
         elif acro in TAB_EXAMS:
             # any exam the Colleges tab carries cards for (BITSAT)
             card["colleges_link"] = f"/colleges?exam={acro}"
