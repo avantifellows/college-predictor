@@ -3981,11 +3981,16 @@
   "entry_exams_text": null,
   "exams": [
    {
+    "label": "NCHM-JEE",
+    "href": "/exams/nchm-jee"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    }
   ],
   "exam_ids": [
+   "nchm-jee",
    "cuet-ug"
   ],
   "pay": {
@@ -5668,46 +5673,32 @@
   "entry_exams_text": null,
   "exams": [
    {
-    "label": "AP EAPCET",
-    "href": "/exams?q=AP-EAPCET"
+    "label": "GAT",
+    "href": "/exams/gat"
    },
    {
-    "label": "CUET (central universities)",
-    "href": "/predictor?exam=CUET"
+    "label": "DAT-Prelims",
+    "href": "/exams/dat-prelims"
    },
    {
-    "label": "JEE Main",
-    "href": "/exams?q=JEE Main"
+    "label": "FDDI AIST",
+    "href": "/exams/fddi-aist"
    },
    {
-    "label": "JEE Advanced",
-    "href": "/exams?q=JEE Advanced"
+    "label": "NIIFT-CAFT",
+    "href": "/exams/niift-caft"
    },
    {
-    "label": "KCET",
-    "href": "/exams?q=KCET"
-   },
-   {
-    "label": "MHT-CET",
-    "href": "/exams?q=MHT CET"
-   },
-   {
-    "label": "OJEE",
-    "href": "/exams?q=OJEE"
-   },
-   {
-    "label": "TNEA counselling",
-    "href": "/predictor?exam=TNEA"
+    "label": "SOFT ET",
+    "href": "/exams/soft-et"
    }
   ],
   "exam_ids": [
-   "ap-eapcet-e-category",
-   "cuet-ug",
-   "jee-main-paper-1",
-   "jee-advanced",
-   "kea-cet",
-   "mht-cet",
-   "ojee"
+   "gat",
+   "dat-prelims",
+   "fddi-aist",
+   "niift-caft",
+   "soft-et"
   ],
   "pay": {
    "start": "\u20b93-6 LPA",
@@ -5756,14 +5747,8 @@
     52.8
    ]
   },
-  "college_ids": [
-   "U-0100",
-   "bhu:rajiv-gandhi-south-campus-banaras-hindu-university-mirzapur",
-   "kcet:k l s gogte institute technology belgaum jnana ganga udyamba",
-   "mhtcet:06146",
-   "tnea:5008"
-  ],
-  "has_colleges": true
+  "college_ids": null,
+  "has_colleges": false
  },
  {
   "career_id": "finance",
@@ -6906,17 +6891,17 @@
   "entry_exams_text": "NCHMCT JEE (National Council for Hotel Management and Catering Technology Joint Entrance Exam, the main exam for hotel management degree admission in India).",
   "exams": [
    {
-    "label": "CUET (central universities)",
-    "href": "/predictor?exam=CUET"
+    "label": "NCHM-JEE",
+    "href": "/exams/nchm-jee"
    },
    {
-    "label": "JEE Advanced",
-    "href": "/exams?q=JEE Advanced"
+    "label": "CUET (central universities)",
+    "href": "/predictor?exam=CUET"
    }
   ],
   "exam_ids": [
+   "nchm-jee",
    "cuet-ug",
-   "jee-advanced",
    "aihmct-cbt",
    "bhmct-cet-127",
    "bu-mat",
@@ -6925,7 +6910,6 @@
    "ihm-a",
    "jmi-et",
    "mah-bhmct-cet",
-   "nchm-jee",
    "nmims-npat",
    "sppu-oee",
    "step",

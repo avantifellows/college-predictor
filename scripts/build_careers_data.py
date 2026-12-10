@@ -149,7 +149,19 @@ CAREER_EXAMS = {
     "Chartered Accountancy (CA)": ["ca-foundation", "ca-inter"],
     # UPSC's own exam; every state PSC's names this career on its page
     "Public Administration (Civil Services)": ["upsc-cse"],
+    # NIFT (its GAT), NID DAT, FDDI, NIIFT and SOFT: the Design branch's
+    # cutoff rows are engineering counselling's B.Tech design / animation
+    # seats, which do not lead to fashion
+    "Fashion Designing": ["gat", "dat-prelims", "fddi-aist", "niift-caft",
+                          "soft-et"],
+    # the IHMs admit on NCHM JEE (the sheet's "NCHMCT JEE")
+    "Hotel Management": ["nchm-jee"],
+    "Culinary Arts (Chef)": ["nchm-jee"],
 }
+
+# careers whose own exams (CAREER_EXAMS) are the whole route: their branch's
+# cutoff-table chips and colleges belong to a different degree
+OWN_EXAMS_ONLY = {"Fashion Designing"}
 
 # the Sports domain on the Careers menu
 SPORTS_CAREERS = {
@@ -280,6 +292,9 @@ MENTION_PREFERS = {"cuet": "cuet-ug"}
 # names too broad to pick one card by: UPSC runs the Civil Services, CDS,
 # NDA and more, so "UPSC" alone would land on whichever card comes first
 AMBIGUOUS_MENTIONS = {"upsc"}
+# the sheet's name for an exam whose card spells it differently: read as
+# "NCHMCT" + "JEE", the hotel-management exam became a JEE Advanced chip
+MENTION_REWRITES = {"NCHMCT JEE": "NCHM-JEE"}
 
 
 def exam_mentions(text, exam_cards):
@@ -290,6 +305,9 @@ def exam_mentions(text, exam_cards):
     out = []
     if pd.isna(text):
         return out
+    text = str(text)
+    for old, new in MENTION_REWRITES.items():
+        text = text.replace(old, new)
     # first-appearance order: a set's order changes run to run (hash
     # randomisation), which reshuffled chips on every rebuild
     # "CUET (UG)" is one name: read without its "(UG)" it also matched
@@ -653,7 +671,8 @@ def main():
         for eid in CAREER_EXAMS.get(name, []):
             card = cards_by_id[eid]  # KeyError = an exam the tab lacks
             exams.append({"label": card["acronym"], "href": f"/exams/{eid}"})
-        if branch_id is not None and branch_id in exams_by_branch.index:
+        if (branch_id is not None and branch_id in exams_by_branch.index
+                and name not in OWN_EXAMS_ONLY):
             for ex in exams_by_branch[branch_id]:
                 for label, href in EXAM_LINKS.get(ex, []):
                     # a chip into the predictor must land on rows: JAC
@@ -766,7 +785,8 @@ def main():
             "stability": str(r["Stability Outlook"]).strip() if pd.notna(r["Stability Outlook"]) else None,
             "automation_risk": str(r["Automation Risk"]).strip() if pd.notna(r["Automation Risk"]) else None,
             "where_work": str(r["Where You Can Work"]).strip() if pd.notna(r["Where You Can Work"]) else None,
-            "college_options": college_options(branch_id, em, tab_link),
+            "college_options": ([] if name in OWN_EXAMS_ONLY
+                                else college_options(branch_id, em, tab_link)),
             "notable_people": split_people(r["Notable People"]),
             "sources": str(r["Sources"]).strip() if pd.notna(r["Sources"]) else None,
             "specializations": specializations(r["Common Specializations (Optional)"]),
