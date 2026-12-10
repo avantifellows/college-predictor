@@ -4178,6 +4178,10 @@
   "open_data_id": null,
   "careers": [
    {
+    "label": "Fashion Designing",
+    "slug": "fashion-designing"
+   },
+   {
     "label": "Design",
     "slug": "design"
    }
@@ -4478,6 +4482,10 @@
   "open_data_id": null,
   "careers": [
    {
+    "label": "Fashion Designing",
+    "slug": "fashion-designing"
+   },
+   {
     "label": "Design",
     "slug": "design"
    }
@@ -4681,7 +4689,12 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Fashion Designing",
+    "slug": "fashion-designing"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -10391,6 +10404,10 @@
    {
     "label": "Hotel Management",
     "slug": "hotel-management"
+   },
+   {
+    "label": "Culinary Arts (Chef)",
+    "slug": "culinary-arts-chef"
    }
   ],
   "colleges_link": null,
@@ -10789,6 +10806,10 @@
   "predictor_exam": null,
   "open_data_id": null,
   "careers": [
+   {
+    "label": "Fashion Designing",
+    "slug": "fashion-designing"
+   },
    {
     "label": "Design",
     "slug": "design"
@@ -13721,6 +13742,10 @@
   "predictor_exam": null,
   "open_data_id": null,
   "careers": [
+   {
+    "label": "Fashion Designing",
+    "slug": "fashion-designing"
+   },
    {
     "label": "Design",
     "slug": "design"
