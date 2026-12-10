@@ -2628,6 +2628,18 @@
   "entry_exams_text": null,
   "exams": [
    {
+    "label": "IPM-AT (Indore & Ranchi)",
+    "href": "/exams/ipm-at-indore-ranchi"
+   },
+   {
+    "label": "IPM-AT (Rohtak)",
+    "href": "/exams/ipm-at-rohtak"
+   },
+   {
+    "label": "JIPMAT",
+    "href": "/exams/jipmat"
+   },
+   {
     "label": "AP EAPCET",
     "href": "/exams?q=AP-EAPCET"
    },
@@ -2677,6 +2689,9 @@
    }
   ],
   "exam_ids": [
+   "ipm-at-indore-ranchi",
+   "ipm-at-rohtak",
+   "jipmat",
    "ap-eapcet-e-category",
    "gujcet",
    "jee-main-paper-1",
@@ -2737,6 +2752,27 @@
   },
   "college_ids": [
    "U-0456",
+   "iim:ahmedabad",
+   "iim:amritsar",
+   "iim:bangalore",
+   "iim:bodh-gaya",
+   "iim:calcutta",
+   "iim:indore",
+   "iim:jammu",
+   "iim:kashipur",
+   "iim:kozhikode",
+   "iim:lucknow",
+   "iim:mumbai",
+   "iim:nagpur",
+   "iim:raipur",
+   "iim:ranchi",
+   "iim:rohtak",
+   "iim:sambalpur",
+   "iim:shillong",
+   "iim:sirmaur",
+   "iim:tiruchirappalli",
+   "iim:udaipur",
+   "iim:visakhapatnam",
    "kcet:m s ramaiah institute technology bangalore vidya soudha msr ",
    "mhtcet:16006",
    "ojee:veer surendra sai university technology burla",
@@ -5774,6 +5810,18 @@
   "entry_exams_text": "CA (Chartered Accountancy exam, run by ICAI, for accounting and finance experts), CFA (Chartered Financial Analyst, a global exam for investment professionals), CAT (Common Admission Test, for MBA in Finance), or simply a B.Com/BBA degree followed by on-the-job learning.",
   "exams": [
    {
+    "label": "IPM-AT (Indore & Ranchi)",
+    "href": "/exams/ipm-at-indore-ranchi"
+   },
+   {
+    "label": "IPM-AT (Rohtak)",
+    "href": "/exams/ipm-at-rohtak"
+   },
+   {
+    "label": "JIPMAT",
+    "href": "/exams/jipmat"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    },
@@ -5783,6 +5831,9 @@
    }
   ],
   "exam_ids": [
+   "ipm-at-indore-ranchi",
+   "ipm-at-rohtak",
+   "jipmat",
    "cuet-ug",
    "bba-cet-125"
   ],
@@ -5836,7 +5887,28 @@
   "college_ids": [
    "bhu:faculty-of-commerce-banaras-hindu-university",
    "du:ramanujan-college",
-   "du:shri-ram-college-of-commerce"
+   "du:shri-ram-college-of-commerce",
+   "iim:ahmedabad",
+   "iim:amritsar",
+   "iim:bangalore",
+   "iim:bodh-gaya",
+   "iim:calcutta",
+   "iim:indore",
+   "iim:jammu",
+   "iim:kashipur",
+   "iim:kozhikode",
+   "iim:lucknow",
+   "iim:mumbai",
+   "iim:nagpur",
+   "iim:raipur",
+   "iim:ranchi",
+   "iim:rohtak",
+   "iim:sambalpur",
+   "iim:shillong",
+   "iim:sirmaur",
+   "iim:tiruchirappalli",
+   "iim:udaipur",
+   "iim:visakhapatnam"
   ],
   "has_colleges": true
  },
@@ -6977,11 +7049,26 @@
   "entry_exams_text": null,
   "exams": [
    {
+    "label": "IPM-AT (Indore & Ranchi)",
+    "href": "/exams/ipm-at-indore-ranchi"
+   },
+   {
+    "label": "IPM-AT (Rohtak)",
+    "href": "/exams/ipm-at-rohtak"
+   },
+   {
+    "label": "JIPMAT",
+    "href": "/exams/jipmat"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    }
   ],
   "exam_ids": [
+   "ipm-at-indore-ranchi",
+   "ipm-at-rohtak",
+   "jipmat",
    "cuet-ug"
   ],
   "pay": {
@@ -7032,7 +7119,28 @@
   },
   "college_ids": [
    "U-0548",
-   "du:college-of-vocational-studies"
+   "du:college-of-vocational-studies",
+   "iim:ahmedabad",
+   "iim:amritsar",
+   "iim:bangalore",
+   "iim:bodh-gaya",
+   "iim:calcutta",
+   "iim:indore",
+   "iim:jammu",
+   "iim:kashipur",
+   "iim:kozhikode",
+   "iim:lucknow",
+   "iim:mumbai",
+   "iim:nagpur",
+   "iim:raipur",
+   "iim:ranchi",
+   "iim:rohtak",
+   "iim:sambalpur",
+   "iim:shillong",
+   "iim:sirmaur",
+   "iim:tiruchirappalli",
+   "iim:udaipur",
+   "iim:visakhapatnam"
   ],
   "has_colleges": true
  },
@@ -7980,11 +8088,26 @@
   "entry_exams_text": null,
   "exams": [
    {
+    "label": "IPM-AT (Indore & Ranchi)",
+    "href": "/exams/ipm-at-indore-ranchi"
+   },
+   {
+    "label": "IPM-AT (Rohtak)",
+    "href": "/exams/ipm-at-rohtak"
+   },
+   {
+    "label": "JIPMAT",
+    "href": "/exams/jipmat"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    }
   ],
   "exam_ids": [
+   "ipm-at-indore-ranchi",
+   "ipm-at-rohtak",
+   "jipmat",
    "cuet-ug"
   ],
   "pay": {
@@ -8036,7 +8159,28 @@
   },
   "college_ids": [
    "bhu:faculty-of-commerce-banaras-hindu-university",
-   "du:ramanujan-college"
+   "du:ramanujan-college",
+   "iim:ahmedabad",
+   "iim:amritsar",
+   "iim:bangalore",
+   "iim:bodh-gaya",
+   "iim:calcutta",
+   "iim:indore",
+   "iim:jammu",
+   "iim:kashipur",
+   "iim:kozhikode",
+   "iim:lucknow",
+   "iim:mumbai",
+   "iim:nagpur",
+   "iim:raipur",
+   "iim:ranchi",
+   "iim:rohtak",
+   "iim:sambalpur",
+   "iim:shillong",
+   "iim:sirmaur",
+   "iim:tiruchirappalli",
+   "iim:udaipur",
+   "iim:visakhapatnam"
   ],
   "has_colleges": true
  },
@@ -8566,11 +8710,26 @@
   "entry_exams_text": null,
   "exams": [
    {
+    "label": "IPM-AT (Indore & Ranchi)",
+    "href": "/exams/ipm-at-indore-ranchi"
+   },
+   {
+    "label": "IPM-AT (Rohtak)",
+    "href": "/exams/ipm-at-rohtak"
+   },
+   {
+    "label": "JIPMAT",
+    "href": "/exams/jipmat"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    }
   ],
   "exam_ids": [
+   "ipm-at-indore-ranchi",
+   "ipm-at-rohtak",
+   "jipmat",
    "cuet-ug"
   ],
   "pay": {
@@ -8621,7 +8780,28 @@
   },
   "college_ids": [
    "U-0548",
-   "du:college-of-vocational-studies"
+   "du:college-of-vocational-studies",
+   "iim:ahmedabad",
+   "iim:amritsar",
+   "iim:bangalore",
+   "iim:bodh-gaya",
+   "iim:calcutta",
+   "iim:indore",
+   "iim:jammu",
+   "iim:kashipur",
+   "iim:kozhikode",
+   "iim:lucknow",
+   "iim:mumbai",
+   "iim:nagpur",
+   "iim:raipur",
+   "iim:ranchi",
+   "iim:rohtak",
+   "iim:sambalpur",
+   "iim:shillong",
+   "iim:sirmaur",
+   "iim:tiruchirappalli",
+   "iim:udaipur",
+   "iim:visakhapatnam"
   ],
   "has_colleges": true
  },
@@ -8747,11 +8927,26 @@
   "entry_exams_text": null,
   "exams": [
    {
+    "label": "IPM-AT (Indore & Ranchi)",
+    "href": "/exams/ipm-at-indore-ranchi"
+   },
+   {
+    "label": "IPM-AT (Rohtak)",
+    "href": "/exams/ipm-at-rohtak"
+   },
+   {
+    "label": "JIPMAT",
+    "href": "/exams/jipmat"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    }
   ],
   "exam_ids": [
+   "ipm-at-indore-ranchi",
+   "ipm-at-rohtak",
+   "jipmat",
    "cuet-ug"
   ],
   "pay": {
@@ -8803,7 +8998,28 @@
   },
   "college_ids": [
    "U-0548",
-   "du:college-of-vocational-studies"
+   "du:college-of-vocational-studies",
+   "iim:ahmedabad",
+   "iim:amritsar",
+   "iim:bangalore",
+   "iim:bodh-gaya",
+   "iim:calcutta",
+   "iim:indore",
+   "iim:jammu",
+   "iim:kashipur",
+   "iim:kozhikode",
+   "iim:lucknow",
+   "iim:mumbai",
+   "iim:nagpur",
+   "iim:raipur",
+   "iim:ranchi",
+   "iim:rohtak",
+   "iim:sambalpur",
+   "iim:shillong",
+   "iim:sirmaur",
+   "iim:tiruchirappalli",
+   "iim:udaipur",
+   "iim:visakhapatnam"
   ],
   "has_colleges": true
  },
@@ -12237,11 +12453,26 @@
   "entry_exams_text": null,
   "exams": [
    {
+    "label": "IPM-AT (Indore & Ranchi)",
+    "href": "/exams/ipm-at-indore-ranchi"
+   },
+   {
+    "label": "IPM-AT (Rohtak)",
+    "href": "/exams/ipm-at-rohtak"
+   },
+   {
+    "label": "JIPMAT",
+    "href": "/exams/jipmat"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    }
   ],
   "exam_ids": [
+   "ipm-at-indore-ranchi",
+   "ipm-at-rohtak",
+   "jipmat",
    "cuet-ug"
   ],
   "pay": {
@@ -12294,7 +12525,28 @@
   "college_ids": [
    "bhu:faculty-of-social-sciences-banaras-hindu-university",
    "cusb:central-university-of-south-bihar",
-   "du:hindu-college"
+   "du:hindu-college",
+   "iim:ahmedabad",
+   "iim:amritsar",
+   "iim:bangalore",
+   "iim:bodh-gaya",
+   "iim:calcutta",
+   "iim:indore",
+   "iim:jammu",
+   "iim:kashipur",
+   "iim:kozhikode",
+   "iim:lucknow",
+   "iim:mumbai",
+   "iim:nagpur",
+   "iim:raipur",
+   "iim:ranchi",
+   "iim:rohtak",
+   "iim:sambalpur",
+   "iim:shillong",
+   "iim:sirmaur",
+   "iim:tiruchirappalli",
+   "iim:udaipur",
+   "iim:visakhapatnam"
   ],
   "has_colleges": true
  },
