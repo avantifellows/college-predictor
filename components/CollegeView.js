@@ -61,11 +61,33 @@ const EXAM_CHIP_HREF = {
   "IPMAT Rohtak": "/exams/ipm-at-rohtak",
   JIPMAT: "/exams/jipmat",
 };
-// tests with no Exams-tab card (each is one IIM's own): a plain chip
+// tests with no Exams-tab card (each is one IIM's own): OwnTestChip
 const NO_EXAM_PAGE = new Set([
   "IIMB UG Admissions Test",
   "IIMK BMS Aptitude Test",
 ]);
+// such a test's chip opens the IIM's own admission page (the source of the
+// programme that uses it); plain text if no programme names a source
+const OwnTestChip = ({ name, c }) => {
+  const href = c.programs?.list?.find(
+    (p) => p.admission === name && p.admission_source
+  )?.admission_source;
+  const cls =
+    "rounded-full border border-[#e3d1cb] bg-[#fffdfa] px-3 py-1 text-sm font-semibold text-[#5b3a34]";
+  return href ? (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      title="Official admission page"
+      className={`${cls} transition hover:border-[#8f2e31] hover:text-[#8f2e31]`}
+    >
+      {name} ↗
+    </a>
+  ) : (
+    <span className={cls}>{name}</span>
+  );
+};
 // cards no College Predictor covers (the IIMs admit on their own)
 const NO_PREDICTOR = new Set(["IIM admissions"]);
 
@@ -247,12 +269,7 @@ export default function CollegeView({ c, back = "/colleges", backSlot }) {
             <div className="flex flex-wrap gap-2">
               {c.entrance_exams.map((e) =>
                 NO_EXAM_PAGE.has(e) ? (
-                  <span
-                    key={e}
-                    className="rounded-full border border-[#e3d1cb] bg-[#fffdfa] px-3 py-1 text-sm font-semibold text-[#5b3a34]"
-                  >
-                    {e}
-                  </span>
+                  <OwnTestChip key={e} name={e} c={c} />
                 ) : (
                   <Link
                     key={e}

@@ -32,9 +32,22 @@ const Dropdown = dynamic(() => import("../components/dropdown"), {
 // College Predictor's job.
 
 const PAGE_SIZE = 25;
+// An IIM's figure for its 2-year MBA (NIRF Management): shown greyed and
+// tagged when the college has no figure for a programme joined after Class
+// 12, and never used for sorting (SORTS reads c.placement only), so MBA pay
+// does not lift IIMs above colleges a Class 12 student can join.
+const MbaFigure = ({ children }) => (
+  <span
+    className="whitespace-nowrap text-[#8a7570]"
+    title="For the IIM's 2-year MBA (NIRF), joined after a bachelor's degree. Not a figure for a programme you join after Class 12."
+  >
+    {children} <span className="text-[11px]">· MBA</span>
+  </span>
+);
 /** One college in the list; the whole row opens its page. */
 const CollegeListRow = ({ c, index, href, onOpen, starCol }) => {
   const pl = c.placement;
+  const mba = pl ? null : c.mba_placement;
   return (
     <tr
       onClick={onOpen}
@@ -107,6 +120,8 @@ const CollegeListRow = ({ c, index, href, onOpen, starCol }) => {
           <span className="font-semibold text-[#332724]">
             {fmtSalary(pl.median_salary)}
           </span>
+        ) : mba?.median_salary ? (
+          <MbaFigure>{fmtSalary(mba.median_salary)}</MbaFigure>
         ) : (
           <Dash />
         )}
@@ -114,6 +129,8 @@ const CollegeListRow = ({ c, index, href, onOpen, starCol }) => {
       <td className="px-3 py-3 align-top tabular-nums">
         {pl?.percentage_with_outcome != null ? (
           `${pl.percentage_with_outcome}%`
+        ) : mba?.percentage_with_outcome != null ? (
+          <MbaFigure>{`${mba.percentage_with_outcome}%`}</MbaFigure>
         ) : (
           <Dash />
         )}
