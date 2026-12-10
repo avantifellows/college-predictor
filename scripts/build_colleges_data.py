@@ -2028,9 +2028,14 @@ def add_nirf_only_cards(client, rows):
     todo["institute_id"] = todo.latest.map(lambda v: v["institute_id"])
     todo["institute_name"] = todo.latest.map(lambda v: v["institute_name"])
 
-    # 1. existing cards that are this institute, missing only the code
+    # 1. existing cards that are this institute, missing only the code. Only
+    # institutes in an undergraduate list, as for new cards below: a
+    # Management-only institute is a PG business school, and the name
+    # matcher called UPTAC's "Institute of Technology & Management,
+    # Maharajganj" IMT Ghaziabad (S-394) once NIRF's Management ids came in
+    ug = todo[todo.lists.apply(lambda l: bool(set(l) & _UG_NIRF_LISTS))]
     linked = 0
-    for st, g in todo.groupby("state"):
+    for st, g in ug.groupby("state"):
         cards = [x for x in rows if (x.get("state") or "").lower() == str(st).lower()
                  and not x.get("aishe_code") and "(Evening)" not in x["name"]
                  and not x["college_id"].startswith("ndc:")]
@@ -2280,12 +2285,18 @@ NIRF_OLDEST_YEAR = 2018
 
 
 def drop_old_nirf_ranks(rows):
+    """Runs before nirf_from_aishe as well as last: a card whose name
+    matched only a stale rank (CUSB: University #93 in 2016, from NIRF's real
+    2016 lists since Dec 2026) must be free to take a current one by its
+    AISHE code (Law #23, 2025), and must not keep "NIRF 2016" as its source."""
     n = 0
     for r in rows:
         nb = r.get("nirf")
         if nb and nb.get("ranking_year") and nb["ranking_year"] < NIRF_OLDEST_YEAR \
                 and not nb.get("latest_band"):
             r["nirf"] = None
+            if (r.get("data_sources") or {}).get("ranking"):
+                r["data_sources"]["ranking"] = None
             n += 1
     print(f"  NIRF ranks older than {NIRF_OLDEST_YEAR} dropped: {n}")
 
@@ -4611,6 +4622,7 @@ def main():
     fill_from_aishe(client, rows)
     merge_duplicate_cards(rows)
     add_nirf_only_cards(client, rows)
+    drop_old_nirf_ranks(rows)
     nirf_from_aishe(client, rows)
     shorten_names(rows)
     warn_shared_aishe(rows)

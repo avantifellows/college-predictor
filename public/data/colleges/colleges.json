@@ -77486,6 +77486,11 @@
      "year": 2018,
      "rank": 76,
      "score": 37.81
+    },
+    {
+     "year": 2016,
+     "rank": 63,
+     "score": 56.21
     }
    ]
   },
@@ -78383,11 +78388,6 @@
    "rank_history": [
     {
      "year": 2017,
-     "rank": 99,
-     "score": 36.4
-    },
-    {
-     "year": 2016,
      "rank": 99,
      "score": 36.4
     }
@@ -81660,6 +81660,11 @@
      "year": 2018,
      "rank": 95,
      "score": 36.24
+    },
+    {
+     "year": 2016,
+     "rank": 84,
+     "score": 52.17
     }
    ]
   },
@@ -82635,11 +82640,6 @@
      "year": 2017,
      "rank": 91,
      "score": 36.88
-    },
-    {
-     "year": 2016,
-     "rank": 91,
-     "score": 36.88
     }
    ],
    "latest_band": {
@@ -82804,8 +82804,8 @@
     },
     {
      "year": 2016,
-     "rank": 79,
-     "score": 38.07
+     "rank": 46,
+     "score": 59.23
     }
    ],
    "latest_band": {
@@ -83381,11 +83381,6 @@
     },
     {
      "year": 2017,
-     "rank": 73,
-     "score": 39.21
-    },
-    {
-     "year": 2016,
      "rank": 73,
      "score": 39.21
     }
@@ -84219,6 +84214,11 @@
      "year": 2020,
      "rank": 165,
      "score": 32.72
+    },
+    {
+     "year": 2016,
+     "rank": 65,
+     "score": 55.7
     }
    ]
   },
@@ -84492,6 +84492,11 @@
      "year": 2021,
      "rank": 171,
      "score": 33.99
+    },
+    {
+     "year": 2016,
+     "rank": 99,
+     "score": 49.24
     }
    ],
    "latest_band": {
@@ -84903,11 +84908,6 @@
     },
     {
      "year": 2017,
-     "rank": 78,
-     "score": 38.27
-    },
-    {
-     "year": 2016,
      "rank": 78,
      "score": 38.27
     }
@@ -85421,11 +85421,6 @@
     },
     {
      "year": 2017,
-     "rank": 84,
-     "score": 37.45
-    },
-    {
-     "year": 2016,
      "rank": 84,
      "score": 37.45
     }
@@ -87740,11 +87735,6 @@
      "year": 2017,
      "rank": 90,
      "score": 36.93
-    },
-    {
-     "year": 2016,
-     "rank": 90,
-     "score": 36.93
     }
    ],
    "latest_band": {
@@ -89167,6 +89157,11 @@
      "year": 2019,
      "rank": 101,
      "score": 35.79
+    },
+    {
+     "year": 2016,
+     "rank": 48,
+     "score": 58.97
     }
    ],
    "latest_band": {
@@ -89418,6 +89413,11 @@
      "year": 2019,
      "rank": 138,
      "score": 33.36
+    },
+    {
+     "year": 2016,
+     "rank": 90,
+     "score": 50.55
     }
    ],
    "latest_band": {
@@ -90942,11 +90942,6 @@
      "year": 2017,
      "rank": 97,
      "score": 36.51
-    },
-    {
-     "year": 2016,
-     "rank": 97,
-     "score": 36.51
     }
    ],
    "latest_band": {
@@ -91689,6 +91684,11 @@
      "year": 2019,
      "rank": 134,
      "score": 33.58
+    },
+    {
+     "year": 2016,
+     "rank": 93,
+     "score": 50.14
     }
    ]
   },
@@ -242426,7 +242426,7 @@
   "data_sources": {
    "identity": "State CET Cell, Maharashtra 2025",
    "programs": "MHT-CET CAP 2025, rounds 1-4",
-   "ranking": "NIRF 2017",
+   "ranking": null,
    "placement": null,
    "accreditation": "NAAC"
   }
@@ -299750,7 +299750,7 @@
   "data_sources": {
    "identity": "KEA 2025 Round 3",
    "programs": "KEA 2025 Round 3",
-   "ranking": "NIRF 2016",
+   "ranking": null,
    "placement": null,
    "accreditation": "NAAC"
   },
@@ -311980,7 +311980,7 @@
   "data_sources": {
    "identity": "KEA 2025 Round 3",
    "programs": "KEA 2025 Round 3",
-   "ranking": "NIRF 2016",
+   "ranking": null,
    "placement": null,
    "accreditation": null
   },
@@ -324331,7 +324331,7 @@
   "data_sources": {
    "identity": "State CET Cell, Maharashtra 2025",
    "programs": "MHT-CET CAP 2025, rounds 1-4",
-   "ranking": "NIRF 2017",
+   "ranking": null,
    "placement": null,
    "accreditation": null
   }
@@ -340648,7 +340648,7 @@
   "data_sources": {
    "identity": "State CET Cell, Maharashtra 2025",
    "programs": "MHT-CET CAP 2025, rounds 1-4",
-   "ranking": "NIRF 2017",
+   "ranking": null,
    "placement": null,
    "accreditation": null
   }
@@ -369036,7 +369036,7 @@
   "data_sources": {
    "identity": "ACPC 2024",
    "programs": "ACPC 2024",
-   "ranking": "NIRF 2016",
+   "ranking": null,
    "placement": null,
    "accreditation": null
   }
@@ -385897,7 +385897,7 @@
   "data_sources": {
    "identity": "State CET Cell, Maharashtra 2025",
    "programs": "MHT-CET CAP 2025, rounds 1-4",
-   "ranking": "NIRF 2017",
+   "ranking": null,
    "placement": null,
    "accreditation": null
   }
@@ -411772,7 +411772,7 @@
   "data_sources": {
    "identity": "State CET Cell, Maharashtra 2025",
    "programs": "MHT-CET CAP 2025, rounds 1-4",
-   "ranking": "NIRF 2016",
+   "ranking": null,
    "placement": null,
    "accreditation": null
   }
@@ -416488,7 +416488,7 @@
   "data_sources": {
    "identity": "KEA 2025 Round 3",
    "programs": "KEA 2025 Round 3",
-   "ranking": "NIRF 2016",
+   "ranking": null,
    "placement": null,
    "accreditation": null
   },
@@ -418704,7 +418704,7 @@
   "data_sources": {
    "identity": "University of Delhi CSAS 2025",
    "programs": "University of Delhi CSAS 2025",
-   "ranking": "NIRF 2017",
+   "ranking": null,
    "placement": null,
    "accreditation": "NAAC"
   }
@@ -421683,7 +421683,7 @@
   "data_sources": {
    "identity": "TNEA 2025",
    "programs": "TNEA 2025",
-   "ranking": "NIRF 2017",
+   "ranking": null,
    "placement": null,
    "accreditation": null
   }
