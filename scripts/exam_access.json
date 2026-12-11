@@ -339,7 +339,11 @@
   "run_by": "Public",
   "subjects": {
    "_": "pcm"
-  }
+  },
+  "careers": [
+   "Mathematics",
+   "Biostatistics"
+  ]
  },
  "indian-army-ncc-special-entry-scheme": {
   "eligible_in": "All India",
@@ -893,7 +897,9 @@
    "Physiotherapy",
    "Radiology",
    "Ophthalmology and Optometry",
-   "Occupational Therapy"
+   "Occupational Therapy",
+   "Audiology",
+   "Speech-Language Pathology"
   ]
  },
  "upsc-cse": {
@@ -1288,5 +1294,17 @@
   "subjects": {
    "_": "pcm"
   }
+ },
+ "iimb-ug-admissions-test": {
+  "eligible_in": "All India",
+  "run_by": "Public",
+  "careers": [
+   "Economics",
+   "Artificial Intelligence and Data Science"
+  ]
+ },
+ "iimk-bms-aptitude-test": {
+  "eligible_in": "All India",
+  "run_by": "Public"
  }
 }

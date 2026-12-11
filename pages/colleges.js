@@ -32,9 +32,22 @@ const Dropdown = dynamic(() => import("../components/dropdown"), {
 // College Predictor's job.
 
 const PAGE_SIZE = 25;
+// An IIM's figure for its 2-year MBA (NIRF Management): shown greyed and
+// tagged when the college has no figure for a programme joined after Class
+// 12, and never used for sorting (SORTS reads c.placement only), so MBA pay
+// does not lift IIMs above colleges a Class 12 student can join.
+const MbaFigure = ({ children }) => (
+  <span
+    className="whitespace-nowrap text-[#8a7570]"
+    title="For the IIM's 2-year MBA (NIRF), joined after a bachelor's degree. Not a figure for a programme you join after Class 12."
+  >
+    {children} <span className="text-[11px]">· MBA</span>
+  </span>
+);
 /** One college in the list; the whole row opens its page. */
 const CollegeListRow = ({ c, index, href, onOpen, starCol }) => {
   const pl = c.placement;
+  const mba = pl ? null : c.mba_placement;
   return (
     <tr
       onClick={onOpen}
@@ -107,6 +120,8 @@ const CollegeListRow = ({ c, index, href, onOpen, starCol }) => {
           <span className="font-semibold text-[#332724]">
             {fmtSalary(pl.median_salary)}
           </span>
+        ) : mba?.median_salary ? (
+          <MbaFigure>{fmtSalary(mba.median_salary)}</MbaFigure>
         ) : (
           <Dash />
         )}
@@ -114,6 +129,8 @@ const CollegeListRow = ({ c, index, href, onOpen, starCol }) => {
       <td className="px-3 py-3 align-top tabular-nums">
         {pl?.percentage_with_outcome != null ? (
           `${pl.percentage_with_outcome}%`
+        ) : mba?.percentage_with_outcome != null ? (
+          <MbaFigure>{`${mba.percentage_with_outcome}%`}</MbaFigure>
         ) : (
           <Dash />
         )}
@@ -152,6 +169,15 @@ const SORTS = {
     fn: (a, b) => a.display_name.localeCompare(b.display_name),
   },
 };
+
+// Futures is for Class 11-12 students: a college with no programme to join
+// after Class 12 (an MBA-only IIM, ug_route false) sorts after the rest,
+// except A-Z, so its NIRF Management rank doesn't fill the top of the list
+const sortFn = (key) =>
+  key === "name"
+    ? SORTS.name.fn
+    : (a, b) =>
+        (a.ug_route === false) - (b.ug_route === false) || SORTS[key].fn(a, b);
 
 // Gujarat's nursing & allied colleges admit on Class 12 merit, no exam:
 // a choice of its own, so the exam filter doesn't hide them all
@@ -333,9 +359,9 @@ const Colleges = () => {
             raw
           ) || (c.aka || []).some((n) => matchesQuery(n, raw))
       );
-      if (byName.length) return byName.sort(SORTS[sortKey].fn);
+      if (byName.length) return byName.sort(sortFn(sortKey));
     }
-    return out.sort(SORTS[sortKey].fn);
+    return out.sort(sortFn(sortKey));
   }, [all, q, state, exam, stream, type, career, careerNamed, sortKey]);
 
   // A link that names one college (a predictor result, a career's college,

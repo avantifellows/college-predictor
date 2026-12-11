@@ -126,8 +126,18 @@ CAREER_BRANCH = {
     "Indian Navy Sailor (Agniveer SSR / MR)": "DEFENCE",
     "Indian Air Force Officer": "DEFENCE",
     "Indian Air Force Airman (Agniveer Vayu)": "DEFENCE",
-    # deliberately unmapped: CA, Japanese
+    # JNU's B.A. (Hons.) Japanese and BHU's Japanese majors, on CUET (UG)
+    # (Dec 2026; unmapped while no cutoff table carried them)
+    "Japanese (Language & Translation)": "JAPANESE",
+    # deliberately unmapped: CA
 }
+
+# the IIMs' after-Class-12 management tests (Exams tab cards): the IPM
+# tests and IIM Kozhikode's own BMS test
+IPM_EXAMS = ["ipm-at-indore-ranchi", "ipm-at-rohtak", "jipmat",
+             "iimk-bms-aptitude-test"]
+
+BASLP_EXAMS = ["aiish-et", "cet", "net", "para-cet-124", "sru-ee-group-a", "up-cpet"]
 
 # The armed forces admit through their own exams, which no cutoff table
 # carries: each career lists its entries (Exams tab cards, by exam_id)
@@ -143,13 +153,90 @@ CAREER_EXAMS = {
     "Indian Air Force Officer": ["nda", "upsc-cds", "afcat"],
     "Indian Air Force Airman (Agniveer Vayu)": ["agniveer-vayu"],
     # undergraduate routes the cutoff tables don't carry
-    "Business Administration (BBA / MBA)": ["cuet-ug", "jipmat", "nmims-npat"],
+    # the IIMs' IPM tests too (the sheet's "IPMAT"); the IIMs themselves
+    # reach the career's college list through their programmes' career_id
+    "Business Administration (BBA / MBA)": ["cuet-ug", "ipm-at-indore-ranchi",
+                                            "ipm-at-rohtak", "jipmat",
+                                            "iimk-bms-aptitude-test", "nmims-npat"],
+    # the careers an IIM's IPM / MBA leads to, through the same IPM tests.
+    # An exam card shows five careers, in this order, so the four listed
+    # first (after Business Administration) are the ones the IPM-AT and
+    # JIPMAT cards name; the last three keep the chips on their own pages
+    "Finance": IPM_EXAMS,
+    "Marketing Management": IPM_EXAMS,
+    "Human Resources Management": IPM_EXAMS,
+    "Logistics and Supply Chain Management": IPM_EXAMS,
+    "Investment Banking and Fund Management": IPM_EXAMS,
+    "Business Intelligence and Analytics": IPM_EXAMS,
+    "Public Sector and Policy Analysis": IPM_EXAMS,
     "Philosophy": ["cuet-ug"],
     # ICAI's own levels, after Class 12 (Inter also direct after a degree)
     "Chartered Accountancy (CA)": ["ca-foundation", "ca-inter"],
     # UPSC's own exam; every state PSC's names this career on its page
     "Public Administration (Civil Services)": ["upsc-cse"],
+    # NIFT (its GAT), NID DAT, FDDI, NIIFT and SOFT: the Design branch's
+    # cutoff rows are engineering counselling's B.Tech design / animation
+    # seats, which do not lead to fashion
+    "Fashion Designing": ["gat", "dat-prelims", "fddi-aist", "niift-caft",
+                          "soft-et"],
+    # the IHMs admit on NCHM JEE (the sheet's "NCHMCT JEE")
+    "Hotel Management": ["nchm-jee"],
+    "Culinary Arts (Chef)": ["nchm-jee"],
+    # Dec 2026: careers and exam cards that had no link, each checked on
+    # the exam body's own page (sources in the PR, avantifellows/college-predictor)
+    # LKK (SPPU): B.A.+M.A. Theatre / Dance / Music; Whistling Woods: BFA
+    # Acting, BFA Filmmaking (cinematography and editing tracks); NMIMS
+    # School of Performing Arts: B.A. Music, by audition
+    "Acting and Performing Arts": ["lkk-oee", "wwi-et"],
+    "Music": ["nmims-audition", "lkk-oee"],
+    # Bharati Vidyapeeth School of Photography: B.A. Photography &
+    # Cinematography, B.A. Filmmaking (interview + portfolio)
+    "Cinematography and Film Editing": ["wwi-et", "bv-opi-pa"],
+    "Photography": ["bv-opi-pa"],
+    # National Sports University, Imphal: B.Sc. Sports Coaching and B.P.E.S.
+    "Sports Coaching and Athletics": ["nsuee"],
+    "Physical Education Teaching": ["nsuee"],
+    "Sports Science and Exercise Physiology": ["nsuee"],
+    # IISM Mumbai: Bachelor of Sports Management
+    "Sports Management": ["smat-ug"],
+    # GGSIPU: B.A. (Journalism & Mass Communication), BCA
+    "Journalism": ["bajmc-cet-126"],
+    "Computer Application (BCA/MCA)": ["bca-cet-114"],
+    # ISI's B.Stat (Hons)
+    "Biostatistics": ["isi-at"],
+    # B.ASLP (audiology and speech-language pathology): AIISH Mysuru's own
+    # test; the national institutes' joint CET (NIEPMD's "CET" and
+    # SVNIRTAR's "NET" cards), which also admits to BPT, BOT and BPO;
+    # GGSIPU code 124 (BPO, BASLP, B.Sc. MLT); SRIHER Group A; UP CPET
+    # (ABVMU, now CAHET)
+    "Audiology": BASLP_EXAMS,
+    "Speech-Language Pathology": BASLP_EXAMS,
+    "Prosthetics and Orthotics": ["cet", "net", "para-cet-124"],
+    "Physiotherapy": ["cet", "net"],
+    "Occupational Therapy": ["cet", "net"],
+    "Medical Lab Technology": ["para-cet-124"],
 }
+
+# a career's route through a broad exam whose card already names its main
+# careers: the career lists the exam, the card's list is left as it is
+# (CAREER_EXAMS would put the career first there)
+ROUTE_EXAMS = {
+    # no B.Tech in Nuclear Engineering in JoSAA: the way in is a core B.Tech
+    # (Energy Engineering at four IITs, or mechanical / chemical /
+    # electrical) and then BARC OCES or NPCIL
+    "Nuclear Engineering": ["jee-main-paper-1", "jee-advanced"],
+    # NFSU's B.Sc.-M.Sc. Forensic Science admits on CUET (UG) (2026-27)
+    "Forensic Science": ["cuet-ug"],
+    # Manipal's B.Sc. Audiology & Speech-Language Pathology weighs MET 50%
+    "Audiology": ["met"],
+    "Speech-Language Pathology": ["met"],
+    # WB JENPAS (UG) 2026: B.EMT (Bachelor of Emergency Medical Technology)
+    "Emergency Medical Services": ["wb-jenpas-ug"],
+}
+
+# careers whose own exams (CAREER_EXAMS) are the whole route: their branch's
+# cutoff-table chips and colleges belong to a different degree
+OWN_EXAMS_ONLY = {"Fashion Designing"}
 
 # the Sports domain on the Careers menu
 SPORTS_CAREERS = {
@@ -278,8 +365,13 @@ def split_list(text, sep=","):
 # a bare mention that means the national exam, not a same-named local one
 MENTION_PREFERS = {"cuet": "cuet-ug"}
 # names too broad to pick one card by: UPSC runs the Civil Services, CDS,
-# NDA and more, so "UPSC" alone would land on whichever card comes first
-AMBIGUOUS_MENTIONS = {"upsc"}
+# NDA and more, so "UPSC" alone would land on whichever card comes first;
+# "IIM" names the institutes, not one test ("the IIM integrated programmes"
+# would otherwise open IIM Bangalore's own test)
+AMBIGUOUS_MENTIONS = {"upsc", "iim"}
+# the sheet's name for an exam whose card spells it differently: read as
+# "NCHMCT" + "JEE", the hotel-management exam became a JEE Advanced chip
+MENTION_REWRITES = {"NCHMCT JEE": "NCHM-JEE"}
 
 
 def exam_mentions(text, exam_cards):
@@ -290,6 +382,9 @@ def exam_mentions(text, exam_cards):
     out = []
     if pd.isna(text):
         return out
+    text = str(text)
+    for old, new in MENTION_REWRITES.items():
+        text = text.replace(old, new)
     # first-appearance order: a set's order changes run to run (hash
     # randomisation), which reshuffled chips on every rebuild
     # "CUET (UG)" is one name: read without its "(UG)" it also matched
@@ -484,7 +579,7 @@ NIRF_LISTS_BY_BRANCH = {
 # ranked on NIRF's College and University lists, not Engineering
 for _b in ("ARTS ECON ENGLISH HIST POLISCI PSYCH SOCIALWORK JOURNAL MUSIC TEACH "
            "JAPANESE COMMERCE FIN MATH PHYSICS CHEM BOT ZOO LIFESCI BIOCHEM "
-           "COMMUNITYSCI GENSCI GEO").split():
+           "COMMUNITYSCI GENSCI GEO GEOGRAPHY STATISTICS ANTHRO").split():
     NIRF_LISTS_BY_BRANCH.setdefault(_b, {"College", "University"})
 # a band-only college ranks at its band's top ("101-150" -> 101)
 NIRF_BY_DISPLAY = {c["display_name"]: (c["nirf"]["category"],
@@ -499,6 +594,7 @@ ACRONYMS = {
     "spa": "school of planning and architecture",
     "ict": "institute of chemical technology",
     "aiims": "all india institute of medical sciences",
+    "iim": "indian institute of management",
 }
 
 
@@ -650,10 +746,11 @@ def main():
         branch_id = CAREER_BRANCH.get(name) or pmap.get(norm(name))
         exams = []
         cards_by_id = {e["exam_id"]: e for e in exam_cards}
-        for eid in CAREER_EXAMS.get(name, []):
+        for eid in CAREER_EXAMS.get(name, []) + ROUTE_EXAMS.get(name, []):
             card = cards_by_id[eid]  # KeyError = an exam the tab lacks
             exams.append({"label": card["acronym"], "href": f"/exams/{eid}"})
-        if branch_id is not None and branch_id in exams_by_branch.index:
+        if (branch_id is not None and branch_id in exams_by_branch.index
+                and name not in OWN_EXAMS_ONLY):
             for ex in exams_by_branch[branch_id]:
                 for label, href in EXAM_LINKS.get(ex, []):
                     # a chip into the predictor must land on rows: JAC
@@ -766,7 +863,8 @@ def main():
             "stability": str(r["Stability Outlook"]).strip() if pd.notna(r["Stability Outlook"]) else None,
             "automation_risk": str(r["Automation Risk"]).strip() if pd.notna(r["Automation Risk"]) else None,
             "where_work": str(r["Where You Can Work"]).strip() if pd.notna(r["Where You Can Work"]) else None,
-            "college_options": college_options(branch_id, em, tab_link),
+            "college_options": ([] if name in OWN_EXAMS_ONLY
+                                else college_options(branch_id, em, tab_link)),
             "notable_people": split_people(r["Notable People"]),
             "sources": str(r["Sources"]).strip() if pd.notna(r["Sources"]) else None,
             "specializations": specializations(r["Common Specializations (Optional)"]),
@@ -793,9 +891,17 @@ def main():
         for prog in (col.get("programs") or {}).get("list") or []:
             if prog.get("career_id"):
                 offering[prog["career_id"]].add(col["college_id"])
+    # the IPM-linked management careers list the IIMs too: an IIM programme
+    # carries one career_id (Business Administration), so these careers
+    # name the IIM cards themselves
+    iim_ids = {col["college_id"] for col in tab if col["college_id"].startswith("iim:")}
+    ipm_careers = {nm for nm, ids in CAREER_EXAMS.items()
+                   if ids is IPM_EXAMS}
     for c in cards:
         named = {id_of[x["q"]] for x in (c["college_options"] or []) + (c["top_colleges"] or [])
                  if x.get("q") in id_of}
+        if c["name"] in ipm_careers:
+            named |= iim_ids
         c["college_ids"] = sorted(named) or None
         c["has_colleges"] = bool(named or offering[c["career_id"]])
         # only college_ids reaches the page; the per-college cutoff rows

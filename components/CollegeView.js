@@ -16,6 +16,7 @@ import {
   NirfTrend,
   ProgramsTable,
   fmtFee,
+  ugPrograms,
   fmtSalary,
   nirfListLabel,
 } from "./collegeShared";
@@ -53,7 +54,18 @@ const predictorHref = (counselling) => {
 
 // counsellings with no exam page (TNEA admits on Class 12 marks): their chip
 // goes to the predictor instead of an empty exam search
-const EXAM_CHIP_HREF = { TNEA: "/predictor?exam=TNEA" };
+const EXAM_CHIP_HREF = {
+  TNEA: "/predictor?exam=TNEA",
+  // the IIMs' tests: the Exams tab names its IPMAT cards differently
+  "IPMAT Indore": "/exams/ipm-at-indore-ranchi",
+  "IPMAT Rohtak": "/exams/ipm-at-rohtak",
+  JIPMAT: "/exams/jipmat",
+  // each IIM's own test has its own card
+  "IIMB UG Admissions Test": "/exams/iimb-ug-admissions-test",
+  "IIMK BMS Aptitude Test": "/exams/iimk-bms-aptitude-test",
+};
+// cards no College Predictor covers (the IIMs admit on their own)
+const NO_PREDICTOR = new Set(["IIM admissions"]);
 
 // What a college page shows (pages/colleges/[slug].js loads the data):
 // who it is, a row of fact cards, then exams, programmes, placements,
@@ -102,7 +114,57 @@ const cohortOf = (pl) =>
     ? "4- and 5-year"
     : "4-year degree";
 
+// An IIM's MBA: after a degree, so below the after-Class-12 programmes,
+// smaller and folded shut (open on an IIM with nothing after Class 12)
+const LaterMba = ({ c, list }) => {
+  const pl = c.mba_placement;
+  return (
+    <details
+      open={c.ug_route === false}
+      className="group mt-6 rounded-2xl border border-dashed border-[#e3d1cb] bg-[#fdf8f6] p-4 sm:p-5"
+    >
+      <summary className="cursor-pointer select-none text-sm font-bold text-[#5b3a34]">
+        Later: MBA at this IIM{" "}
+        <span className="font-normal text-[#6d5550]">
+          (postgraduate, after a bachelor&apos;s degree)
+        </span>
+      </summary>
+      <div className="mt-3 overflow-x-auto">
+        <ProgramsTable c={c} list={list} />
+      </div>
+      {pl ? (
+        <div className="mt-3 text-sm text-[#5b3a34]">
+          <div className="flex flex-wrap gap-x-5 gap-y-1">
+            <span>
+              Median salary{" "}
+              <b className="tabular-nums">{fmtSalary(pl.median_salary)}</b>
+            </span>
+            {pl.percentage_placed != null ? (
+              <span>
+                Placed in a job{" "}
+                <b className="tabular-nums">{pl.percentage_placed}%</b>
+              </span>
+            ) : null}
+            {pl.first_year_intake != null ? (
+              <span>
+                MBA seats <b className="tabular-nums">{pl.first_year_intake}</b>
+              </span>
+            ) : null}
+          </div>
+          <p className="mt-1 text-xs text-[#6d5550]">
+            2-year MBA graduates, {pl.academic_year} · NIRF {pl.ranking_year}.
+            What MBA students earned, not a figure for a programme you join
+            after Class 12.
+          </p>
+        </div>
+      ) : null}
+    </details>
+  );
+};
+
 export default function CollegeView({ c, back = "/colleges", backSlot }) {
+  const ug = ugPrograms(c);
+  const pg = c.programs.list.filter((p) => p.postgrad);
   const place = c.state
     ? `${c.district ? `${c.district}, ` : ""}${c.state}`
     : null;
@@ -193,22 +255,37 @@ export default function CollegeView({ c, back = "/colleges", backSlot }) {
                 </Link>
               ))}
             </div>
-            <Link
-              href={predictorHref(c.counselling)}
-              className="mt-3 inline-block text-sm font-semibold text-[#8f2e31] hover:underline"
-            >
-              Check your chances in the College Predictor
-            </Link>
+            {NO_PREDICTOR.has(c.counselling) ? null : (
+              <Link
+                href={predictorHref(c.counselling)}
+                className="mt-3 inline-block text-sm font-semibold text-[#8f2e31] hover:underline"
+              >
+                Check your chances in the College Predictor
+              </Link>
+            )}
           </Section>
         ) : null}
 
-        {c.programs.count ? (
-          <Section title={`Programmes offered (${c.programs.count})`}>
+        {ug.length ? (
+          <Section
+            title={`${pg.length ? "After Class 12" : "Programmes offered"} (${
+              ug.length
+            })`}
+          >
             <div className="overflow-x-auto">
-              <ProgramsTable c={c} />
+              <ProgramsTable c={c} list={ug} />
             </div>
           </Section>
+        ) : c.ug_route === false ? (
+          <Section title="After Class 12">
+            <p className="text-sm text-[#5b3a34]">
+              No programme here you can join after Class 12. This IIM admits
+              graduates only, to its MBA.
+            </p>
+          </Section>
         ) : null}
+
+        {pg.length || c.mba_placement ? <LaterMba c={c} list={pg} /> : null}
 
         {c.placement ? (
           <Section title="Placements">
