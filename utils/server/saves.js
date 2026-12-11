@@ -1,7 +1,7 @@
 import { Pool } from "pg";
 
 // What a signed-in student keeps on Futures, in af-db (the tables are created
-// by db-service: priv/repo/migrations/20261208090000_create_futures_student_tables.exs).
+// by db-service: priv/repo/migrations/20261211123843_create_futures_student_tables.exs).
 // Every row belongs to one af-db user and is deleted with them:
 //
 //   futures_student_profiles             Get started answers (class, stream, state, exams)
