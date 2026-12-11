@@ -1288,5 +1288,17 @@
   "subjects": {
    "_": "pcm"
   }
+ },
+ "iimb-ug-admissions-test": {
+  "eligible_in": "All India",
+  "run_by": "Public",
+  "careers": [
+   "Economics",
+   "Artificial Intelligence and Data Science"
+  ]
+ },
+ "iimk-bms-aptitude-test": {
+  "eligible_in": "All India",
+  "run_by": "Public"
  }
 }

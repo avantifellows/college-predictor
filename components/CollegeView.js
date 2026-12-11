@@ -60,33 +60,9 @@ const EXAM_CHIP_HREF = {
   "IPMAT Indore": "/exams/ipm-at-indore-ranchi",
   "IPMAT Rohtak": "/exams/ipm-at-rohtak",
   JIPMAT: "/exams/jipmat",
-};
-// tests with no Exams-tab card (each is one IIM's own): OwnTestChip
-const NO_EXAM_PAGE = new Set([
-  "IIMB UG Admissions Test",
-  "IIMK BMS Aptitude Test",
-]);
-// such a test's chip opens the IIM's own admission page (the source of the
-// programme that uses it); plain text if no programme names a source
-const OwnTestChip = ({ name, c }) => {
-  const href = c.programs?.list?.find(
-    (p) => p.admission === name && p.admission_source
-  )?.admission_source;
-  const cls =
-    "rounded-full border border-[#e3d1cb] bg-[#fffdfa] px-3 py-1 text-sm font-semibold text-[#5b3a34]";
-  return href ? (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      title="Official admission page"
-      className={`${cls} transition hover:border-[#8f2e31] hover:text-[#8f2e31]`}
-    >
-      {name} ↗
-    </a>
-  ) : (
-    <span className={cls}>{name}</span>
-  );
+  // each IIM's own test has its own card
+  "IIMB UG Admissions Test": "/exams/iimb-ug-admissions-test",
+  "IIMK BMS Aptitude Test": "/exams/iimk-bms-aptitude-test",
 };
 // cards no College Predictor covers (the IIMs admit on their own)
 const NO_PREDICTOR = new Set(["IIM admissions"]);
@@ -267,21 +243,17 @@ export default function CollegeView({ c, back = "/colleges", backSlot }) {
         {c.entrance_exams?.length ? (
           <Section title="Entrance exams">
             <div className="flex flex-wrap gap-2">
-              {c.entrance_exams.map((e) =>
-                NO_EXAM_PAGE.has(e) ? (
-                  <OwnTestChip key={e} name={e} c={c} />
-                ) : (
-                  <Link
-                    key={e}
-                    href={
-                      EXAM_CHIP_HREF[e] || `/exams?q=${encodeURIComponent(e)}`
-                    }
-                    className="rounded-full border border-[#e3d1cb] bg-[#fffdfa] px-3 py-1 text-sm font-semibold text-[#5b3a34] transition hover:border-[#8f2e31] hover:text-[#8f2e31]"
-                  >
-                    {e}
-                  </Link>
-                )
-              )}
+              {c.entrance_exams.map((e) => (
+                <Link
+                  key={e}
+                  href={
+                    EXAM_CHIP_HREF[e] || `/exams?q=${encodeURIComponent(e)}`
+                  }
+                  className="rounded-full border border-[#e3d1cb] bg-[#fffdfa] px-3 py-1 text-sm font-semibold text-[#5b3a34] transition hover:border-[#8f2e31] hover:text-[#8f2e31]"
+                >
+                  {e}
+                </Link>
+              ))}
             </div>
             {NO_PREDICTOR.has(c.counselling) ? null : (
               <Link

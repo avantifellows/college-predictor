@@ -2788,8 +2788,10 @@ IIM_PINS = [
 ]
 
 _BIZ = "business-administration-bba-mba"
-_IIMB_HOW = ("Needs Maths in Class 12. Interview shortlist on the test; final: 60% test + "
-             "40% interview")
+# the 2027-31 batch's admission procedure (IIMB, Oct 2026)
+_IIMB_HOW = ("Needs Maths in Class 11 and 12. Interview shortlist on the test and Class 10 "
+             "marks; final: 40% test + 40% interview + 20% Class 10 marks")
+_IIMB_URL = "https://ug.iimb.ac.in/wp-content/uploads/2026/10/UG-Admissions-Process_2026.pdf"
 # Programmes after Class 12, as each IIM's own page or policy states them
 # (name, degree, years, the test it admits on, career, official URL, and
 # `how`: selection in brief, from that page, where it publishes no number).
@@ -2844,11 +2846,11 @@ IIM_UG = {
                            url="https://iimk.ac.in/uploads/programsmenu/BMS-03%20admission%20policy_27-31_20261125051138.pdf")],
     "IIM Bangalore": [dict(branch="B.Sc. (Hons) in Economics", degree="B.Sc. (Hons)", years=4,
                            exam="IIMB UG Admissions Test", career="economics", how=_IIMB_HOW,
-                           url="https://ug.iimb.ac.in/wp-content/uploads/2025/10/UG-Programmes-FAQs.pdf"),
+                           url=_IIMB_URL),
                       dict(branch="B.Sc. (Hons) in Data Science", degree="B.Sc. (Hons)", years=4,
                            exam="IIMB UG Admissions Test", career="artificial-intelligence-and-data-science",
                            how=_IIMB_HOW,
-                           url="https://ug.iimb.ac.in/wp-content/uploads/2025/10/UG-Programmes-FAQs.pdf")],
+                           url=_IIMB_URL)],
     "IIM Sirmaur": [dict(branch="Bachelors in Management Studies (BMS)", degree="BMS", years=4,
                          exam="IPMAT Indore", career=_BIZ, ipm="IIM Sirmaur",
                          url="https://admissions.iimsirmaur.ac.in/bms-admissions-policy-2026")],
