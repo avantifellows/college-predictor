@@ -465,7 +465,7 @@ OJEE,B. Tech in Electronics & Communication Engineering & M.Tech in Signal Proce
 OJEE,B. Tech in Mechanical Engineering & M.Tech in Machine Design (5 year integrated UG & PG),B. Tech in Mechanical Engineering & M.Tech in Machine Design (5 year integrated UG & PG),MECHENG,Mechanical / Mechatronics Engineering ,3,1,curated mapping (Sep 2026)
 OJEE,COMPUTER SCIENCE & TECHNOLOGY,COMPUTER SCIENCE & TECHNOLOGY,CSIT,Computer Science / Information Technology,6,3,curated mapping (Sep 2026)
 OJEE,COMPUTER SCIENCE & TECHNOLOGY - TFW,COMPUTER SCIENCE & TECHNOLOGY,CSIT,Computer Science / Information Technology,2,2,curated mapping (Sep 2026)
-OJEE,Cinematography,Cinematography,DESIGN,Design,1,1,curated mapping (Sep 2026)
+OJEE,Cinematography,Cinematography,FILM,Film and Photography,1,1,curated mapping (Dec 2026)
 OJEE,Computer Science & Engineering (Artificail Inteligence),Computer Science & Engineering (Artificail Inteligence),CSIT,Computer Science / Information Technology,10,3,curated mapping (Sep 2026)
 OJEE,Computer Science & Engineering (Artificail Inteligence) - TFW,Computer Science & Engineering (Artificail Inteligence),CSIT,Computer Science / Information Technology,3,3,curated mapping (Sep 2026)
 OJEE,Computer Science Engineering (Artificial Inteligence and Machine Learning),Computer Science Engineering (Artificial Inteligence and Machine Learning),AIML,Artificial Intelligence / Machine Learning / Data Science,30,10,curated mapping (Sep 2026)
@@ -489,7 +489,7 @@ OJEE,Electronics & Telecommunication Engineering,Electronics & Telecommunication
 OJEE,Electronics & Telecommunication Engineering - TFW,Electronics & Telecommunication Engineering,ELEC,Electrical / Electronics / Communications Engineering,7,7,curated mapping (Sep 2026)
 OJEE,Electronics Engineering (VLSI Design and Technology),Electronics Engineering (VLSI Design and Technology),ELEC,Electrical / Electronics / Communications Engineering,4,2,curated mapping (Sep 2026)
 OJEE,Electronics Engineering (VLSI Design and Technology) - TFW,Electronics Engineering (VLSI Design and Technology),ELEC,Electrical / Electronics / Communications Engineering,1,1,curated mapping (Sep 2026)
-OJEE,Film Editing,Film Editing,DESIGN,Design,4,1,curated mapping (Sep 2026)
+OJEE,Film Editing,Film Editing,FILM,Film and Photography,4,1,curated mapping (Dec 2026)
 OJEE,Integrated M.Sc. in Material Science and Engg,Integrated M.Sc. in Material Science and Engg,MEMS,Metallurgy Engineering And Material Science,1,1,curated mapping (Sep 2026)
 OJEE,Integrated MSc in Applied Physics,Integrated MSc in Applied Physics,PHYSICS,Physics,3,1,curated mapping (Sep 2026)
 OJEE,Integrated MSc in Chemistry,Integrated MSc in Chemistry,CHEM,Chemistry,3,1,curated mapping (Sep 2026)
@@ -508,7 +508,7 @@ OJEE,Mineral Engineering,Mineral Engineering,MININGENG,Mining Engineering,3,1,cu
 OJEE,Mineral Engineering - TFW,Mineral Engineering,MININGENG,Mining Engineering,1,1,curated mapping (Sep 2026)
 OJEE,Plastic Engineering,Plastic Engineering,CHEMENG,Chemical Engineering,2,1,curated mapping (Sep 2026)
 OJEE,Plastic Engineering - TFW,Plastic Engineering,CHEMENG,Chemical Engineering,1,1,curated mapping (Sep 2026)
-OJEE,SOUND RECORDING AND SOUND DESIGN,SOUND RECORDING AND SOUND DESIGN,DESIGN,Design,1,1,curated mapping (Sep 2026)
+OJEE,SOUND RECORDING AND SOUND DESIGN,SOUND RECORDING AND SOUND DESIGN,FILM,Film and Photography,1,1,curated mapping (Dec 2026)
 TG-EAPCET,B.PLANNING,B.PLANNING,PLAN,Planning,22,1,curated mapping (Sep 2026)
 TG-EAPCET,BUILDING SERVICES ENGG,BUILDING SERVICES ENGG,CIVILENG,Civil Engineering,22,1,curated mapping (Sep 2026)
 TG-EAPCET,COMPUTER SCIENCE & DESIGN,COMPUTER SCIENCE & DESIGN,CSIT,Computer Science / Information Technology,22,1,curated mapping (Sep 2026)
@@ -1854,25 +1854,25 @@ BHU-CUET,Bachelor of Arts (Honours) in French with Office Management & Secretari
 BHU-CUET,Bachelor of Arts (Honours) in French with Philosophy,Bachelor of Arts (Honours) in French with Philosophy,ARTS,Arts,8,2,"nearest parent, needs review"
 BHU-CUET,Bachelor of Arts (Honours) in French with Sanskrit,Bachelor of Arts (Honours) in French with Sanskrit,ARTS,Arts,4,1,"nearest parent, needs review"
 BHU-CUET,Bachelor of Arts (Honours) in French with Travel & Tourism Management,Bachelor of Arts (Honours) in French with Travel & Tourism Management,ARTS,Arts,2,1,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Ancient Indian History Culture & Archaeology,Bachelor of Arts (Honours) in Geography with Ancient Indian History Culture & Archaeology,ARTS,Arts,21,4,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Chinese,Bachelor of Arts (Honours) in Geography with Chinese,ARTS,Arts,5,1,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Economics,Bachelor of Arts (Honours) in Geography with Economics,ARTS,Arts,15,4,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Education,Bachelor of Arts (Honours) in Geography with Education,ARTS,Arts,2,1,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with English,Bachelor of Arts (Honours) in Geography with English,ARTS,Arts,25,4,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with French,Bachelor of Arts (Honours) in Geography with French,ARTS,Arts,10,1,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with German,Bachelor of Arts (Honours) in Geography with German,ARTS,Arts,3,1,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Hindi,Bachelor of Arts (Honours) in Geography with Hindi,ARTS,Arts,28,4,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with History,Bachelor of Arts (Honours) in Geography with History,ARTS,Arts,17,4,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with History of Arts,Bachelor of Arts (Honours) in Geography with History of Arts,ARTS,Arts,6,2,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Home Science,Bachelor of Arts (Honours) in Geography with Home Science,ARTS,Arts,1,1,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Museology,Bachelor of Arts (Honours) in Geography with Museology,ARTS,Arts,4,1,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Philosophy,Bachelor of Arts (Honours) in Geography with Philosophy,ARTS,Arts,6,2,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Political Science,Bachelor of Arts (Honours) in Geography with Political Science,ARTS,Arts,18,4,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Psychology,Bachelor of Arts (Honours) in Geography with Psychology,ARTS,Arts,18,4,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Russian,Bachelor of Arts (Honours) in Geography with Russian,ARTS,Arts,3,1,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Sanskrit,Bachelor of Arts (Honours) in Geography with Sanskrit,ARTS,Arts,13,4,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Sociology,Bachelor of Arts (Honours) in Geography with Sociology,ARTS,Arts,23,4,"nearest parent, needs review"
-BHU-CUET,Bachelor of Arts (Honours) in Geography with Travel & Tourism Management,Bachelor of Arts (Honours) in Geography with Travel & Tourism Management,ARTS,Arts,7,1,"nearest parent, needs review"
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Ancient Indian History Culture & Archaeology,Bachelor of Arts (Honours) in Geography with Ancient Indian History Culture & Archaeology,GEOGRAPHY,Geography,21,4,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Chinese,Bachelor of Arts (Honours) in Geography with Chinese,GEOGRAPHY,Geography,5,1,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Economics,Bachelor of Arts (Honours) in Geography with Economics,GEOGRAPHY,Geography,15,4,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Education,Bachelor of Arts (Honours) in Geography with Education,GEOGRAPHY,Geography,2,1,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with English,Bachelor of Arts (Honours) in Geography with English,GEOGRAPHY,Geography,25,4,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with French,Bachelor of Arts (Honours) in Geography with French,GEOGRAPHY,Geography,10,1,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with German,Bachelor of Arts (Honours) in Geography with German,GEOGRAPHY,Geography,3,1,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Hindi,Bachelor of Arts (Honours) in Geography with Hindi,GEOGRAPHY,Geography,28,4,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with History,Bachelor of Arts (Honours) in Geography with History,GEOGRAPHY,Geography,17,4,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with History of Arts,Bachelor of Arts (Honours) in Geography with History of Arts,GEOGRAPHY,Geography,6,2,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Home Science,Bachelor of Arts (Honours) in Geography with Home Science,GEOGRAPHY,Geography,1,1,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Museology,Bachelor of Arts (Honours) in Geography with Museology,GEOGRAPHY,Geography,4,1,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Philosophy,Bachelor of Arts (Honours) in Geography with Philosophy,GEOGRAPHY,Geography,6,2,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Political Science,Bachelor of Arts (Honours) in Geography with Political Science,GEOGRAPHY,Geography,18,4,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Psychology,Bachelor of Arts (Honours) in Geography with Psychology,GEOGRAPHY,Geography,18,4,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Russian,Bachelor of Arts (Honours) in Geography with Russian,GEOGRAPHY,Geography,3,1,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Sanskrit,Bachelor of Arts (Honours) in Geography with Sanskrit,GEOGRAPHY,Geography,13,4,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Sociology,Bachelor of Arts (Honours) in Geography with Sociology,GEOGRAPHY,Geography,23,4,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Arts (Honours) in Geography with Travel & Tourism Management,Bachelor of Arts (Honours) in Geography with Travel & Tourism Management,GEOGRAPHY,Geography,7,1,curated mapping (Dec 2026)
 BHU-CUET,Bachelor of Arts (Honours) in German with English,Bachelor of Arts (Honours) in German with English,ARTS,Arts,9,1,"nearest parent, needs review"
 BHU-CUET,Bachelor of Arts (Honours) in German with History of Arts,Bachelor of Arts (Honours) in German with History of Arts,ARTS,Arts,5,1,"nearest parent, needs review"
 BHU-CUET,Bachelor of Arts (Honours) in German with Office Management & Secretarial Technique,Bachelor of Arts (Honours) in German with Office Management & Secretarial Technique,ARTS,Arts,5,1,"nearest parent, needs review"
@@ -2037,9 +2037,9 @@ BHU-CUET,Bachelor of Science (Honours) in Computer Science with Statistics,Bache
 BHU-CUET,Bachelor of Science (Honours) in Earth Science with Geography,Bachelor of Science (Honours) in Earth Science with Geography,GEO,Geology / Geophysics / Geological Technology,31,2,"nearest parent, needs review"
 BHU-CUET,Bachelor of Science (Honours) in Earth Science with Mathematics,Bachelor of Science (Honours) in Earth Science with Mathematics,GEO,Geology / Geophysics / Geological Technology,13,2,"nearest parent, needs review"
 BHU-CUET,Bachelor of Science (Honours) in Earth Science with Physics,Bachelor of Science (Honours) in Earth Science with Physics,GEO,Geology / Geophysics / Geological Technology,11,2,"nearest parent, needs review"
-BHU-CUET,Bachelor of Science (Honours) in Geography with Earth Science,Bachelor of Science (Honours) in Geography with Earth Science,GEO,Geology / Geophysics / Geological Technology,30,2,"nearest parent, needs review"
-BHU-CUET,Bachelor of Science (Honours) in Geography with Mathematics,Bachelor of Science (Honours) in Geography with Mathematics,GEO,Geology / Geophysics / Geological Technology,8,2,"nearest parent, needs review"
-BHU-CUET,Bachelor of Science (Honours) in Geography with Physics,Bachelor of Science (Honours) in Geography with Physics,GEO,Geology / Geophysics / Geological Technology,8,2,"nearest parent, needs review"
+BHU-CUET,Bachelor of Science (Honours) in Geography with Earth Science,Bachelor of Science (Honours) in Geography with Earth Science,GEOGRAPHY,Geography,30,2,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Science (Honours) in Geography with Mathematics,Bachelor of Science (Honours) in Geography with Mathematics,GEOGRAPHY,Geography,8,2,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Science (Honours) in Geography with Physics,Bachelor of Science (Honours) in Geography with Physics,GEOGRAPHY,Geography,8,2,curated mapping (Dec 2026)
 BHU-CUET,Bachelor of Science (Honours) in Home Science with Chemistry,Bachelor of Science (Honours) in Home Science with Chemistry,COMMUNITYSCI,Community Science,10,1,"nearest parent, needs review"
 BHU-CUET,Bachelor of Science (Honours) in Mathematics with Chemistry,Bachelor of Science (Honours) in Mathematics with Chemistry,MATH,Mathematics,18,2,"nearest parent, needs review"
 BHU-CUET,Bachelor of Science (Honours) in Mathematics with Computer Science,Bachelor of Science (Honours) in Mathematics with Computer Science,MATH,Mathematics,20,2,"nearest parent, needs review"
@@ -2055,9 +2055,9 @@ BHU-CUET,Bachelor of Science (Honours) in Physics with Earth Science,Bachelor of
 BHU-CUET,Bachelor of Science (Honours) in Physics with Geography,Bachelor of Science (Honours) in Physics with Geography,PHYSICS,Physics,18,2,"nearest parent, needs review"
 BHU-CUET,Bachelor of Science (Honours) in Physics with Mathematics,Bachelor of Science (Honours) in Physics with Mathematics,PHYSICS,Physics,18,2,"nearest parent, needs review"
 BHU-CUET,Bachelor of Science (Honours) in Physics with Statistics,Bachelor of Science (Honours) in Physics with Statistics,PHYSICS,Physics,20,2,"nearest parent, needs review"
-BHU-CUET,Bachelor of Science (Honours) in Statistics with Computer Science,Bachelor of Science (Honours) in Statistics with Computer Science,MATH,Mathematics,16,2,"nearest parent, needs review"
-BHU-CUET,Bachelor of Science (Honours) in Statistics with Mathematics,Bachelor of Science (Honours) in Statistics with Mathematics,MATH,Mathematics,18,2,"nearest parent, needs review"
-BHU-CUET,Bachelor of Science (Honours) in Statistics with Physics,Bachelor of Science (Honours) in Statistics with Physics,MATH,Mathematics,15,2,"nearest parent, needs review"
+BHU-CUET,Bachelor of Science (Honours) in Statistics with Computer Science,Bachelor of Science (Honours) in Statistics with Computer Science,STATISTICS,Statistics,16,2,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Science (Honours) in Statistics with Mathematics,Bachelor of Science (Honours) in Statistics with Mathematics,STATISTICS,Statistics,18,2,curated mapping (Dec 2026)
+BHU-CUET,Bachelor of Science (Honours) in Statistics with Physics,Bachelor of Science (Honours) in Statistics with Physics,STATISTICS,Statistics,15,2,curated mapping (Dec 2026)
 BHU-CUET,Bachelor of Science (Honours) in Zoology with Chemistry,Bachelor of Science (Honours) in Zoology with Chemistry,ZOO,Zoology,41,2,"nearest parent, needs review"
 BHU-CUET,Bachelor of Technology in Dairy Technology,Bachelor of Technology in Dairy Technology,DAIRYENG,Dairy Engineering,14,1,"nearest parent, needs review"
 BHU-CUET,Bachelor of Technology in Food Technology,Bachelor of Technology in Food Technology,FOODENG,Food Engineering,12,1,"nearest parent, needs review"
@@ -2297,7 +2297,7 @@ DU-CUET,B.A. (Hons.) Business Economics,B.A. (Hons.) Business Economics,ECON,Eco
 DU-CUET,B.A. (Hons.) Economics,B.A. (Hons.) Economics,ECON,Economics,189,40,"nearest parent, needs review"
 DU-CUET,B.A. (Hons.) English,B.A. (Hons.) English,ENGLISH,English,253,48,"nearest parent, needs review"
 DU-CUET,B.A. (Hons.) French,B.A. (Hons.) French,ARTS,Arts,6,1,"nearest parent, needs review"
-DU-CUET,B.A. (Hons.) Geography,B.A. (Hons.) Geography,ARTS,Arts,72,13,"nearest parent, needs review"
+DU-CUET,B.A. (Hons.) Geography,B.A. (Hons.) Geography,GEOGRAPHY,Geography,72,13,curated mapping (Dec 2026)
 DU-CUET,B.A. (Hons.) German,B.A. (Hons.) German,ARTS,Arts,6,1,"nearest parent, needs review"
 DU-CUET,B.A. (Hons.) Hindi,B.A. (Hons.) Hindi,ARTS,Arts,191,48,"nearest parent, needs review"
 DU-CUET,B.A. (Hons.) Hindi Patrakarita,B.A. (Hons.) Hindi Patrakarita,JOURNAL,Journalism,17,4,"nearest parent, needs review"
@@ -2400,7 +2400,7 @@ DU-CUET,B.A. Program (Urdu + History/Political Science),B.A. Program (Urdu + His
 DU-CUET,B.A. Program (Urdu + Political Science),B.A. Program (Urdu + Political Science),ARTS,Arts,3,1,"nearest parent, needs review"
 DU-CUET,B.Com,B.Com,COMMERCE,Commerce,219,44,"nearest parent, needs review"
 DU-CUET,B.Com (Hons.),B.Com (Hons.),COMMERCE,Commerce,294,55,"nearest parent, needs review"
-DU-CUET,B.Sc (Hons.) Anthropology,B.Sc (Hons.) Anthropology,LIFESCI,Life Science,6,1,"nearest parent, needs review"
+DU-CUET,B.Sc (Hons.) Anthropology,B.Sc (Hons.) Anthropology,ANTHRO,Anthropology and Archaeology,6,1,curated mapping (Dec 2026)
 DU-CUET,B.Sc (Hons.) Bio-Chemistry,B.Sc (Hons.) Bio-Chemistry,BIOCHEM,Biochemistry,35,6,"nearest parent, needs review"
 DU-CUET,B.Sc (Hons.) Biological Sciences,B.Sc (Hons.) Biological Sciences,LIFESCI,Life Science,6,1,"nearest parent, needs review"
 DU-CUET,B.Sc (Hons.) Biomedical Science,B.Sc (Hons.) Biomedical Science,LIFESCI,Life Science,18,3,"nearest parent, needs review"
@@ -2417,7 +2417,7 @@ DU-CUET,B.Sc (Hons.) Mathematics,B.Sc (Hons.) Mathematics,MATH,Mathematics,198,4
 DU-CUET,B.Sc (Hons.) Microbiology,B.Sc (Hons.) Microbiology,LIFESCI,Life Science,36,6,"nearest parent, needs review"
 DU-CUET,B.Sc (Hons.) Physics,B.Sc (Hons.) Physics,PHYSICS,Physics,121,25,"nearest parent, needs review"
 DU-CUET,B.Sc (Hons.) Polymer Science,B.Sc (Hons.) Polymer Science,POLYMERTECH,Polymer Technology,5,1,"nearest parent, needs review"
-DU-CUET,B.Sc (Hons.) Statistics,B.Sc (Hons.) Statistics,MATH,Mathematics,49,10,"nearest parent, needs review"
+DU-CUET,B.Sc (Hons.) Statistics,B.Sc (Hons.) Statistics,STATISTICS,Statistics,49,10,curated mapping (Dec 2026)
 DU-CUET,B.Sc (Hons.) Zoology,B.Sc (Hons.) Zoology,ZOO,Zoology,103,19,"nearest parent, needs review"
 DU-CUET,B.Sc (Pass) Home Science,B.Sc (Pass) Home Science,COMMUNITYSCI,Community Science,11,2,"nearest parent, needs review"
 DU-CUET,B.Sc (Prog.) Applied Life Science,B.Sc (Prog.) Applied Life Science,LIFESCI,Life Science,6,1,"nearest parent, needs review"
@@ -2457,7 +2457,7 @@ CUSB-CUET,5 Year Integrated UG-PG in Commerce,5 Year Integrated UG-PG in Commerc
 CUSB-CUET,5 Year Integrated UG-PG in Computer Science,5 Year Integrated UG-PG in Computer Science,CSIT,Computer Science / Information Technology,7,1,"nearest parent, needs review"
 CUSB-CUET,5 Year Integrated UG-PG in Economics,5 Year Integrated UG-PG in Economics,ECON,Economics,12,1,taxonomy parent by name
 CUSB-CUET,5 Year Integrated UG-PG in English,5 Year Integrated UG-PG in English,ENGLISH,English,9,1,taxonomy parent by name
-CUSB-CUET,5 Year Integrated UG-PG in Geography,5 Year Integrated UG-PG in Geography,ARTS,Arts,16,1,"nearest parent, needs review"
+CUSB-CUET,5 Year Integrated UG-PG in Geography,5 Year Integrated UG-PG in Geography,GEOGRAPHY,Geography,16,1,curated mapping (Dec 2026)
 CUSB-CUET,5 Year Integrated UG-PG in Geology,5 Year Integrated UG-PG in Geology,GEO,Geology / Geophysics / Geological Technology,8,1,"nearest parent, needs review"
 CUSB-CUET,5 Year Integrated UG-PG in Hindi,5 Year Integrated UG-PG in Hindi,ARTS,Arts,7,1,"nearest parent, needs review"
 CUSB-CUET,5 Year Integrated UG-PG in History,5 Year Integrated UG-PG in History,HIST,History,10,1,taxonomy parent by name
@@ -2468,7 +2468,7 @@ CUSB-CUET,5 Year Integrated UG-PG in Physics,5 Year Integrated UG-PG in Physics,
 CUSB-CUET,5 Year Integrated UG-PG in Political Science and International Relations,5 Year Integrated UG-PG in Political Science and International Relations,POLISCI,Political Science,7,1,taxonomy parent by name
 CUSB-CUET,5 Year Integrated UG-PG in Psychology,5 Year Integrated UG-PG in Psychology,PSYCH,Psychology,12,1,taxonomy parent by name
 CUSB-CUET,5 Year Integrated UG-PG in Sociology,5 Year Integrated UG-PG in Sociology,ARTS,Arts,7,1,"nearest parent, needs review"
-CUSB-CUET,5 Year Integrated UG-PG in Statistics,5 Year Integrated UG-PG in Statistics,MATH,Mathematics,10,1,taxonomy parent by name
+CUSB-CUET,5 Year Integrated UG-PG in Statistics,5 Year Integrated UG-PG in Statistics,STATISTICS,Statistics,10,1,curated mapping (Dec 2026)
 JMI-CUET,B.A. (Hons.) French & Francophone Studies,B.A. (Hons.) French & Francophone Studies,ARTS,Arts,12,1,"nearest parent, needs review"
 JMI-CUET,B.A. (Hons.) Hindi,B.A. (Hons.) Hindi,ARTS,Arts,11,1,"nearest parent, needs review"
 JMI-CUET,B.A. (Hons.) Korean Language,B.A. (Hons.) Korean Language,ARTS,Arts,15,1,"nearest parent, needs review"

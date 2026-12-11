@@ -126,13 +126,18 @@ CAREER_BRANCH = {
     "Indian Navy Sailor (Agniveer SSR / MR)": "DEFENCE",
     "Indian Air Force Officer": "DEFENCE",
     "Indian Air Force Airman (Agniveer Vayu)": "DEFENCE",
-    # deliberately unmapped: CA, Japanese
+    # JNU's B.A. (Hons.) Japanese and BHU's Japanese majors, on CUET (UG)
+    # (Dec 2026; unmapped while no cutoff table carried them)
+    "Japanese (Language & Translation)": "JAPANESE",
+    # deliberately unmapped: CA
 }
 
 # the IIMs' after-Class-12 management tests (Exams tab cards): the IPM
 # tests and IIM Kozhikode's own BMS test
 IPM_EXAMS = ["ipm-at-indore-ranchi", "ipm-at-rohtak", "jipmat",
              "iimk-bms-aptitude-test"]
+
+BASLP_EXAMS = ["aiish-et", "cet", "net", "para-cet-124", "sru-ee-group-a", "up-cpet"]
 
 # The armed forces admit through their own exams, which no cutoff table
 # carries: each career lists its entries (Exams tab cards, by exam_id)
@@ -177,6 +182,56 @@ CAREER_EXAMS = {
     # the IHMs admit on NCHM JEE (the sheet's "NCHMCT JEE")
     "Hotel Management": ["nchm-jee"],
     "Culinary Arts (Chef)": ["nchm-jee"],
+    # Dec 2026: careers and exam cards that had no link, each checked on
+    # the exam body's own page (sources in the PR, avantifellows/college-predictor)
+    # LKK (SPPU): B.A.+M.A. Theatre / Dance / Music; Whistling Woods: BFA
+    # Acting, BFA Filmmaking (cinematography and editing tracks); NMIMS
+    # School of Performing Arts: B.A. Music, by audition
+    "Acting and Performing Arts": ["lkk-oee", "wwi-et"],
+    "Music": ["nmims-audition", "lkk-oee"],
+    # Bharati Vidyapeeth School of Photography: B.A. Photography &
+    # Cinematography, B.A. Filmmaking (interview + portfolio)
+    "Cinematography and Film Editing": ["wwi-et", "bv-opi-pa"],
+    "Photography": ["bv-opi-pa"],
+    # National Sports University, Imphal: B.Sc. Sports Coaching and B.P.E.S.
+    "Sports Coaching and Athletics": ["nsuee"],
+    "Physical Education Teaching": ["nsuee"],
+    "Sports Science and Exercise Physiology": ["nsuee"],
+    # IISM Mumbai: Bachelor of Sports Management
+    "Sports Management": ["smat-ug"],
+    # GGSIPU: B.A. (Journalism & Mass Communication), BCA
+    "Journalism": ["bajmc-cet-126"],
+    "Computer Application (BCA/MCA)": ["bca-cet-114"],
+    # ISI's B.Stat (Hons)
+    "Biostatistics": ["isi-at"],
+    # B.ASLP (audiology and speech-language pathology): AIISH Mysuru's own
+    # test; the national institutes' joint CET (NIEPMD's "CET" and
+    # SVNIRTAR's "NET" cards), which also admits to BPT, BOT and BPO;
+    # GGSIPU code 124 (BPO, BASLP, B.Sc. MLT); SRIHER Group A; UP CPET
+    # (ABVMU, now CAHET)
+    "Audiology": BASLP_EXAMS,
+    "Speech-Language Pathology": BASLP_EXAMS,
+    "Prosthetics and Orthotics": ["cet", "net", "para-cet-124"],
+    "Physiotherapy": ["cet", "net"],
+    "Occupational Therapy": ["cet", "net"],
+    "Medical Lab Technology": ["para-cet-124"],
+}
+
+# a career's route through a broad exam whose card already names its main
+# careers: the career lists the exam, the card's list is left as it is
+# (CAREER_EXAMS would put the career first there)
+ROUTE_EXAMS = {
+    # no B.Tech in Nuclear Engineering in JoSAA: the way in is a core B.Tech
+    # (Energy Engineering at four IITs, or mechanical / chemical /
+    # electrical) and then BARC OCES or NPCIL
+    "Nuclear Engineering": ["jee-main-paper-1", "jee-advanced"],
+    # NFSU's B.Sc.-M.Sc. Forensic Science admits on CUET (UG) (2026-27)
+    "Forensic Science": ["cuet-ug"],
+    # Manipal's B.Sc. Audiology & Speech-Language Pathology weighs MET 50%
+    "Audiology": ["met"],
+    "Speech-Language Pathology": ["met"],
+    # WB JENPAS (UG) 2026: B.EMT (Bachelor of Emergency Medical Technology)
+    "Emergency Medical Services": ["wb-jenpas-ug"],
 }
 
 # careers whose own exams (CAREER_EXAMS) are the whole route: their branch's
@@ -524,7 +579,7 @@ NIRF_LISTS_BY_BRANCH = {
 # ranked on NIRF's College and University lists, not Engineering
 for _b in ("ARTS ECON ENGLISH HIST POLISCI PSYCH SOCIALWORK JOURNAL MUSIC TEACH "
            "JAPANESE COMMERCE FIN MATH PHYSICS CHEM BOT ZOO LIFESCI BIOCHEM "
-           "COMMUNITYSCI GENSCI GEO").split():
+           "COMMUNITYSCI GENSCI GEO GEOGRAPHY STATISTICS ANTHRO").split():
     NIRF_LISTS_BY_BRANCH.setdefault(_b, {"College", "University"})
 # a band-only college ranks at its band's top ("101-150" -> 101)
 NIRF_BY_DISPLAY = {c["display_name"]: (c["nirf"]["category"],
@@ -691,7 +746,7 @@ def main():
         branch_id = CAREER_BRANCH.get(name) or pmap.get(norm(name))
         exams = []
         cards_by_id = {e["exam_id"]: e for e in exam_cards}
-        for eid in CAREER_EXAMS.get(name, []):
+        for eid in CAREER_EXAMS.get(name, []) + ROUTE_EXAMS.get(name, []):
             card = cards_by_id[eid]  # KeyError = an exam the tab lacks
             exams.append({"label": card["acronym"], "href": f"/exams/{eid}"})
         if (branch_id is not None and branch_id in exams_by_branch.index

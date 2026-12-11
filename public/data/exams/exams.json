@@ -503,7 +503,16 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Audiology",
+    "slug": "audiology"
+   },
+   {
+    "label": "Speech-Language Pathology",
+    "slug": "speech-language-pathology"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -1808,7 +1817,12 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Journalism",
+    "slug": "journalism"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -1951,7 +1965,12 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Computer Application (BCA/MCA)",
+    "slug": "computer-application-bca-mca"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -2909,7 +2928,16 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Cinematography and Film Editing",
+    "slug": "cinematography-and-film-editing"
+   },
+   {
+    "label": "Photography",
+    "slug": "photography"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -3349,7 +3377,28 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Audiology",
+    "slug": "audiology"
+   },
+   {
+    "label": "Speech-Language Pathology",
+    "slug": "speech-language-pathology"
+   },
+   {
+    "label": "Prosthetics and Orthotics",
+    "slug": "prosthetics-and-orthotics"
+   },
+   {
+    "label": "Physiotherapy",
+    "slug": "physiotherapy"
+   },
+   {
+    "label": "Occupational Therapy",
+    "slug": "occupational-therapy"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -6638,16 +6687,12 @@
   "open_data_id": null,
   "careers": [
    {
-    "label": "Physics",
-    "slug": "physics"
-   },
-   {
-    "label": "Chemistry",
-    "slug": "chemistry"
-   },
-   {
     "label": "Mathematics",
     "slug": "mathematics"
+   },
+   {
+    "label": "Biostatistics",
+    "slug": "biostatistics"
    }
   ],
   "colleges_link": null,
@@ -8812,7 +8857,16 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Acting and Performing Arts",
+    "slug": "acting-and-performing-arts"
+   },
+   {
+    "label": "Music",
+    "slug": "music"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -10958,7 +11012,28 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Audiology",
+    "slug": "audiology"
+   },
+   {
+    "label": "Speech-Language Pathology",
+    "slug": "speech-language-pathology"
+   },
+   {
+    "label": "Prosthetics and Orthotics",
+    "slug": "prosthetics-and-orthotics"
+   },
+   {
+    "label": "Physiotherapy",
+    "slug": "physiotherapy"
+   },
+   {
+    "label": "Occupational Therapy",
+    "slug": "occupational-therapy"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -11063,7 +11138,12 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Music",
+    "slug": "music"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -11489,7 +11569,20 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Sports Coaching and Athletics",
+    "slug": "sports-coaching-and-athletics"
+   },
+   {
+    "label": "Physical Education Teaching",
+    "slug": "physical-education-teaching"
+   },
+   {
+    "label": "Sports Science and Exercise Physiology",
+    "slug": "sports-science-and-exercise-physiology"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -11778,7 +11871,24 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Audiology",
+    "slug": "audiology"
+   },
+   {
+    "label": "Speech-Language Pathology",
+    "slug": "speech-language-pathology"
+   },
+   {
+    "label": "Prosthetics and Orthotics",
+    "slug": "prosthetics-and-orthotics"
+   },
+   {
+    "label": "Medical Lab Technology",
+    "slug": "medical-lab-technology"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -13553,7 +13663,12 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Sports Management",
+    "slug": "sports-management"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -14485,7 +14600,16 @@
   "aliases": null,
   "predictor_exam": null,
   "open_data_id": null,
-  "careers": null,
+  "careers": [
+   {
+    "label": "Audiology",
+    "slug": "audiology"
+   },
+   {
+    "label": "Speech-Language Pathology",
+    "slug": "speech-language-pathology"
+   }
+  ],
   "colleges_link": null,
   "applicants": null,
   "vacancies": null
@@ -16086,6 +16210,14 @@
    {
     "label": "Occupational Therapy",
     "slug": "occupational-therapy"
+   },
+   {
+    "label": "Audiology",
+    "slug": "audiology"
+   },
+   {
+    "label": "Speech-Language Pathology",
+    "slug": "speech-language-pathology"
    }
   ],
   "colleges_link": null,
@@ -17613,6 +17745,14 @@
   "predictor_exam": null,
   "open_data_id": null,
   "careers": [
+   {
+    "label": "Acting and Performing Arts",
+    "slug": "acting-and-performing-arts"
+   },
+   {
+    "label": "Cinematography and Film Editing",
+    "slug": "cinematography-and-film-editing"
+   },
    {
     "label": "Design",
     "slug": "design"
