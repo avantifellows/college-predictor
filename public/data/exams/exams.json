@@ -5996,6 +5996,159 @@
   "vacancies": null
  },
  {
+  "exam_id": "iimb-ug-admissions-test",
+  "name": "IIMB UG Admissions Test (IIM Bangalore Undergraduate Admissions Test)",
+  "acronym": "IIMB UG Admissions Test",
+  "streams": [
+   "Economics",
+   "Science"
+  ],
+  "degrees": [
+   "BSc (Hons)"
+  ],
+  "scope": "IIM Bangalore",
+  "scope_type": "University",
+  "scope_state": "Karnataka",
+  "eligible_in": "All India",
+  "run_by": "Public",
+  "subjects": null,
+  "fills_private": false,
+  "reserved_for": null,
+  "recruitment": false,
+  "url": "https://ug.iimb.ac.in/ug-admissions-2027/",
+  "eligibility": "Class 12 (passed, or in Class 12 now) with Maths in both Class 11 and Class 12, any board. At least 60% in Class 10 (IIMB's FAQ says 60% in Class 10 Maths). Age: 20 or younger on 1 August 2027. No Maths in Class 12? You can take it through NIOS and show the marksheet by the interview.",
+  "fee_display": "Rs. 3000/- (General); Rs. 2000/- (EWS, NC-OBC, SC, ST, PwD)",
+  "fee_number": 3000,
+  "test_month": "November",
+  "test_month_n": 11,
+  "apply_month": "August",
+  "apply_month_n": 8,
+  "forms_out": "17 August 2026 (for 2027 entry)",
+  "last_date": "17 October 2026 (closed)",
+  "test_date": "15 November 2026",
+  "mode": "Computer Based",
+  "duration": "135 Minutes",
+  "marking": "Negative marking: wrong answers lose marks",
+  "pattern": "Quantitative Aptitude & Data Interpretation Logical Reasoning Verbal Ability & Reading Comprehension Total",
+  "pattern_rows": [
+   [
+    "Quantitative Aptitude & Data Interpretation (1 hour)",
+    "30 questions"
+   ],
+   [
+    "Logical Reasoning (45 minutes)",
+    "15 questions"
+   ],
+   [
+    "Verbal Ability & Reading Comprehension (30 minutes)",
+    "15 questions"
+   ],
+   [
+    "Total",
+    "60 questions"
+   ]
+  ],
+  "pattern_note": "All multiple-choice, with time limits per section as IIMB lists them. Maths up to the NCERT Class 12 syllabus.",
+  "remarks": "Admits to IIM Bangalore's two 4-year B.Sc. (Hons) programmes: Economics (with a Data Science minor) and Data Science (with an Economics minor), 40 seats each. You can apply to one or both and rank them. The application needs a statement of purpose and two online reference letters from your teachers. Fully residential, at IIMB's Jigani campus near Bengaluru. Fee: Rs. 8.5 lakh a year for the first two years, food extra; need-based financial aid is offered. Sample questions are on the admissions page.",
+  "stage": "After Class 12",
+  "selection_process": "IIMB UG Admissions Test (15 November 2026 for 2027 entry) \u2192 First shortlist: a minimum percentile in each section and overall (General: 50 in Verbal, 50 in Logical Reasoning, 75 in Quant, 80 overall; lower for other categories) \u2192 Interview shortlist score: test 70, Class 10 marks 15, Class 10 Maths 10, gender diversity 5 \u2192 Personal interview, in person (2nd\u20133rd week of January 2027, tentative) \u2192 Final merit: test 40, interview 40, Class 10 marks 10, Class 10 Maths 10; offers and waitlist in the 3rd week of February 2027 (tentative)",
+  "replaces": null,
+  "aliases": [
+   "IIM Bangalore UG Admissions Test; IIMB UG Test; IIMB BSc; IIMB BSc Economics; IIMB BSc Data Science; Dorabji Tata School of Undergraduate Studies"
+  ],
+  "predictor_exam": null,
+  "open_data_id": null,
+  "careers": [
+   {
+    "label": "Economics",
+    "slug": "economics"
+   },
+   {
+    "label": "Artificial Intelligence and Data Science",
+    "slug": "artificial-intelligence-and-data-science"
+   }
+  ],
+  "colleges_link": "/colleges?exam=IIMB UG Admissions Test",
+  "applicants": {
+   "count": 11161,
+   "basis": "appeared",
+   "year": 2026,
+   "source": "https://ug.iimb.ac.in/iim-bangalore-undergraduate-admission-test-2026-conducted-successfully/"
+  },
+  "vacancies": null
+ },
+ {
+  "exam_id": "iimk-bms-aptitude-test",
+  "name": "IIMK BMS Aptitude Test (IIM Kozhikode Bachelor of Management Studies Aptitude Test)",
+  "acronym": "IIMK BMS Aptitude Test",
+  "streams": [
+   "Business"
+  ],
+  "degrees": [
+   "BMS"
+  ],
+  "scope": "IIM Kozhikode",
+  "scope_type": "University",
+  "scope_state": "Kerala",
+  "eligible_in": "All India",
+  "run_by": "Public",
+  "subjects": null,
+  "fills_private": false,
+  "reserved_for": null,
+  "recruitment": false,
+  "url": "https://iimk.ac.in/academic-programmes/BMS/bms-admission-overview",
+  "eligibility": "Class 12 or a diploma, any stream, with at least 60% aggregate (all subjects on the marksheet count). You can apply while in Class 12 and upload your marks after the test; your result should be out by 30 June 2027. No age limit.",
+  "fee_display": "Rs. 4500/- (General, EWS, NC-OBC); Rs. 2250/- (SC, ST, PwBD)",
+  "fee_number": 4500,
+  "test_month": "April",
+  "test_month_n": 4,
+  "apply_month": "November",
+  "apply_month_n": 11,
+  "forms_out": "25 November 2026 (for 2027 entry)",
+  "last_date": "20 February 2027",
+  "test_date": "11 April 2027",
+  "mode": "Computer Based",
+  "duration": "120 Minutes",
+  "marking": null,
+  "pattern": "Two sections, answered in a fixed order: Verbal Ability (grammar, vocabulary, reading comprehension) and Quantitative Ability (number systems, algebra, geometry including coordinate geometry and trigonometry, mensuration, statistics and probability). Multiple-choice, on a computer at a test centre (about 25 centres across India). No calculators. IIMK has not published the number of questions or the marking.",
+  "pattern_rows": null,
+  "pattern_note": null,
+  "remarks": "Admits to IIM Kozhikode's 4-year Bachelor of Management Studies (Honours, or Honours with Research): a major in Management with minors such as Economics and Public Policy, AI and Machine Learning, Finance and Big Data, and Psychology. Taught at IIMK's Kochi campus; not fully residential (day scholars are admitted; IIMK plans to offer hostels to outstation students). Fee: Rs. 7 lakh a year, hostel and food extra. Admit card from 15 March 2027; a mock test by the 2nd week of March 2027.",
+  "stage": "After Class 12",
+  "selection_process": "Apply online (25 November 2026 to 20 February 2027) \u2192 IIMK BMS Aptitude Test (11 April 2027); results 25 April 2027 \u2192 Interview shortlist score: test percentile 65%, Class 10 marks 35% \u2192 Personal interview in Bengaluru, Chennai, Hyderabad, Kolkata, Kozhikode, Mumbai or New Delhi (last week of May or 1st week of June 2027) \u2192 Final merit: test percentile 62%, interview 35%, gender diversity 3%; offers on 25 June 2027",
+  "replaces": null,
+  "aliases": [
+   "IIMK BMS AT; BMS AT; IIM Kozhikode BMS; IIM Kozhikode BMS Aptitude Test; IIM Kozhikode UG test"
+  ],
+  "predictor_exam": null,
+  "open_data_id": null,
+  "careers": [
+   {
+    "label": "Business Administration (BBA / MBA)",
+    "slug": "business-administration-bba-mba"
+   },
+   {
+    "label": "Finance",
+    "slug": "finance"
+   },
+   {
+    "label": "Marketing Management",
+    "slug": "marketing-management"
+   },
+   {
+    "label": "Human Resources Management",
+    "slug": "human-resources-management"
+   },
+   {
+    "label": "Logistics and Supply Chain Management",
+    "slug": "logistics-and-supply-chain-management"
+   }
+  ],
+  "colleges_link": "/colleges?exam=IIMK BMS Aptitude Test",
+  "applicants": null,
+  "vacancies": null
+ },
+ {
   "exam_id": "imat",
   "name": "IMAT (Indian Medical Aptitude Test)",
   "acronym": "IMAT",

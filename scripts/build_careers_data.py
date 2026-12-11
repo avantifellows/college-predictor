@@ -129,8 +129,10 @@ CAREER_BRANCH = {
     # deliberately unmapped: CA, Japanese
 }
 
-# the IIMs' after-Class-12 tests (Exams tab cards)
-IPM_EXAMS = ["ipm-at-indore-ranchi", "ipm-at-rohtak", "jipmat"]
+# the IIMs' after-Class-12 management tests (Exams tab cards): the IPM
+# tests and IIM Kozhikode's own BMS test
+IPM_EXAMS = ["ipm-at-indore-ranchi", "ipm-at-rohtak", "jipmat",
+             "iimk-bms-aptitude-test"]
 
 # The armed forces admit through their own exams, which no cutoff table
 # carries: each career lists its entries (Exams tab cards, by exam_id)
@@ -149,7 +151,8 @@ CAREER_EXAMS = {
     # the IIMs' IPM tests too (the sheet's "IPMAT"); the IIMs themselves
     # reach the career's college list through their programmes' career_id
     "Business Administration (BBA / MBA)": ["cuet-ug", "ipm-at-indore-ranchi",
-                                            "ipm-at-rohtak", "jipmat", "nmims-npat"],
+                                            "ipm-at-rohtak", "jipmat",
+                                            "iimk-bms-aptitude-test", "nmims-npat"],
     # the careers an IIM's IPM / MBA leads to, through the same IPM tests.
     # An exam card shows five careers, in this order, so the four listed
     # first (after Business Administration) are the ones the IPM-AT and
@@ -307,8 +310,10 @@ def split_list(text, sep=","):
 # a bare mention that means the national exam, not a same-named local one
 MENTION_PREFERS = {"cuet": "cuet-ug"}
 # names too broad to pick one card by: UPSC runs the Civil Services, CDS,
-# NDA and more, so "UPSC" alone would land on whichever card comes first
-AMBIGUOUS_MENTIONS = {"upsc"}
+# NDA and more, so "UPSC" alone would land on whichever card comes first;
+# "IIM" names the institutes, not one test ("the IIM integrated programmes"
+# would otherwise open IIM Bangalore's own test)
+AMBIGUOUS_MENTIONS = {"upsc", "iim"}
 # the sheet's name for an exam whose card spells it differently: read as
 # "NCHMCT" + "JEE", the hotel-management exam became a JEE Advanced chip
 MENTION_REWRITES = {"NCHMCT JEE": "NCHM-JEE"}

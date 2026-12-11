@@ -947,6 +947,7 @@
    "tg-eapcet-e",
    "wbjee",
    "iat",
+   "iimb-ug-admissions-test",
    "sppu-oee"
   ],
   "pay": {
@@ -2515,6 +2516,10 @@
     "href": "/exams/jipmat"
    },
    {
+    "label": "IIMK BMS Aptitude Test",
+    "href": "/exams/iimk-bms-aptitude-test"
+   },
+   {
     "label": "NMIMS-NPAT",
     "href": "/exams/nmims-npat"
    },
@@ -2536,6 +2541,7 @@
    "ipm-at-indore-ranchi",
    "ipm-at-rohtak",
    "jipmat",
+   "iimk-bms-aptitude-test",
    "nmims-npat",
    "bba-cet-125",
    "set-general",
@@ -2640,6 +2646,10 @@
     "href": "/exams/jipmat"
    },
    {
+    "label": "IIMK BMS Aptitude Test",
+    "href": "/exams/iimk-bms-aptitude-test"
+   },
+   {
     "label": "AP EAPCET",
     "href": "/exams?q=AP-EAPCET"
    },
@@ -2692,6 +2702,7 @@
    "ipm-at-indore-ranchi",
    "ipm-at-rohtak",
    "jipmat",
+   "iimk-bms-aptitude-test",
    "ap-eapcet-e-category",
    "gujcet",
    "jee-main-paper-1",
@@ -4890,6 +4901,7 @@
    "apu-et",
    "ba-cet-197",
    "christ-cuet",
+   "iimb-ug-admissions-test",
    "jsat",
    "mitwpu-cet",
    "nmims-npat",
@@ -5822,6 +5834,10 @@
     "href": "/exams/jipmat"
    },
    {
+    "label": "IIMK BMS Aptitude Test",
+    "href": "/exams/iimk-bms-aptitude-test"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    },
@@ -5834,6 +5850,7 @@
    "ipm-at-indore-ranchi",
    "ipm-at-rohtak",
    "jipmat",
+   "iimk-bms-aptitude-test",
    "cuet-ug",
    "bba-cet-125"
   ],
@@ -7061,6 +7078,10 @@
     "href": "/exams/jipmat"
    },
    {
+    "label": "IIMK BMS Aptitude Test",
+    "href": "/exams/iimk-bms-aptitude-test"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    }
@@ -7069,6 +7090,7 @@
    "ipm-at-indore-ranchi",
    "ipm-at-rohtak",
    "jipmat",
+   "iimk-bms-aptitude-test",
    "cuet-ug"
   ],
   "pay": {
@@ -8100,6 +8122,10 @@
     "href": "/exams/jipmat"
    },
    {
+    "label": "IIMK BMS Aptitude Test",
+    "href": "/exams/iimk-bms-aptitude-test"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    }
@@ -8108,6 +8134,7 @@
    "ipm-at-indore-ranchi",
    "ipm-at-rohtak",
    "jipmat",
+   "iimk-bms-aptitude-test",
    "cuet-ug"
   ],
   "pay": {
@@ -8722,6 +8749,10 @@
     "href": "/exams/jipmat"
    },
    {
+    "label": "IIMK BMS Aptitude Test",
+    "href": "/exams/iimk-bms-aptitude-test"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    }
@@ -8730,6 +8761,7 @@
    "ipm-at-indore-ranchi",
    "ipm-at-rohtak",
    "jipmat",
+   "iimk-bms-aptitude-test",
    "cuet-ug"
   ],
   "pay": {
@@ -8939,6 +8971,10 @@
     "href": "/exams/jipmat"
    },
    {
+    "label": "IIMK BMS Aptitude Test",
+    "href": "/exams/iimk-bms-aptitude-test"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    }
@@ -8947,6 +8983,7 @@
    "ipm-at-indore-ranchi",
    "ipm-at-rohtak",
    "jipmat",
+   "iimk-bms-aptitude-test",
    "cuet-ug"
   ],
   "pay": {
@@ -12465,6 +12502,10 @@
     "href": "/exams/jipmat"
    },
    {
+    "label": "IIMK BMS Aptitude Test",
+    "href": "/exams/iimk-bms-aptitude-test"
+   },
+   {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
    }
@@ -12473,6 +12514,7 @@
    "ipm-at-indore-ranchi",
    "ipm-at-rohtak",
    "jipmat",
+   "iimk-bms-aptitude-test",
    "cuet-ug"
   ],
   "pay": {
