@@ -197,14 +197,15 @@ export default function Home({ counts }) {
     }
   }, [router.isReady, router.query, router]);
 
-  const { signedIn, profile, stars } = useStudentData();
+  const { signedIn, profile, stars, loadFailed } = useStudentData();
   const plan = answers ? planFor(answers) : null;
   const firstName = profile?.name ? profile.name.split(" ")[0] : null;
   const hasPlan = plan && plan.kind !== "explore";
 
   let hero;
-  // still loading a signed-in student's answers: no landing flash
-  if (!answers && signedIn) hero = <div className="h-[420px]" />;
+  // still loading a signed-in student's answers: no landing flash (if the
+  // load gave up, the landing)
+  if (!answers && signedIn && !loadFailed) hero = <div className="h-[420px]" />;
   else if (hasPlan)
     hero = (
       <PlanHero
