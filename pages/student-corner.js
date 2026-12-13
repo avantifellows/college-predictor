@@ -310,7 +310,15 @@ export default function StudentCorner() {
                     Student Corner
                   </p>
                   <h1 className="text-[clamp(24px,3.6vw,34px)] font-black leading-tight text-[#2f2320]">
-                    Hi{profile?.name ? `, ${profile.name.split(" ")[0]}` : ""}
+                    Hi
+                    {profile?.name && (
+                      <>
+                        ,{" "}
+                        <span data-clarity-mask="true">
+                          {profile.name.split(" ")[0]}
+                        </span>
+                      </>
+                    )}
                   </h1>
                 </div>
                 <button
