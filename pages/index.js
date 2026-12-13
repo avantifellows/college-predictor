@@ -11,6 +11,7 @@ import {
   Scale,
 } from "lucide-react";
 import IconTile from "../components/IconTile";
+import AnnouncementsBox from "../components/Announcements";
 import { CV_URL, HOME_TILES } from "../utils/siteMap";
 import { heroFor, planFor, stepDone } from "../utils/onboarding";
 import useGetStarted from "../utils/useGetStarted";
@@ -196,14 +197,15 @@ export default function Home({ counts }) {
     }
   }, [router.isReady, router.query, router]);
 
-  const { signedIn, profile, stars } = useStudentData();
+  const { signedIn, profile, stars, loadFailed } = useStudentData();
   const plan = answers ? planFor(answers) : null;
   const firstName = profile?.name ? profile.name.split(" ")[0] : null;
   const hasPlan = plan && plan.kind !== "explore";
 
   let hero;
-  // still loading a signed-in student's answers: no landing flash
-  if (!answers && signedIn) hero = <div className="h-[420px]" />;
+  // still loading a signed-in student's answers: no landing flash (if the
+  // load gave up, the landing)
+  if (!answers && signedIn && !loadFailed) hero = <div className="h-[420px]" />;
   else if (hasPlan)
     hero = (
       <PlanHero
@@ -231,6 +233,9 @@ export default function Home({ counts }) {
       <div className="min-h-screen bg-[#fdf8f6]">
         {hero}
         <div className="mx-auto flex max-w-[1080px] flex-col gap-12 px-4 pb-16 sm:px-6">
+          {/* exam dates and deadlines for this student's exams, between
+              their plan and the rest of the site */}
+          {hasPlan ? <AnnouncementsBox answers={answers} personal /> : null}
           {/* a student with a plan needs a way around, not the numbers
               that sell the site on a first visit */}
           {hasPlan ? (
@@ -256,6 +261,10 @@ export default function Home({ counts }) {
           )}
           {/* the plan already points at the tools that matter */}
           {hasPlan ? null : <Tools />}
+          {/* no plan yet: the announcements open to everyone, last */}
+          {hasPlan || (!answers && signedIn) ? null : (
+            <AnnouncementsBox answers={answers} />
+          )}
         </div>
       </div>
     </>

@@ -5434,5 +5434,26 @@
    ]
   ],
   "note": ""
+ },
+ "44e29ac8df": {
+  "rows": [
+   [
+    "Quantitative Aptitude & Data Interpretation (1 hour)",
+    "30 questions"
+   ],
+   [
+    "Logical Reasoning (45 minutes)",
+    "15 questions"
+   ],
+   [
+    "Verbal Ability & Reading Comprehension (30 minutes)",
+    "15 questions"
+   ],
+   [
+    "Total",
+    "60 questions"
+   ]
+  ],
+  "note": "All multiple-choice, with time limits per section as IIMB lists them. Maths up to the NCERT Class 12 syllabus."
  }
 }

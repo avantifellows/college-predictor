@@ -8,14 +8,21 @@ frontend:
         # Amplify's environment variables reach the build but not the server
         # (API routes) at runtime unless written out here (same pattern as
         # school-visits / af_lms). These back Student Corner's saves: the
-        # futures-app IAM user (scoped to the futures_student_saves table) and
-        # the secret that signs the session cookie.
+        # futures_app Postgres role on af-db (it can reach only the
+        # futures_student_* tables) and the secret that signs the session
+        # cookie.
+        # A missing value fails the build here, instead of a green build whose
+        # every save fails. Next expands "$" in .env files, so each "$" is
+        # written escaped (generate the values from letters and digits anyway).
+        # FUTURES_DB_PORT is optional (5432).
         - |
-          echo "FUTURES_DDB_ACCESS_KEY=$FUTURES_DDB_ACCESS_KEY" >> .env.production
-          echo "FUTURES_DDB_SECRET_KEY=$FUTURES_DDB_SECRET_KEY" >> .env.production
-          echo "FUTURES_DDB_REGION=$FUTURES_DDB_REGION" >> .env.production
-          echo "FUTURES_SAVES_TABLE=$FUTURES_SAVES_TABLE" >> .env.production
-          echo "FUTURES_SESSION_SECRET=$FUTURES_SESSION_SECRET" >> .env.production
+          for v in FUTURES_DB_HOST FUTURES_DB_NAME FUTURES_DB_USER FUTURES_DB_PASSWORD FUTURES_SESSION_SECRET; do
+            if [ -z "${!v}" ]; then echo "Amplify environment variable $v is not set"; exit 1; fi
+          done
+          for v in FUTURES_DB_HOST FUTURES_DB_PORT FUTURES_DB_NAME FUTURES_DB_USER FUTURES_DB_PASSWORD FUTURES_SESSION_SECRET; do
+            val="${!v}"
+            printf '%s=%s\n' "$v" "${val//\$/\\\$}" >> .env.production
+          done
     build:
       commands:
         - npm run build

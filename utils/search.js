@@ -13,6 +13,7 @@ export const ALIASES = {
   iiitm: "information technology and management",
   iiser: "indian institute of science education and research",
   iisc: "indian institute of science",
+  iim: "indian institute of management",
   aiims: "all india institute of medical sciences",
   gmc: "government medical college",
   nlu: "national law",

@@ -4,6 +4,7 @@ import React, {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
 } from "react";
 import {
@@ -12,13 +13,25 @@ import {
   useStudentProfile,
 } from "./portalSession";
 
-// What a signed-in student has saved (stars, pathway, quiz result, Get
+// What a signed-in student has saved (stars, plans, quiz result, Get
 // started answers), loaded
 // once from /api/me and shared by every page. Changes show at once and are
 // rolled back if the save fails. Signed out, every helper is a no-op and
 // `signedIn` is false, so pages render exactly as before.
 
 const EMPTY_STARS = { college: [], career: [], exam: [], scholarship: [] };
+const EMPTY = {
+  loaded: false,
+  failed: false, // the load gave up (after retries); `reload` tries again
+  stars: EMPTY_STARS,
+  quiz: null,
+  onboarding: null,
+  plans: [],
+  used: [],
+};
+// a failed load is tried again after these waits, then given up
+const RETRY_MS = [1000, 3000];
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const Ctx = createContext(null);
 
 async function post(body) {
@@ -39,53 +52,53 @@ async function post(body) {
 export function StudentDataProvider({ children }) {
   const profile = useStudentProfile();
   const userId = profile?.user_id || null;
-  const [data, setData] = useState({
-    loaded: false,
-    stars: EMPTY_STARS,
-    pathway: null,
-    quiz: null,
-    onboarding: null,
-    plans: [],
-  });
+  const [data, setData] = useState(EMPTY);
   const [error, setError] = useState(null);
+  const [attempt, setAttempt] = useState(0); // bumped by reload()
+  // actions already sent this visit: each is recorded once per page load
+  const sent = useRef(new Set());
 
   useEffect(() => {
-    if (!userId) {
-      setData({
-        loaded: false,
-        stars: EMPTY_STARS,
-        pathway: null,
-        quiz: null,
-        onboarding: null,
-        plans: [],
-      });
-      return;
-    }
+    setData(EMPTY);
+    sent.current = new Set();
+    if (!userId) return;
     let live = true;
-    fetch("/api/me")
-      .then(async (r) => {
-        if (r.status === 401) {
-          clearProfile();
-          return null;
+    (async () => {
+      for (let i = 0; i <= RETRY_MS.length && live; i++) {
+        if (i) await wait(RETRY_MS[i - 1]);
+        if (!live) return;
+        try {
+          const r = await fetch("/api/me");
+          if (r.status === 401) {
+            clearProfile();
+            return;
+          }
+          if (r.ok) {
+            const d = await r.json();
+            if (!live) return;
+            setData({
+              loaded: true,
+              failed: false,
+              stars: { ...EMPTY_STARS, ...d.stars },
+              quiz: d.quiz,
+              onboarding: d.onboarding || null,
+              plans: d.plans || [],
+              used: d.used || d.onboarding?.used || [],
+            });
+            return;
+          }
+        } catch {
+          // offline or the server failed: try again
         }
-        return r.ok ? r.json() : null;
-      })
-      .then((d) => {
-        if (!live || !d) return;
-        setData({
-          loaded: true,
-          stars: { ...EMPTY_STARS, ...d.stars },
-          pathway: d.pathway,
-          quiz: d.quiz,
-          onboarding: d.onboarding || null,
-          plans: d.plans || [],
-        });
-      })
-      .catch(() => {});
+      }
+      if (live) setData({ ...EMPTY, failed: true });
+    })();
     return () => {
       live = false;
     };
-  }, [userId]);
+  }, [userId, attempt]);
+
+  const reload = useCallback(() => setAttempt((n) => n + 1), []);
 
   const isStarred = useCallback(
     (kind, id) => (data.stars[kind] || []).some((s) => s.id === id),
@@ -129,24 +142,6 @@ export function StudentDataProvider({ children }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data.loaded]);
 
-  const savePathway = useCallback(
-    async (patch) => {
-      if (!userId) return;
-      const before = data.pathway;
-      const next = { ...(data.pathway || {}), ...patch };
-      setData((d) => ({ ...d, pathway: next }));
-      try {
-        const out = await post({ action: "pathway", pathway: next });
-        setData((d) => ({ ...d, pathway: out.pathway }));
-        setError(null);
-      } catch (e) {
-        setData((d) => ({ ...d, pathway: before }));
-        if (e.message !== "signed-out") setError(e.message);
-      }
-    },
-    [userId, data.pathway]
-  );
-
   const saveQuiz = useCallback(
     async (quiz) => {
       if (!userId) return false;
@@ -166,16 +161,34 @@ export function StudentDataProvider({ children }) {
   );
 
   // shown at once; kept even if the save fails (it is only the homepage
-  // plan), so the student is never sent back through the questions
+  // plan), so the student is never sent back through the questions.
+  // `answered`: the student finished the questions (not a skip).
   const saveOnboarding = useCallback(
-    async (onboarding) => {
+    async (onboarding, { answered = false } = {}) => {
       if (!userId) return;
       setData((d) => ({ ...d, onboarding }));
       try {
-        await post({ action: "onboarding", onboarding });
+        await post({ action: "onboarding", onboarding, answered });
       } catch {
         // offline or signed out: this visit keeps the answers
       }
+    },
+    [userId]
+  );
+
+  // something the student did (a plan step's `uses`): sent once per page
+  // load, so a repeat on a later visit moves its last_done_at on; shown as
+  // done at once
+  const recordUse = useCallback(
+    (use) => {
+      if (!userId || sent.current.has(use)) return;
+      sent.current.add(use);
+      setData((d) =>
+        d.used.includes(use) ? d : { ...d, used: [...d.used, use] }
+      );
+      post({ action: "use", use }).catch(() => {
+        sent.current.delete(use); // try again next time it happens
+      });
     },
     [userId]
   );
@@ -184,7 +197,8 @@ export function StudentDataProvider({ children }) {
   // shown at once, put back if the save fails
   const savePlans = useCallback(
     async (plans) => {
-      if (!userId) return;
+      // the whole list replaces what is saved: never before it has loaded
+      if (!userId || !data.loaded) return;
       const before = data.plans;
       setData((d) => ({ ...d, plans }));
       try {
@@ -196,21 +210,13 @@ export function StudentDataProvider({ children }) {
         if (e.message !== "signed-out") setError(e.message);
       }
     },
-    [userId, data.plans]
+    [userId, data.plans, data.loaded]
   );
 
   const deleteEverything = useCallback(async () => {
     if (!userId) return;
     const r = await fetch("/api/me", { method: "DELETE" });
-    if (r.ok)
-      setData({
-        loaded: true,
-        stars: EMPTY_STARS,
-        pathway: null,
-        quiz: null,
-        onboarding: null,
-        plans: [],
-      });
+    if (r.ok) setData({ ...EMPTY, loaded: true });
   }, [userId]);
 
   const value = useMemo(
@@ -218,17 +224,19 @@ export function StudentDataProvider({ children }) {
       signedIn: Boolean(userId),
       profile,
       loaded: data.loaded,
+      loadFailed: data.failed,
+      reload,
+      used: data.used,
       stars: data.stars,
-      pathway: data.pathway,
       quiz: data.quiz,
       onboarding: data.onboarding,
       plans: data.plans,
       error,
       isStarred,
       toggleStar,
-      savePathway,
       saveQuiz,
       saveOnboarding,
+      recordUse,
       savePlans,
       deleteEverything,
     }),
@@ -237,11 +245,12 @@ export function StudentDataProvider({ children }) {
       profile,
       data,
       error,
+      reload,
       isStarred,
       toggleStar,
-      savePathway,
       saveQuiz,
       saveOnboarding,
+      recordUse,
       savePlans,
       deleteEverything,
     ]
@@ -254,16 +263,18 @@ export function useStudentData() {
     useContext(Ctx) || {
       signedIn: false,
       loaded: false,
+      loadFailed: false,
+      reload: () => {},
+      used: [],
       stars: EMPTY_STARS,
-      pathway: null,
       quiz: null,
       onboarding: null,
       plans: [],
       isStarred: () => false,
       toggleStar: () => {},
-      savePathway: () => {},
       saveQuiz: async () => false,
       saveOnboarding: () => {},
+      recordUse: () => {},
       savePlans: () => {},
       deleteEverything: () => {},
     }

@@ -6,12 +6,12 @@
         "row_id"
       ],
       "sheet": "Google sheet: List of entrance exams in India",
-      "version": 6,
-      "updated": "2026-11-26",
-      "rows": 511,
-      "sha256": "19209db8726a6b07d7c3324aaa29cf602ddbff5c948629effcd5422e7768f19c",
+      "version": 7,
+      "updated": "2026-12-11",
+      "rows": 513,
+      "sha256": "a5afeb916e947cd8f157678d2544b7497d66b39129d95c6a2c145e0c722a5b68",
       "sheet_synced_version": 0,
-      "blob": "b23a223a27f7357a655bb285faa07a87042821ab",
+      "blob": "a345e94e3ae8e3f58e1a908aefb86bfb4b610acd",
       "first_ids": {
         "format": "x{:04d}",
         "start": 1
@@ -22,12 +22,12 @@
         "exam_id"
       ],
       "sheet": null,
-      "version": 4,
-      "updated": "2026-11-26",
-      "rows": 88,
-      "sha256": "686ec2b752d37ee5cd48cfccc8c31860ed52635c506eb0f84057a2d90c7d5f61",
+      "version": 5,
+      "updated": "2026-12-11",
+      "rows": 89,
+      "sha256": "e78967ca37f40e505b9c1046ed2ea4d7454f398594a02b2ea85258c147a07f34",
       "sheet_synced_version": null,
-      "blob": "f53e46c0493d9797bf781ebae4ef83d72f747b34"
+      "blob": "709a1d4538b975aa4d524b247b5df968f4a01b32"
     },
     "data-sources/career_streams.csv": {
       "key": [
@@ -71,12 +71,12 @@
         "branch_raw"
       ],
       "sheet": null,
-      "version": 2,
-      "updated": "2026-12-08",
-      "rows": 2510,
-      "sha256": "6c43ae906d139ccf2088f089cf83678adf871198e2defb37ac18e26b065ef7e9",
+      "version": 4,
+      "updated": "2026-12-11",
+      "rows": 3497,
+      "sha256": "196a783b33f07a53cc155ab014acb5a5815fc58af2b713da3d2a78bce17ca21b",
       "sheet_synced_version": null,
-      "blob": "f89cafccd05c736f56cc132f15371f717428d19d"
+      "blob": "17a2ba7aea30fa031f0c971a3528235d7c36ae32"
     },
     "data-sources/career_quiz_statements.csv": {
       "key": [
@@ -119,12 +119,12 @@
         "audit_id"
       ],
       "sheet": null,
-      "version": 5,
-      "updated": "2026-11-26",
-      "rows": 189,
-      "sha256": "96d7add9d4d4bef23eac8123b4643ee873e1e4e65e594c4249ed92d18b361c85",
+      "version": 6,
+      "updated": "2026-12-11",
+      "rows": 191,
+      "sha256": "9d6350cb3287bcc82c8f73067dddec66fa04ed646e83d6286b0329f6dc211101",
       "sheet_synced_version": null,
-      "blob": "7dcd34e9a8cd203ff74fdcc0b13d0be6bdac12cb",
+      "blob": "6c27733917170c0bfd4b7375cdd9ef5cf96df5d2",
       "first_ids": {
         "format": "a{:04d}",
         "start": 1

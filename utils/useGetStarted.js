@@ -34,8 +34,15 @@ const writeLocal = (a) => {
  * "profile" (signed in, not answered yet: their Avanti profile) or "none".
  */
 export default function useGetStarted() {
-  const { signedIn, profile, loaded, onboarding, saveOnboarding } =
-    useStudentData();
+  const {
+    signedIn,
+    profile,
+    loaded,
+    onboarding,
+    used,
+    saveOnboarding,
+    recordUse,
+  } = useStudentData();
   const [local, setLocal] = useState(undefined);
 
   useEffect(() => {
@@ -47,58 +54,72 @@ export default function useGetStarted() {
 
   const fromProfile = useMemo(() => answersFromProfile(profile), [profile]);
 
-  let answers = null;
-  let source = "none";
-  if (local !== undefined && (!signedIn || loaded)) {
-    if (signedIn && onboarding) {
-      answers = onboarding;
-      source = "saved";
-    } else if (local) {
+  // one object per change (pages use it in effects)
+  const { answers, source } = useMemo(() => {
+    if (local === undefined || (signedIn && !loaded))
+      return { answers: null, source: "none" };
+    if (signedIn && onboarding)
+      return { answers: { ...onboarding, used }, source: "saved" };
+    if (local)
       // a guest's answers; a student who answered before signing in keeps them
-      answers = signedIn ? { ...fromProfile, ...local } : local;
-      source = "saved";
-    } else if (signedIn && complete(fromProfile)) {
-      answers = fromProfile;
-      source = "profile";
-    } else {
-      answers = signedIn ? fromProfile : {};
-    }
-  }
+      return {
+        answers: signedIn
+          ? {
+              ...fromProfile,
+              ...local,
+              used: [...new Set([...used, ...(local.used || [])])],
+            }
+          : local,
+        source: "saved",
+      };
+    if (signedIn && complete(fromProfile))
+      return { answers: { ...fromProfile, used }, source: "profile" };
+    return {
+      answers: signedIn ? { ...fromProfile, used } : {},
+      source: "none",
+    };
+  }, [local, signedIn, loaded, onboarding, used, fromProfile]);
 
+  // `answered`: the student finished the questions (not a skip)
   const save = useCallback(
-    (a) => {
+    (a, { answered = false } = {}) => {
       const clean = cleanAnswers(a);
       if (signedIn) {
-        saveOnboarding(clean);
+        saveOnboarding(clean, { answered });
         writeLocal(null); // the account holds them now
       } else writeLocal(clean);
     },
     [signedIn, saveOnboarding]
   );
 
-  // something the student really did (a plan step's `uses`), kept only
-  // for a student who has a plan. Saved only if the cleaning keeps it: a
-  // use it would drop must not be retried, or useRecordUse records it again
-  // on every render and the page freezes (no way off it, not even Back).
+  // something the student really did (a plan step's `uses`). Kept only if
+  // the cleaning keeps it: a use it would drop must not be retried, or
+  // useRecordUse records it again on every render and the page freezes (no
+  // way off it, not even Back). A signed-in student's is saved on its own,
+  // class or not, once per page load; a guest's is kept with their answers,
+  // only once they have a plan.
   const record = useCallback(
     (use) => {
+      if (!(cleanAnswers({ used: [use] })?.used || []).includes(use)) return;
+      if (signedIn) return recordUse(use);
       if (!answers || !answers.cls || (answers.used || []).includes(use))
         return;
-      const next = { ...answers, used: [...(answers.used || []), use] };
-      if (!(cleanAnswers(next)?.used || []).includes(use)) return;
-      save(next);
+      save({ ...answers, used: [...(answers.used || []), use] });
     },
-    [answers, save]
+    [signedIn, recordUse, answers, save]
   );
 
   return { answers, source, signedIn, save, record };
 }
 
-/** On the page where it happens: record `use` once `when` is true. */
+/**
+ * On the page where it happens: record `use` once `when` is true (for a
+ * signed-in student once per page load, even if done before).
+ */
 export function useRecordUse(use, when) {
-  const { answers, record } = useGetStarted();
+  const { answers, signedIn, record } = useGetStarted();
   const has = !!answers && (answers.used || []).includes(use);
   useEffect(() => {
-    if (when && use && answers && !has) record(use);
-  }, [when, use, answers, has, record]);
+    if (when && use && answers && (signedIn || !has)) record(use);
+  }, [when, use, answers, signedIn, has, record]);
 }

@@ -179,8 +179,18 @@ const Navbar = () => {
             >
               Scholarships
             </Link>
-            {/* on a phone Datasets lives in the footer ("Built with open
-                data"), so the menus stay on one line */}
+            {/* on a phone Announcements is the homepage box and Datasets
+                lives in the footer ("Built with open data"), so the menus
+                stay on one line */}
+            <Link
+              href="/announcements"
+              className={`hidden sm:inline-block ${flatLink(
+                pathname || "",
+                "/announcements"
+              )}`}
+            >
+              Announcements
+            </Link>
             <Link
               href="/datasets"
               className={`hidden sm:inline-block ${flatLink(

@@ -2,14 +2,14 @@ import { readSession } from "../../utils/server/session";
 import {
   STAR_KINDS,
   cleanOnboarding,
-  cleanPathway,
   cleanPlans,
   cleanQuiz,
   deleteAll,
+  isAction,
   isRefId,
   loadAll,
+  recordUse,
   saveOnboarding,
-  savePathway,
   savePlans,
   saveQuiz,
   setStar,
@@ -17,11 +17,12 @@ import {
 
 // The signed-in student's saved things. The user id always comes from the
 // session cookie, never from the request.
-//   GET                                   { profile, stars, pathway, quiz, onboarding, plans }
+//   GET                                   { profile, stars, quiz, onboarding, plans }
 //   POST { action: "star", kind, id, label, extra, on }
-//   POST { action: "pathway", pathway }
 //   POST { action: "quiz", quiz }
-//   POST { action: "onboarding", onboarding }   Get started answers
+//   POST { action: "onboarding", onboarding, answered }   Get started answers
+//                                         (answered: the student finished it)
+//   POST { action: "use", use }           something the student did ("career:doctor")
 //   POST { action: "plans", plans }       Student Corner plans, in order
 //   DELETE                                delete everything saved
 export default async function handler(req, res) {
@@ -51,12 +52,6 @@ export default async function handler(req, res) {
       await setStar(uid, { ...body, on: body.on !== false });
       return res.status(200).json({ ok: true });
     }
-    if (body.action === "pathway") {
-      const pathway = cleanPathway(body.pathway);
-      if (!pathway) return res.status(400).json({ error: "Bad pathway" });
-      await savePathway(uid, pathway);
-      return res.status(200).json({ pathway });
-    }
     if (body.action === "quiz") {
       const quiz = cleanQuiz(body.quiz);
       if (!quiz) return res.status(400).json({ error: "Bad quiz result" });
@@ -66,8 +61,16 @@ export default async function handler(req, res) {
     if (body.action === "onboarding") {
       const onboarding = cleanOnboarding(body.onboarding);
       if (!onboarding) return res.status(400).json({ error: "Bad answers" });
-      await saveOnboarding(uid, onboarding);
+      await saveOnboarding(uid, onboarding, {
+        answered: body.answered === true,
+      });
       return res.status(200).json({ onboarding });
+    }
+    if (body.action === "use") {
+      if (!isAction(body.use))
+        return res.status(400).json({ error: "Unknown action" });
+      await recordUse(uid, body.use);
+      return res.status(200).json({ ok: true });
     }
     if (body.action === "plans") {
       const plans = cleanPlans(body.plans);
@@ -77,6 +80,13 @@ export default async function handler(req, res) {
     }
     return res.status(400).json({ error: "Unknown action" });
   } catch (e) {
+    // what failed and why (Postgres code, constraint), never what was saved
+    if (!e.status)
+      console.error(
+        `api/me ${req.method} ${req.body?.action || ""} failed: ${
+          e.code || ""
+        } ${e.constraint || ""} ${e.message}`
+      );
     return res
       .status(e.status || 500)
       .json({ error: e.status ? e.message : "Could not save right now" });

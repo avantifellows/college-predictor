@@ -20,11 +20,8 @@ import { examsOf } from "../utils/onboarding";
 // Student Corner: a signed-in Avanti student's own page — their details,
 // then two tabs. My plans: chains of career → exam → college → rank needed
 // (components/PlanChains.js), as many as they like. Favourites: everything
-// they bookmarked around the site, their saved career quiz, and the picks
-// from the older one-pathway version (kept, read-only). Details come from
-// the Avanti portal and are not edited here.
-
-const PATHWAY_MAX = { colleges: 5, exams: 4 };
+// they bookmarked around the site and their saved career quiz. Details come
+// from the Avanti portal and are not edited here.
 
 // afdb stores categories as codes (obc, gen-ews, pwd-sc)
 const CATEGORY_LABEL = {
@@ -70,7 +67,7 @@ const Card = ({ title, children, right }) => (
   </section>
 );
 
-// one choice in the pathway: on = part of the plan
+// one choice in a plan: on = part of it
 const Chip = ({ on, onClick, children, disabled }) => (
   <button
     type="button"
@@ -128,8 +125,9 @@ export default function StudentCorner() {
     profile,
     signedIn,
     loaded,
+    loadFailed,
+    reload,
     stars,
-    pathway,
     quiz,
     onboarding,
     plans,
@@ -225,14 +223,6 @@ export default function StudentCorner() {
       ? { id, label: examById[id]?.acronym || examById[id]?.name || id }
       : null;
   })();
-  // the older single pathway, shown as it was saved
-  const earlier = pathway
-    ? [
-        ["Career", pathway.career ? [pathway.career] : []],
-        ["Colleges", pathway.colleges || []],
-        ["Exams", pathway.exams || []],
-      ].filter(([, xs]) => xs.length)
-    : [];
   const [view, setView] = useState("plans");
   // a bookmark starts a new plan with itself in place
   const startPlan = (kind, x) => {
@@ -389,7 +379,22 @@ export default function StudentCorner() {
               </div>
 
               {!loaded ? (
-                <p className="mt-6 text-sm text-[#7a635d]">Loading…</p>
+                <p className="mt-6 text-sm text-[#7a635d]">
+                  {loadFailed ? (
+                    <>
+                      Couldn&apos;t load your saved things.{" "}
+                      <button
+                        type="button"
+                        onClick={reload}
+                        className="font-bold text-[#B52326] underline"
+                      >
+                        Try again
+                      </button>
+                    </>
+                  ) : (
+                    "Loading…"
+                  )}
+                </p>
               ) : view === "plans" ? (
                 <div className="mt-5">
                   <PlanChains
@@ -530,27 +535,6 @@ export default function StudentCorner() {
                       </AddLink>
                     </div>
                   </Card>
-
-                  {earlier.length ? (
-                    <Card title="Your earlier picks">
-                      <p className="mt-1 text-sm text-[#7a635d]">
-                        From the pathway you made before plans. Use any of them
-                        in a plan.
-                      </p>
-                      <dl className="mt-3 space-y-2 text-sm">
-                        {earlier.map(([label, xs]) => (
-                          <div key={label} className="flex gap-3">
-                            <dt className="w-20 shrink-0 font-bold text-[#7a635d]">
-                              {label}
-                            </dt>
-                            <dd className="text-[#2f2320]">
-                              {xs.map((x) => x.label || x.id).join(" · ")}
-                            </dd>
-                          </div>
-                        ))}
-                      </dl>
-                    </Card>
-                  ) : null}
                 </>
               )}
 

@@ -165,3 +165,8 @@ scripts/*_out/
 
 # Written by scripts/build_sitemap.js before every build
 public/sitemap.xml
+
+# DynamoDB scans for scripts/copy-saves-to-afdb.js: every student's saves,
+# never committed
+saves-scan*.json
+scan-*.json
