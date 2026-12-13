@@ -99,7 +99,11 @@ const Navbar = () => {
         }`}
       >
         <UserRound size={15} />
-        <span className="max-w-[140px] truncate">
+        {/* the student's name stays out of Clarity's session recordings */}
+        <span
+          className="max-w-[140px] truncate"
+          data-clarity-mask={profile.name ? "true" : undefined}
+        >
           {profile.name ? profile.name.split(" ")[0] : "Student Corner"}
         </span>
       </Link>

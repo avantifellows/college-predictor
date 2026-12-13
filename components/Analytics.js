@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useRouter } from "next/router";
 import Script from "next/script";
 
 // Google Analytics and Microsoft Clarity for the whole site. GA used to load
@@ -15,8 +16,16 @@ const isTestCopy = (host) =>
   host.endsWith(".amplifyapp.com");
 
 export default function Analytics() {
+  const router = useRouter();
   const [on, setOn] = useState(false);
-  useEffect(() => setOn(!isTestCopy(window.location.hostname)), []);
+  // A student arriving from the portal has ?launchToken=... in the address
+  // bar (a sign-in pass, valid for 15 minutes) until PortalSessionBootstrap
+  // swaps it out. Both tools record the page address, so they load only
+  // once it is gone.
+  const tokenInUrl = !router.isReady || router.query.launchToken !== undefined;
+  useEffect(() => {
+    if (!on && !tokenInUrl) setOn(!isTestCopy(window.location.hostname));
+  }, [on, tokenInUrl]);
   if (!on) return null;
   return (
     <>

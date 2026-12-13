@@ -58,10 +58,19 @@ function Go({ to, className, onClick, children }) {
 
 // "Class 12 · Science (PCM) · JEE · Maharashtra · Change"
 function Chip({ parts, name }) {
+  const shown = parts.filter(Boolean);
   return (
     <div className="inline-flex max-w-full flex-wrap items-center gap-x-1.5 rounded-full border border-[#eaded8] bg-white px-3.5 py-1.5 text-[13px] text-[#5c4a45]">
       <span className="h-2 w-2 rounded-full bg-[#B52326]" aria-hidden />
-      {[name && `Hi ${name}`, ...parts].filter(Boolean).join(" · ")}
+      <span>
+        {name && (
+          <>
+            Hi <span data-clarity-mask="true">{name}</span>
+            {shown.length > 0 && " · "}
+          </>
+        )}
+        {shown.join(" · ")}
+      </span>
       <span aria-hidden>·</span>
       <Link
         href="/get-started"
