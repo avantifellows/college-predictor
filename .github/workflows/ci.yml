@@ -60,6 +60,9 @@ jobs:
           python3 scripts/build_careers_data.py
           git diff --exit-code --stat -- public/data ':!public/data/last_updated.json'
       - run: npm run check:pages
+      # one spelling per state, every card openable in Compare, and no new
+      # NIRF top-50 college without a course list (scripts/known_no_courses.json)
+      - run: npm run check:data-sanity
       - run: npm run check:ids
       # predictor names linked to college cards (stars, NIRF, salary):
       # stale after a colleges.json or cutoff-data change
