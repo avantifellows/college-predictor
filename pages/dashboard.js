@@ -23,29 +23,40 @@ const RULES = {
   1: {
     tag: "Backups",
     color: "bg-[#B52326]",
-    text: "Saw their predictor results, hasn't looked at backup exams yet",
+    text: "Class 12, saw their college predictor results, hasn't looked at backup exams",
   },
   2: {
     tag: "Stuck",
     color: "bg-[#5b3a34]",
-    text: "Keeps coming back, no step done yet",
-  },
-  3: {
-    tag: "Almost",
-    color: "bg-[#7a635d]",
-    text: "One step short of every step (scholarships aside)",
+    text: "Came 3 or more times, hasn't completed any plan step",
   },
 };
+
+// the tools students use, as utils/server/dashboard.js toolsOf counts them
+const TOOLS = {
+  quiz: "Career quiz",
+  scholarships: "Scholarships",
+  predictor: "College predictor",
+  backups: "Backup exam finder",
+  exams: "Exam pages",
+  careers: "Career pages",
+  josaaMock: "JoSAA mock allotment",
+  mhtcetMock: "MHT CET mock allotment",
+  pathway: "Pathway builder",
+  starred: "Starred something",
+  cv: "CV builder",
+};
+const PREDICTOR_NAMES = { JoSAA: "JoSAA (JEE Main)", NEETUG: "NEET UG" };
 
 const COLUMNS = [
   ["signedIn", "Signed in"],
   ["visits", "Visits"],
-  ["s1", "1+ step"],
-  ["allButScholarships", "All but schol."],
-  ["all", "All steps"],
-  ["predictor", "Predictor"],
+  ["s1", "Plan started"],
+  ["allButScholarships", "Plan done, except scholarships"],
+  ["all", "Plan fully done"],
+  ["predictor", "College predictor"],
   ["quiz", "Career quiz"],
-  ["pathway", "Pathway"],
+  ["pathway", "Built a pathway"],
 ];
 
 const CLASSES = [
@@ -294,17 +305,29 @@ function Dashboard({ data }) {
     return out;
   }, [scopeRows, cls]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // students who used each tool in this place
+  const tools = useMemo(() => {
+    const out = {};
+    for (const r of scopeRows) {
+      if (!inCls(r[1])) continue;
+      const u = data.tools[`${r[0]}|${r[1]}`];
+      if (u) for (const [t, n] of Object.entries(u)) out[t] = (out[t] || 0) + n;
+    }
+    return out;
+  }, [scopeRows, cls]); // eslint-disable-line react-hooks/exhaustive-deps
+
   // named students in this place (only those this person may see)
   const keys = new Set(scopeRows.map((r) => r[0]));
   const isSap = !!group?.udise;
   const people = data.people
     .filter((p) => keys.has(p.k) && inCls(p.g) && (isSap || p.rule > 0))
-    .sort((a, b) =>
-      isSap
-        ? sch(a.k).name.localeCompare(sch(b.k).name) ||
-          b.done - a.done ||
-          a.name.localeCompare(b.name)
-        : a.rule - b.rule || (b.last || "").localeCompare(a.last || "")
+    // by school, to plan visits
+    .sort(
+      (a, b) =>
+        sch(a.k).name.localeCompare(sch(b.k).name) ||
+        (isSap
+          ? b.done - a.done || a.name.localeCompare(b.name)
+          : a.rule - b.rule || (b.last || "").localeCompare(a.last || ""))
     );
 
   // breadcrumbs
@@ -462,6 +485,8 @@ function Dashboard({ data }) {
           <Daily days={data.days} counts={perDay} />
         </div>
 
+        <Tools used={tools} n={total.signedIn} />
+
         {level && (
           <section className="overflow-hidden rounded-2xl border border-[#eaded8] bg-white">
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#eaded8] px-5 py-3.5">
@@ -562,23 +587,23 @@ function Tiles({ t }) {
       sub: n ? `${(t.visits / n).toFixed(1)} per student` : "",
     },
     {
-      label: "1+ next step done",
+      label: "Started their plan",
       value: fmt(t.s1),
-      sub: `${pct(t.s1, n)} of signed in`,
+      sub: `${pct(t.s1, n)} of signed in · 1+ step completed`,
     },
     {
-      label: "All steps except scholarships",
+      label: "Plan done, except scholarships",
       value: fmt(t.allButScholarships),
       sub: `${pct(t.allButScholarships, n)} of signed in`,
       hi: true,
     },
     {
-      label: "All steps done",
+      label: "Plan fully done",
       value: fmt(t.all),
       sub: `${pct(t.all, n)} of signed in`,
     },
     {
-      label: "Used the predictor",
+      label: "Used the college predictor",
       value: fmt(t.predictor),
       sub: `${pct(t.predictor, n)} of signed in`,
     },
@@ -631,18 +656,20 @@ function Bar({ value, of, color }) {
 function Steps({ t }) {
   const n = t.signedIn;
   const rows = [
-    ["1 or more steps", t.s1, "#B52326"],
-    ["2 or more steps", t.s2, "#B52326"],
-    ["3 or more steps", t.s3, "#B52326"],
-    ["All except scholarships", t.allButScholarships, "#5b3a34"],
-    ["All steps", t.all, "#8f2e31"],
+    ["One or more completed", t.s1, "#B52326"],
+    ["Two or more completed", t.s2, "#B52326"],
+    ["Three or more completed", t.s3, "#B52326"],
+    ["All but scholarships", t.allButScholarships, "#5b3a34"],
+    ["All completed", t.all, "#8f2e31"],
   ];
   return (
     <section className="flex min-w-0 flex-[1_1_420px] flex-col gap-3 rounded-2xl border border-[#eaded8] bg-white p-5">
       <div>
-        <h2 className="text-[17px] font-bold">Next steps done</h2>
+        <h2 className="text-[17px] font-bold">Their homepage plan</h2>
         <p className="text-[13px] text-[#6d5550]">
-          Each student's homepage shows 3–4 steps; out of {fmt(n)} signed in
+          Every student's Futures homepage shows “Your plan”: 3–4 steps such as
+          Predict your colleges, Plan backup options, Find scholarships. Steps
+          completed, out of {fmt(n)} signed in.
         </p>
       </div>
       {rows.map(([label, v, color]) => (
@@ -656,6 +683,66 @@ function Steps({ t }) {
             <strong>{fmt(v)}</strong>{" "}
             <span className="text-[#6d5550]">{pct(v, n)}</span>
           </span>
+        </div>
+      ))}
+    </section>
+  );
+}
+
+function Tools({ used, n }) {
+  const [more, setMore] = useState(false);
+  const rows = Object.entries(TOOLS)
+    .map(([id, label]) => [id, label, used[id] || 0])
+    .filter(([, , v]) => v > 0)
+    .sort((a, b) => b[2] - a[2]);
+  const exams = Object.entries(used)
+    .filter(([k]) => k.startsWith("p:"))
+    .map(([k, v]) => [PREDICTOR_NAMES[k.slice(2)] || k.slice(2), v])
+    .sort((a, b) => b[1] - a[1]);
+  const top = more ? exams : exams.slice(0, 6);
+  return (
+    <section className="flex flex-col gap-3 rounded-2xl border border-[#eaded8] bg-white p-5">
+      <div>
+        <h2 className="text-[17px] font-bold">Tools students use</h2>
+        <p className="text-[13px] text-[#6d5550]">
+          Students who used each tool at least once, most used first; % of{" "}
+          {fmt(n)} signed in
+        </p>
+      </div>
+      {rows.length === 0 && (
+        <p className="text-sm text-[#6d5550]">No tool used here yet.</p>
+      )}
+      {rows.map(([id, label, v]) => (
+        <div key={id} className="flex flex-col gap-1.5">
+          <div className="grid grid-cols-[minmax(120px,210px)_1fr_auto] items-center gap-3">
+            <span className="text-sm">{label}</span>
+            <Bar value={v} of={n} color="#B52326" />
+            <span className="w-24 text-right text-sm tabular-nums">
+              <strong>{fmt(v)}</strong>{" "}
+              <span className="text-[#6d5550]">{pct(v, n)}</span>
+            </span>
+          </div>
+          {id === "predictor" && exams.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5 sm:pl-4">
+              {top.map(([name, c]) => (
+                <span
+                  key={name}
+                  className="rounded-full border border-[#eaded8] bg-[#fffdfa] px-2.5 py-0.5 text-[12.5px]"
+                >
+                  {name} <strong className="tabular-nums">{fmt(c)}</strong>
+                </span>
+              ))}
+              {exams.length > 6 && (
+                <button
+                  type="button"
+                  onClick={() => setMore(!more)}
+                  className="min-h-[28px] px-1 text-[12.5px] font-semibold text-[#8f2e31] underline underline-offset-2"
+                >
+                  {more ? "fewer" : `+${exams.length - 6} more exams`}
+                </button>
+              )}
+            </div>
+          )}
         </div>
       ))}
     </section>
@@ -782,9 +869,6 @@ function Table({ rows, sort, setSort, first }) {
                       : pct(r.t[k], r.t.signedIn)}
                   </span>
                 </span>
-                {k === "allButScholarships" && (
-                  <Bar value={r.t[k]} of={r.t.signedIn} color="#5b3a34" />
-                )}
               </span>
             ))}
           </button>
@@ -820,10 +904,10 @@ function ByClass({ rows, sum }) {
                 "Class",
                 "Students",
                 "Signed in",
-                "1+ step",
-                "All but schol.",
-                "All steps",
-                "Predictor",
+                "Plan started",
+                "Plan done, except scholarships",
+                "Plan fully done",
+                "College predictor",
                 "Career quiz",
               ].map((h) => (
                 <th key={h} scope="col" className="px-5 py-2 font-semibold">
@@ -883,7 +967,7 @@ function People({ people, sap, sch, oneSchool }) {
       "Steps done",
       "Steps",
       "Next step",
-      "Reason to call",
+      "Reason",
     ];
     const lines = people.map((p) =>
       [
@@ -905,7 +989,9 @@ function People({ people, sap, sch, oneSchool }) {
     });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = sap ? "futures-sap-students.csv" : "futures-worth-a-call.csv";
+    a.download = sap
+      ? "futures-sap-students.csv"
+      : "futures-meet-on-a-visit.csv";
     a.click();
     URL.revokeObjectURL(a.href);
   };
@@ -914,7 +1000,7 @@ function People({ people, sap, sch, oneSchool }) {
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#eaded8] px-5 py-3.5">
         <div>
           <h2 className="text-[17px] font-bold">
-            {sap ? "Students" : "Worth a call"}{" "}
+            {sap ? "Students" : "Meet on a school visit"}{" "}
             <span className="text-sm font-normal text-[#6d5550]">
               {fmt(people.length)}
             </span>
@@ -922,7 +1008,7 @@ function People({ people, sap, sch, oneSchool }) {
           <p className="text-[13px] text-[#6d5550]">
             {sap
               ? "Everyone in Class 11–12 at these schools, signed in or not"
-              : "Strongest reason first, then the most recent visit"}
+              : "Students with a strong reason to talk to them in school, by school"}
           </p>
         </div>
         {people.length > 0 && (
@@ -975,7 +1061,7 @@ function People({ people, sap, sch, oneSchool }) {
               </th>
               {!sap && (
                 <th scope="col" className="px-5 py-2 font-semibold">
-                  Why
+                  Reason
                 </th>
               )}
             </tr>
@@ -1048,24 +1134,24 @@ function Glossary() {
       "Every sign-in counted. One student coming three times is three visits.",
     ],
     [
-      "Next steps",
-      "Each student's homepage shows a short plan of 3–4 steps (for example: see JEE cutoffs, find backup exams, find scholarships). A step counts once the student actually does it.",
+      "Homepage plan",
+      "Every student's Futures homepage shows “Your plan”: 3–4 steps picked for their class and exam (for example: see JEE cutoffs, find backup exams, find scholarships). A step is completed when the student actually does it, not when they open it.",
     ],
     [
-      "All steps except scholarships",
-      "Every step done apart from the scholarship one. Scholarships matter most after the exams.",
+      "Plan started · Plan done · Plan fully done",
+      "Started: one or more steps completed. Done, except scholarships: every step apart from the scholarship one (scholarships matter most after the exams). Fully done: every step.",
+    ],
+    [
+      "Tools students use",
+      "Students who used each tool at least once, out of those signed in: saw college predictor results, reached the career quiz result, opened a scholarship, got backup exam results, ran a mock allotment round, opened an exam or career page.",
     ],
     [
       "Built a pathway",
       "Saved at least one career → exam → college pathway in Student Corner. Separate from the homepage steps.",
     ],
     [
-      "Predictor · Career quiz",
-      "Saw college predictor results · reached the career quiz result.",
-    ],
-    [
-      "Worth a call",
-      "Backups: Class 12, saw predictor results, no backup exams yet. Stuck: 3+ visits, no step done. Almost: one step short (scholarships aside).",
+      "Meet on a school visit",
+      "Backups: Class 12, saw college predictor results, hasn't looked at backup exams. Stuck: came 3 or more times, no plan step completed. Only students of schools you look after.",
     ],
   ];
   return (

@@ -105,11 +105,15 @@ that person; the `_FILE` settings take plain JSON files.
 - **Signed in**: students who opened Futures from the portal at least once;
   % of the Class 11–12 students enrolled this academic year.
 - **Visits**: every sign-in.
-- **Next steps**: the 3–4 steps on the student's homepage; 1+, 2+, 3+, all,
-  and all except scholarships (scholarships matter after the exams).
+- **Homepage plan**: "Your plan" on the student's homepage, 3–4 steps.
+  Plan started = one or more completed; plan done, except scholarships
+  (scholarships matter after the exams); plan fully done.
+- **Tools students use**: students who used each tool at least once (what
+  counts as a use is in `utils/onboarding.js`); the college predictor also
+  per exam.
 - **Built a pathway**: at least one saved career → exam → college pathway.
-- **Worth a call**: Backups (Class 12, saw predictor results, no backup
-  exams yet), Stuck (3+ visits, no step done), Almost (one step short,
-  scholarships aside).
+- **Meet on a school visit**: Backups (Class 12, saw predictor results, no
+  backup exams yet) and Stuck (3+ visits, no plan step completed). Students
+  have no phone numbers here; this is for the next visit to their school.
 - Each student is counted once, under the school they are enrolled in
   (dim_student), not every school group they belong to.

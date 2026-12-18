@@ -246,11 +246,10 @@ function student(saves, rec) {
   return out;
 }
 
-// The strongest reason for a counsellor to call, or 0
+// The reason for a counsellor to meet this student on a school visit, or 0.
+// Kept to two strong reasons so the list stays short.
 function followUp(st, grade, visits) {
   const done = st.steps.filter((x) => x.done).length;
-  const ns = st.steps.filter((x) => x.id !== "scholarships");
-  const nsLeft = ns.filter((x) => !x.done).length;
   if (
     grade === "12" &&
     st.predictor &&
@@ -258,9 +257,35 @@ function followUp(st, grade, visits) {
   )
     return 1; // saw their predictor results, no backup exams yet
   if (visits >= 3 && st.steps.length && done === 0) return 2; // keeps coming, stuck
-  if (ns.length >= 2 && nsLeft === 1) return 3; // one step short
   return 0;
 }
+
+// The tools a student has used (utils/onboarding.js lists what each recorded
+// use means). The college predictor also counts per exam: "p:<exam key>".
+function toolsOf(s) {
+  const t = new Set();
+  if (!s) return t;
+  for (const u of s.used) {
+    if (u.startsWith("predictor:")) {
+      t.add("predictor");
+      t.add(`p:${u.slice("predictor:".length)}`);
+    } else if (u.startsWith("exam:")) t.add("exams");
+    else if (u.startsWith("career:")) t.add("careers");
+    else if (TOOL_USES[u]) t.add(TOOL_USES[u]);
+  }
+  if (s.quiz) t.add("quiz");
+  if (s.plans > 0) t.add("pathway");
+  if (Object.values(s.stars).some((l) => l.length > 0)) t.add("starred");
+  return t;
+}
+const TOOL_USES = {
+  "career-quiz": "quiz",
+  scholarship: "scholarships",
+  "backup-finder": "backups",
+  "mock:josaa": "josaaMock",
+  "mock:mhtcet": "mhtcetMock",
+  cv: "cv",
+};
 
 // ---------------------------------------------------------------- build
 
@@ -378,6 +403,7 @@ async function buildSnapshot(key, config) {
   const named = new Map(); // uid -> person row for the named lists
   const sapSet = new Set(sapUdise);
   let excluded = 0;
+  const tools = {}; // "school|class" -> { tool: students who used it }
 
   for (const L of logins) {
     if (exclude.has(L.user_id)) {
@@ -390,6 +416,8 @@ async function buildSnapshot(key, config) {
     where.set(L.user_id, [k, g]);
     const visits = Number(L.visits);
     const st = student(saves.get(L.user_id), rec);
+    const used = (tools[`${k}|${g}`] = tools[`${k}|${g}`] || {});
+    for (const t of toolsOf(saves.get(L.user_id))) used[t] = (used[t] || 0) + 1;
     const done = st.steps.filter((x) => x.done).length;
     const ns = st.steps.filter((x) => x.id !== "scholarships");
     const row = cell(k, g);
@@ -472,6 +500,7 @@ async function buildSnapshot(key, config) {
     rows,
     days,
     perDay,
+    tools,
     people: [...named.values()],
   };
   console.log(
@@ -557,6 +586,7 @@ export function viewFor(snap, email) {
     rows: data.rows,
     days: data.days,
     perDay: data.perDay,
+    tools: data.tools || {},
     // the groups' school lists (counsellors' names are staff, not students)
     groups: groups.map((g) => ({
       id: g.id,
