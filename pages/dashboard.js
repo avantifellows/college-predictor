@@ -65,7 +65,7 @@ const SPLIT_NAMES = {
 
 const COLUMNS = [
   ["signedIn", "Signed in"],
-  ["visits", "Visits"],
+  ["returned", "Came back"],
   ["s1", "Plan started"],
   ["allButScholarships", "Plan done, except scholarships"],
   ["all", "Plan fully done"],
@@ -601,9 +601,11 @@ function Tiles({ t }) {
         : `${fmt(t.visits)} visits`,
     },
     {
-      label: "Visits",
-      value: fmt(t.visits),
-      sub: n ? `${(t.visits / n).toFixed(1)} per student` : "",
+      label: "Came back another day",
+      value: fmt(t.returned),
+      sub: n
+        ? `${pct(t.returned, n)} of signed in · ${fmt(t.regular)} on 3+ days`
+        : "",
     },
     {
       label: "Started their plan",
@@ -901,8 +903,6 @@ function Table({ rows, sort, setSort, first }) {
                       ? r.t.enrolled
                         ? pct(r.t.signedInEnrolled, r.t.enrolled)
                         : ""
-                      : k === "visits"
-                      ? ""
                       : pct(r.t[k], r.t.signedIn)}
                   </span>
                 </span>
@@ -941,6 +941,7 @@ function ByClass({ rows, sum }) {
                 "Class",
                 "Students",
                 "Signed in",
+                "Came back",
                 "Plan started",
                 "Plan done, except scholarships",
                 "Plan fully done",
@@ -968,6 +969,7 @@ function ByClass({ rows, sum }) {
                       {t.enrolled ? pct(t.signedIn, t.enrolled) : ""}
                     </span>
                   </td>
+                  <td className="px-5">{fmt(t.returned)}</td>
                   <td className="px-5">{fmt(t.s1)}</td>
                   <td className="px-5">{fmt(t.allButScholarships)}</td>
                   <td className="px-5">{fmt(t.all)}</td>
@@ -1167,8 +1169,8 @@ function Glossary() {
       "Students who opened Futures from the portal at least once. The % is out of the students enrolled in Class 11–12.",
     ],
     [
-      "Visits",
-      "Every sign-in counted. One student coming three times is three visits.",
+      "Came back another day",
+      "Signed in to Futures on 2 or more different days. “3+ days”: on 3 or more different days. Several sign-ins on one day count as one day.",
     ],
     [
       "Homepage plan",

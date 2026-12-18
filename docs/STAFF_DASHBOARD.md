@@ -104,7 +104,8 @@ that person; the `_FILE` settings take plain JSON files.
 
 - **Signed in**: students who opened Futures from the portal at least once;
   % of the Class 11–12 students enrolled this academic year.
-- **Visits**: every sign-in.
+- **Came back another day**: signed in on 2 or more different days (IST);
+  also 3 or more. Visits (every sign-in) are in the named lists.
 - **Homepage plan**: "Your plan" on the student's homepage, 3–4 steps.
   Plan started = one or more completed; plan done, except scholarships
   (scholarships matter after the exams); plan fully done.

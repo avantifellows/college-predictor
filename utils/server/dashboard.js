@@ -316,6 +316,7 @@ async function buildSnapshot(key, config) {
   // all of BigQuery in parallel, then af-db
   const [logins, daily, people, roster, sapRoster] = await Promise.all([
     query(`SELECT user_id, COUNT(*) AS visits,
+                  COUNT(DISTINCT DATE(attendance_timestamp, 'Asia/Kolkata')) AS days,
                   CAST(MAX(DATE(attendance_timestamp, 'Asia/Kolkata')) AS STRING) AS last_day
              FROM ${LOGINS}
             WHERE platform = 'futures' AND user_id IS NOT NULL
@@ -403,6 +404,8 @@ async function buildSnapshot(key, config) {
     "pathway",
     "confirmed",
     "starred",
+    "returned", // came on 2 or more different days
+    "regular", // came on 3 or more different days
   ];
   const agg = new Map();
   const cell = (k, g) => {
@@ -446,6 +449,9 @@ async function buildSnapshot(key, config) {
     const row = cell(k, g);
     add(row, "signedIn");
     add(row, "visits", visits);
+    const days = Number(L.days);
+    if (days >= 2) add(row, "returned");
+    if (days >= 3) add(row, "regular");
     if (done >= 1) add(row, "s1");
     if (done >= 2) add(row, "s2");
     if (done >= 3) add(row, "s3");
