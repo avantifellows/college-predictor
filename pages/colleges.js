@@ -316,9 +316,17 @@ const Colleges = () => {
     const values = Array.from(new Set(found.filter(Boolean)));
     if (pick !== "All" && !extra.includes(pick) && !values.includes(pick))
       values.push(pick);
+    // Public / private doesn't narrow the other lists: under the default
+    // "Public or govt-aided", BITSAT and Design (private colleges only)
+    // would vanish from them, and a student looking for BITSAT would think
+    // the site doesn't have it. Picking one shows "Include private
+    // colleges" instead.
+    const notType = Object.fromEntries(
+      Object.entries(filters).filter(([k]) => k !== "type")
+    );
     return liveOptions(
       all,
-      filters,
+      key === "type" ? filters : notType,
       key,
       ["All", ...values.sort(), ...extra].map((v) => ({ value: v }))
     ).map((o) => o.value);
