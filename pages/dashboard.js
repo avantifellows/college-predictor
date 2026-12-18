@@ -74,6 +74,10 @@ const COLUMNS = [
   ["pathway", "Built a pathway"],
 ];
 
+// students of the region whose school has no counsellor on the list, or
+// whose school isn't on record
+const NO_COUNSELLOR = "No counsellor assigned";
+
 const CLASSES = [
   ["all", "All classes"],
   ["11", "Class 11"],
@@ -242,7 +246,7 @@ function Dashboard({ data }) {
     if (nav.region) rows = rows.filter((r) => sch(r[0]).region === nav.region);
     if (nav.counsellor)
       rows = rows.filter(
-        (r) => (group.counsellors[r[0]] || "No counsellor") === nav.counsellor
+        (r) => (group.counsellors[r[0]] || NO_COUNSELLOR) === nav.counsellor
       );
     if (nav.school) rows = rows.filter((r) => r[0] === nav.school);
     return rows;
@@ -273,7 +277,7 @@ function Dashboard({ data }) {
     level === "region"
       ? sch(r[0]).region || "No region"
       : level === "counsellor"
-      ? group.counsellors[r[0]] || "No counsellor"
+      ? group.counsellors[r[0]] || NO_COUNSELLOR
       : r[0];
   const items = useMemo(() => {
     if (!level) return [];
@@ -313,8 +317,13 @@ function Dashboard({ data }) {
     .sort((a, b) => b.t[sort] - a.t[sort] || a.label.localeCompare(b.label));
   const zero =
     level === "school" ? shown.filter((i) => i.t.signedIn === 0) : [];
+  // students under no counsellor: a line under the table, not a row
+  const unassigned =
+    level === "counsellor" ? shown.find((i) => i.k === NO_COUNSELLOR) : null;
   const tableRows =
-    level === "school" ? shown.filter((i) => i.t.signedIn > 0) : shown;
+    level === "school"
+      ? shown.filter((i) => i.t.signedIn > 0)
+      : shown.filter((i) => i !== unassigned);
 
   // sign-ins per day in this place
   const perDay = useMemo(() => {
@@ -367,7 +376,10 @@ function Dashboard({ data }) {
     });
   if (nav.counsellor)
     crumbs.push({
-      label: `${nav.counsellor}'s schools`,
+      label:
+        nav.counsellor === NO_COUNSELLOR
+          ? NO_COUNSELLOR
+          : `${nav.counsellor}'s schools`,
       go: { tab: nav.tab, counsellor: nav.counsellor },
     });
   if (nav.school) crumbs.push({ label: sch(nav.school).name, go: nav });
@@ -561,6 +573,13 @@ function Dashboard({ data }) {
               setSort={setSort}
               first={level}
             />
+            {unassigned && unassigned.t.signedIn > 0 && (
+              <p className="border-t border-[#f0e6e1] px-5 py-3 text-[13px] text-[#6d5550]">
+                Not under any counsellor: {fmt(unassigned.t.signedIn)} signed-in
+                student{unassigned.t.signedIn === 1 ? "" : "s"} whose school
+                isn't on Avanti's records or has no counsellor on the list.
+              </p>
+            )}
             {zero.length > 0 && (
               <div className="flex flex-wrap items-center gap-2 bg-[#fbeeec] px-5 py-3 text-sm">
                 <strong className="text-[#8f2e31]">No sign-ins yet:</strong>
@@ -620,7 +639,7 @@ function Tiles({ t, who, schools }) {
           )} ${who} students${
             schools > 1 ? ` across ${fmt(schools)} schools` : ""
           }`
-        : `${fmt(t.visits)} visits`,
+        : "no enrolment numbers for these students",
     },
     {
       label: "Came back another day",
