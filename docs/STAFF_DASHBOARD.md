@@ -27,6 +27,12 @@ Plan steps are worked out with `utils/onboarding.js`, the code the homepage
 uses, so "steps done" here is what students see. A student who never answered
 Get started gets the plan their Avanti record gives them, as on the homepage.
 
+Everyone on the site, signed in or not, comes from Google Analytics
+(`utils/server/siteUsage.js`): the site's GA4 property "ViewTracker"
+(388416961, shared with avantifellows.org, so every report keeps to
+futures.avantifellows.org), read with the same service account as a Viewer
+on that property. Shown on the All India tab; left out if it can't be read.
+
 ## Who sees what
 
 The access list is the `DASHBOARD_CONFIG` setting:

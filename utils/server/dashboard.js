@@ -2,6 +2,7 @@ import fs from "fs";
 import zlib from "zlib";
 import { SignJWT, importPKCS8 } from "jose";
 import { pool } from "./db";
+import { siteUsage } from "./siteUsage";
 import * as ob from "../onboarding";
 import careersData from "../../public/data/careers/careers.json";
 import examsData from "../../public/data/exams/exams.json";
@@ -60,10 +61,14 @@ function setting(name) {
 // The REST API with a service account token (jose is already a dependency),
 // instead of adding the Google client library to the app.
 
-async function bqToken(key) {
+// one token for BigQuery and Google Analytics, both read-only
+async function googleToken(key) {
   const now = Math.floor(Date.now() / 1000);
   const assertion = await new SignJWT({
-    scope: "https://www.googleapis.com/auth/bigquery.readonly",
+    scope: [
+      "https://www.googleapis.com/auth/bigquery.readonly",
+      "https://www.googleapis.com/auth/analytics.readonly",
+    ].join(" "),
   })
     .setProtectedHeader({ alg: "RS256", kid: key.private_key_id, typ: "JWT" })
     .setIssuer(key.client_email)
@@ -80,7 +85,7 @@ async function bqToken(key) {
     }),
   });
   const j = await r.json();
-  if (!j.access_token) throw new Error(`BigQuery sign-in failed: ${r.status}`);
+  if (!j.access_token) throw new Error(`Google sign-in failed: ${r.status}`);
   return j.access_token;
 }
 
@@ -309,7 +314,13 @@ const TOOL_USES = {
 async function buildSnapshot(key, config) {
   const today = istDate();
   const ay = academicYear(today);
-  const query = bqClient(await bqToken(key));
+  const token = await googleToken(key);
+  const query = bqClient(token);
+  // the whole site from Google Analytics; the rest stands without it
+  const site = siteUsage(token).catch((e) => {
+    console.error(`dashboard: site usage failed: ${e.message}`);
+    return null;
+  });
   const sapUdise = (config.groups || []).flatMap((g) => g.udise || []);
   const exclude = new Set(config.exclude_users || []);
 
@@ -535,6 +546,7 @@ async function buildSnapshot(key, config) {
       [...toolIx.keys()].filter((t) => NAMES[t]).map((t) => [t, NAMES[t]])
     ),
     people: [...named.values()],
+    site: await site,
   };
   console.log(
     `dashboard: built ${logins.length - excluded} signed in, ${
@@ -632,5 +644,8 @@ export function viewFor(snap, email) {
       udise: g.udise || null,
     })),
     people: data.people.filter((p) => mayName(p.k)),
+    // everyone on the site, from Google Analytics (counts only); null if
+    // it could not be read
+    site: data.site || null,
   };
 }

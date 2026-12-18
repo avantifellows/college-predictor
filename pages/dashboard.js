@@ -516,6 +516,8 @@ function Dashboard({ data }) {
 
         <Tools used={tools} n={total.signedIn} names={data.toolNames} />
 
+        {nav.tab === "india" && !nav.region && <Site site={data.site} />}
+
         {level && (
           <section className="overflow-hidden rounded-2xl border border-[#eaded8] bg-white">
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#eaded8] px-5 py-3.5">
@@ -723,6 +725,124 @@ function Steps({ t }) {
   );
 }
 
+// everyone on the site, signed in or not (Google Analytics)
+function Site({ site }) {
+  // not connected, or Google Analytics couldn't be read this hour
+  if (!site) return null;
+  const m = site.month;
+  const total = (l) => l.reduce((a, [, v]) => a + v, 0);
+  const List = ({ title, rows, of, unit, color = "#B52326" }) => (
+    <div className="flex min-w-0 flex-[1_1_260px] flex-col gap-2">
+      <h3 className="text-[15px] font-bold">{title}</h3>
+      {rows.map(([name, v]) => (
+        <div
+          key={name}
+          className="grid grid-cols-[minmax(90px,150px)_1fr_auto] items-center gap-2.5"
+        >
+          <span className="truncate text-[13.5px]" title={name}>
+            {name}
+          </span>
+          <Bar value={v} of={of} color={color} />
+          <span className="w-20 text-right text-[13px] tabular-nums">
+            <strong>{fmt(v)}</strong>{" "}
+            <span className="text-[#6d5550]">{pct(v, of)}</span>
+          </span>
+        </div>
+      ))}
+      {rows.length === 0 && (
+        <p className="text-[13px] text-[#6d5550]">No data.</p>
+      )}
+      <p className="text-[12px] text-[#6d5550]">{unit}</p>
+    </div>
+  );
+  const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+  const stats = [
+    ["Visitors", m.visitors, "phones and computers that opened it"],
+    [
+      "New visitors",
+      m.newVisitors,
+      `${pct(m.newVisitors, m.visitors)} of visitors`,
+    ],
+    [
+      "Visits",
+      m.visits,
+      `${(m.visits / (m.visitors || 1)).toFixed(1)} per visitor`,
+    ],
+    [
+      "Pages viewed",
+      m.pageViews,
+      `${(m.pageViews / (m.visits || 1)).toFixed(1)} per visit`,
+    ],
+  ];
+  return (
+    <section className="flex flex-col gap-5 rounded-2xl border border-[#eaded8] bg-white p-5">
+      <div>
+        <h2 className="text-[17px] font-bold">
+          Everyone on the site{" "}
+          <span className="text-sm font-normal text-[#6d5550]">
+            {site.host} · last 30 days
+          </span>
+        </h2>
+        <p className="text-[13px] text-[#6d5550]">
+          From Google Analytics: every visitor, signed in or not (most aren't).
+          A visitor is one phone or computer, so it isn't the same count as
+          students above. This week: {fmt(site.week.visitors)} visitors,{" "}
+          {fmt(site.week.newVisitors)} of them new.
+        </p>
+      </div>
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {stats.map(([label, v, sub]) => (
+          <div key={label} className="rounded-xl bg-[#fbf6f4] p-3.5">
+            <div className="text-[13px] text-[#6d5550]">{label}</div>
+            <div className="text-[24px] font-extrabold leading-tight tracking-tight">
+              {fmt(v)}
+            </div>
+            <div className="text-[12px] text-[#6d5550]">{sub}</div>
+          </div>
+        ))}
+      </div>
+      <Daily
+        flat
+        days={site.days}
+        counts={site.daily}
+        title="Visitors each day"
+        unit="visitor"
+      />
+      <div className="flex flex-wrap gap-x-8 gap-y-6">
+        <List
+          title="Parts of the site"
+          rows={site.sections.slice(0, 10)}
+          of={total(site.sections)}
+          unit="pages viewed, % of all"
+        />
+        <List
+          title="States"
+          rows={site.states.slice(0, 10)}
+          of={m.visitors}
+          unit="visitors from India, % of all visitors"
+          color="#5b3a34"
+        />
+        <div className="flex min-w-0 flex-[1_1_220px] flex-col gap-6">
+          <List
+            title="New or returning"
+            rows={site.kinds.map(([k, v]) => [cap(k), v])}
+            of={total(site.kinds)}
+            unit="visitors"
+            color="#8f2e31"
+          />
+          <List
+            title="Device"
+            rows={site.devices.map(([k, v]) => [cap(k), v])}
+            of={total(site.devices)}
+            unit="visitors"
+            color="#8f2e31"
+          />
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Tools({ used, n, names }) {
   const rows = Object.entries(TOOLS)
     .map(([id, label]) => [id, label, used[id] || 0])
@@ -801,7 +921,13 @@ function Split({ parts, what }) {
   );
 }
 
-function Daily({ days, counts }) {
+function Daily({
+  days,
+  counts,
+  title = "Students signed in each day",
+  unit = "student",
+  flat = false,
+}) {
   const max = Math.max(1, ...counts);
   const label = (d) => {
     const [, m, day] = d.split("-");
@@ -822,25 +948,32 @@ function Daily({ days, counts }) {
       ][Number(m) - 1]
     }`;
   };
-  const last7 = counts.slice(-7).reduce((a, b) => a + b, 0);
+  const Box = flat ? "div" : "section";
   return (
-    <section className="flex min-w-0 flex-[1_1_420px] flex-col gap-3 rounded-2xl border border-[#eaded8] bg-white p-5">
+    <Box
+      className={`flex min-w-0 flex-[1_1_420px] flex-col gap-3 ${
+        flat ? "" : "rounded-2xl border border-[#eaded8] bg-white p-5"
+      }`}
+    >
       <div>
-        <h2 className="text-[17px] font-bold">Students signed in each day</h2>
+        <h2
+          className={flat ? "text-[15px] font-bold" : "text-[17px] font-bold"}
+        >
+          {title}
+        </h2>
         <p className="text-[13px] text-[#6d5550]">
-          Last {days.length} days · {fmt(last7)} sign-in days in the last week ·
-          hover a bar
+          Last {days.length} days · most on one day: {fmt(max)} · hover a bar
         </p>
       </div>
       <div
         className="flex h-[150px] items-end gap-[2px] border-b border-[#eaded8]"
         role="img"
-        aria-label={`Students signed in per day, last ${days.length} days, most on one day ${max}`}
+        aria-label={`${title}, last ${days.length} days, most on one day ${max}`}
       >
         {counts.map((n, i) => (
           <div
             key={days[i]}
-            title={`${label(days[i])}: ${n} student${n === 1 ? "" : "s"}`}
+            title={`${label(days[i])}: ${fmt(n)} ${unit}${n === 1 ? "" : "s"}`}
             className="flex-1 rounded-t-sm"
             style={{
               height: `${(100 * n) / max}%`,
@@ -855,7 +988,7 @@ function Daily({ days, counts }) {
         <span>{label(days[Math.floor(days.length / 2)])}</span>
         <span>Today</span>
       </div>
-    </section>
+    </Box>
   );
 }
 
