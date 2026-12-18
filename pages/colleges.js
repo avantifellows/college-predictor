@@ -6,6 +6,7 @@ import dynamic from "next/dynamic";
 import { useRouter } from "next/router";
 import { ChevronRight, Info, Search } from "lucide-react";
 import { matchesQuery, plainText } from "../utils/search";
+import { liveOptions } from "../utils/filterOptions";
 import useUrlParams from "../utils/useUrlParams";
 import BackLink from "../components/BackLink";
 import {
@@ -279,43 +280,88 @@ const Colleges = () => {
   const slugs = useMemo(() => (all.length ? slugMap(all) : {}), [all]);
   const hrefOf = (c) => `/colleges/${slugs[c.college_id]}`;
 
+  // The filter dropdowns offer only what can still match the other
+  // filters (utils/filterOptions): with Law picked, the tests Law colleges
+  // admit on (not NEET); with NEET picked, the streams NEET colleges
+  // teach; a state lists only the streams and tests found there. A current
+  // pick always stays listed, so it never vanishes.
+  const filters = {
+    state: { value: state, test: (c, v) => v === "All" || c.state === v },
+    exam: { value: exam, test: (c, v) => v === "All" || admitsOn(c, v) },
+    stream: {
+      value: stream,
+      test: (c, v) => v === "All" || streamsOf(c).includes(v),
+    },
+    type: {
+      value: type,
+      test: (c, v) =>
+        v === "public"
+          ? ["Public", "Government-aided"].includes(c.ownership)
+          : v === "private"
+          ? c.ownership === "Private"
+          : true,
+    },
+    career: {
+      value: career,
+      test: (c, v) =>
+        !v ||
+        c.programs.list.some((p) => p.career_id === v) ||
+        careerNamed.has(c.college_id),
+    },
+  };
+  // "All", then the values found (and the current pick, even one no
+  // college carries: a link in with ?exam=…), less those that match nothing
+  const live = (key, found, extra = []) => {
+    const pick = filters[key].value;
+    const values = Array.from(new Set(found.filter(Boolean)));
+    if (pick !== "All" && !extra.includes(pick) && !values.includes(pick))
+      values.push(pick);
+    return liveOptions(
+      all,
+      filters,
+      key,
+      ["All", ...values.sort(), ...extra].map((v) => ({ value: v }))
+    ).map((o) => o.value);
+  };
   const states = useMemo(
-    () => [
-      "All",
-      ...Array.from(new Set(all.map((c) => c.state).filter(Boolean))).sort(),
-    ],
-    [all]
+    () =>
+      live(
+        "state",
+        all.map((c) => c.state)
+      ),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [all, state, exam, stream, type, career, careerNamed]
   );
-  // The stream and entrance-test dropdowns offer only what can still
-  // match: with Law picked, the tests Law colleges admit on (not NEET);
-  // with NEET picked, the streams NEET colleges teach. The state narrows
-  // both. A current pick always stays listed, so it never vanishes.
-  const inState = (c) => state === "All" || c.state === state;
-  const streams = useMemo(() => {
-    const pool = all.filter(
-      (c) => inState(c) && (exam === "All" || admitsOn(c, exam))
-    );
-    const set = new Set(pool.flatMap((c) => streamsOf(c)));
-    if (stream !== "All") set.add(stream);
-    return ["All", ...Array.from(set).sort()];
+  const streams = useMemo(
+    () =>
+      live(
+        "stream",
+        all.flatMap((c) => streamsOf(c))
+      ),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [all, state, exam, stream]);
-
-  const exams = useMemo(() => {
-    const pool = all.filter(
-      (c) => inState(c) && (stream === "All" || streamsOf(c).includes(stream))
-    );
-    const set = new Set(pool.flatMap((c) => c.entrance_exams));
-    if (exam !== "All" && exam !== CLASS12) set.add(exam);
-    return [
-      "All",
-      ...Array.from(set).sort(),
-      ...(pool.some((c) => c.class12_merit) || exam === CLASS12
-        ? [CLASS12]
-        : []),
-    ];
+    [all, state, exam, stream, type, career, careerNamed]
+  );
+  const exams = useMemo(
+    () =>
+      live(
+        "exam",
+        all.flatMap((c) => c.entrance_exams),
+        all.some((c) => c.class12_merit) ? [CLASS12] : []
+      ),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [all, state, stream, exam]);
+    [all, state, exam, stream, type, career, careerNamed]
+  );
+  // public / private / all: one that would empty the list is left out
+  const types = useMemo(
+    () =>
+      liveOptions(all, filters, "type", [
+        { value: "public", label: "Public or govt-aided" },
+        { value: "private", label: "Private" },
+        { value: "all", label: "All colleges" },
+      ]),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [all, state, exam, stream, type, career, careerNamed]
+  );
 
   const filtered = useMemo(() => {
     // shared site-wide search: punctuation-blind, word by word, and aware
@@ -516,14 +562,9 @@ const Colleges = () => {
           {/* a 14-exam chip row was clutter — two dropdowns instead */}
           <div className="mt-3 grid gap-3 sm:grid-cols-3">
             <Dropdown
-              options={[
-                { value: "public", label: "Public or govt-aided" },
-                { value: "private", label: "Private" },
-                { value: "all", label: "All colleges" },
-              ]}
+              options={types}
               selectedValue={type}
               onChange={(o) => setType(o.value)}
-              isSearchable={false}
             />
             <Dropdown
               options={streams.map((x) => ({
@@ -532,7 +573,6 @@ const Colleges = () => {
               }))}
               selectedValue={stream}
               onChange={(o) => setStream(o.value)}
-              isSearchable={false}
             />
             <Dropdown
               options={exams.map((x) => ({

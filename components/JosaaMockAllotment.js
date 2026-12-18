@@ -784,7 +784,6 @@ const InfoStep = ({ profile, setProfile, onNext, valid }) => (
           selectedValue={profile.category || null}
           onChange={(o) => setProfile({ category: o.value })}
           placeholder="Select…"
-          isSearchable={false}
         />
       </Field>
 
@@ -794,7 +793,6 @@ const InfoStep = ({ profile, setProfile, onNext, valid }) => (
           selectedValue={profile.gender || null}
           onChange={(o) => setProfile({ gender: o.value })}
           placeholder="Select…"
-          isSearchable={false}
         />
       </Field>
 
@@ -824,7 +822,6 @@ const InfoStep = ({ profile, setProfile, onNext, valid }) => (
           options={toOptions(qualifiedField.options)}
           selectedValue={profile.qualifiedJeeAdv}
           onChange={(o) => setProfile({ qualifiedJeeAdv: o.value })}
-          isSearchable={false}
         />
       </Field>
 

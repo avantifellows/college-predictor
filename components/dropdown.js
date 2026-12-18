@@ -117,6 +117,14 @@ const denseStyles = {
   }),
 };
 
+// Typing, one rule for the whole site: a list of more than 7 choices is
+// searchable (type "bih" for Bihar); a short list (sort, Public/Private,
+// Yes/No, a category of five) is tap-only, so a phone doesn't pop its
+// keyboard over a list that already fits on screen. Counted on the options
+// passed in, so a filter narrowed to a few choices is tap-only too. Leave
+// isSearchable unset at call sites; it is there only for a real exception.
+const SEARCHABLE_OVER = 7;
+
 const Dropdown = ({
   options,
   onChange,
@@ -125,7 +133,7 @@ const Dropdown = ({
   className,
   isClearable = false,
   placeholder,
-  isSearchable = true,
+  isSearchable,
   // react-select keeps the chosen value painted behind the text you type, so a
   // long list reads as "All states" with a cursor blinking over it. Opt in to
   // hiding the value while the menu is open, so typing looks like typing.
@@ -144,13 +152,19 @@ const Dropdown = ({
   dense = false,
 }) => {
   const [isOpen, setIsOpen] = React.useState(false);
+  const searchable =
+    isSearchable ??
+    options.flatMap((option) => option.options || [option]).length >
+      SEARCHABLE_OVER;
+  // nothing to type into on a tap-only list
+  const hideValue = hideValueWhileSearching && searchable && isOpen;
   return (
     <Select
       options={options}
       onChange={onChange}
       isDisabled={isDisabled}
       isClearable={isClearable}
-      isSearchable={isSearchable}
+      isSearchable={searchable}
       styles={dense ? denseStyles : compact ? compactStyles : customStyles}
       isMulti={isMulti}
       closeMenuOnSelect={!isMulti}
@@ -163,10 +177,8 @@ const Dropdown = ({
         : {})}
       onMenuOpen={() => setIsOpen(true)}
       onMenuClose={() => setIsOpen(false)}
-      controlShouldRenderValue={!(hideValueWhileSearching && isOpen)}
-      placeholder={
-        hideValueWhileSearching && isOpen ? "Type to search…" : placeholder
-      }
+      controlShouldRenderValue={!hideValue}
+      placeholder={hideValue ? "Type to search…" : placeholder}
       value={
         isMulti
           ? options.filter((option) =>

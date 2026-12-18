@@ -26,6 +26,7 @@ import {
 } from "../utils/choiceScore";
 import { collegeFilterOption, shortCollegeName } from "../utils/collegeSearch";
 import { dataSourceLine } from "../utils/dataSource";
+import { liveOptions } from "../utils/filterOptions";
 import Dropdown from "./dropdown";
 import { fmtSalary } from "./collegeShared";
 
@@ -1547,6 +1548,67 @@ const PredictedCollegesTable = ({
     branchParents,
   ]);
 
+  // Each of those dropdowns offers only what can still match the other two
+  // and the exam tab (utils/filterOptions): Rajasthan lists Rajasthan's
+  // colleges and their branches; the IITs tab, IITs. A current pick stays.
+  const tableFilters = {
+    college: {
+      value: pickCollege,
+      test: (r, v) => !v || r["Institute"] === v,
+    },
+    branch: {
+      value: pickBranch,
+      test: (r, v) =>
+        !v || branchParents?.[r["Academic Program Name"]]?.id === v,
+    },
+    state: { value: pickState, test: (r, v) => !v || r["State"] === v },
+    group: {
+      value: showJosaaCollegeGroupToggle ? josaaCollegeGroup : "all",
+      test: (r, v) =>
+        v === "all" ||
+        getJeeExamType(r) === (v === "advanced" ? "JEE Advanced" : "JEE Main"),
+    },
+  };
+  const tableOptions = useMemo(
+    () =>
+      isCombinedJosaaExam
+        ? {
+            college: liveOptions(
+              fullData,
+              tableFilters,
+              "college",
+              collegeOptions
+            ),
+            branch: liveOptions(
+              fullData,
+              tableFilters,
+              "branch",
+              builderBranches.map((b) => ({ value: b.id, label: b.name }))
+            ),
+            state: liveOptions(
+              fullData,
+              tableFilters,
+              "state",
+              builderStates.map((st) => ({ value: st, label: st }))
+            ),
+          }
+        : { college: [], branch: [], state: [] },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [
+      isCombinedJosaaExam,
+      fullData,
+      collegeOptions,
+      builderBranches,
+      builderStates,
+      pickCollege,
+      pickBranch,
+      pickState,
+      josaaCollegeGroup,
+      showJosaaCollegeGroupToggle,
+      branchParents,
+    ]
+  );
+
   const examFilteredData = useMemo(() => {
     if (!showJosaaCollegeGroupToggle) return pickedData;
 
@@ -1901,7 +1963,7 @@ const PredictedCollegesTable = ({
   const renderTableDropdowns = () => (
     <>
       <Dropdown
-        options={collegeOptions}
+        options={tableOptions.college}
         selectedValue={pickCollege}
         onChange={(o) => setPickCollege(o?.value ?? null)}
         filterOption={collegeFilterOption}
@@ -1911,10 +1973,7 @@ const PredictedCollegesTable = ({
         hideValueWhileSearching
       />
       <Dropdown
-        options={builderBranches.map((b) => ({
-          value: b.id,
-          label: b.name,
-        }))}
+        options={tableOptions.branch}
         selectedValue={pickBranch}
         onChange={(o) => setPickBranch(o?.value ?? null)}
         placeholder="All branches"
@@ -1923,10 +1982,7 @@ const PredictedCollegesTable = ({
         hideValueWhileSearching
       />
       <Dropdown
-        options={builderStates.map((st) => ({
-          value: st,
-          label: st,
-        }))}
+        options={tableOptions.state}
         selectedValue={pickState}
         onChange={(o) => setPickState(o?.value ?? null)}
         placeholder="All states"
@@ -1950,7 +2006,6 @@ const PredictedCollegesTable = ({
         <Dropdown
           compact
           dense={dense}
-          isSearchable={false}
           options={[
             { value: "default", label: "Default" },
             { value: "custom", label: "Custom" },
@@ -2710,7 +2765,6 @@ const PredictedCollegesTable = ({
                 <Dropdown
                   compact
                   dense
-                  isSearchable={false}
                   options={[25, 50, 100, "all"].map((n) => ({
                     value: String(n),
                     label: String(n),
@@ -2736,7 +2790,6 @@ const PredictedCollegesTable = ({
                 <div className="w-[84px]">
                   <Dropdown
                     compact
-                    isSearchable={false}
                     options={[25, 50, 100, "all"].map((n) => ({
                       value: String(n),
                       label: String(n),

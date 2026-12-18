@@ -16,6 +16,7 @@ import {
   isAllIndia,
   loadExams,
 } from "../components/examShared";
+import { liveOptions } from "../utils/filterOptions";
 import { rememberList, rememberTyped, wasTyped } from "../utils/listReturn";
 import { markForward } from "../utils/navHistory";
 import { matchesQuery, plainText } from "../utils/search";
@@ -296,9 +297,56 @@ export default function Exams() {
       .catch(() => setError("Could not load the exam list right now."));
   }, []);
 
-  const streams = useMemo(
-    () => ["All", ...Array.from(new Set(all.flatMap((e) => e.streams))).sort()],
-    [all]
+  // The stream, run-by and qualification dropdowns offer only what can
+  // still match the other filters (utils/filterOptions): Psychology lists
+  // Private only, Class 10 pass the streams with an exam after Class 10.
+  // A current pick always stays listed.
+  const filters = {
+    stream: {
+      value: stream,
+      test: (e, v) => v === "All" || e.streams.includes(v),
+    },
+    runby: { value: runby, test: (e, v) => v === "All" || e.run_by === v },
+    // open at that stage or below
+    stage: {
+      value: stage,
+      test: (e, v) =>
+        v === "All" || STAGES.indexOf(e.stage) <= STAGES.indexOf(v),
+    },
+    career: {
+      value: careerExams,
+      test: (e, v) => !v || v.has(e.exam_id),
+    },
+  };
+  const streamOptions = useMemo(
+    () =>
+      liveOptions(all, filters, "stream", [
+        { value: "All", label: "All streams" },
+        ...Array.from(new Set(all.flatMap((e) => e.streams)))
+          .sort()
+          .map((s) => ({ value: s, label: s })),
+      ]),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [all, stream, runby, stage, careerExams]
+  );
+  const runbyOptions = useMemo(
+    () =>
+      liveOptions(all, filters, "runby", [
+        { value: "All", label: "Public & private" },
+        { value: "Public", label: "Public only" },
+        { value: "Private", label: "Private only" },
+      ]),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [all, stream, runby, stage, careerExams]
+  );
+  const stageOptions = useMemo(
+    () =>
+      liveOptions(all, filters, "stage", [
+        { value: "All", label: "Any qualification" },
+        ...STAGES.map((v) => ({ value: v, label: STAGE_PASSED[v] })),
+      ]),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [all, stream, runby, stage, careerExams]
   );
 
   const filtered = useMemo(() => {
@@ -508,10 +556,7 @@ export default function Exams() {
             </div>
             <div>
               <Dropdown
-                options={streams.map((s) => ({
-                  value: s,
-                  label: s === "All" ? "All streams" : s,
-                }))}
+                options={streamOptions}
                 selectedValue={stream}
                 onChange={(o) => setStream(o.value)}
                 className="w-full"
@@ -533,11 +578,7 @@ export default function Exams() {
             </div>
             <div>
               <Dropdown
-                options={[
-                  { value: "All", label: "Public & private" },
-                  { value: "Public", label: "Public only" },
-                  { value: "Private", label: "Private only" },
-                ]}
+                options={runbyOptions}
                 selectedValue={runby}
                 onChange={(o) => setRunby(o.value)}
                 className="w-full"
@@ -545,10 +586,7 @@ export default function Exams() {
             </div>
             <div>
               <Dropdown
-                options={[
-                  { value: "All", label: "Any qualification" },
-                  ...STAGES.map((v) => ({ value: v, label: STAGE_PASSED[v] })),
-                ]}
+                options={stageOptions}
                 selectedValue={stage}
                 onChange={(o) => setParam("stage", o.value)}
                 className="w-full"
