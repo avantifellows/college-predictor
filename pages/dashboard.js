@@ -109,7 +109,7 @@ export default function DashboardPage() {
   return (
     <>
       <Head>
-        <title>Futures dashboard</title>
+        <title>futures · staff dashboard</title>
         <meta name="robots" content="noindex, nofollow" />
       </Head>
       <div className="min-h-screen bg-[#fffdfa] text-[#2f2320]">
@@ -139,8 +139,8 @@ function Gate({ state, authError }) {
   if (state.status === "signed-out")
     return (
       <div className={card}>
-        <Logo />
-        <h1 className="mt-5 text-2xl font-extrabold">Futures dashboard</h1>
+        <Logo center />
+        <h1 className="mt-6 text-2xl font-extrabold">Staff dashboard</h1>
         <p className="mt-2 text-[#5b4a45]">
           How students are using Futures, for the Avanti team.
         </p>
@@ -157,8 +157,8 @@ function Gate({ state, authError }) {
   if (state.status === "not-on-list")
     return (
       <div className={card}>
-        <Logo />
-        <h1 className="mt-5 text-xl font-extrabold">Not on the list yet</h1>
+        <Logo center />
+        <h1 className="mt-6 text-xl font-extrabold">Not on the list yet</h1>
         <p className="mt-2 text-[#5b4a45]">
           {state.email} can't open the dashboard. Ask Surya to add you.
         </p>
@@ -182,13 +182,20 @@ function Gate({ state, authError }) {
   );
 }
 
-function Logo() {
+// the site's own brand, as in components/navbar.js: Avanti logo | futures
+function Logo({ center = false }) {
   return (
     <div
-      aria-hidden
-      className="mx-auto flex h-10 w-10 items-center justify-center rounded-xl bg-[#B52326] text-lg font-black text-white"
+      className={`flex items-center gap-3 ${center ? "justify-center" : ""}`}
     >
-      F
+      <img
+        src="https://cdn.avantifellows.org/af_logos/avanti_logo_black_text.webp"
+        alt="Avanti Fellows"
+        className="h-8 w-28 object-contain md:h-9 md:w-32"
+      />
+      <span className="border-l border-[#eaded8] pl-3 text-xl font-black text-[#2f2320]">
+        futures
+      </span>
     </div>
   );
 }
@@ -378,11 +385,11 @@ function Dashboard({ data }) {
     <>
       <header className="border-b border-[#eaded8] bg-white">
         <div className="mx-auto flex max-w-[1240px] flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-5">
-          <div className="flex items-center gap-2.5">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
             <Logo />
             <div>
-              <div className="text-[17px] font-extrabold leading-tight">
-                Futures dashboard
+              <div className="text-[15px] font-bold leading-tight text-[#8f2e31]">
+                Staff dashboard
               </div>
               <div className="text-[12.5px] text-[#6d5550]">
                 Updated every hour · as of{" "}
