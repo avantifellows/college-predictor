@@ -2379,14 +2379,31 @@
   "year_established": 2008,
   "website": "www.nludelhi.ac.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "AILET"
+  ],
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 1,
+   "degrees": [
+    "B.A. LL.B. (Hons.)"
+   ],
+   "list": [
+    {
+     "branch": "B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "AILET",
+     "admission_note": "45% in Class 12 (42% OBC, 40% SC/ST); students in Class 12 can apply. 110 seats on AILET merit (AILET 2027 admission notice)",
+     "admission_source": "https://nationallawuniversitydelhi.in/notification/Admision%20Notice_AILET%202027.pdf",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -2449,7 +2466,7 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
@@ -15043,14 +15060,67 @@
   "year_established": 1977,
   "website": "www.symlaw.ac.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "SLAT"
+  ],
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 4,
+   "degrees": [
+    "B.A. LL.B. (Hons.)",
+    "B.B.A. LL.B. (Hons.)",
+    "B.Com. LL.B. (Hons.)",
+    "LL.B."
+   ],
+   "list": [
+    {
+     "branch": "B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "SLAT",
+     "admission_note": "45% in Class 12 (40% SC/ST); students in Class 12 can apply. Merit: SLAT 70 marks + personal interaction 30",
+     "admission_source": "https://www.slat-test.org/docs/SLAT%202027%20bulletin.pdf",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "B.B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "SLAT",
+     "admission_note": "45% in Class 12 (40% SC/ST); students in Class 12 can apply. Merit: SLAT 70 marks + personal interaction 30",
+     "admission_source": "https://www.slat-test.org/docs/SLAT%202027%20bulletin.pdf",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "B.Com. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.Com. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "SLAT",
+     "admission_note": "45% in Class 12 (40% SC/ST); students in Class 12 can apply. Merit: SLAT 70 marks + personal interaction 30",
+     "admission_source": "https://www.slat-test.org/docs/SLAT%202027%20bulletin.pdf",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "LL.B.",
+     "years": 3,
+     "degree": "LL.B.",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "Symbiosis AIAT, after a bachelor's degree",
+     "admission_note": "A bachelor's degree with 45% (40% SC/ST), then the Symbiosis All India Admission Test and a personal interaction. 60 seats",
+     "admission_source": "https://www.symlaw.ac.in/three-year-process.php",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -15113,7 +15183,7 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
@@ -19806,14 +19876,67 @@
   "year_established": 1971,
   "website": "www.cusat.ac.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "CUSAT CAT"
+  ],
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 4,
+   "degrees": [
+    "B.B.A. LL.B. (Hons.)",
+    "B.Com. LL.B. (Hons.)",
+    "B.Sc. LL.B. (Hons.)",
+    "LL.B."
+   ],
+   "list": [
+    {
+     "branch": "B.B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "CUSAT CAT",
+     "admission_note": "60% in Class 12 for the science stream, 55% for commerce, arts or humanities; SC/ST and SEBC 50% (CAT 2026 prospectus)",
+     "admission_source": "https://admissions.cusat.ac.in/Prospectus/Prospectus2026.pdf",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "B.Com. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.Com. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "CUSAT CAT",
+     "admission_note": "60% in Class 12 for the science stream, 55% for commerce, arts or humanities; SC/ST and SEBC 50% (CAT 2026 prospectus)",
+     "admission_source": "https://admissions.cusat.ac.in/Prospectus/Prospectus2026.pdf",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "B.Sc. LL.B. (Hons.) (Computer Science)",
+     "years": 5,
+     "degree": "B.Sc. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "CUSAT CAT",
+     "admission_note": "65% in Class 12 (General), with 50% in Maths or Computer Science. Run by CUSAT's ICREP centre (CAT 2026 prospectus)",
+     "admission_source": "https://admissions.cusat.ac.in/Prospectus/Prospectus2026.pdf",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "LL.B. (3-year, evening)",
+     "years": 3,
+     "degree": "LL.B.",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "CUSAT Department Aptitude Test, after a bachelor's degree",
+     "admission_note": "A bachelor's degree with 50% (5% lower for SC, ST and SEBC). Classes 2-7 pm; 30 seats (2026 notification)",
+     "admission_source": "https://admissions.cusat.ac.in/files/1794046811.pdf",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -19851,10 +19974,13 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
+  },
+  "exam_sources": {
+   "CUSAT CAT": "https://admissions.cusat.ac.in/Prospectus/Prospectus2026.pdf"
   }
  },
  {
@@ -22199,14 +22325,42 @@
   "year_established": 1945,
   "website": "www.andhrauniversity.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "AP LAWCET"
+  ],
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 2,
+   "degrees": [
+    "LL.B."
+   ],
+   "list": [
+    {
+     "branch": "LL.B. (5-year, integrated)",
+     "years": 5,
+     "degree": "LL.B.",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "AP LAWCET",
+     "admission_note": "45% in Class 12 (42% BC, 40% SC/ST); Andhra Pradesh local / non-local rules apply (AP LAWCET 2026)",
+     "admission_source": "https://cets.apsche.ap.gov.in/LAWCET/PDF/APLAWCET2026_IntructionsBooklet_V2.pdf",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "LL.B. (3-year)",
+     "years": 3,
+     "degree": "LL.B.",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "AP LAWCET, after a bachelor's degree",
+     "admission_note": "A bachelor's degree with 45% (42% BC, 40% SC/ST) (AP LAWCET 2026)",
+     "admission_source": "https://cets.apsche.ap.gov.in/LAWCET/PDF/APLAWCET2026_IntructionsBooklet_V2.pdf",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -22259,10 +22413,13 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
+  },
+  "exam_sources": {
+   "AP LAWCET": "https://cets.apsche.ap.gov.in/LAWCET/PDF/APLAWCET2026_IntructionsBooklet_V2.pdf"
   }
  },
  {
@@ -31906,13 +32063,28 @@
   "website": "www.sgclaw.in",
   "university": null,
   "entrance_exams": [],
-  "counselling": null,
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 1,
+   "degrees": [
+    "B.A. LL.B. (Hons.)"
+   ],
+   "list": [
+    {
+     "branch": "B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "Class 12 marks + interview",
+     "admission_note": "45% in Class 12 (40% SC/ST), with English; age 20 or under (22 for SC, ST, OBC). 60 seats, about 95% taken by Sikkimese students (prospectus 2026-27)",
+     "admission_source": "https://emmishe.sikkim.gov.in/Uploads/OAS/CollegeProspectus/ES26A0000003_2026_Prospectus.pdf",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -31955,11 +32127,12 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2022",
    "placement": "NIRF 2022 (AY 2020-21)",
    "accreditation": null
-  }
+  },
+  "class12_merit": true
  },
  {
   "college_id": "U-0179",
@@ -32806,14 +32979,31 @@
   "year_established": 1867,
   "website": "www.lkouniv.ac.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "CLAT"
+  ],
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 1,
+   "degrees": [
+    "LL.B."
+   ],
+   "list": [
+    {
+     "branch": "LL.B. (Integrated Five Years)",
+     "years": 5,
+     "degree": "LL.B.",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "CLAT",
+     "admission_note": "45% in Class 12 (42% OBC, 40% SC/ST) and at least 60 of 120 in CLAT (54 for OBC, SC, ST, PwBD); seats left over go through LU's own UGET. 330 seats (UG brochure 2026-27)",
+     "admission_source": "https://www.lkouniv.ac.in/site/writereaddata/siteContent/202604171716267662UG-Admission-Information-Brochure_LU_2026-2027_compressed.pdf",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -32856,7 +33046,7 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
@@ -34357,14 +34547,55 @@
   "year_established": 1995,
   "website": "http://www.ifheindia.org",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "ILSAT"
+  ],
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 3,
+   "degrees": [
+    "B.A. LL.B. (Hons.)",
+    "B.A.J. LL.B. (Hons.) (Journalism and Law)",
+    "B.B.A. LL.B. (Hons.)"
+   ],
+   "list": [
+    {
+     "branch": "B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "ILSAT (ICFAI Law School Admission Test)",
+     "admission_note": "50% in Class 12, any stream, in one attempt, in English medium (ILSAT 2027)",
+     "admission_source": "https://www.ifheindia.org/icfai-law-school-hyderabad/law/ugprograms/ba-llb-hons",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "B.B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "ILSAT (ICFAI Law School Admission Test)",
+     "admission_note": "50% in Class 12, any stream, in one attempt, in English medium (ILSAT 2027)",
+     "admission_source": "https://www.ifheindia.org/icfai-law-school-hyderabad/law/ugprograms/bba-llb-hons",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "B.A.J. LL.B. (Hons.) (Journalism and Law)",
+     "years": 5,
+     "degree": "B.A.J. LL.B. (Hons.) (Journalism and Law)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "ILSAT (ICFAI Law School Admission Test)",
+     "admission_note": "50% in Class 12, any stream, in one attempt, in English medium (ILSAT 2027)",
+     "admission_source": "https://www.ifheindia.org/icfai-law-school-hyderabad/law/ugprograms/baj-llb-hons",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -34412,10 +34643,13 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
+  },
+  "exam_sources": {
+   "ILSAT": "https://www.ifheindia.org/icfai-law-school-hyderabad/law/ugprograms/ba-llb-hons"
   }
  },
  {
@@ -38653,7 +38887,10 @@
    "ranking": "NIRF 2024",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "ug_route": false,
+  "ug_route_note": "No programme here you can join after Class 12. The Indian Law Institute teaches Ph.D., a one-year LL.M. (after a law degree), postgraduate diplomas and online certificate courses.",
+  "ug_route_source": "https://ili.ac.in/image/banner_top/999330445Prospectus%202026-2027_revised.pdf"
  },
  {
   "college_id": "C-7251",
@@ -40190,13 +40427,52 @@
   "website": "www.galgotiasuniversity.edu.in",
   "university": null,
   "entrance_exams": [],
-  "counselling": null,
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 3,
+   "degrees": [
+    "B.A. LL.B. (Hons.)",
+    "B.B.A. LL.B. (Hons.)",
+    "LL.B. (Hons.)"
+   ],
+   "list": [
+    {
+     "branch": "B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "Class 12 marks (merit)",
+     "admission_note": "55% in Class 12. A CLAT, AILET, CUET or SAT score gets preference in the merit list",
+     "admission_source": "https://www.galgotiasuniversity.edu.in/p/program/under-graduate/department-of-law/five-year-integrated-ba-llb-hons",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "B.B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "Class 12 marks (merit)",
+     "admission_note": "50% in Class 12. A CLAT, AILET, CUET or SAT score gets preference in the merit list",
+     "admission_source": "https://www.galgotiasuniversity.edu.in/p/program/under-graduate/department-of-law/five-year-integrated-bba-llb-hons",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "LL.B. (Hons.)",
+     "years": 3,
+     "degree": "LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "Degree marks (merit), after a bachelor's degree",
+     "admission_note": "A bachelor's degree with 50% (45% with a CUET, CLAT or AILET score)",
+     "admission_source": "https://www.galgotiasuniversity.edu.in/p/program/under-graduate/department-of-law/bachelor-of-laws-llbhons",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -40234,11 +40510,12 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
-  }
+  },
+  "class12_merit": true
  },
  {
   "college_id": "U-0099",
@@ -40604,14 +40881,43 @@
   "year_established": 1999,
   "website": "www.ail.ac.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "AIL-LET"
+  ],
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 2,
+   "degrees": [
+    "B.A. LL.B.",
+    "B.Com. LL.B."
+   ],
+   "list": [
+    {
+     "branch": "B.A. LL.B.",
+     "years": 5,
+     "degree": "B.A. LL.B.",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "AIL-LET",
+     "admission_note": "45% in Class 12. Mostly for wards of Army, Navy and Air Force personnel: 90 of 96 seats; 6 open to all (All India General)",
+     "admission_source": "https://www.ail.ac.in/admission-process.php",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "B.Com. LL.B.",
+     "years": 5,
+     "degree": "B.Com. LL.B.",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "AIL-LET",
+     "admission_note": "Mostly for wards of Army personnel: 45 of 48 seats; 3 open to all (All India General)",
+     "admission_source": "https://www.ail.ac.in/bcom-llb-admission-process.php",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -40669,7 +40975,7 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
@@ -41958,14 +42264,44 @@
   "year_established": 1980,
   "website": "https://www.gitam.edu",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "GITAM GAT",
+   "CLAT"
+  ],
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 2,
+   "degrees": [
+    "B.A. LL.B. (Hons.)",
+    "B.B.A. LL.B. (Hons.)"
+   ],
+   "list": [
+    {
+     "branch": "B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "GITAM GAT (CLAT or LSAT-India scores also considered)",
+     "admission_note": "45% in Class 12, any stream (42% OBC, 40% SC/ST and PwD; GITAM's 2026-27 regulations)",
+     "admission_source": "https://www.gitam.edu/sites/default/files/syllabus/BA.LLB-HONS-Syllabus-%20AY%2026-27_Final_11-08-26.pdf",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "B.B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "GITAM GAT (CLAT or LSAT-India scores also considered)",
+     "admission_note": "45% in Class 12, any stream, and a GAT qualification",
+     "admission_source": "https://www.gitam.edu/visakhapatnam/law/course/bba-llb-hons",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -42008,10 +42344,13 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
+  },
+  "exam_sources": {
+   "GITAM GAT": "https://www.gitam.edu/sites/default/files/syllabus/BA.LLB-HONS-Syllabus-%20AY%2026-27_Final_11-08-26.pdf"
   }
  },
  {
@@ -43045,13 +43384,52 @@
   "website": "www.amity.edu/gurgaon",
   "university": null,
   "entrance_exams": [],
-  "counselling": null,
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 3,
+   "degrees": [
+    "B.A. LL.B. (Hons.)",
+    "B.B.A. LL.B. (Hons.)",
+    "B.Com. LL.B. (Hons.)"
+   ],
+   "list": [
+    {
+     "branch": "B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "Amity's own application (Class 12 marks)",
+     "admission_note": "50% in Class 12. Apply online with Class 12 marks; no entrance test named for the Gurugram campus",
+     "admission_source": "https://www.amity.edu/gurugram/ba-llb-hons",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "B.B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "Amity's own application (Class 12 marks)",
+     "admission_note": "55% in Class 12. Apply online with Class 12 marks; no entrance test named for the Gurugram campus",
+     "admission_source": "https://www.amity.edu/gurugram/bba-llb-hons",
+     "career_id": "law-llb"
+    },
+    {
+     "branch": "B.Com. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.Com. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "Amity's own application (Class 12 marks)",
+     "admission_note": "55% in Class 12. Apply online with Class 12 marks; no entrance test named for the Gurugram campus",
+     "admission_source": "https://www.amity.edu/gurugram/bcom-llb-hons",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -43104,11 +43482,12 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
-  }
+  },
+  "class12_merit": true
  },
  {
   "college_id": "clat:damodaram sanjivayya national law university visakhapatnam",
@@ -44390,14 +44769,31 @@
   "year_established": 2009,
   "website": "www.cup.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "CUET (UG)"
+  ],
+  "counselling": "Law admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 1,
+   "degrees": [
+    "B.A. LL.B. (Hons.)"
+   ],
+   "list": [
+    {
+     "branch": "B.A. LL.B. (Hons.)",
+     "years": 5,
+     "degree": "B.A. LL.B. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "CUET (UG)",
+     "admission_note": "45% in Class 12, any stream; CUET papers: English and General Aptitude. 60 seats (UG prospectus 2026-27)",
+     "admission_source": "https://www.cup.edu.in/sites/default/files/Admissions_2026-27/UG%20Prospectus%202026-27%20Approved_Final.pdf",
+     "career_id": "law-llb"
+    }
+   ],
+   "source": "The college's own admission pages (law programmes only)",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: these colleges admit on their own or a state test."
   },
   "nirf": {
    "category": "Law",
@@ -44423,7 +44819,7 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages (law)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
@@ -136871,7 +137267,7 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 159,
      "indicative_opening_rank": null,
-     "career_id": "design"
+     "career_id": "cinematography-and-film-editing"
     },
     {
      "branch": "SOUND RECORDING AND SOUND DESIGN",
@@ -136879,7 +137275,7 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 1283708,
      "indicative_opening_rank": null,
-     "career_id": "design"
+     "career_id": "cinematography-and-film-editing"
     },
     {
      "branch": "Cinematography",
@@ -136887,7 +137283,7 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 1455763,
      "indicative_opening_rank": null,
-     "career_id": "design"
+     "career_id": "cinematography-and-film-editing"
     }
    ],
    "source": "OJEE 2025",

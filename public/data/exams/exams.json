@@ -587,7 +587,7 @@
     "slug": "law-llb"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=AIL-LET",
   "applicants": null,
   "vacancies": null
  },
@@ -665,7 +665,7 @@
     "slug": "law-llb"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=AILET",
   "applicants": null,
   "vacancies": null
  },
@@ -13593,7 +13593,7 @@
     "slug": "law-llb"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=SLAT",
   "applicants": null,
   "vacancies": null
  },

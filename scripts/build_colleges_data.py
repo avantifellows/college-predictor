@@ -3091,6 +3091,85 @@ STATE_CANON = {
 }
 
 
+# ── law programmes on NIRF-Law cards no counselling we carry covers ─────────
+# NIRF Law ranks colleges that admit on their own test (AILET, SLAT, AIL-LET),
+# a state test (AP LAWCET) or CUET, none of which is a spine here, so
+# add_nirf_only_cards gives them a card with no programme and no exam. Their
+# after-Class-12 law programmes come from a hand-kept file, one row per
+# programme with the college's own admission page or prospectus as its
+# source. Law only: on a multi-discipline university (CUSAT, Lucknow, GITAM)
+# the card exists because of NIRF Law, and the rest of its catalogue is not
+# curated here. Versioned like the other hand-kept CSVs
+# (scripts/data_versions.py).
+LAW_PROGRAMMES = Path(__file__).resolve().parent.parent / "data-sources" / "law_programmes.csv"
+LAW_CAREER = "law-llb"
+# NIRF-Law cards with no programme a Class 12 student can join, with the
+# institute's own course list as the source
+LAW_NO_UG_ROUTE = {
+    "U-0103": ("No programme here you can join after Class 12. The Indian Law Institute "
+               "teaches Ph.D., a one-year LL.M. (after a law degree), postgraduate diplomas "
+               "and online certificate courses.",
+               "https://ili.ac.in/image/banner_top/999330445Prospectus%202026-2027_revised.pdf"),
+}
+
+
+def add_law_programmes(rows):
+    """Attach data-sources/law_programmes.csv to its cards by college_id.
+    A card a spine already gives programmes or exams to is an error: that
+    spine is the source now, so the rows here should go."""
+    import csv
+    careers = {c["career_id"] for c in json.load(open("public/data/careers/careers.json"))}
+    assert LAW_CAREER in careers, f"no career {LAW_CAREER}"
+    # the tests with an Exams-tab card (its acronym is the chip CollegeView
+    # links); a chip with none opens the college's admission source instead
+    carded = {e["acronym"] for e in json.load(open("public/data/exams/exams.json"))}
+    by_id = {r["college_id"]: r for r in rows}
+    with open(LAW_PROGRAMMES, newline="", encoding="utf-8") as fh:
+        recs = list(csv.DictReader(fh))
+    groups = {}
+    for x in recs:
+        groups.setdefault(x["college_id"], []).append(x)
+    for cid, g in groups.items():
+        card = by_id.get(cid)
+        assert card is not None, f"{LAW_PROGRAMMES.name}: no card {cid} ({g[0]['college_name']})"
+        assert not card["programs"]["list"] and not card["entrance_exams"], \
+            f"{cid} has programmes from {card['data_sources'].get('programs')}: drop its law_programmes rows"
+        lst, exams, own = [], [], {}
+        for x in g:
+            assert x["admission_source"].startswith("https://"), (cid, x["branch"])
+            lst.append({"branch": x["branch"], "years": int(x["years"]), "degree": x["degree"],
+                        "indicative_closing_rank": None, "indicative_opening_rank": None,
+                        "admission": x["admission"], "admission_note": x["admission_note"] or None,
+                        "admission_source": x["admission_source"], "career_id": LAW_CAREER})
+            for e in (s.strip() for s in x["exams"].split(";")):
+                if e and e not in exams:
+                    exams.append(e)
+                if e and e not in carded:
+                    own.setdefault(e, x["admission_source"])
+        card["programs"] = {
+            "count": len(lst), "degrees": sorted({p["degree"] for p in lst}), "list": lst,
+            "source": "The college's own admission pages (law programmes only)",
+            "branch_label": "Programme",
+            "rank_note": "No closing ranks: these colleges admit on their own or a state test.",
+        }
+        card["entrance_exams"] = exams
+        if own:
+            card["exam_sources"] = own
+        if any(x["class12_merit"] == "yes" for x in g):
+            card["class12_merit"] = True
+        # no predictor runs these admissions (CollegeView hides its link)
+        card["counselling"] = "Law admissions"
+        card["data_sources"]["programs"] = "College admission pages (law)"
+    for cid, (note, url) in LAW_NO_UG_ROUTE.items():
+        card = by_id.get(cid)
+        assert card is not None and not card["programs"]["list"], cid
+        card["ug_route"] = False
+        card["ug_route_note"] = note
+        card["ug_route_source"] = url
+    print(f"  law programmes: {len(recs)} on {len(groups)} NIRF-Law cards, "
+          f"{len(LAW_NO_UG_ROUTE)} card(s) with none after Class 12")
+
+
 def main():
     careers_by_branch = career_lookup()
     careers_by_branch_mhtcet = career_lookup("MHT-CET")
@@ -4659,6 +4738,7 @@ def main():
     warn_shared_aishe(rows)
     drop_old_nirf_ranks(rows)
     keep_former_ids(rows)
+    add_law_programmes(rows)
     # the IIMs after every matching pass: pinned cards no other card shares
     # a source with, so no pass may merge or re-pin them
     have = {r["college_id"] for r in rows}

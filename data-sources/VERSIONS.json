@@ -143,6 +143,19 @@
       "sha256": "efaa9d6f90115b3d2c6b0f38273c648083ab5b225dad9b2699a7b8ac2c231ec1",
       "sheet_synced_version": null,
       "blob": "e279ff1dbc6fac8d1f50035e9e5e5f5ae1b521ff"
+    },
+    "data-sources/law_programmes.csv": {
+      "key": [
+        "college_id",
+        "branch"
+      ],
+      "sheet": null,
+      "version": 1,
+      "updated": "2026-12-18",
+      "rows": 27,
+      "sha256": "fc2ccd53a74920c547fe5e4ee7a5f77380cfea082183994f409a711b170edcf1",
+      "sheet_synced_version": null,
+      "blob": "cea837bda93b0815f24fc00ee523cb1939ffea16"
     }
   }
 }

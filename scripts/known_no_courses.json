@@ -65,24 +65,9 @@
   "nirf": "Dental #6"
  },
  {
-  "id": "C-19328",
-  "name": "Symbiosis Law School, Pune",
-  "nirf": "Law #7"
- },
- {
   "id": "C-20653",
   "name": "Kristu Jayanti College",
   "nirf": "College #34"
- },
- {
-  "id": "C-22215",
-  "name": "Army Institute of Law",
-  "nirf": "Law #37"
- },
- {
-  "id": "C-23907",
-  "name": "Dr. B. R. Ambedkar College of Law",
-  "nirf": "Law #16"
  },
  {
   "id": "C-24504",
@@ -315,11 +300,6 @@
   "nirf": "Dental #23"
  },
  {
-  "id": "C-6601",
-  "name": "Sikkim Government Law College, Burtuk",
-  "nirf": "Law #28"
- },
- {
   "id": "C-7240",
   "name": "Manipal College of Dental Sciences, Mangalore, Dakshina Kannada",
   "nirf": "Dental #11"
@@ -358,16 +338,6 @@
   "id": "U-0006",
   "name": "Andhra University, Visakhapatnam",
   "nirf": "University #23"
- },
- {
-  "id": "U-0011",
-  "name": "Gandhi Institute of Technology And Management (GITAM)",
-  "nirf": "Law #38"
- },
- {
-  "id": "U-0012",
-  "name": "ICFAI Foundation for Higher Education, Hyderabad",
-  "nirf": "Law #31"
  },
  {
   "id": "U-0014",
@@ -420,11 +390,6 @@
   "nirf": "Pharmacy #1"
  },
  {
-  "id": "U-0111",
-  "name": "National Law University",
-  "nirf": "Law #2"
- },
- {
   "id": "U-0143",
   "name": "Maharaja Sayajirao University of Baroda",
   "nirf": "Pharmacy #46"
@@ -433,11 +398,6 @@
   "id": "U-0146",
   "name": "Nirma University",
   "nirf": "Architecture and Planning #29"
- },
- {
-  "id": "U-0155",
-  "name": "Amity University Haryana, Gurgaon",
-  "nirf": "Law #39"
  },
  {
   "id": "U-0162",
@@ -493,11 +453,6 @@
   "id": "U-0251",
   "name": "Calicut University, Thenhipalem, Malapuram",
   "nirf": "State Public Universities #38"
- },
- {
-  "id": "U-0253",
-  "name": "Cochin University of Science and Technology",
-  "nirf": "Law #13"
  },
  {
   "id": "U-0260",
@@ -563,11 +518,6 @@
   "id": "U-0366",
   "name": "Utkal University",
   "nirf": "State Public Universities #48"
- },
- {
-  "id": "U-0372",
-  "name": "Central University of Punjab",
-  "nirf": "Law #40"
  },
  {
   "id": "U-0373",
@@ -690,11 +640,6 @@
   "nirf": "Pharmacy #40"
  },
  {
-  "id": "U-0524",
-  "name": "University of Lucknow",
-  "nirf": "Law #29"
- },
- {
   "id": "U-0564",
   "name": "UPES",
   "nirf": "Engineering #43"
@@ -703,11 +648,6 @@
   "id": "U-0569",
   "name": "The University of Burdwan",
   "nirf": "State Public Universities #36"
- },
- {
-  "id": "U-0643",
-  "name": "Galgotias University",
-  "nirf": "Law #36"
  },
  {
   "id": "U-0747",
