@@ -3075,6 +3075,22 @@ def build_iim_rows(client):
     return out
 
 
+# the Colleges tab's state names (see the end of main)
+STATE_CANON = {
+    "Uttrakhand": "Uttarakhand",
+    "Orissa": "Odisha",
+    "Pondicherry": "Puducherry",
+    "Jammu & Kashmir": "Jammu and Kashmir",
+    "Jammu And Kashmir": "Jammu and Kashmir",
+    # merged into one Union Territory in 2020
+    "Dadra and Nagar Haveli": "Dadra and Nagar Haveli and Daman and Diu",
+    "Daman & Diu": "Dadra and Nagar Haveli and Daman and Diu",
+    "Daman and Diu": "Dadra and Nagar Haveli and Daman and Diu",
+    "The Dadra and Nagar Haveli and Daman and Diu":
+        "Dadra and Nagar Haveli and Daman and Diu",
+}
+
+
 def main():
     careers_by_branch = career_lookup()
     careers_by_branch_mhtcet = career_lookup("MHT-CET")
@@ -4688,6 +4704,12 @@ def main():
             return [_nan_to_none(x) for x in v]
         return v
     rows = _nan_to_none(rows)
+    # one spelling per state: the sources disagree ("Uttrakhand", "Orissa",
+    # "Jammu & Kashmir", the pre-2020 Dadra / Daman UTs), and the Colleges
+    # tab's state filter listed each spelling as its own state
+    for r in rows:
+        if r.get("state") in STATE_CANON:
+            r["state"] = STATE_CANON[r["state"]]
     OUT.write_text(json.dumps(rows, indent=1, allow_nan=False))
     print(f"\nWrote {OUT}")
 
