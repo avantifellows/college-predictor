@@ -63,9 +63,14 @@ const EXAM_CHIP_HREF = {
   // each IIM's own test has its own card
   "IIMB UG Admissions Test": "/exams/iimb-ug-admissions-test",
   "IIMK BMS Aptitude Test": "/exams/iimk-bms-aptitude-test",
+  // law colleges' tests (NIRF-Law cards, data-sources/law_programmes.csv)
+  AILET: "/exams/ailet",
+  SLAT: "/exams/slat",
+  "AIL-LET": "/exams/ail-let",
 };
-// cards no College Predictor covers (the IIMs admit on their own)
-const NO_PREDICTOR = new Set(["IIM admissions"]);
+// cards no College Predictor covers (the IIMs and these law colleges admit
+// on their own or a state test)
+const NO_PREDICTOR = new Set(["IIM admissions", "Law admissions"]);
 
 // What a college page shows (pages/colleges/[slug].js loads the data):
 // who it is, a row of fact cards, then exams, programmes, placements,
@@ -243,17 +248,32 @@ export default function CollegeView({ c, back = "/colleges", backSlot }) {
         {c.entrance_exams?.length ? (
           <Section title="Entrance exams">
             <div className="flex flex-wrap gap-2">
-              {c.entrance_exams.map((e) => (
-                <Link
-                  key={e}
-                  href={
-                    EXAM_CHIP_HREF[e] || `/exams?q=${encodeURIComponent(e)}`
-                  }
-                  className="rounded-full border border-[#e3d1cb] bg-[#fffdfa] px-3 py-1 text-sm font-semibold text-[#5b3a34] transition hover:border-[#8f2e31] hover:text-[#8f2e31]"
-                >
-                  {e}
-                </Link>
-              ))}
+              {c.entrance_exams.map((e) =>
+                // a test with no Exams-tab card (a state law test, a
+                // university's own): its official admission page
+                c.exam_sources?.[e] ? (
+                  <a
+                    key={e}
+                    href={c.exam_sources[e]}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Official admission page"
+                    className="rounded-full border border-[#e3d1cb] bg-[#fffdfa] px-3 py-1 text-sm font-semibold text-[#5b3a34] transition hover:border-[#8f2e31] hover:text-[#8f2e31]"
+                  >
+                    {e} ↗
+                  </a>
+                ) : (
+                  <Link
+                    key={e}
+                    href={
+                      EXAM_CHIP_HREF[e] || `/exams?q=${encodeURIComponent(e)}`
+                    }
+                    className="rounded-full border border-[#e3d1cb] bg-[#fffdfa] px-3 py-1 text-sm font-semibold text-[#5b3a34] transition hover:border-[#8f2e31] hover:text-[#8f2e31]"
+                  >
+                    {e}
+                  </Link>
+                )
+              )}
             </div>
             {NO_PREDICTOR.has(c.counselling) ? null : (
               <Link
@@ -279,8 +299,18 @@ export default function CollegeView({ c, back = "/colleges", backSlot }) {
         ) : c.ug_route === false ? (
           <Section title="After Class 12">
             <p className="text-sm text-[#5b3a34]">
-              No programme here you can join after Class 12. This IIM admits
-              graduates only, to its MBA.
+              {c.ug_route_note ||
+                "No programme here you can join after Class 12. This IIM admits graduates only, to its MBA."}{" "}
+              {c.ug_route_source ? (
+                <a
+                  href={c.ug_route_source}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs text-[#7a6159] underline hover:text-[#8f2e31]"
+                >
+                  Source
+                </a>
+              ) : null}
             </p>
           </Section>
         ) : null}
