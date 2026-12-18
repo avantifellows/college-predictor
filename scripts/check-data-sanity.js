@@ -103,7 +103,9 @@ if (process.argv.includes("--update")) {
   const fixed = [...known].filter((id) => !now.has(id));
   if (fixed.length)
     console.log(
-      `${fixed.length} college(s) in known_no_courses.json now have courses: ${fixed.join(
+      `${
+        fixed.length
+      } college(s) in known_no_courses.json now have courses: ${fixed.join(
         ", "
       )}. Run npm run check:data-sanity -- --update to drop them.`
     );
