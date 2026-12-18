@@ -181,7 +181,6 @@ export default function GetStarted() {
         selectedValue={value || null}
         onChange={(o) => pick(key, o.value)}
         placeholder={`Select your ${label.toLowerCase()}`}
-        isSearchable={!!search}
         hideValueWhileSearching={!!search}
         formatOptionLabel={withSub}
       />

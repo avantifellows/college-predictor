@@ -10,6 +10,7 @@ import BackLink from "../components/BackLink";
 import { loadCareers } from "../components/careerShared";
 import { rememberList } from "../utils/listReturn";
 import { markForward } from "../utils/navHistory";
+import { liveOptions } from "../utils/filterOptions";
 import { matchesQuery } from "../utils/search";
 import useUrlParams from "../utils/useUrlParams";
 
@@ -88,12 +89,44 @@ export default function Careers() {
     return rows.filter((c) => matchesQuery([c.name, c.domain || ""], raw));
   }, [all, q, stream, domain]);
 
-  const domains = useMemo(
-    () => [
-      "All",
-      ...Array.from(new Set(all.map((c) => c.domain).filter(Boolean))).sort(),
-    ],
-    [all]
+  // Each dropdown offers only what can still match the other (utils/
+  // filterOptions): Arts drops Science and Agriculture, Agriculture lists
+  // the two science streams. A current pick always stays listed.
+  const filters = {
+    domain: { value: domain, test: (c, v) => v === "All" || c.domain === v },
+    // a career with "All" in the sheet is open to every stream
+    stream: {
+      value: stream,
+      test: (c, v) =>
+        v === "All" ||
+        !c.eligible_streams ||
+        c.eligible_streams.includes("All") ||
+        c.eligible_streams.includes(v),
+    },
+  };
+  const domainOptions = useMemo(
+    () =>
+      liveOptions(all, filters, "domain", [
+        { value: "All", label: "All domains" },
+        ...Array.from(new Set(all.map((c) => c.domain).filter(Boolean)))
+          .sort()
+          .map((d) => ({ value: d, label: d })),
+      ]),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [all, domain, stream]
+  );
+  const streamOptions = useMemo(
+    () =>
+      liveOptions(
+        all,
+        filters,
+        "stream",
+        ["All", "Science (PCM)", "Science (PCB)", "Commerce", "Arts"].map(
+          (st) => ({ value: st, label: st === "All" ? "All streams" : st })
+        )
+      ),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [all, domain, stream]
   );
 
   return (
@@ -143,13 +176,9 @@ export default function Careers() {
                           Career domain
                         </span>
                         <Dropdown
-                          options={domains.map((d) => ({
-                            value: d,
-                            label: d === "All" ? "All domains" : d,
-                          }))}
+                          options={domainOptions}
                           selectedValue={domain}
                           onChange={(o) => setDomain(o.value)}
-                          isSearchable={false}
                         />
                       </label>
                       <label className="block">
@@ -157,19 +186,9 @@ export default function Careers() {
                           Not sure of the domain? Pick your class 12 stream
                         </span>
                         <Dropdown
-                          options={[
-                            "All",
-                            "Science (PCM)",
-                            "Science (PCB)",
-                            "Commerce",
-                            "Arts",
-                          ].map((st) => ({
-                            value: st,
-                            label: st === "All" ? "All streams" : st,
-                          }))}
+                          options={streamOptions}
                           selectedValue={stream}
                           onChange={(o) => setStream(o.value)}
-                          isSearchable={false}
                         />
                       </label>
                     </div>

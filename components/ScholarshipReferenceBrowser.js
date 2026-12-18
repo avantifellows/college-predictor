@@ -5,6 +5,7 @@ import Dropdown from "./dropdown";
 import BackLink from "./BackLink";
 import useUrlParams from "../utils/useUrlParams";
 import ScholarshipTable from "./ScholarshipTable";
+import { liveOptions } from "../utils/filterOptions";
 
 const fuseOptions = {
   includeScore: false,
@@ -145,6 +146,42 @@ const matchesFamilyIncome = (scholarship, selectedIncome) => {
   return Number(selectedIncome) <= scholarshipLimit;
 };
 
+// the filters whose options come from a sheet column. With a state
+// picked, the cities are those of that state's own scholarships: an All
+// India one open in Mumbai doesn't list Mumbai under Bihar.
+const DATA_FIELDS = {
+  stream: "Stream",
+  gender: "Gender",
+  category: "Category",
+  state: "State",
+  city: "City",
+};
+
+// the sheet cell lists this value ("" / false: any cell)
+const hasValue = (rawValue, value) =>
+  !value || splitValues(rawValue).map(normalize).includes(normalize(value));
+
+// each filter's test, (scholarship, picked value) => passes; "" = any
+const FILTER_TESTS = {
+  status: (scholarship, v) => !v || getStatusBucket(scholarship) === v,
+  grade: (scholarship, v) =>
+    !v ||
+    (Array.isArray(scholarship.Grade)
+      ? scholarship.Grade.includes(v)
+      : scholarship.Grade === v),
+  stream: (scholarship, v) =>
+    matchesMultiValueField(scholarship.Stream, v, ["Any"]),
+  gender: (scholarship, v) =>
+    matchesMultiValueField(scholarship.Gender, v, ["Any"]),
+  income: (scholarship, v) => matchesFamilyIncome(scholarship, v),
+  category: (scholarship, v) =>
+    matchesMultiValueField(scholarship.Category, v, ["Any"]),
+  state: (scholarship, v) =>
+    matchesMultiValueField(scholarship.State, v, ["All India"]),
+  city: (scholarship, v) =>
+    matchesMultiValueField(scholarship.City, v, ["Any"]),
+};
+
 const ScholarshipReferenceBrowser = () => {
   const [scholarships, setScholarships] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
@@ -223,7 +260,8 @@ const ScholarshipReferenceBrowser = () => {
     [scholarships]
   );
 
-  const filterOptions = useMemo(
+  // every option a filter has; filterOptions below keeps the live ones
+  const allOptions = useMemo(
     () => ({
       status: statusOptions,
       grade: gradeOptions,
@@ -240,6 +278,41 @@ const ScholarshipReferenceBrowser = () => {
     }),
     [scholarships]
   );
+  // Each dropdown offers only what can still match the other filters
+  // (utils/filterOptions): Bihar lists Bihar's cities, a class lists the
+  // streams with a scholarship for it. A current pick always stays listed.
+  const activeFilters = useMemo(
+    () =>
+      Object.fromEntries(
+        Object.entries(FILTER_TESTS).map(([k, test]) => [
+          k,
+          { value: filters[k], test },
+        ])
+      ),
+    [filters]
+  );
+  const filterOptions = useMemo(
+    () =>
+      Object.fromEntries(
+        Object.entries(allOptions).map(([k, options]) => [
+          k,
+          liveOptions(
+            scholarships,
+            activeFilters,
+            k,
+            options,
+            // a list built from the sheet: the values the rows carry
+            DATA_FIELDS[k]
+              ? (scholarship, v) =>
+                  !v ||
+                  (hasValue(scholarship.State, k === "city" && filters.state) &&
+                    hasValue(scholarship[DATA_FIELDS[k]], v))
+              : undefined
+          ),
+        ])
+      ),
+    [allOptions, scholarships, activeFilters, filters.state]
+  );
 
   const searchedScholarships = useMemo(
     () =>
@@ -251,54 +324,10 @@ const ScholarshipReferenceBrowser = () => {
 
   const filteredScholarships = useMemo(
     () =>
-      searchedScholarships.filter((scholarship) => {
-        if (filters.status && getStatusBucket(scholarship) !== filters.status) {
-          return false;
-        }
-        if (
-          filters.grade &&
-          !Array.isArray(scholarship.Grade) &&
-          scholarship.Grade !== filters.grade
-        ) {
-          return false;
-        }
-        if (
-          filters.grade &&
-          Array.isArray(scholarship.Grade) &&
-          !scholarship.Grade.includes(filters.grade)
-        ) {
-          return false;
-        }
-        if (
-          !matchesMultiValueField(scholarship.Stream, filters.stream, ["Any"])
-        ) {
-          return false;
-        }
-        if (
-          !matchesMultiValueField(scholarship.Gender, filters.gender, ["Any"])
-        ) {
-          return false;
-        }
-        if (
-          !matchesMultiValueField(scholarship.Category, filters.category, [
-            "Any",
-          ])
-        ) {
-          return false;
-        }
-        if (
-          !matchesMultiValueField(scholarship.State, filters.state, [
-            "All India",
-          ])
-        ) {
-          return false;
-        }
-        if (!matchesMultiValueField(scholarship.City, filters.city, ["Any"])) {
-          return false;
-        }
-        return matchesFamilyIncome(scholarship, filters.income);
-      }),
-    [filters, searchedScholarships]
+      searchedScholarships.filter((scholarship) =>
+        Object.values(activeFilters).every((f) => f.test(scholarship, f.value))
+      ),
+    [activeFilters, searchedScholarships]
   );
 
   const openCount = useMemo(

@@ -494,7 +494,6 @@ const InfoStep = ({ profile, setProfile, onNext, valid }) => (
           selectedValue={profile.stream || null}
           onChange={(o) => setProfile({ stream: o.value })}
           placeholder="Select…"
-          isSearchable={false}
         />
       </Field>
 
@@ -504,7 +503,6 @@ const InfoStep = ({ profile, setProfile, onNext, valid }) => (
           selectedValue={profile.category || null}
           onChange={(o) => setProfile({ category: o.value })}
           placeholder="Select…"
-          isSearchable={false}
         />
       </Field>
 
@@ -514,7 +512,6 @@ const InfoStep = ({ profile, setProfile, onNext, valid }) => (
           selectedValue={profile.gender || null}
           onChange={(o) => setProfile({ gender: o.value })}
           placeholder="Select…"
-          isSearchable={false}
         />
       </Field>
 
@@ -533,7 +530,6 @@ const InfoStep = ({ profile, setProfile, onNext, valid }) => (
           options={toOptions(pwdField.options)}
           selectedValue={profile.isPWD}
           onChange={(o) => setProfile({ isPWD: o.value })}
-          isSearchable={false}
         />
       </Field>
 
@@ -542,7 +538,6 @@ const InfoStep = ({ profile, setProfile, onNext, valid }) => (
           options={toOptions(defenseField.options)}
           selectedValue={profile.isDefenseWard}
           onChange={(o) => setProfile({ isDefenseWard: o.value })}
-          isSearchable={false}
         />
       </Field>
 
