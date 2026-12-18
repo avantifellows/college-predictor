@@ -46,7 +46,22 @@ const TOOLS = {
   starred: "Starred something",
   cv: "CV builder",
 };
-const PREDICTOR_NAMES = { JoSAA: "JoSAA (JEE Main)", NEETUG: "NEET UG" };
+// what some tools split into (utils/server/dashboard.js toolsOf)
+const SPLITS = {
+  predictor: { prefix: "p:", what: "exams" },
+  exams: { prefix: "e:", what: "exams" },
+  careers: { prefix: "c:", what: "careers" },
+  starred: { prefix: "s:", what: "kinds" },
+};
+const SPLIT_NAMES = {
+  "p:JoSAA": "JoSAA (JEE Main)",
+  "p:NEETUG": "NEET UG",
+  "e:cuet": "CUET",
+  "s:college": "Colleges",
+  "s:career": "Careers",
+  "s:exam": "Exams",
+  "s:scholarship": "Scholarships",
+};
 
 const COLUMNS = [
   ["signedIn", "Signed in"],
@@ -311,7 +326,11 @@ function Dashboard({ data }) {
     for (const r of scopeRows) {
       if (!inCls(r[1])) continue;
       const u = data.tools[`${r[0]}|${r[1]}`];
-      if (u) for (const [t, n] of Object.entries(u)) out[t] = (out[t] || 0) + n;
+      if (u)
+        for (const [i, n] of Object.entries(u)) {
+          const t = data.toolKeys[i];
+          out[t] = (out[t] || 0) + n;
+        }
     }
     return out;
   }, [scopeRows, cls]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -485,7 +504,7 @@ function Dashboard({ data }) {
           <Daily days={data.days} counts={perDay} />
         </div>
 
-        <Tools used={tools} n={total.signedIn} />
+        <Tools used={tools} n={total.signedIn} names={data.toolNames} />
 
         {level && (
           <section className="overflow-hidden rounded-2xl border border-[#eaded8] bg-white">
@@ -689,24 +708,26 @@ function Steps({ t }) {
   );
 }
 
-function Tools({ used, n }) {
-  const [more, setMore] = useState(false);
+function Tools({ used, n, names }) {
   const rows = Object.entries(TOOLS)
     .map(([id, label]) => [id, label, used[id] || 0])
     .filter(([, , v]) => v > 0)
     .sort((a, b) => b[2] - a[2]);
-  const exams = Object.entries(used)
-    .filter(([k]) => k.startsWith("p:"))
-    .map(([k, v]) => [PREDICTOR_NAMES[k.slice(2)] || k.slice(2), v])
-    .sort((a, b) => b[1] - a[1]);
-  const top = more ? exams : exams.slice(0, 6);
+  const parts = (id) => {
+    const p = SPLITS[id]?.prefix;
+    if (!p) return [];
+    return Object.entries(used)
+      .filter(([k]) => k.startsWith(p))
+      .map(([k, v]) => [k, SPLIT_NAMES[k] || names[k] || k.slice(p.length), v])
+      .sort((a, b) => b[2] - a[2]);
+  };
   return (
     <section className="flex flex-col gap-3 rounded-2xl border border-[#eaded8] bg-white p-5">
       <div>
         <h2 className="text-[17px] font-bold">Tools students use</h2>
         <p className="text-[13px] text-[#6d5550]">
           Students who used each tool at least once, most used first; % of{" "}
-          {fmt(n)} signed in
+          {fmt(n)} signed in. Under some tools: which ones, most used first.
         </p>
       </div>
       {rows.length === 0 && (
@@ -722,30 +743,46 @@ function Tools({ used, n }) {
               <span className="text-[#6d5550]">{pct(v, n)}</span>
             </span>
           </div>
-          {id === "predictor" && exams.length > 0 && (
-            <div className="flex flex-wrap items-center gap-1.5 sm:pl-4">
-              {top.map(([name, c]) => (
-                <span
-                  key={name}
-                  className="rounded-full border border-[#eaded8] bg-[#fffdfa] px-2.5 py-0.5 text-[12.5px]"
-                >
-                  {name} <strong className="tabular-nums">{fmt(c)}</strong>
-                </span>
-              ))}
-              {exams.length > 6 && (
-                <button
-                  type="button"
-                  onClick={() => setMore(!more)}
-                  className="min-h-[28px] px-1 text-[12.5px] font-semibold text-[#8f2e31] underline underline-offset-2"
-                >
-                  {more ? "fewer" : `+${exams.length - 6} more exams`}
-                </button>
-              )}
-            </div>
-          )}
+          <Split parts={parts(id)} what={SPLITS[id]?.what} />
         </div>
       ))}
     </section>
+  );
+}
+
+// the top few of a tool's parts as chips; more on request, never all 200
+function Split({ parts, what }) {
+  const [open, setOpen] = useState(false);
+  if (parts.length < 2) return null;
+  const FEW = 5;
+  const MANY = 20;
+  const shown = parts.slice(0, open ? MANY : FEW);
+  const rest = parts.length - shown.length;
+  return (
+    <div className="flex flex-wrap items-center gap-1.5 sm:pl-4">
+      {shown.map(([k, name, c]) => (
+        <span
+          key={k}
+          className="rounded-full border border-[#eaded8] bg-[#fffdfa] px-2.5 py-0.5 text-[12.5px]"
+        >
+          {name} <strong className="tabular-nums">{fmt(c)}</strong>
+        </span>
+      ))}
+      {parts.length > FEW && (
+        <button
+          type="button"
+          onClick={() => setOpen(!open)}
+          className="min-h-[28px] px-1 text-[12.5px] font-semibold text-[#8f2e31] underline underline-offset-2"
+        >
+          {open ? "fewer" : `+${parts.length - FEW} more ${what}`}
+        </button>
+      )}
+      {open && rest > 0 && (
+        <span className="text-[12.5px] text-[#6d5550]">
+          and {fmt(rest)} more with fewer students
+        </span>
+      )}
+    </div>
   );
 }
 

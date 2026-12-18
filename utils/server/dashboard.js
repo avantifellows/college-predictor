@@ -3,6 +3,8 @@ import zlib from "zlib";
 import { SignJWT, importPKCS8 } from "jose";
 import { pool } from "./db";
 import * as ob from "../onboarding";
+import careersData from "../../public/data/careers/careers.json";
+import examsData from "../../public/data/exams/exams.json";
 
 // The staff dashboard's numbers (futures.avantifellows.org/dashboard).
 //
@@ -261,7 +263,8 @@ function followUp(st, grade, visits) {
 }
 
 // The tools a student has used (utils/onboarding.js lists what each recorded
-// use means). The college predictor also counts per exam: "p:<exam key>".
+// use means), and within some of them what: "p:<predictor exam>",
+// "e:<exam page>", "c:<career page>", "s:<kind of thing starred>".
 function toolsOf(s) {
   const t = new Set();
   if (!s) return t;
@@ -269,15 +272,29 @@ function toolsOf(s) {
     if (u.startsWith("predictor:")) {
       t.add("predictor");
       t.add(`p:${u.slice("predictor:".length)}`);
-    } else if (u.startsWith("exam:")) t.add("exams");
-    else if (u.startsWith("career:")) t.add("careers");
-    else if (TOOL_USES[u]) t.add(TOOL_USES[u]);
+    } else if (u.startsWith("exam:")) {
+      t.add("exams");
+      t.add(`e:${u.slice("exam:".length)}`);
+    } else if (u.startsWith("career:")) {
+      t.add("careers");
+      t.add(`c:${u.slice("career:".length)}`);
+    } else if (TOOL_USES[u]) t.add(TOOL_USES[u]);
   }
   if (s.quiz) t.add("quiz");
   if (s.plans > 0) t.add("pathway");
-  if (Object.values(s.stars).some((l) => l.length > 0)) t.add("starred");
+  for (const [kind, list] of Object.entries(s.stars))
+    if (list.length > 0) {
+      t.add("starred");
+      t.add(`s:${kind}`);
+    }
   return t;
 }
+
+// names for the "e:" and "c:" keys, from the site's own data
+const NAMES = Object.fromEntries([
+  ...examsData.map((x) => [`e:${x.exam_id}`, x.acronym || x.name]),
+  ...careersData.map((x) => [`c:${x.career_id}`, x.name]),
+]);
 const TOOL_USES = {
   "career-quiz": "quiz",
   scholarship: "scholarships",
@@ -403,7 +420,9 @@ async function buildSnapshot(key, config) {
   const named = new Map(); // uid -> person row for the named lists
   const sapSet = new Set(sapUdise);
   let excluded = 0;
-  const tools = {}; // "school|class" -> { tool: students who used it }
+  // "school|class" -> { tool's index in toolKeys: students who used it }
+  const tools = {};
+  const toolIx = new Map();
 
   for (const L of logins) {
     if (exclude.has(L.user_id)) {
@@ -417,7 +436,11 @@ async function buildSnapshot(key, config) {
     const visits = Number(L.visits);
     const st = student(saves.get(L.user_id), rec);
     const used = (tools[`${k}|${g}`] = tools[`${k}|${g}`] || {});
-    for (const t of toolsOf(saves.get(L.user_id))) used[t] = (used[t] || 0) + 1;
+    for (const t of toolsOf(saves.get(L.user_id))) {
+      if (!toolIx.has(t)) toolIx.set(t, toolIx.size);
+      const i = toolIx.get(t);
+      used[i] = (used[i] || 0) + 1;
+    }
     const done = st.steps.filter((x) => x.done).length;
     const ns = st.steps.filter((x) => x.id !== "scholarships");
     const row = cell(k, g);
@@ -501,6 +524,10 @@ async function buildSnapshot(key, config) {
     days,
     perDay,
     tools,
+    toolKeys: [...toolIx.keys()],
+    toolNames: Object.fromEntries(
+      [...toolIx.keys()].filter((t) => NAMES[t]).map((t) => [t, NAMES[t]])
+    ),
     people: [...named.values()],
   };
   console.log(
@@ -587,6 +614,8 @@ export function viewFor(snap, email) {
     days: data.days,
     perDay: data.perDay,
     tools: data.tools || {},
+    toolKeys: data.toolKeys || [],
+    toolNames: data.toolNames || {},
     // the groups' school lists (counsellors' names are staff, not students)
     groups: groups.map((g) => ({
       id: g.id,
