@@ -497,7 +497,17 @@ function Dashboard({ data }) {
           )}
         </div>
 
-        <Tiles t={total} />
+        <Tiles
+          t={total}
+          who={cls === "all" ? "Class 11–12" : `Class ${cls}`}
+          schools={
+            new Set(
+              scopeRows
+                .filter((r) => inCls(r[1]) && r[ix.enrolled] > 0)
+                .map((r) => r[0])
+            ).size
+          }
+        />
 
         <div className="flex flex-wrap gap-4">
           <Steps t={total} />
@@ -588,16 +598,19 @@ function Dashboard({ data }) {
 
 // ------------------------------------------------------------ pieces
 
-function Tiles({ t }) {
+function Tiles({ t, who, schools }) {
   const n = t.signedIn;
   const tiles = [
     {
       label: "Signed in",
       value: fmt(n),
+      // out of every student enrolled here this year, Futures or not
       sub: t.enrolled
-        ? `${pct(t.signedInEnrolled, t.enrolled)} of ${fmt(
+        ? `${pct(t.signedInEnrolled, t.enrolled)} of all ${fmt(
             t.enrolled
-          )} students`
+          )} ${who} students${
+            schools > 1 ? ` across ${fmt(schools)} schools` : ""
+          }`
         : `${fmt(t.visits)} visits`,
     },
     {
@@ -1166,7 +1179,7 @@ function Glossary() {
   const items = [
     [
       "Signed in",
-      "Students who opened Futures from the portal at least once. The % is out of the students enrolled in Class 11–12.",
+      "Students who opened Futures from the portal at least once. The % is out of every Class 11–12 student enrolled this year in the schools shown, whether or not Futures has been introduced there.",
     ],
     [
       "Came back another day",
