@@ -250,7 +250,13 @@ const stateKey = (s) =>
     .replace(/[^a-z]/g, "")
     .replace(/^orissa$/, "odisha")
     .replace(/^pondicherry$/, "puducherry")
-    .replace(/^jammuandkashmir$/, "jammukashmir");
+    .replace(/^jammuandkashmir$/, "jammukashmir")
+    .replace(/^uttrakhand$/, "uttarakhand")
+    // one Union Territory since 2020 (the cards use the merged name)
+    .replace(
+      /^(the)?(dadraandnagarhaveli|damananddiu)$|^thedadraandnagarhavelianddamananddiu$/,
+      "dadraandnagarhavelianddamananddiu"
+    );
 const byState = new Map();
 const placesByState = new Map();
 for (const c of cards) {

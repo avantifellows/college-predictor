@@ -20,6 +20,9 @@ const Dropdown = dynamic(() => import("../components/dropdown"), {
 // the decision stays with the student.
 
 const DATA_URL = "/data/colleges/colleges.json";
+// the branch slot of a college with no course list: its college-level rows
+// (NIRF, placements, fees) still compare
+const WHOLE = "all";
 const MAX_OPTIONS = 3;
 
 const fmtMoney = (n) =>
@@ -134,14 +137,17 @@ const ROWS = [
 
 const OptionPicker = ({ idx, colleges, option, setOption, remove }) => {
   const college = colleges.find((c) => c.college_id === option.collegeId);
-  const branches = college
+  const branches = !college
+    ? []
+    : college.programs.list.length
     ? college.programs.list.map((p, i) => ({
         value: String(i),
         label: `${p.branch}${
           p.degree ? ` (${p.degree}${p.years ? `, ${p.years} yr` : ""})` : ""
         }`,
       }))
-    : [];
+    : // no course list yet (a NIRF-only card): compare the college itself
+      [{ value: WHOLE, label: "Whole college (no course list yet)" }];
   return (
     <div className="relative rounded-xl border border-[#eaded8] bg-white p-4 shadow-sm">
       <div className="mb-2 flex items-center justify-between">
@@ -198,6 +204,7 @@ const matchBranchIdx = (college, programName) => {
   const years = m ? Number(m[2]) : null;
   const degree = m ? m[3].trim() : null;
   const list = college.programs.list;
+  if (!list.length) return WHOLE;
   let idx = list.findIndex(
     (p) => p.branch === base && p.years === years && p.degree === degree
   );
@@ -257,24 +264,12 @@ export default function Compare() {
   useEffect(() => {
     fetch(DATA_URL)
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-      // compare rows are built for the JoSAA universe (rank band, fees,
-      // engineering placement); medical rows would compare mostly blanks —
-      // and across a different NIRF category, which highlights nonsense
-      .then((rows) =>
-        setAll(
-          // any spine whose branches carry a closing rank; medical rows
-          // (NMC seats, no rank) stay out
-          // DU and ICAR publish CUET scores, not ranks — nothing to line up
-          // Gujarat's ACPMEC lists carry seats, not ranks
-          rows.filter(
-            (c) =>
-              !String(c.counselling).startsWith("MCC") &&
-              !String(c.counselling).startsWith("ACPMEC") &&
-              !String(c.counselling).startsWith("DU ") &&
-              !String(c.counselling).startsWith("ICAR-UG")
-          )
-        )
-      )
+      // every college: a row with nothing to show reads "—", and each row's
+      // `space` keeps a winner from being crowned across number lines (a
+      // JoSAA rank vs a NEET rank, NIRF Engineering vs NIRF Medical), so a
+      // DU college (CUET scores, no ranks) or a medical one still compares
+      // on NIRF, placements and fees
+      .then((rows) => setAll(rows))
       .catch(() => setError("Could not load colleges right now."));
   }, []);
 
@@ -335,6 +330,7 @@ export default function Compare() {
     const tokens = options.map((o) => {
       const college = all.find((c) => c.college_id === o.collegeId);
       if (!college || o.branchIdx == null) return undefined;
+      if (o.branchIdx === WHOLE) return `${o.collegeId}~${WHOLE}`;
       const p = college.programs.list[Number(o.branchIdx)];
       // the short slug unless it would reopen a different programme
       const slug = slugify(p.branch);
@@ -463,7 +459,7 @@ export default function Compare() {
                                   {o.college.display_name}
                                 </div>
                                 <div className="mt-0.5 text-xs font-semibold text-[#8f2e31]">
-                                  {o.program.branch}
+                                  {o.program?.branch || "Whole college"}
                                 </div>
                                 <div className="mt-0.5 text-[11px] font-normal text-[#7a635d]">
                                   {[o.college.district, o.college.state]
@@ -480,6 +476,22 @@ export default function Compare() {
                         <tbody>
                           {ROWS.map((row) => {
                             const win = bestSet(row);
+                            // a row's note can differ per option (SRCC's NIRF
+                            // rank is in the College list, NLU Delhi's in Law):
+                            // then each cell carries its own note
+                            const subs = picked.map((o) =>
+                              typeof row.sub === "function"
+                                ? row.sub(o)
+                                : row.sub
+                            );
+                            const vals = picked.map((o) => row.get(o));
+                            // only the options with a value decide (an all-blank
+                            // row keeps the first option's note)
+                            const noted = subs.filter(
+                              (x, k) => vals[k] != null
+                            );
+                            const shared = noted.every((x) => x === noted[0]);
+                            const note = noted.length ? noted[0] : subs[0];
                             return (
                               <tr
                                 key={row.key}
@@ -490,13 +502,11 @@ export default function Compare() {
                                     {row.label}
                                   </div>
                                   <div className="text-[11px] leading-4 text-[#a89a94]">
-                                    {typeof row.sub === "function"
-                                      ? row.sub(picked[0])
-                                      : row.sub}
+                                    {shared ? note : "differs by option"}
                                   </div>
                                 </td>
                                 {picked.map((o, i) => {
-                                  const v = row.get(o);
+                                  const v = vals[i];
                                   return (
                                     <td
                                       key={i}
@@ -515,6 +525,11 @@ export default function Compare() {
                                       ) : (
                                         row.fmt(v)
                                       )}
+                                      {!shared && v != null && subs[i] ? (
+                                        <div className="text-[11px] font-normal leading-4 text-[#a89a94]">
+                                          {subs[i]}
+                                        </div>
+                                      ) : null}
                                     </td>
                                   );
                                 })}

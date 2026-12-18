@@ -37957,7 +37957,7 @@
   "aishe_code": "U-0196",
   "name": "University of Kashmir",
   "display_name": "University of Kashmir",
-  "state": "Jammu And Kashmir",
+  "state": "Jammu and Kashmir",
   "state_is_inferred": false,
   "district": "Srinagar",
   "kind": "State Public University",
@@ -51864,7 +51864,7 @@
   "aishe_code": "U-0195",
   "name": "University of Jammu",
   "display_name": "University of Jammu",
-  "state": "Jammu And Kashmir",
+  "state": "Jammu and Kashmir",
   "state_is_inferred": false,
   "district": "Jammu",
   "kind": "State Public University",
@@ -223681,7 +223681,7 @@
   "aka": [
    "Government Dental College & Hospital"
   ],
-  "state": "Jammu & Kashmir",
+  "state": "Jammu and Kashmir",
   "state_is_inferred": false,
   "district": "Srinagar",
   "kind": "Dental College",
@@ -225272,7 +225272,7 @@
   "aishe_code": null,
   "name": "Gujarat National Law University (GNLU), Silvassa",
   "display_name": "Gujarat National Law University (GNLU), Silvassa",
-  "state": "Dadra and Nagar Haveli",
+  "state": "Dadra and Nagar Haveli and Daman and Diu",
   "state_is_inferred": false,
   "district": null,
   "kind": null,
@@ -229394,7 +229394,7 @@
   "aka": [
    "HI-TECH DENTAL COLLEGE & HOSPITAL"
   ],
-  "state": "Orissa",
+  "state": "Odisha",
   "state_is_inferred": false,
   "district": "Bhubaneswar",
   "kind": "Dental College",
@@ -238597,7 +238597,7 @@
   "aishe_code": "C-63929",
   "name": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY VADODARA INTERNATIONAL CAMPUS DIU",
   "display_name": "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)",
-  "state": "The Dadra and Nagar Haveli and Daman and Diu",
+  "state": "Dadra and Nagar Haveli and Daman and Diu",
   "state_is_inferred": false,
   "district": "Diu",
   "kind": "PG Center / Off-Campus Center",
@@ -239175,7 +239175,7 @@
   "aka": [
    "Indira Gandhi Govt. Dental College & Hospital Amphalla"
   ],
-  "state": "Jammu & Kashmir",
+  "state": "Jammu and Kashmir",
   "state_is_inferred": false,
   "district": "Jammu",
   "kind": "Dental College",
@@ -239387,7 +239387,7 @@
   "aka": [
    "Indira Gandhi Institute of Dental Sciences"
   ],
-  "state": "Pondicherry",
+  "state": "Puducherry",
   "state_is_inferred": false,
   "district": "Puducherry",
   "kind": "Dental College",
@@ -241449,7 +241449,7 @@
   "aka": [
    "INSTITUTE OF DENTAL SCIENCES"
   ],
-  "state": "Orissa",
+  "state": "Odisha",
   "state_is_inferred": false,
   "district": "BHUBANESWAR",
   "kind": "Dental College",
@@ -241591,7 +241591,7 @@
   "aka": [
    "INSTITUTE OF DENTAL SCIENCES , JAMMU"
   ],
-  "state": "Jammu & Kashmir",
+  "state": "Jammu and Kashmir",
   "state_is_inferred": false,
   "district": "Jammu",
   "kind": "Dental College",
@@ -266716,7 +266716,7 @@
   "aka": [
    "Kalinga Institute Of Dental Sciences"
   ],
-  "state": "Orissa",
+  "state": "Odisha",
   "state_is_inferred": false,
   "district": "Bhubaneswar",
   "kind": "Dental College",
@@ -297693,7 +297693,7 @@
   "aka": [
    "MAHE INSTITUTE OF DENTAL SCIENCES & HOSPITAL"
   ],
-  "state": "Pondicherry",
+  "state": "Puducherry",
   "state_is_inferred": false,
   "district": "MAHE",
   "kind": "Dental College",
@@ -312840,7 +312840,7 @@
   "aishe_code": null,
   "name": "NAMO Medical Education and Research Institute, Silvassa Silvassa, U.T)",
   "display_name": "NAMO Medical Education and Research Institute, Silvassa Silvassa, U.T)",
-  "state": "Dadra and Nagar Haveli",
+  "state": "Dadra and Nagar Haveli and Daman and Diu",
   "state_is_inferred": false,
   "district": "Silvassa",
   "kind": "Medical College",
@@ -361497,7 +361497,7 @@
   "name": "S.C.B. Dental College & Hospital, Cuttack",
   "display_name": "S.C.B. Dental College & Hospital, Cuttack",
   "aka": [],
-  "state": "Orissa",
+  "state": "Odisha",
   "state_is_inferred": false,
   "district": "Cuttack",
   "kind": "Dental College",
@@ -393054,7 +393054,7 @@
   "aka": [
    "Seema Dental College & Hospital"
   ],
-  "state": "Uttrakhand",
+  "state": "Uttarakhand",
   "state_is_inferred": false,
   "district": "RISHIKESH",
   "kind": "Dental College",
@@ -423240,7 +423240,7 @@
   "aka": [
    "Sri Venkateshwaraa Dental College"
   ],
-  "state": "Pondicherry",
+  "state": "Puducherry",
   "state_is_inferred": false,
   "district": "Pondicherry",
   "kind": "Dental College",
@@ -448282,7 +448282,7 @@
   "aka": [
    "Uttaranchal Dental & Medical Research Institute"
   ],
-  "state": "Uttrakhand",
+  "state": "Uttarakhand",
   "state_is_inferred": false,
   "district": "Dehradun",
   "kind": "Dental College",
@@ -455040,7 +455040,7 @@
   "aka": [
    "VAIDIK DENTAL COLLEGE & RESEARCH CENTRE"
   ],
-  "state": "Daman & Diu",
+  "state": "Dadra and Nagar Haveli and Daman and Diu",
   "state_is_inferred": false,
   "district": "DAMAN",
   "kind": "Dental College",

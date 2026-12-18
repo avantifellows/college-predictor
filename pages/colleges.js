@@ -286,22 +286,36 @@ const Colleges = () => {
     ],
     [all]
   );
-  const streams = useMemo(
-    () => [
-      "All",
-      ...Array.from(new Set(all.flatMap((c) => streamsOf(c)))).sort(),
-    ],
-    [all]
-  );
+  // The stream and entrance-test dropdowns offer only what can still
+  // match: with Law picked, the tests Law colleges admit on (not NEET);
+  // with NEET picked, the streams NEET colleges teach. The state narrows
+  // both. A current pick always stays listed, so it never vanishes.
+  const inState = (c) => state === "All" || c.state === state;
+  const streams = useMemo(() => {
+    const pool = all.filter(
+      (c) => inState(c) && (exam === "All" || admitsOn(c, exam))
+    );
+    const set = new Set(pool.flatMap((c) => streamsOf(c)));
+    if (stream !== "All") set.add(stream);
+    return ["All", ...Array.from(set).sort()];
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [all, state, exam, stream]);
 
-  const exams = useMemo(
-    () => [
+  const exams = useMemo(() => {
+    const pool = all.filter(
+      (c) => inState(c) && (stream === "All" || streamsOf(c).includes(stream))
+    );
+    const set = new Set(pool.flatMap((c) => c.entrance_exams));
+    if (exam !== "All" && exam !== CLASS12) set.add(exam);
+    return [
       "All",
-      ...Array.from(new Set(all.flatMap((c) => c.entrance_exams))).sort(),
-      ...(all.some((c) => c.class12_merit) ? [CLASS12] : []),
-    ],
-    [all]
-  );
+      ...Array.from(set).sort(),
+      ...(pool.some((c) => c.class12_merit) || exam === CLASS12
+        ? [CLASS12]
+        : []),
+    ];
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [all, state, stream, exam]);
 
   const filtered = useMemo(() => {
     // shared site-wide search: punctuation-blind, word by word, and aware
