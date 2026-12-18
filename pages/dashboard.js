@@ -1,0 +1,1381 @@
+import Head from "next/head";
+import { useRouter } from "next/router";
+import { useEffect, useMemo, useState } from "react";
+import { signIn, signOut } from "next-auth/react";
+import {
+  ArrowDown,
+  ChevronRight,
+  Download,
+  HelpCircle,
+  LogOut,
+  Search,
+} from "lucide-react";
+
+// Staff dashboard: how students use Futures, from All India down to one
+// school. Google sign-in (pages/api/auth/[...nextauth].js); the numbers come
+// from utils/server/dashboard.js (rebuilt at most once an hour) through
+// pages/api/dashboard/data.js, which also decides whose names a person sees.
+
+const fmt = (n) => Number(n || 0).toLocaleString("en-IN");
+const pct = (a, b) => (b ? `${Math.round((100 * a) / b)}%` : "–");
+
+const RULES = {
+  1: {
+    tag: "Backups",
+    color: "bg-[#B52326]",
+    text: "Class 12, saw their college predictor results, hasn't looked at backup exams",
+  },
+  2: {
+    tag: "Stuck",
+    color: "bg-[#5b3a34]",
+    text: "Came 3 or more times, hasn't completed any plan step",
+  },
+};
+
+// the tools students use, as utils/server/dashboard.js toolsOf counts them
+const TOOLS = {
+  quiz: "Career quiz",
+  scholarships: "Scholarships",
+  predictor: "College predictor",
+  backups: "Backup exam finder",
+  exams: "Exam pages",
+  careers: "Career pages",
+  josaaMock: "JoSAA mock allotment",
+  mhtcetMock: "MHT CET mock allotment",
+  pathway: "Pathway builder",
+  starred: "Starred something",
+  cv: "CV builder",
+};
+// what some tools split into (utils/server/dashboard.js toolsOf)
+const SPLITS = {
+  predictor: { prefix: "p:", what: "exams" },
+  exams: { prefix: "e:", what: "exams" },
+  careers: { prefix: "c:", what: "careers" },
+  starred: { prefix: "s:", what: "kinds" },
+};
+const SPLIT_NAMES = {
+  "p:JoSAA": "JoSAA (JEE Main)",
+  "p:NEETUG": "NEET UG",
+  "e:cuet": "CUET",
+  "s:college": "Colleges",
+  "s:career": "Careers",
+  "s:exam": "Exams",
+  "s:scholarship": "Scholarships",
+};
+
+const COLUMNS = [
+  ["signedIn", "Signed in"],
+  ["returned", "Came back"],
+  ["s1", "Plan started"],
+  ["allButScholarships", "Plan done, except scholarships"],
+  ["all", "Plan fully done"],
+  ["predictor", "College predictor"],
+  ["quiz", "Career quiz"],
+  ["pathway", "Built a pathway"],
+];
+
+// students of the region whose school has no counsellor on the list, or
+// whose school isn't on record
+const NO_COUNSELLOR = "No counsellor assigned";
+
+const CLASSES = [
+  ["all", "All classes"],
+  ["11", "Class 11"],
+  ["12", "Class 12"],
+];
+
+function useDashboard() {
+  const [state, setState] = useState({ status: "loading" });
+  useEffect(() => {
+    let live = true;
+    fetch("/api/dashboard/data")
+      .then(async (r) => {
+        const body = await r.json().catch(() => ({}));
+        if (!live) return;
+        if (r.ok) setState({ status: "ready", data: body });
+        else
+          setState({
+            status: body.error || `error-${r.status}`,
+            email: body.email,
+          });
+      })
+      .catch(() => live && setState({ status: "load-failed" }));
+    return () => {
+      live = false;
+    };
+  }, []);
+  return state;
+}
+
+export default function DashboardPage() {
+  const { query } = useRouter();
+  const state = useDashboard();
+  return (
+    <>
+      <Head>
+        <title>futures · staff dashboard</title>
+        <meta name="robots" content="noindex, nofollow" />
+      </Head>
+      <div className="min-h-screen bg-[#fffdfa] text-[#2f2320]">
+        {state.status === "ready" ? (
+          <Dashboard data={state.data} />
+        ) : (
+          <Gate state={state} authError={query.error} />
+        )}
+      </div>
+    </>
+  );
+}
+
+// ------------------------------------------------------------ signed out etc.
+
+function Gate({ state, authError }) {
+  const card =
+    "mx-auto mt-24 max-w-md rounded-2xl border border-[#eaded8] bg-white p-8 text-center";
+  const btn =
+    "mt-6 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-[#B52326] px-6 font-semibold text-white hover:bg-[#8f2e31]";
+  if (state.status === "loading")
+    return (
+      <p className="pt-32 text-center text-[#6d5550]">
+        Loading the latest numbers…
+      </p>
+    );
+  if (state.status === "signed-out")
+    return (
+      <div className={card}>
+        <Logo center />
+        <h1 className="mt-6 text-2xl font-extrabold">Staff dashboard</h1>
+        <p className="mt-2 text-[#5b4a45]">
+          How students are using Futures, for the Avanti team.
+        </p>
+        {authError && (
+          <p className="mt-4 rounded-lg bg-[#fbeeec] px-3 py-2 text-sm text-[#8f2e31]">
+            Please sign in with your avantifellows.org Google account.
+          </p>
+        )}
+        <button type="button" className={btn} onClick={() => signIn("google")}>
+          Sign in with Google
+        </button>
+      </div>
+    );
+  if (state.status === "not-on-list")
+    return (
+      <div className={card}>
+        <Logo center />
+        <h1 className="mt-6 text-xl font-extrabold">Not on the list yet</h1>
+        <p className="mt-2 text-[#5b4a45]">
+          {state.email} can't open the dashboard. Ask Surya to add you.
+        </p>
+        <button type="button" className={btn} onClick={() => signOut()}>
+          Use another account
+        </button>
+      </div>
+    );
+  return (
+    <div className={card}>
+      <h1 className="text-xl font-extrabold">The numbers didn't load</h1>
+      <p className="mt-2 text-[#5b4a45]">Please try again in a minute.</p>
+      <button
+        type="button"
+        className={btn}
+        onClick={() => window.location.reload()}
+      >
+        Try again
+      </button>
+    </div>
+  );
+}
+
+// the site's own brand, as in components/navbar.js: Avanti logo | futures
+function Logo({ center = false }) {
+  return (
+    <div
+      className={`flex items-center gap-3 ${center ? "justify-center" : ""}`}
+    >
+      <img
+        src="https://cdn.avantifellows.org/af_logos/avanti_logo_black_text.webp"
+        alt="Avanti Fellows"
+        className="h-8 w-28 object-contain md:h-9 md:w-32"
+      />
+      <span className="border-l border-[#eaded8] pl-3 text-xl font-black text-[#2f2320]">
+        futures
+      </span>
+    </div>
+  );
+}
+
+// ------------------------------------------------------------ the dashboard
+
+function Dashboard({ data }) {
+  const ix = useMemo(
+    () => Object.fromEntries(data.metrics.map((m, i) => [m, i + 2])),
+    [data.metrics]
+  );
+  const groups = data.groups;
+  const counsellorGroup = groups.find((g) => g.counsellors);
+  const sapGroup = groups.find((g) => g.udise);
+
+  // where a person starts: a counsellor on their own schools, Nida on hers
+  const start = () => {
+    if (data.me.role === "counsellor" && counsellorGroup)
+      return { tab: counsellorGroup.id, counsellor: data.me.counsellor };
+    if (data.me.role === "sap" && sapGroup) return { tab: sapGroup.id };
+    return { tab: "india" };
+  };
+  const [nav, setNav] = useState(start);
+  const [cls, setCls] = useState("all");
+  const [sort, setSort] = useState("signedIn");
+  const [q, setQ] = useState("");
+  const [help, setHelp] = useState(false);
+  const go = (n) => {
+    setNav(n);
+    setQ("");
+    if (typeof window !== "undefined") window.scrollTo({ top: 0 });
+  };
+
+  const group = groups.find((g) => g.id === nav.tab);
+  const sch = (k) => data.schools[k] || { name: k, region: "", district: "" };
+  const inCls = (g) => cls === "all" || g === cls;
+
+  // the rows (school x class) inside the current place
+  const scopeRows = useMemo(() => {
+    let rows = data.rows;
+    if (group?.region)
+      rows = rows.filter((r) => sch(r[0]).region === group.region);
+    if (group?.udise) rows = rows.filter((r) => group.udise.includes(r[0]));
+    if (nav.region) rows = rows.filter((r) => sch(r[0]).region === nav.region);
+    if (nav.counsellor)
+      rows = rows.filter(
+        (r) => (group.counsellors[r[0]] || NO_COUNSELLOR) === nav.counsellor
+      );
+    if (nav.school) rows = rows.filter((r) => r[0] === nav.school);
+    return rows;
+  }, [data, nav, group]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // totals of these rows, in the chosen class (or every class: anyCls)
+  const sum = (rows, anyCls) => {
+    const t = Object.fromEntries(data.metrics.map((m) => [m, 0]));
+    t.signedInEnrolled = 0;
+    for (const r of rows) {
+      if (!anyCls && !inCls(r[1])) continue;
+      for (const m of data.metrics) t[m] += r[ix[m]];
+      if (r[1] !== "other") t.signedInEnrolled += r[ix.signedIn];
+    }
+    return t;
+  };
+  const total = sum(scopeRows);
+
+  // the table: what the current place splits into
+  const level = nav.school
+    ? null
+    : nav.tab === "india" && !nav.region
+    ? "region"
+    : group?.counsellors && !nav.counsellor
+    ? "counsellor"
+    : "school";
+  const keyOf = (r) =>
+    level === "region"
+      ? sch(r[0]).region || "No region"
+      : level === "counsellor"
+      ? group.counsellors[r[0]] || NO_COUNSELLOR
+      : r[0];
+  const items = useMemo(() => {
+    if (!level) return [];
+    const by = new Map();
+    for (const r of scopeRows) {
+      const k = keyOf(r);
+      if (!by.has(k)) by.set(k, { rows: [], schools: new Set() });
+      by.get(k).rows.push(r);
+      by.get(k).schools.add(r[0]);
+    }
+    return [...by.entries()].map(([k, v]) => {
+      const t = sum(v.rows);
+      const s = level === "school" ? sch(k) : null;
+      return {
+        k,
+        t,
+        label: s ? s.name : k,
+        sub: s
+          ? s.district
+          : `${v.schools.size} school${v.schools.size === 1 ? "" : "s"}`,
+        open: () =>
+          go(
+            level === "region"
+              ? { ...nav, region: k }
+              : level === "counsellor"
+              ? { ...nav, counsellor: k }
+              : { ...nav, school: k }
+          ),
+      };
+    });
+  }, [scopeRows, level, cls]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const needle = q.trim().toLowerCase();
+  const shown = items
+    .filter((i) => !needle || i.label.toLowerCase().includes(needle))
+    .filter((i) => level !== "school" || i.t.signedIn > 0 || i.t.enrolled > 0)
+    .sort((a, b) => b.t[sort] - a.t[sort] || a.label.localeCompare(b.label));
+  const zero =
+    level === "school" ? shown.filter((i) => i.t.signedIn === 0) : [];
+  // students under no counsellor: a line under the table, not a row
+  const unassigned =
+    level === "counsellor" ? shown.find((i) => i.k === NO_COUNSELLOR) : null;
+  const tableRows =
+    level === "school"
+      ? shown.filter((i) => i.t.signedIn > 0)
+      : shown.filter((i) => i !== unassigned);
+
+  // sign-ins per day in this place
+  const perDay = useMemo(() => {
+    const out = new Array(data.days.length).fill(0);
+    for (const r of scopeRows) {
+      if (!inCls(r[1])) continue;
+      const a = data.perDay[`${r[0]}|${r[1]}`];
+      if (a) a.forEach((n, i) => (out[i] += n));
+    }
+    return out;
+  }, [scopeRows, cls]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // students who used each tool in this place
+  const tools = useMemo(() => {
+    const out = {};
+    for (const r of scopeRows) {
+      if (!inCls(r[1])) continue;
+      const u = data.tools[`${r[0]}|${r[1]}`];
+      if (u)
+        for (const [i, n] of Object.entries(u)) {
+          const t = data.toolKeys[i];
+          out[t] = (out[t] || 0) + n;
+        }
+    }
+    return out;
+  }, [scopeRows, cls]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // named students in this place (only those this person may see)
+  const keys = new Set(scopeRows.map((r) => r[0]));
+  const isSap = !!group?.udise;
+  const people = data.people
+    .filter((p) => keys.has(p.k) && inCls(p.g) && (isSap || p.rule > 0))
+    // by school, to plan visits
+    .sort(
+      (a, b) =>
+        sch(a.k).name.localeCompare(sch(b.k).name) ||
+        (isSap
+          ? b.done - a.done || a.name.localeCompare(b.name)
+          : a.rule - b.rule || (b.last || "").localeCompare(a.last || ""))
+    );
+
+  // breadcrumbs
+  const crumbs = [];
+  const tabLabel = nav.tab === "india" ? "All India" : group?.label;
+  crumbs.push({ label: tabLabel, go: { tab: nav.tab } });
+  if (nav.region)
+    crumbs.push({
+      label: nav.region,
+      go: { tab: nav.tab, region: nav.region },
+    });
+  if (nav.counsellor)
+    crumbs.push({
+      label:
+        nav.counsellor === NO_COUNSELLOR
+          ? NO_COUNSELLOR
+          : `${nav.counsellor}'s schools`,
+      go: { tab: nav.tab, counsellor: nav.counsellor },
+    });
+  if (nav.school) crumbs.push({ label: sch(nav.school).name, go: nav });
+
+  const built = new Date(data.builtAt);
+  const asOf = built.toLocaleString("en-IN", {
+    day: "numeric",
+    month: "short",
+    hour: "numeric",
+    minute: "2-digit",
+    timeZone: "Asia/Kolkata",
+  });
+
+  return (
+    <>
+      <header className="border-b border-[#eaded8] bg-white">
+        <div className="mx-auto flex max-w-[1240px] flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-5">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <Logo />
+            <div>
+              <div className="text-[15px] font-bold leading-tight text-[#8f2e31]">
+                Staff dashboard
+              </div>
+              <div className="text-[12.5px] text-[#6d5550]">
+                Updated every hour · as of{" "}
+                <strong className="text-[#2f2320]">{asOf} IST</strong>
+              </div>
+            </div>
+          </div>
+          <div className="flex items-center gap-2 text-sm">
+            <span className="text-[#5b4a45]">{data.me.name}</span>
+            <button
+              type="button"
+              onClick={() => signOut({ callbackUrl: "/dashboard" })}
+              className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-[#eaded8] px-3 text-[#5b4a45] hover:bg-[#fbeeec]"
+            >
+              <LogOut size={15} aria-hidden /> Sign out
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main className="mx-auto flex max-w-[1240px] flex-col gap-5 px-4 pb-16 pt-5 sm:px-5">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <nav
+            aria-label="Which students"
+            className="flex flex-wrap gap-1 rounded-xl bg-[#f8efec] p-1"
+          >
+            {[{ id: "india", label: "All India" }, ...groups].map((t) => (
+              <button
+                key={t.id}
+                type="button"
+                onClick={() =>
+                  go(
+                    t.id === counsellorGroup?.id &&
+                      data.me.role === "counsellor"
+                      ? { tab: t.id, counsellor: data.me.counsellor }
+                      : { tab: t.id }
+                  )
+                }
+                className={`min-h-[42px] rounded-lg px-4 text-[14.5px] font-bold ${
+                  nav.tab === t.id
+                    ? "bg-white text-[#8f2e31] shadow-sm"
+                    : "text-[#5b4a45] hover:text-[#2f2320]"
+                }`}
+              >
+                {t.label}
+              </button>
+            ))}
+          </nav>
+          <div className="flex flex-wrap items-center gap-2">
+            {CLASSES.map(([id, label]) => (
+              <button
+                key={id}
+                type="button"
+                onClick={() => setCls(id)}
+                aria-pressed={cls === id}
+                className={`min-h-[40px] rounded-full border px-4 text-[13.5px] font-semibold ${
+                  cls === id
+                    ? "border-[#B52326] bg-[#B52326] text-white"
+                    : "border-[#eaded8] bg-white text-[#2f2320] hover:border-[#c9b6ae]"
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+            <button
+              type="button"
+              onClick={() => setHelp(!help)}
+              aria-expanded={help}
+              className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-[#eaded8] bg-white px-4 text-[13.5px] font-semibold text-[#8f2e31]"
+            >
+              <HelpCircle size={15} aria-hidden /> What do these mean?
+            </button>
+          </div>
+        </div>
+
+        {help && <Glossary />}
+
+        <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+          {crumbs.map((c, i) =>
+            i < crumbs.length - 1 ? (
+              <span key={i} className="inline-flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => go(c.go)}
+                  className="py-1 text-[15px] text-[#8f2e31] underline underline-offset-4"
+                >
+                  {c.label}
+                </button>
+                <ChevronRight
+                  size={15}
+                  className="text-[#c9b6ae]"
+                  aria-hidden
+                />
+              </span>
+            ) : (
+              <h1 key={i} className="text-[26px] font-extrabold tracking-tight">
+                {c.label}
+              </h1>
+            )
+          )}
+          {nav.school && (
+            <span className="ml-1 text-[13.5px] text-[#6d5550]">
+              {[
+                sch(nav.school).district,
+                sch(nav.school).region,
+                group?.counsellors?.[nav.school] &&
+                  `Counsellor: ${group.counsellors[nav.school]}`,
+              ]
+                .filter(Boolean)
+                .join(" · ")}
+            </span>
+          )}
+        </div>
+
+        <Tiles
+          t={total}
+          who={cls === "all" ? "Class 11–12" : `Class ${cls}`}
+          schools={
+            new Set(
+              scopeRows
+                .filter((r) => inCls(r[1]) && r[ix.enrolled] > 0)
+                .map((r) => r[0])
+            ).size
+          }
+        />
+
+        <div className="flex flex-wrap gap-4">
+          <Steps t={total} />
+          <Daily days={data.days} counts={perDay} />
+        </div>
+
+        <Tools used={tools} n={total.signedIn} names={data.toolNames} />
+
+        {nav.tab === "india" && !nav.region && <Site site={data.site} />}
+
+        {level && (
+          <section className="overflow-hidden rounded-2xl border border-[#eaded8] bg-white">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#eaded8] px-5 py-3.5">
+              <h2 className="text-[17px] font-bold">
+                {level === "region"
+                  ? "Regions"
+                  : level === "counsellor"
+                  ? "Counsellors"
+                  : "Schools"}
+                <span className="ml-2 text-sm font-normal text-[#6d5550]">
+                  click a row to zoom in · click a column to sort
+                </span>
+              </h2>
+              {level === "school" && items.length > 8 && (
+                <label className="relative">
+                  <span className="sr-only">Find a school</span>
+                  <Search
+                    size={15}
+                    className="absolute left-3 top-1/2 -translate-y-1/2 text-[#6d5550]"
+                    aria-hidden
+                  />
+                  <input
+                    value={q}
+                    onChange={(e) => setQ(e.target.value)}
+                    placeholder="Find a school"
+                    className="min-h-[40px] w-56 rounded-full border border-[#eaded8] bg-[#fffdfa] pl-9 pr-3 text-sm outline-none focus:border-[#B52326]"
+                  />
+                </label>
+              )}
+            </div>
+            <Table
+              rows={tableRows}
+              sort={sort}
+              setSort={setSort}
+              first={level}
+            />
+            {unassigned && unassigned.t.signedIn > 0 && (
+              <p className="border-t border-[#f0e6e1] px-5 py-3 text-[13px] text-[#6d5550]">
+                Not under any counsellor: {fmt(unassigned.t.signedIn)} signed-in
+                student{unassigned.t.signedIn === 1 ? "" : "s"} whose school
+                isn't on Avanti's records or has no counsellor on the list.
+              </p>
+            )}
+            {zero.length > 0 && (
+              <div className="flex flex-wrap items-center gap-2 bg-[#fbeeec] px-5 py-3 text-sm">
+                <strong className="text-[#8f2e31]">No sign-ins yet:</strong>
+                {zero.map((z) => (
+                  <span
+                    key={z.k}
+                    className="rounded-full border border-[#eaded8] bg-white px-2.5 py-0.5"
+                  >
+                    {z.label}
+                    {z.t.enrolled > 0 && (
+                      <span className="text-[#6d5550]">
+                        {" "}
+                        · {fmt(z.t.enrolled)} students
+                      </span>
+                    )}
+                  </span>
+                ))}
+              </div>
+            )}
+          </section>
+        )}
+
+        {nav.school && <ByClass rows={scopeRows} sum={sum} />}
+
+        {(people.length > 0 || isSap) && data.me.role !== "viewer" && (
+          <People
+            people={people}
+            sap={isSap}
+            sch={sch}
+            oneSchool={!!nav.school}
+          />
+        )}
+
+        <p className="text-[12.5px] text-[#6d5550]">
+          Each student is counted once, under the school they are enrolled in (
+          {data.ay}). “Other” classes (past students, Class 13) are in “All
+          classes” only. Logins come from the portal; steps and tools from
+          Futures itself.
+        </p>
+      </main>
+    </>
+  );
+}
+
+// ------------------------------------------------------------ pieces
+
+function Tiles({ t, who, schools }) {
+  const n = t.signedIn;
+  const tiles = [
+    {
+      label: "Signed in",
+      value: fmt(n),
+      // out of every student enrolled here this year, Futures or not
+      sub: t.enrolled
+        ? `${pct(t.signedInEnrolled, t.enrolled)} of all ${fmt(
+            t.enrolled
+          )} ${who} students${
+            schools > 1 ? ` across ${fmt(schools)} schools` : ""
+          }`
+        : "no enrolment numbers for these students",
+    },
+    {
+      label: "Came back another day",
+      value: fmt(t.returned),
+      sub: n
+        ? `${pct(t.returned, n)} of signed in · ${fmt(t.regular)} on 3+ days`
+        : "",
+    },
+    {
+      label: "Started their plan",
+      value: fmt(t.s1),
+      sub: `${pct(t.s1, n)} of signed in · 1+ step completed`,
+    },
+    {
+      label: "Plan done, except scholarships",
+      value: fmt(t.allButScholarships),
+      sub: `${pct(t.allButScholarships, n)} of signed in`,
+      hi: true,
+    },
+    {
+      label: "Plan fully done",
+      value: fmt(t.all),
+      sub: `${pct(t.all, n)} of signed in`,
+    },
+    {
+      label: "Used the college predictor",
+      value: fmt(t.predictor),
+      sub: `${pct(t.predictor, n)} of signed in`,
+    },
+    {
+      label: "Took the career quiz",
+      value: fmt(t.quiz),
+      sub: `${pct(t.quiz, n)} of signed in`,
+    },
+    {
+      label: "Built a pathway",
+      value: fmt(t.pathway),
+      sub: `${pct(t.pathway, n)} of signed in`,
+    },
+  ];
+  return (
+    <section
+      aria-label="Headline numbers"
+      className="grid grid-cols-2 gap-3 sm:grid-cols-4"
+    >
+      {tiles.map((x) => (
+        <div
+          key={x.label}
+          className={`rounded-2xl border p-4 ${
+            x.hi ? "border-[#e8c9c4] bg-[#fbeeec]" : "border-[#eaded8] bg-white"
+          }`}
+        >
+          <div className="text-[13px] text-[#6d5550]">{x.label}</div>
+          <div className="mt-1 text-[28px] font-extrabold leading-tight tracking-tight">
+            {x.value}
+          </div>
+          <div className="mt-0.5 text-[12.5px] text-[#6d5550]">{x.sub}</div>
+        </div>
+      ))}
+    </section>
+  );
+}
+
+function Bar({ value, of, color }) {
+  const w = of ? Math.max(value ? 1.5 : 0, (100 * value) / of) : 0;
+  return (
+    <div className="h-3.5 overflow-hidden rounded-full bg-[#f0e6e1]">
+      <div
+        className="h-full rounded-full"
+        style={{ width: `${w}%`, background: color }}
+      />
+    </div>
+  );
+}
+
+function Steps({ t }) {
+  const n = t.signedIn;
+  const rows = [
+    ["One or more completed", t.s1, "#B52326"],
+    ["Two or more completed", t.s2, "#B52326"],
+    ["Three or more completed", t.s3, "#B52326"],
+    ["All but scholarships", t.allButScholarships, "#5b3a34"],
+    ["All completed", t.all, "#8f2e31"],
+  ];
+  return (
+    <section className="flex min-w-0 flex-[1_1_420px] flex-col gap-3 rounded-2xl border border-[#eaded8] bg-white p-5">
+      <div>
+        <h2 className="text-[17px] font-bold">Their homepage plan</h2>
+        <p className="text-[13px] text-[#6d5550]">
+          Every student's Futures homepage shows “Your plan”: 3–4 steps such as
+          Predict your colleges, Plan backup options, Find scholarships. Steps
+          completed, out of {fmt(n)} signed in.
+        </p>
+      </div>
+      {rows.map(([label, v, color]) => (
+        <div
+          key={label}
+          className="grid grid-cols-[minmax(120px,190px)_1fr_auto] items-center gap-3"
+        >
+          <span className="text-sm">{label}</span>
+          <Bar value={v} of={n} color={color} />
+          <span className="w-24 text-right text-sm tabular-nums">
+            <strong>{fmt(v)}</strong>{" "}
+            <span className="text-[#6d5550]">{pct(v, n)}</span>
+          </span>
+        </div>
+      ))}
+    </section>
+  );
+}
+
+// everyone on the site, signed in or not (Google Analytics)
+function Site({ site }) {
+  // not connected, or Google Analytics couldn't be read this hour
+  if (!site) return null;
+  const m = site.month;
+  const total = (l) => l.reduce((a, [, v]) => a + v, 0);
+  const List = ({ title, rows, of, unit, color = "#B52326" }) => (
+    <div className="flex min-w-0 flex-[1_1_260px] flex-col gap-2">
+      <h3 className="text-[15px] font-bold">{title}</h3>
+      {rows.map(([name, v]) => (
+        <div
+          key={name}
+          className="grid grid-cols-[minmax(90px,150px)_1fr_auto] items-center gap-2.5"
+        >
+          <span className="truncate text-[13.5px]" title={name}>
+            {name}
+          </span>
+          <Bar value={v} of={of} color={color} />
+          <span className="w-20 text-right text-[13px] tabular-nums">
+            <strong>{fmt(v)}</strong>{" "}
+            <span className="text-[#6d5550]">{pct(v, of)}</span>
+          </span>
+        </div>
+      ))}
+      {rows.length === 0 && (
+        <p className="text-[13px] text-[#6d5550]">No data.</p>
+      )}
+      <p className="text-[12px] text-[#6d5550]">{unit}</p>
+    </div>
+  );
+  const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+  const stats = [
+    ["Visitors", m.visitors, "phones and computers that opened it"],
+    [
+      "New visitors",
+      m.newVisitors,
+      `${pct(m.newVisitors, m.visitors)} of visitors`,
+    ],
+    [
+      "Visits",
+      m.visits,
+      `${(m.visits / (m.visitors || 1)).toFixed(1)} per visitor`,
+    ],
+    [
+      "Pages viewed",
+      m.pageViews,
+      `${(m.pageViews / (m.visits || 1)).toFixed(1)} per visit`,
+    ],
+  ];
+  return (
+    <section className="flex flex-col gap-5 rounded-2xl border border-[#eaded8] bg-white p-5">
+      <div>
+        <h2 className="text-[17px] font-bold">
+          Everyone on the site{" "}
+          <span className="text-sm font-normal text-[#6d5550]">
+            {site.host} · last 30 days
+          </span>
+        </h2>
+        <p className="text-[13px] text-[#6d5550]">
+          From Google Analytics: every visitor, signed in or not (most aren't).
+          A visitor is one phone or computer, so it isn't the same count as
+          students above. This week: {fmt(site.week.visitors)} visitors,{" "}
+          {fmt(site.week.newVisitors)} of them new.
+        </p>
+      </div>
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {stats.map(([label, v, sub]) => (
+          <div key={label} className="rounded-xl bg-[#fbf6f4] p-3.5">
+            <div className="text-[13px] text-[#6d5550]">{label}</div>
+            <div className="text-[24px] font-extrabold leading-tight tracking-tight">
+              {fmt(v)}
+            </div>
+            <div className="text-[12px] text-[#6d5550]">{sub}</div>
+          </div>
+        ))}
+      </div>
+      <Daily
+        flat
+        days={site.days}
+        counts={site.daily}
+        title="Visitors each day"
+        unit="visitor"
+      />
+      <div className="flex flex-wrap gap-x-8 gap-y-6">
+        <List
+          title="Parts of the site"
+          rows={site.sections.slice(0, 10)}
+          of={total(site.sections)}
+          unit="pages viewed, % of all"
+        />
+        <List
+          title="States"
+          rows={site.states.slice(0, 10)}
+          of={m.visitors}
+          unit="visitors from India, % of all visitors"
+          color="#5b3a34"
+        />
+        <div className="flex min-w-0 flex-[1_1_220px] flex-col gap-6">
+          <List
+            title="New or returning"
+            rows={site.kinds.map(([k, v]) => [cap(k), v])}
+            of={total(site.kinds)}
+            unit="visitors"
+            color="#8f2e31"
+          />
+          <List
+            title="Device"
+            rows={site.devices.map(([k, v]) => [cap(k), v])}
+            of={total(site.devices)}
+            unit="visitors"
+            color="#8f2e31"
+          />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Tools({ used, n, names }) {
+  const rows = Object.entries(TOOLS)
+    .map(([id, label]) => [id, label, used[id] || 0])
+    .filter(([, , v]) => v > 0)
+    .sort((a, b) => b[2] - a[2]);
+  const parts = (id) => {
+    const p = SPLITS[id]?.prefix;
+    if (!p) return [];
+    return Object.entries(used)
+      .filter(([k]) => k.startsWith(p))
+      .map(([k, v]) => [k, SPLIT_NAMES[k] || names[k] || k.slice(p.length), v])
+      .sort((a, b) => b[2] - a[2]);
+  };
+  return (
+    <section className="flex flex-col gap-3 rounded-2xl border border-[#eaded8] bg-white p-5">
+      <div>
+        <h2 className="text-[17px] font-bold">Tools students use</h2>
+        <p className="text-[13px] text-[#6d5550]">
+          Students who used each tool at least once, most used first; % of{" "}
+          {fmt(n)} signed in. Under some tools: which ones, most used first.
+        </p>
+      </div>
+      {rows.length === 0 && (
+        <p className="text-sm text-[#6d5550]">No tool used here yet.</p>
+      )}
+      {rows.map(([id, label, v]) => (
+        <div key={id} className="flex flex-col gap-1.5">
+          <div className="grid grid-cols-[minmax(120px,210px)_1fr_auto] items-center gap-3">
+            <span className="text-sm">{label}</span>
+            <Bar value={v} of={n} color="#B52326" />
+            <span className="w-24 text-right text-sm tabular-nums">
+              <strong>{fmt(v)}</strong>{" "}
+              <span className="text-[#6d5550]">{pct(v, n)}</span>
+            </span>
+          </div>
+          <Split parts={parts(id)} what={SPLITS[id]?.what} />
+        </div>
+      ))}
+    </section>
+  );
+}
+
+// the top few of a tool's parts as chips; more on request, never all 200
+function Split({ parts, what }) {
+  const [open, setOpen] = useState(false);
+  if (parts.length < 2) return null;
+  const FEW = 5;
+  const MANY = 20;
+  const shown = parts.slice(0, open ? MANY : FEW);
+  const rest = parts.length - shown.length;
+  return (
+    <div className="flex flex-wrap items-center gap-1.5 sm:pl-4">
+      {shown.map(([k, name, c]) => (
+        <span
+          key={k}
+          className="rounded-full border border-[#eaded8] bg-[#fffdfa] px-2.5 py-0.5 text-[12.5px]"
+        >
+          {name} <strong className="tabular-nums">{fmt(c)}</strong>
+        </span>
+      ))}
+      {parts.length > FEW && (
+        <button
+          type="button"
+          onClick={() => setOpen(!open)}
+          className="min-h-[28px] px-1 text-[12.5px] font-semibold text-[#8f2e31] underline underline-offset-2"
+        >
+          {open ? "fewer" : `+${parts.length - FEW} more ${what}`}
+        </button>
+      )}
+      {open && rest > 0 && (
+        <span className="text-[12.5px] text-[#6d5550]">
+          and {fmt(rest)} more with fewer students
+        </span>
+      )}
+    </div>
+  );
+}
+
+function Daily({
+  days,
+  counts,
+  title = "Students signed in each day",
+  unit = "student",
+  flat = false,
+}) {
+  const max = Math.max(1, ...counts);
+  const label = (d) => {
+    const [, m, day] = d.split("-");
+    return `${Number(day)} ${
+      [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+      ][Number(m) - 1]
+    }`;
+  };
+  const Box = flat ? "div" : "section";
+  return (
+    <Box
+      className={`flex min-w-0 flex-[1_1_420px] flex-col gap-3 ${
+        flat ? "" : "rounded-2xl border border-[#eaded8] bg-white p-5"
+      }`}
+    >
+      <div>
+        <h2
+          className={flat ? "text-[15px] font-bold" : "text-[17px] font-bold"}
+        >
+          {title}
+        </h2>
+        <p className="text-[13px] text-[#6d5550]">
+          Last {days.length} days · most on one day: {fmt(max)} · hover a bar
+        </p>
+      </div>
+      <div
+        className="flex h-[150px] items-end gap-[2px] border-b border-[#eaded8]"
+        role="img"
+        aria-label={`${title}, last ${days.length} days, most on one day ${max}`}
+      >
+        {counts.map((n, i) => (
+          <div
+            key={days[i]}
+            title={`${label(days[i])}: ${fmt(n)} ${unit}${n === 1 ? "" : "s"}`}
+            className="flex-1 rounded-t-sm"
+            style={{
+              height: `${(100 * n) / max}%`,
+              minHeight: n ? 2 : 0,
+              background: i === counts.length - 1 ? "#B52326" : "#d9a7a3",
+            }}
+          />
+        ))}
+      </div>
+      <div className="flex justify-between text-[11px] text-[#6d5550]">
+        <span>{label(days[0])}</span>
+        <span>{label(days[Math.floor(days.length / 2)])}</span>
+        <span>Today</span>
+      </div>
+    </Box>
+  );
+}
+
+function Table({ rows, sort, setSort, first }) {
+  const grid =
+    "grid grid-cols-[minmax(190px,2fr)_repeat(8,minmax(82px,1fr))] gap-2";
+  return (
+    <div className="overflow-x-auto">
+      <div className="min-w-[940px]">
+        <div
+          className={`${grid} items-end border-b border-[#f0e6e1] px-5 py-2`}
+        >
+          <span className="py-1.5 text-[12.5px] text-[#6d5550]">
+            {first === "region"
+              ? "Region"
+              : first === "counsellor"
+              ? "Counsellor"
+              : "School"}
+          </span>
+          {COLUMNS.map(([k, label]) => (
+            <button
+              key={k}
+              type="button"
+              onClick={() => setSort(k)}
+              className={`inline-flex min-h-[36px] items-center gap-1 text-left text-[12.5px] ${
+                sort === k
+                  ? "font-extrabold text-[#8f2e31]"
+                  : "font-semibold text-[#6d5550] hover:text-[#2f2320]"
+              }`}
+            >
+              {label}
+              {sort === k && <ArrowDown size={12} aria-hidden />}
+            </button>
+          ))}
+        </div>
+        {rows.map((r) => (
+          <button
+            key={r.k}
+            type="button"
+            onClick={r.open}
+            className={`${grid} min-h-[52px] w-full items-center border-b border-[#f0e6e1] px-5 py-2.5 text-left hover:bg-[#fbeeec]`}
+          >
+            <span className="flex flex-col">
+              <span className="text-[14.5px] font-semibold">{r.label}</span>
+              {r.sub && (
+                <span className="text-[12.5px] text-[#6d5550]">{r.sub}</span>
+              )}
+            </span>
+            {COLUMNS.map(([k]) => (
+              <span
+                key={k}
+                className="flex flex-col gap-1 text-[14.5px] tabular-nums"
+              >
+                <span>
+                  {fmt(r.t[k])}{" "}
+                  <span className="text-[12px] text-[#6d5550]">
+                    {k === "signedIn"
+                      ? r.t.enrolled
+                        ? pct(r.t.signedInEnrolled, r.t.enrolled)
+                        : ""
+                      : pct(r.t[k], r.t.signedIn)}
+                  </span>
+                </span>
+              </span>
+            ))}
+          </button>
+        ))}
+        {rows.length === 0 && (
+          <p className="px-5 py-6 text-sm text-[#6d5550]">
+            Nobody signed in here yet.
+          </p>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function ByClass({ rows, sum }) {
+  const by = ["11", "12", "other"].map((g) => [
+    g,
+    sum(
+      rows.filter((r) => r[1] === g),
+      true
+    ),
+  ]);
+  return (
+    <section className="overflow-hidden rounded-2xl border border-[#eaded8] bg-white">
+      <h2 className="border-b border-[#eaded8] px-5 py-3.5 text-[17px] font-bold">
+        By class
+      </h2>
+      <div className="overflow-x-auto">
+        <table className="w-full min-w-[640px] text-[14.5px] tabular-nums">
+          <thead>
+            <tr className="text-left text-[12.5px] text-[#6d5550]">
+              {[
+                "Class",
+                "Students",
+                "Signed in",
+                "Came back",
+                "Plan started",
+                "Plan done, except scholarships",
+                "Plan fully done",
+                "College predictor",
+                "Career quiz",
+              ].map((h) => (
+                <th key={h} scope="col" className="px-5 py-2 font-semibold">
+                  {h}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {by
+              .filter(([g, t]) => g !== "other" || t.signedIn > 0)
+              .map(([g, t]) => (
+                <tr key={g} className="border-t border-[#f0e6e1]">
+                  <th scope="row" className="px-5 py-2.5 text-left">
+                    {g === "other" ? "Other" : `Class ${g}`}
+                  </th>
+                  <td className="px-5">{t.enrolled ? fmt(t.enrolled) : "–"}</td>
+                  <td className="px-5">
+                    {fmt(t.signedIn)}{" "}
+                    <span className="text-[12px] text-[#6d5550]">
+                      {t.enrolled ? pct(t.signedIn, t.enrolled) : ""}
+                    </span>
+                  </td>
+                  <td className="px-5">{fmt(t.returned)}</td>
+                  <td className="px-5">{fmt(t.s1)}</td>
+                  <td className="px-5">{fmt(t.allButScholarships)}</td>
+                  <td className="px-5">{fmt(t.all)}</td>
+                  <td className="px-5">{fmt(t.predictor)}</td>
+                  <td className="px-5">{fmt(t.quiz)}</td>
+                </tr>
+              ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
+
+function People({ people, sap, sch, oneSchool }) {
+  const [all, setAll] = useState(false);
+  const LIMIT = 60;
+  const list = all ? people : people.slice(0, LIMIT);
+  const lastDay = (d) => {
+    if (!d) return "never";
+    const days = Math.round(
+      (Date.now() - new Date(`${d}T12:00:00+05:30`)) / 86400e3
+    );
+    return days <= 0 ? "today" : days === 1 ? "yesterday" : `${days} days ago`;
+  };
+  const csv = () => {
+    const esc = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const head = [
+      "Student",
+      "Class",
+      "School",
+      "Visits",
+      "Last visit",
+      "Steps done",
+      "Steps",
+      "Next step",
+      "Reason",
+    ];
+    const lines = people.map((p) =>
+      [
+        p.name,
+        p.g,
+        sch(p.k).name,
+        p.visits,
+        p.last || "",
+        p.done,
+        p.steps,
+        p.next,
+        RULES[p.rule]?.text || "",
+      ]
+        .map(esc)
+        .join(",")
+    );
+    const blob = new Blob([[head.map(esc).join(","), ...lines].join("\n")], {
+      type: "text/csv",
+    });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = sap
+      ? "futures-sap-students.csv"
+      : "futures-meet-on-a-visit.csv";
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
+  return (
+    <section className="overflow-hidden rounded-2xl border border-[#eaded8] bg-white">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#eaded8] px-5 py-3.5">
+        <div>
+          <h2 className="text-[17px] font-bold">
+            {sap ? "Students" : "Meet on a school visit"}{" "}
+            <span className="text-sm font-normal text-[#6d5550]">
+              {fmt(people.length)}
+            </span>
+          </h2>
+          <p className="text-[13px] text-[#6d5550]">
+            {sap
+              ? "Everyone in Class 11–12 at these schools, signed in or not"
+              : "Students with a strong reason to talk to them in school, by school"}
+          </p>
+        </div>
+        {people.length > 0 && (
+          <button
+            type="button"
+            onClick={csv}
+            className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-[#eaded8] px-4 text-[13.5px] font-semibold text-[#8f2e31] hover:bg-[#fbeeec]"
+          >
+            <Download size={15} aria-hidden /> Download list
+          </button>
+        )}
+      </div>
+      {!sap && (
+        <div className="flex flex-wrap gap-x-5 gap-y-1 border-b border-[#f0e6e1] px-5 py-2.5 text-[12.5px] text-[#5b4a45]">
+          {Object.values(RULES).map((r) => (
+            <span key={r.tag} className="inline-flex items-center gap-1.5">
+              <span
+                className={`rounded-full px-2 py-0.5 text-[11.5px] font-bold text-white ${r.color}`}
+              >
+                {r.tag}
+              </span>
+              {r.text}
+            </span>
+          ))}
+        </div>
+      )}
+      <div className="overflow-x-auto">
+        <table className="w-full min-w-[760px] text-[14px]">
+          <thead>
+            <tr className="text-left text-[12.5px] text-[#6d5550]">
+              <th scope="col" className="px-5 py-2 font-semibold">
+                Student
+              </th>
+              {!oneSchool && (
+                <th scope="col" className="px-3 py-2 font-semibold">
+                  School
+                </th>
+              )}
+              <th scope="col" className="px-3 py-2 font-semibold">
+                Visits
+              </th>
+              <th scope="col" className="px-3 py-2 font-semibold">
+                Last visit
+              </th>
+              <th scope="col" className="px-3 py-2 font-semibold">
+                Steps
+              </th>
+              <th scope="col" className="px-3 py-2 font-semibold">
+                Next step on their homepage
+              </th>
+              {!sap && (
+                <th scope="col" className="px-5 py-2 font-semibold">
+                  Reason
+                </th>
+              )}
+            </tr>
+          </thead>
+          <tbody>
+            {list.map((p, i) => (
+              <tr
+                key={`${p.k}-${p.name}-${i}`}
+                className="border-t border-[#f0e6e1] align-top"
+              >
+                <td className="px-5 py-2.5">
+                  <div className="font-semibold">{p.name}</div>
+                  <div className="text-[12.5px] text-[#6d5550]">
+                    Class {p.g === "other" ? "–" : p.g}
+                  </div>
+                </td>
+                {!oneSchool && <td className="px-3 py-2.5">{sch(p.k).name}</td>}
+                <td className="px-3 py-2.5 tabular-nums">{p.visits}</td>
+                <td className="px-3 py-2.5 text-[#5b4a45]">
+                  {lastDay(p.last)}
+                </td>
+                <td className="px-3 py-2.5 tabular-nums">
+                  {p.steps ? `${p.done} of ${p.steps}` : "–"}
+                </td>
+                <td className="px-3 py-2.5 text-[#3a2c28]">
+                  {p.next || (p.steps ? "All done" : "–")}
+                </td>
+                {!sap && (
+                  <td className="px-5 py-2.5">
+                    {RULES[p.rule] && (
+                      <span
+                        className={`rounded-full px-2 py-0.5 text-[11.5px] font-bold text-white ${
+                          RULES[p.rule].color
+                        }`}
+                      >
+                        {RULES[p.rule].tag}
+                      </span>
+                    )}
+                  </td>
+                )}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {people.length > LIMIT && (
+        <button
+          type="button"
+          onClick={() => setAll(!all)}
+          className="min-h-[44px] w-full border-t border-[#f0e6e1] text-sm font-semibold text-[#8f2e31] hover:bg-[#fbeeec]"
+        >
+          {all ? "Show fewer" : `Show all ${fmt(people.length)}`}
+        </button>
+      )}
+      {people.length === 0 && (
+        <p className="px-5 py-6 text-sm text-[#6d5550]">Nobody to list here.</p>
+      )}
+    </section>
+  );
+}
+
+function Glossary() {
+  const items = [
+    [
+      "Signed in",
+      "Students who opened Futures from the portal at least once. The % is out of every Class 11–12 student enrolled this year in the schools shown, whether or not Futures has been introduced there.",
+    ],
+    [
+      "Came back another day",
+      "Signed in to Futures on 2 or more different days. “3+ days”: on 3 or more different days. Several sign-ins on one day count as one day.",
+    ],
+    [
+      "Homepage plan",
+      "Every student's Futures homepage shows “Your plan”: 3–4 steps picked for their class and exam (for example: see JEE cutoffs, find backup exams, find scholarships). A step is completed when the student actually does it, not when they open it.",
+    ],
+    [
+      "Plan started · Plan done · Plan fully done",
+      "Started: one or more steps completed. Done, except scholarships: every step apart from the scholarship one (scholarships matter most after the exams). Fully done: every step.",
+    ],
+    [
+      "Tools students use",
+      "Students who used each tool at least once, out of those signed in: saw college predictor results, reached the career quiz result, opened a scholarship, got backup exam results, ran a mock allotment round, opened an exam or career page.",
+    ],
+    [
+      "Built a pathway",
+      "Saved at least one career → exam → college pathway in Student Corner. Separate from the homepage steps.",
+    ],
+    [
+      "Meet on a school visit",
+      "Backups: Class 12, saw college predictor results, hasn't looked at backup exams. Stuck: came 3 or more times, no plan step completed. Only students of schools you look after.",
+    ],
+  ];
+  return (
+    <section
+      aria-label="What the numbers mean"
+      className="grid gap-x-8 gap-y-3 rounded-2xl border border-[#eaded8] bg-white p-5 text-sm sm:grid-cols-2 lg:grid-cols-3"
+    >
+      {items.map(([k, v]) => (
+        <div key={k}>
+          <strong>{k}</strong>
+          <p className="text-[#5b4a45]">{v}</p>
+        </div>
+      ))}
+    </section>
+  );
+}
