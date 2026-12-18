@@ -1,0 +1,737 @@
+[
+ {
+  "id": "C-11691",
+  "name": "Rajagiri College of Social Sciences",
+  "nirf": "College #12"
+ },
+ {
+  "id": "C-11708",
+  "name": "Sacred Heart College",
+  "nirf": "College #44"
+ },
+ {
+  "id": "C-11881",
+  "name": "St. Xavier`s College, Kolkata",
+  "nirf": "College #8"
+ },
+ {
+  "id": "C-11926",
+  "name": "Ramakrishna Mission Vidyamandira",
+  "nirf": "College #19"
+ },
+ {
+  "id": "C-11971",
+  "name": "Lady Brabourne College",
+  "nirf": "College #47"
+ },
+ {
+  "id": "C-13829",
+  "name": "Govt. Dental College, Mumbai",
+  "nirf": "Dental #21"
+ },
+ {
+  "id": "C-14022",
+  "name": "MGM Dental College and Hospital, Navi Mumbai",
+  "nirf": "Dental #35"
+ },
+ {
+  "id": "C-14028",
+  "name": "MGV's Karmaveer Bhausaheb Hiray Dental College, Nashik",
+  "nirf": "Dental #37"
+ },
+ {
+  "id": "C-14033",
+  "name": "Govt. Dental College, Nagpur",
+  "nirf": "Dental #20"
+ },
+ {
+  "id": "C-16178",
+  "name": "P. D. Patel Institute of Applied Sciences",
+  "nirf": "College #22"
+ },
+ {
+  "id": "C-16436",
+  "name": "Guru nanak Institute of Dental Sciences and Research",
+  "nirf": "Dental #40"
+ },
+ {
+  "id": "C-19103",
+  "name": "Midnapore College",
+  "nirf": "College #42"
+ },
+ {
+  "id": "C-19320",
+  "name": "A.B.Shetty Memorial Institute of Dental Sciences",
+  "nirf": "Dental #6"
+ },
+ {
+  "id": "C-19328",
+  "name": "Symbiosis Law School, Pune",
+  "nirf": "Law #7"
+ },
+ {
+  "id": "C-20653",
+  "name": "Kristu Jayanti College",
+  "nirf": "College #34"
+ },
+ {
+  "id": "C-22215",
+  "name": "Army Institute of Law",
+  "nirf": "Law #37"
+ },
+ {
+  "id": "C-23907",
+  "name": "Dr. B. R. Ambedkar College of Law",
+  "nirf": "Law #16"
+ },
+ {
+  "id": "C-24504",
+  "name": "KLE Vishwanath Katti Institute of Dental Sciences",
+  "nirf": "Dental #29"
+ },
+ {
+  "id": "C-24505",
+  "name": "KLE College of Pharmacy-Bangalore, Belagavi",
+  "nirf": "Pharmacy #50"
+ },
+ {
+  "id": "C-28507",
+  "name": "Maulana Azad Institute of Dental Sciences",
+  "nirf": "Dental #3"
+ },
+ {
+  "id": "C-29150",
+  "name": "Christian Dental College",
+  "nirf": "Dental #24"
+ },
+ {
+  "id": "C-29284",
+  "name": "Govt Home Science College",
+  "nirf": "College #35"
+ },
+ {
+  "id": "C-29442",
+  "name": "Govt. Medical College & Hospital, Chandigarh",
+  "nirf": "Medical #34"
+ },
+ {
+  "id": "C-30570",
+  "name": "Vishnu Dental College, Bheemavaram",
+  "nirf": "Dental #26"
+ },
+ {
+  "id": "C-30756",
+  "name": "Postgraduate Institute of Dental Sciences",
+  "nirf": "Dental #12"
+ },
+ {
+  "id": "C-30767",
+  "name": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
+  "nirf": "Medical #50"
+ },
+ {
+  "id": "C-35006",
+  "name": "JSS College of Pharmacy, The Nilgiris",
+  "nirf": "Pharmacy #4"
+ },
+ {
+  "id": "C-35007",
+  "name": "JSS College of Pharmacy, Mysuru",
+  "nirf": "Pharmacy #7"
+ },
+ {
+  "id": "C-35008",
+  "name": "JSS Dental College and Hospital",
+  "nirf": "Dental #10"
+ },
+ {
+  "id": "C-35422",
+  "name": "Bharati Vidyapeeth (Deemed to be University) Dental College and Hospital, Pune",
+  "nirf": "Dental #36"
+ },
+ {
+  "id": "C-35825",
+  "name": "Bishop Heber College",
+  "nirf": "College #46"
+ },
+ {
+  "id": "C-35860",
+  "name": "St. Joseph's College, Tiruchirappalli",
+  "nirf": "College #25"
+ },
+ {
+  "id": "C-35868",
+  "name": "Dhanalakshmi Srinivasan College of Arts & Science for Women",
+  "nirf": "College #40"
+ },
+ {
+  "id": "C-36513",
+  "name": "Thiagarajar College",
+  "nirf": "College #20"
+ },
+ {
+  "id": "C-40175",
+  "name": "Coorg Institute of Dental Sciences",
+  "nirf": "Dental #31"
+ },
+ {
+  "id": "C-40178",
+  "name": "Government Dental College, Bangalore",
+  "nirf": "Dental #34"
+ },
+ {
+  "id": "C-40192",
+  "name": "College of Dental Sciences, Davanagere",
+  "nirf": "Dental #28"
+ },
+ {
+  "id": "C-40193",
+  "name": "Bapuji Dental College and Hospital",
+  "nirf": "Dental #37"
+ },
+ {
+  "id": "C-40342",
+  "name": "K L E Society's Institute of Dental Sciences",
+  "nirf": "Dental #40"
+ },
+ {
+  "id": "C-41046",
+  "name": "PSGR Krishnammal College for Women",
+  "nirf": "College #9"
+ },
+ {
+  "id": "C-41124",
+  "name": "PSG College of Arts and Science",
+  "nirf": "College #10"
+ },
+ {
+  "id": "C-41126",
+  "name": "Sri Krishna Arts and Science College",
+  "nirf": "College #50"
+ },
+ {
+  "id": "C-41157",
+  "name": "V.O. Chidambaram College",
+  "nirf": "College #22"
+ },
+ {
+  "id": "C-41173",
+  "name": "St. Xavier's College, Palayamkottai",
+  "nirf": "College #48"
+ },
+ {
+  "id": "C-42814",
+  "name": "Ramakrishna Mission Residential College",
+  "nirf": "College #24"
+ },
+ {
+  "id": "C-43671",
+  "name": "University College, Thiruvananthapuram",
+  "nirf": "College #23"
+ },
+ {
+  "id": "C-43921",
+  "name": "Presidency College",
+  "nirf": "College #15"
+ },
+ {
+  "id": "C-43931",
+  "name": "Stella Maris College for Women",
+  "nirf": "College #41"
+ },
+ {
+  "id": "C-43965",
+  "name": "Madras Christian College",
+  "nirf": "College #16"
+ },
+ {
+  "id": "C-44006",
+  "name": "Loyola College",
+  "nirf": "College #14"
+ },
+ {
+  "id": "C-45413",
+  "name": "Ragas Dental College and Hospital, Chennai",
+  "nirf": "Dental #32"
+ },
+ {
+  "id": "C-45515",
+  "name": "PSG Institute of Medical Sciences and Research",
+  "nirf": "Medical #43"
+ },
+ {
+  "id": "C-45597",
+  "name": "Adhiparasakthi Dental College and Hospital, Kancheepuram",
+  "nirf": "Dental #39"
+ },
+ {
+  "id": "C-45605",
+  "name": "Chettinad Dental College and Research Institute",
+  "nirf": "Dental #32"
+ },
+ {
+  "id": "C-46330",
+  "name": "Faculty of Architecture, Udupi",
+  "nirf": "Architecture and Planning #27"
+ },
+ {
+  "id": "C-46873",
+  "name": "Faculty of Architecture and Planning, Lucknow",
+  "nirf": "Architecture and Planning #39"
+ },
+ {
+  "id": "C-47256",
+  "name": "BMS School of Architecture, Yelahanka",
+  "nirf": "Architecture and Planning #37"
+ },
+ {
+  "id": "C-48122",
+  "name": "Government Dental College, Thiruvananthapuram",
+  "nirf": "Dental #35"
+ },
+ {
+  "id": "C-48124",
+  "name": "Government Medical College, Thiruvananthapuram",
+  "nirf": "Medical #42"
+ },
+ {
+  "id": "C-49008",
+  "name": "Madras Medical College & Government General Hospital, Chennai",
+  "nirf": "Medical #16"
+ },
+ {
+  "id": "C-49744",
+  "name": "Saraswati Dental College and Hospital",
+  "nirf": "Dental #40"
+ },
+ {
+  "id": "C-5838",
+  "name": "Gujarat Cancer & Research Institute",
+  "nirf": "Medical #44"
+ },
+ {
+  "id": "C-6548",
+  "name": "Mahatma Gandhi P.G. Institute of Dental Sciences",
+  "nirf": "Dental #23"
+ },
+ {
+  "id": "C-6601",
+  "name": "Sikkim Government Law College, Burtuk",
+  "nirf": "Law #28"
+ },
+ {
+  "id": "C-7240",
+  "name": "Manipal College of Dental Sciences, Mangalore, Dakshina Kannada",
+  "nirf": "Dental #11"
+ },
+ {
+  "id": "C-7249",
+  "name": "Manipal College of Pharmaceutical Sciences, Udupi",
+  "nirf": "Pharmacy #8"
+ },
+ {
+  "id": "C-7254",
+  "name": "Manipal College of Dental Sciences, Mangalore, Udupi",
+  "nirf": "Dental #5"
+ },
+ {
+  "id": "C-8121",
+  "name": "Government Dental College, Kozhikode",
+  "nirf": "Dental #38"
+ },
+ {
+  "id": "C-8308",
+  "name": "Pachhunga University College",
+  "nirf": "College #49"
+ },
+ {
+  "id": "C-8528",
+  "name": "Yenepoya Dental College",
+  "nirf": "Dental #31"
+ },
+ {
+  "id": "S-14553",
+  "name": "National Institute of Agricultural Extension Management",
+  "nirf": "Agriculture #32"
+ },
+ {
+  "id": "U-0006",
+  "name": "Andhra University, Visakhapatnam",
+  "nirf": "University #23"
+ },
+ {
+  "id": "U-0011",
+  "name": "Gandhi Institute of Technology And Management (GITAM)",
+  "nirf": "Law #38"
+ },
+ {
+  "id": "U-0012",
+  "name": "ICFAI Foundation for Higher Education, Hyderabad",
+  "nirf": "Law #31"
+ },
+ {
+  "id": "U-0014",
+  "name": "International Institute of Information Technology Hyderabad",
+  "nirf": "Engineering #38"
+ },
+ {
+  "id": "U-0020",
+  "name": "Koneru Lakshmaiah Education Foundation University (K L College of Engineering)",
+  "nirf": "Engineering #35"
+ },
+ {
+  "id": "U-0027",
+  "name": "Osmania University",
+  "nirf": "University #30"
+ },
+ {
+  "id": "U-0037",
+  "name": "Sri Venkateswara University",
+  "nirf": "State Public Universities #47"
+ },
+ {
+  "id": "U-0052",
+  "name": "Gauhati University",
+  "nirf": "University #33"
+ },
+ {
+  "id": "U-0079",
+  "name": "Post Graduate Institute of Medical Education and Research",
+  "nirf": "Medical #2"
+ },
+ {
+  "id": "U-0099",
+  "name": "Guru Gobind Singh Indraprastha University",
+  "nirf": "Architecture and Planning #36"
+ },
+ {
+  "id": "U-0103",
+  "name": "Indian Law Institute",
+  "nirf": "Law #35"
+ },
+ {
+  "id": "U-0106",
+  "name": "Institute of Liver and Biliary Sciences",
+  "nirf": "Medical #28"
+ },
+ {
+  "id": "U-0107",
+  "name": "Jamia Hamdard",
+  "nirf": "Pharmacy #1"
+ },
+ {
+  "id": "U-0111",
+  "name": "National Law University",
+  "nirf": "Law #2"
+ },
+ {
+  "id": "U-0143",
+  "name": "Maharaja Sayajirao University of Baroda",
+  "nirf": "Pharmacy #46"
+ },
+ {
+  "id": "U-0146",
+  "name": "Nirma University",
+  "nirf": "Architecture and Planning #29"
+ },
+ {
+  "id": "U-0155",
+  "name": "Amity University Haryana, Gurgaon",
+  "nirf": "Law #39"
+ },
+ {
+  "id": "U-0162",
+  "name": "Guru Jambheshwar University of Science and Technology, Hisar",
+  "nirf": "Pharmacy #49"
+ },
+ {
+  "id": "U-0164",
+  "name": "Kurukshetra University",
+  "nirf": "State Public Universities #35"
+ },
+ {
+  "id": "U-0169",
+  "name": "Manav Rachna International Institute of Research and Studies",
+  "nirf": "Dental #33"
+ },
+ {
+  "id": "U-0179",
+  "name": "Chaudhary Sarwan Kumar Himachal Pardesh Krishi Vishvavidyalaya",
+  "nirf": "Agriculture #29"
+ },
+ {
+  "id": "U-0190",
+  "name": "Shoolini University of Biotechnology and Management Sciences",
+  "nirf": "Pharmacy #44"
+ },
+ {
+  "id": "U-0196",
+  "name": "University of Kashmir",
+  "nirf": "University #34"
+ },
+ {
+  "id": "U-0217",
+  "name": "Christ University",
+  "nirf": "Architecture and Planning #34"
+ },
+ {
+  "id": "U-0222",
+  "name": "JSS Academy of Higher Education and Research",
+  "nirf": "University #21"
+ },
+ {
+  "id": "U-0234",
+  "name": "Manipal Academy of Higher Education-Manipal",
+  "nirf": "University #3"
+ },
+ {
+  "id": "U-0236",
+  "name": "National Institute of Mental Health & Neuro Sciences, Bengaluru Urban",
+  "nirf": "Medical #7"
+ },
+ {
+  "id": "U-0251",
+  "name": "Calicut University, Thenhipalem, Malapuram",
+  "nirf": "State Public Universities #38"
+ },
+ {
+  "id": "U-0253",
+  "name": "Cochin University of Science and Technology",
+  "nirf": "Law #13"
+ },
+ {
+  "id": "U-0260",
+  "name": "Kerala University",
+  "nirf": "University #25"
+ },
+ {
+  "id": "U-0262",
+  "name": "Mahatma Gandhi University, Kottayam",
+  "nirf": "University #43"
+ },
+ {
+  "id": "U-0266",
+  "name": "Sree Chitra Tirunal Institute for Medical Sciences and Technology, Thiruvananthapuram",
+  "nirf": "Medical #17"
+ },
+ {
+  "id": "U-0270",
+  "name": "Devi Ahilya Vishwavidyalaya",
+  "nirf": "State Public Universities #49"
+ },
+ {
+  "id": "U-0293",
+  "name": "Central Institute of Fisheries Education, Mumbai",
+  "nirf": "Agriculture #8"
+ },
+ {
+  "id": "U-0295",
+  "name": "Datta Meghe Institute of Higher Education and Research",
+  "nirf": "Medical #20"
+ },
+ {
+  "id": "U-0298",
+  "name": "Dr. Babasaheb Ambedkar Marathwada University, Chhatrapati Sambhajinagar",
+  "nirf": "State Public Universities #46"
+ },
+ {
+  "id": "U-0304",
+  "name": "Homi Bhabha National Institute",
+  "nirf": "University #12"
+ },
+ {
+  "id": "U-0325",
+  "name": "Shivaji University",
+  "nirf": "State Public Universities #45"
+ },
+ {
+  "id": "U-0329",
+  "name": "Symbiosis International",
+  "nirf": "Engineering #46"
+ },
+ {
+  "id": "U-0356",
+  "name": "Kalinga Institute of Industrial Technology",
+  "nirf": "Engineering #36"
+ },
+ {
+  "id": "U-0363",
+  "name": "Siksha `O` Anusandhan",
+  "nirf": "Engineering #22"
+ },
+ {
+  "id": "U-0366",
+  "name": "Utkal University",
+  "nirf": "State Public Universities #48"
+ },
+ {
+  "id": "U-0372",
+  "name": "Central University of Punjab",
+  "nirf": "Law #40"
+ },
+ {
+  "id": "U-0373",
+  "name": "Chitkara University",
+  "nirf": "Architecture and Planning #38"
+ },
+ {
+  "id": "U-0376",
+  "name": "Guru Nanak Dev University",
+  "nirf": "University #48"
+ },
+ {
+  "id": "U-0379",
+  "name": "Lovely Professional University",
+  "nirf": "Agriculture #17"
+ },
+ {
+  "id": "U-0380",
+  "name": "National Institute of Pharmaceutical Education and Research- Hyderabad",
+  "nirf": "Pharmacy #9"
+ },
+ {
+  "id": "U-0427",
+  "name": "Suresh Gyan Vihar University",
+  "nirf": "Pharmacy #39"
+ },
+ {
+  "id": "U-0435",
+  "name": "Alagappa University",
+  "nirf": "University #44"
+ },
+ {
+  "id": "U-0439",
+  "name": "Anna University",
+  "nirf": "Architecture and Planning #28"
+ },
+ {
+  "id": "U-0445",
+  "name": "B. S. Abdur Rahman Crescent Institute of Science and Technology",
+  "nirf": "Architecture and Planning #40"
+ },
+ {
+  "id": "U-0447",
+  "name": "Bharathiar University",
+  "nirf": "University #46"
+ },
+ {
+  "id": "U-0448",
+  "name": "Bharathidasan University",
+  "nirf": "University #36"
+ },
+ {
+  "id": "U-0451",
+  "name": "Chettinad Academy of Research and Education",
+  "nirf": "Medical #49"
+ },
+ {
+  "id": "U-0454",
+  "name": "Hindustan Institute of Technology and Science (HITS)",
+  "nirf": "Architecture and Planning #27"
+ },
+ {
+  "id": "U-0458",
+  "name": "Kalasalingam Academy of Research and Education",
+  "nirf": "Engineering #33"
+ },
+ {
+  "id": "U-0461",
+  "name": "Dr. M. G. R. Educational and Research Institute",
+  "nirf": "Architecture and Planning #32"
+ },
+ {
+  "id": "U-0464",
+  "name": "Manonmaniam Sundaranar University, Tirunelveli",
+  "nirf": "State Public Universities #33"
+ },
+ {
+  "id": "U-0465",
+  "name": "Meenakshi Academy of Higher Education and Research",
+  "nirf": "Dental #16"
+ },
+ {
+  "id": "U-0473",
+  "name": "S.R.M. Institute of Science and Technology",
+  "nirf": "Agriculture #33"
+ },
+ {
+  "id": "U-0476",
+  "name": "Shanmugha Arts Science Technology & Research Academy",
+  "nirf": "Engineering #40"
+ },
+ {
+  "id": "U-0490",
+  "name": "Vellore Institute of Technology",
+  "nirf": "Engineering #16"
+ },
+ {
+  "id": "U-0496",
+  "name": "Aligarh Muslim University",
+  "nirf": "Architecture and Planning #26"
+ },
+ {
+  "id": "U-0497",
+  "name": "Amity University",
+  "nirf": "Agriculture #15"
+ },
+ {
+  "id": "U-0498",
+  "name": "Babasaheb Bhimrao Ambedkar University-Lucknow",
+  "nirf": "Agriculture #21"
+ },
+ {
+  "id": "U-0506",
+  "name": "Chaudhary Charan Singh University Meerut",
+  "nirf": "State Public Universities #41"
+ },
+ {
+  "id": "U-0519",
+  "name": "Integral University",
+  "nirf": "Pharmacy #40"
+ },
+ {
+  "id": "U-0524",
+  "name": "University of Lucknow",
+  "nirf": "Law #29"
+ },
+ {
+  "id": "U-0564",
+  "name": "UPES",
+  "nirf": "Engineering #43"
+ },
+ {
+  "id": "U-0569",
+  "name": "The University of Burdwan",
+  "nirf": "State Public Universities #36"
+ },
+ {
+  "id": "U-0643",
+  "name": "Galgotias University",
+  "nirf": "Law #36"
+ },
+ {
+  "id": "U-0747",
+  "name": "Chandigarh University",
+  "nirf": "Architecture and Planning #14"
+ },
+ {
+  "id": "U-0749",
+  "name": "Manipal University, Jaipur",
+  "nirf": "Architecture and Planning #21"
+ },
+ {
+  "id": "U-0763",
+  "name": "PARUL UNIVERSITY",
+  "nirf": "Pharmacy #41"
+ },
+ {
+  "id": "U-0779",
+  "name": "Amity University, North Twenty Four Parganas",
+  "nirf": "Architecture and Planning #25"
+ },
+ {
+  "id": "U-0830",
+  "name": "Anant National University",
+  "nirf": "Architecture and Planning #40"
+ }
+]
