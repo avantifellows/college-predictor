@@ -1,0 +1,571 @@
+import fs from "fs";
+import zlib from "zlib";
+import { SignJWT, importPKCS8 } from "jose";
+import { pool } from "./db";
+import * as ob from "../onboarding";
+
+// The staff dashboard's numbers (futures.avantifellows.org/dashboard).
+//
+// One build reads, in one go:
+//   * BigQuery: every Futures sign-in (auth_logs.attendance-logs, platform
+//     "futures") and the students' school, class and name (dim_student);
+//   * af-db: what each student did on Futures (the futures_student_* tables,
+//     through the site's own futures_app login);
+// and works out each student's homepage plan steps with the same code the
+// homepage uses (utils/onboarding.js): counts per school and class, sign-ins
+// per day, and short named lists (students worth a call; the SAP schools'
+// students).
+//
+// A build takes a few seconds, so the server keeps it for an hour and serves
+// every request from it (as af_lms does): BigQuery runs about once an hour per
+// server instance, not once per visitor.
+//
+// Settings (environment; Amplify writes them to .env.production):
+//   DASHBOARD_BQ_KEY   service account key JSON (futures-dashboard@, read-only
+//                      BigQuery), base64, gzipped or not
+//   DASHBOARD_CONFIG   who may see what, and the schools' groups (JSON, see
+//                      docs/STAFF_DASHBOARD.md), base64, gzipped or not
+// In development, DASHBOARD_BQ_KEY_FILE / DASHBOARD_CONFIG_FILE may name a
+// plain JSON file instead.
+//
+// Nothing about a student is logged.
+
+const PROJECT = "avantifellows";
+const LOGINS = "`avantifellows.auth_logs.attendance-logs`";
+const STUDENTS = "`avantifellows.production_dbt_final.dim_student`";
+const DAYS = 60; // sign-ins per day, for the chart
+const KEEP_MS = 60 * 60 * 1000; // a build is served for an hour
+const RETRY_MS = 5 * 60 * 1000; // after a failed rebuild, the old one for 5 more minutes
+
+// base64 of the JSON, or of the gzipped JSON
+function setting(name) {
+  const file = process.env[`${name}_FILE`];
+  if (process.env.NODE_ENV === "development" && file)
+    return JSON.parse(fs.readFileSync(file, "utf8"));
+  const v = process.env[name];
+  if (!v) throw new Error(`${name} is not set`);
+  try {
+    let buf = Buffer.from(v, "base64");
+    if (buf[0] === 0x1f && buf[1] === 0x8b) buf = zlib.gunzipSync(buf);
+    return JSON.parse(buf.toString("utf8"));
+  } catch {
+    // not the parser's message: it quotes the value, a secret
+    throw new Error(`${name} is not base64 of JSON`);
+  }
+}
+
+// ---------------------------------------------------------------- BigQuery
+// The REST API with a service account token (jose is already a dependency),
+// instead of adding the Google client library to the app.
+
+async function bqToken(key) {
+  const now = Math.floor(Date.now() / 1000);
+  const assertion = await new SignJWT({
+    scope: "https://www.googleapis.com/auth/bigquery.readonly",
+  })
+    .setProtectedHeader({ alg: "RS256", kid: key.private_key_id, typ: "JWT" })
+    .setIssuer(key.client_email)
+    .setAudience("https://oauth2.googleapis.com/token")
+    .setIssuedAt(now)
+    .setExpirationTime(now + 3600)
+    .sign(await importPKCS8(key.private_key, "RS256"));
+  const r = await fetch("https://oauth2.googleapis.com/token", {
+    method: "POST",
+    headers: { "content-type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({
+      grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer",
+      assertion,
+    }),
+  });
+  const j = await r.json();
+  if (!j.access_token) throw new Error(`BigQuery sign-in failed: ${r.status}`);
+  return j.access_token;
+}
+
+function bqParams(params) {
+  return Object.entries(params).map(([name, v]) =>
+    Array.isArray(v)
+      ? {
+          name,
+          parameterType: { type: "ARRAY", arrayType: { type: "STRING" } },
+          parameterValue: { arrayValues: v.map((x) => ({ value: String(x) })) },
+        }
+      : {
+          name,
+          parameterType: { type: "STRING" },
+          parameterValue: { value: String(v) },
+        }
+  );
+}
+
+function bqClient(token) {
+  const base = `https://bigquery.googleapis.com/bigquery/v2/projects/${PROJECT}`;
+  const call = async (url, body) => {
+    const r = await fetch(url, {
+      method: body ? "POST" : "GET",
+      headers: {
+        authorization: `Bearer ${token}`,
+        "content-type": "application/json",
+      },
+      body: body && JSON.stringify(body),
+    });
+    const j = await r.json();
+    if (!r.ok) throw new Error(`BigQuery ${r.status}: ${j.error?.message}`);
+    return j;
+  };
+  // rows as objects keyed by column name; values stay strings (or null)
+  return async function query(sql, params = {}) {
+    let res = await call(`${base}/queries`, {
+      query: sql,
+      useLegacySql: false,
+      parameterMode: "NAMED",
+      queryParameters: bqParams(params),
+      timeoutMs: 120000,
+      maxResults: 20000,
+    });
+    const { jobId, location } = res.jobReference;
+    const more = (pageToken) =>
+      call(
+        `${base}/queries/${jobId}?location=${location}&timeoutMs=120000&maxResults=20000` +
+          (pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : "")
+      );
+    while (!res.jobComplete) res = await more();
+    const names = res.schema.fields.map((f) => f.name);
+    const rows = [];
+    for (;;) {
+      for (const r of res.rows || [])
+        rows.push(Object.fromEntries(r.f.map((c, i) => [names[i], c.v])));
+      if (!res.pageToken) break;
+      res = await more(res.pageToken);
+    }
+    return rows;
+  };
+}
+
+// ---------------------------------------------------------------- dates
+
+const istDate = (d = new Date()) =>
+  new Date(d.getTime() + 5.5 * 3600e3).toISOString().slice(0, 10);
+
+// Avanti's academic year starts in April
+function academicYear(today) {
+  const [y, m] = today.split("-").map(Number);
+  return m >= 4 ? `${y}-${y + 1}` : `${y - 1}-${y}`;
+}
+
+// ---------------------------------------------------------------- af-db
+// The same rows Futures itself reads for one student (utils/server/saves.js
+// loadAll), for every student at once.
+
+async function loadSaves(db) {
+  const by = new Map();
+  const get = (id) => {
+    const k = String(id);
+    if (!by.has(k))
+      by.set(k, { used: [], stars: {}, plans: 0, quiz: false, answers: null });
+    return by.get(k);
+  };
+  const q = (sql) => db.query(sql).then((r) => r.rows);
+  for (const r of await q(
+    `SELECT user_id, student_class, stream, state, target_exams, skipped
+       FROM futures_student_profiles`
+  ))
+    get(r.user_id).answers = {
+      cls: r.student_class || undefined,
+      stream: r.stream || undefined,
+      state: r.state || undefined,
+      exams: r.target_exams?.length ? r.target_exams : undefined,
+      skipped: r.skipped || undefined,
+    };
+  for (const r of await q(
+    `SELECT user_id, action FROM futures_student_activity
+      ORDER BY user_id, coalesce(first_done_at, inserted_at), id`
+  ))
+    get(r.user_id).used.push(r.action);
+  for (const r of await q(
+    `SELECT user_id, item_type, count(*)::int AS n
+       FROM futures_student_bookmarks GROUP BY 1, 2`
+  ))
+    get(r.user_id).stars[r.item_type] = new Array(r.n).fill(1);
+  // a plan with at least a career, an exam or a college (saves.js cleanPlans)
+  for (const r of await q(
+    `SELECT user_id, count(*)::int AS n FROM futures_student_plans
+      WHERE career_is_any OR career_id IS NOT NULL OR exam_id IS NOT NULL
+         OR college_id IS NOT NULL
+      GROUP BY 1`
+  ))
+    get(r.user_id).plans = r.n;
+  for (const r of await q(
+    `SELECT user_id FROM futures_student_career_quiz_results`
+  ))
+    get(r.user_id).quiz = true;
+  return by;
+}
+
+// ---------------------------------------------------------------- one student
+// What the homepage shows this student: their Get started answers if they
+// gave them, else a plan from their Avanti record (useGetStarted).
+
+const G2C = { 1: 9, 2: 10, 3: 11, 4: 12, 5: 13, 6: 6, 7: 7, 8: 8 };
+const BACKUP_STEPS = ["backup-finder", "backup-exams", "backup-cutoffs"];
+
+function student(saves, rec) {
+  const s = saves || { used: [], stars: {}, plans: 0, quiz: false };
+  const used = s.used;
+  const a = s.answers ? ob.cleanAnswers({ ...s.answers, used }) : null;
+  const answered = !!(a && (a.cls || a.skipped));
+  const out = {
+    confirmed: answered && !a.skipped,
+    steps: [],
+    predictor: used.some((u) => u.startsWith("predictor:")),
+    josaa: used.includes("mock:josaa"),
+    quiz: used.includes("career-quiz") || s.quiz,
+    pathway: s.plans > 0,
+    starred: Object.values(s.stars).some((l) => l.length > 0),
+  };
+  if (answered && a.skipped) return out;
+  const answers = answered
+    ? a
+    : {
+        ...ob.answersFromProfile(
+          rec && {
+            class: G2C[rec.grade_id] ?? null,
+            stream: rec.stream,
+            state: rec.state,
+          }
+        ),
+        used,
+      };
+  const plan = ob.planFor(answers);
+  if (plan.steps && plan.kind !== "explore")
+    out.steps = plan.steps.map((st) => ({
+      id: st.id,
+      title: st.title,
+      done: ob.stepDone(st, used, s.stars),
+    }));
+  return out;
+}
+
+// The strongest reason for a counsellor to call, or 0
+function followUp(st, grade, visits) {
+  const done = st.steps.filter((x) => x.done).length;
+  const ns = st.steps.filter((x) => x.id !== "scholarships");
+  const nsLeft = ns.filter((x) => !x.done).length;
+  if (
+    grade === "12" &&
+    st.predictor &&
+    st.steps.some((x) => BACKUP_STEPS.includes(x.id) && !x.done)
+  )
+    return 1; // saw their predictor results, no backup exams yet
+  if (visits >= 3 && st.steps.length && done === 0) return 2; // keeps coming, stuck
+  if (ns.length >= 2 && nsLeft === 1) return 3; // one step short
+  return 0;
+}
+
+// ---------------------------------------------------------------- build
+
+async function buildSnapshot(key, config) {
+  const today = istDate();
+  const ay = academicYear(today);
+  const query = bqClient(await bqToken(key));
+  const sapUdise = (config.groups || []).flatMap((g) => g.udise || []);
+  const exclude = new Set(config.exclude_users || []);
+
+  // all of BigQuery in parallel, then af-db
+  const [logins, daily, people, roster, sapRoster] = await Promise.all([
+    query(`SELECT user_id, COUNT(*) AS visits,
+                  CAST(MAX(DATE(attendance_timestamp, 'Asia/Kolkata')) AS STRING) AS last_day
+             FROM ${LOGINS}
+            WHERE platform = 'futures' AND user_id IS NOT NULL
+            GROUP BY user_id`),
+    query(
+      `SELECT user_id, CAST(DATE(attendance_timestamp, 'Asia/Kolkata') AS STRING) AS day
+         FROM ${LOGINS}
+        WHERE platform = 'futures' AND user_id IS NOT NULL
+          AND DATE(attendance_timestamp, 'Asia/Kolkata') >=
+              DATE_SUB(CURRENT_DATE('Asia/Kolkata'), INTERVAL ${DAYS - 1} DAY)
+        GROUP BY 1, 2`
+    ),
+    // each signed-in student's latest record
+    query(`SELECT CAST(enrollment_user_id AS STRING) AS uid,
+                  student_full_name AS name, CAST(student_grade AS STRING) AS grade,
+                  CAST(grade_id AS STRING) AS grade_id, student_school AS school,
+                  student_school_udise_code AS udise,
+                  student_school_district AS district,
+                  student_school_region AS region,
+                  student_school_state AS school_state, state,
+                  student_stream AS stream, academic_year AS ay
+             FROM ${STUDENTS}
+            WHERE CAST(enrollment_user_id AS STRING) IN (
+                    SELECT DISTINCT user_id FROM ${LOGINS} WHERE platform = 'futures')
+          QUALIFY ROW_NUMBER() OVER (PARTITION BY enrollment_user_id
+                                     ORDER BY academic_year DESC, updated_at DESC) = 1`),
+    // how many are enrolled in each school and class this year
+    query(
+      `SELECT student_school_udise_code AS udise, ANY_VALUE(student_school) AS school,
+              ANY_VALUE(student_school_district) AS district,
+              ANY_VALUE(student_school_region) AS region,
+              ANY_VALUE(student_school_state) AS school_state,
+              CAST(student_grade AS STRING) AS grade, COUNT(*) AS enrolled
+         FROM ${STUDENTS}
+        WHERE academic_year = @ay AND student_status = 'Enrolled'
+          AND student_grade IN (11, 12) AND student_school_udise_code IS NOT NULL
+        GROUP BY udise, grade`,
+      { ay }
+    ),
+    // every student of the named groups' schools (SAP), signed in or not
+    query(
+      `SELECT CAST(enrollment_user_id AS STRING) AS uid,
+              student_full_name AS name, CAST(student_grade AS STRING) AS grade,
+              student_school_udise_code AS udise
+         FROM ${STUDENTS}
+        WHERE academic_year = @ay AND student_status = 'Enrolled'
+          AND student_grade IN (11, 12)
+          AND student_school_udise_code IN UNNEST(@udise)`,
+      { ay, udise: sapUdise.length ? sapUdise : ["-"] }
+    ),
+  ]);
+  const saves = await loadSaves(pool());
+
+  // schools: keyed by UDISE code
+  const schools = {};
+  // (a student with no school on record is kept under their region, if known)
+  const school = (r) => {
+    const k = r.udise || `none:${r.region || ""}`;
+    if (!schools[k])
+      schools[k] = {
+        name: r.udise ? r.school || "Unknown school" : "School not known",
+        district: r.udise ? r.district || "" : "",
+        region: r.region || "No region",
+        state: r.udise ? r.school_state || "" : "",
+      };
+    return k;
+  };
+  const gradeOf = (rec) =>
+    rec && rec.ay === ay && ["11", "12"].includes(rec.grade)
+      ? rec.grade
+      : "other";
+
+  const M = [
+    "enrolled",
+    "signedIn",
+    "visits",
+    "s1",
+    "s2",
+    "s3",
+    "all",
+    "allButScholarships",
+    "predictor",
+    "josaa",
+    "quiz",
+    "pathway",
+    "confirmed",
+    "starred",
+  ];
+  const agg = new Map();
+  const cell = (k, g) => {
+    const id = `${k}|${g}`;
+    if (!agg.has(id)) agg.set(id, [k, g, ...M.map(() => 0)]);
+    return agg.get(id);
+  };
+  const add = (row, name, n = 1) => (row[2 + M.indexOf(name)] += n);
+
+  for (const r of roster)
+    add(cell(school(r), r.grade), "enrolled", Number(r.enrolled));
+
+  const recs = new Map(people.map((p) => [p.uid, p]));
+  const where = new Map(); // uid -> [school key, grade]
+  const named = new Map(); // uid -> person row for the named lists
+  const sapSet = new Set(sapUdise);
+  let excluded = 0;
+
+  for (const L of logins) {
+    if (exclude.has(L.user_id)) {
+      excluded++;
+      continue;
+    }
+    const rec = recs.get(L.user_id);
+    const k = school(rec || {});
+    const g = gradeOf(rec);
+    where.set(L.user_id, [k, g]);
+    const visits = Number(L.visits);
+    const st = student(saves.get(L.user_id), rec);
+    const done = st.steps.filter((x) => x.done).length;
+    const ns = st.steps.filter((x) => x.id !== "scholarships");
+    const row = cell(k, g);
+    add(row, "signedIn");
+    add(row, "visits", visits);
+    if (done >= 1) add(row, "s1");
+    if (done >= 2) add(row, "s2");
+    if (done >= 3) add(row, "s3");
+    if (st.steps.length && done === st.steps.length) add(row, "all");
+    if (ns.length && ns.every((x) => x.done)) add(row, "allButScholarships");
+    for (const f of [
+      "predictor",
+      "josaa",
+      "quiz",
+      "pathway",
+      "confirmed",
+      "starred",
+    ])
+      if (st[f]) add(row, f);
+
+    const rule = followUp(st, g, visits);
+    if (rec && (rule || sapSet.has(k)))
+      named.set(L.user_id, {
+        k,
+        g,
+        name: rec.name || "",
+        visits,
+        last: L.last_day,
+        done,
+        steps: st.steps.length,
+        next: (st.steps.find((x) => !x.done) || {}).title || "",
+        rule,
+        did: ["predictor", "quiz", "pathway"].filter((f) => st[f]),
+      });
+  }
+  // SAP students who have not signed in yet
+  for (const r of sapRoster)
+    if (!named.has(r.uid) && !exclude.has(r.uid))
+      named.set(r.uid, {
+        k: school(r),
+        g: r.grade,
+        name: r.name || "",
+        visits: 0,
+        last: null,
+        done: 0,
+        steps: 0,
+        next: "Sign in to Futures",
+        rule: 0,
+        did: [],
+      });
+
+  // unique students per day, per school and class
+  const days = [];
+  for (let i = DAYS - 1; i >= 0; i--)
+    days.push(istDate(new Date(Date.now() - i * 86400e3)));
+  const dayIx = new Map(days.map((d, i) => [d, i]));
+  const perDay = {};
+  for (const r of daily) {
+    const w = where.get(r.user_id);
+    if (!w || !dayIx.has(r.day)) continue;
+    const id = `${w[0]}|${w[1]}`;
+    (perDay[id] = perDay[id] || new Array(DAYS).fill(0))[dayIx.get(r.day)]++;
+  }
+
+  // dim_student also lists over a lakh students of schools outside Avanti's
+  // regions; keep those schools only where someone signed in
+  const rows = [...agg.values()].filter(
+    (r) =>
+      r[2 + M.indexOf("signedIn")] > 0 || schools[r[0]].region !== "No region"
+  );
+  const kept = new Set(rows.map((r) => r[0]));
+  for (const k of Object.keys(schools)) if (!kept.has(k)) delete schools[k];
+
+  const snapshot = {
+    v: 1,
+    builtAt: new Date().toISOString(),
+    ay,
+    metrics: M,
+    schools,
+    rows,
+    days,
+    perDay,
+    people: [...named.values()],
+  };
+  console.log(
+    `dashboard: built ${logins.length - excluded} signed in, ${
+      rows.length
+    } school-class rows, ${named.size} named`
+  );
+  return snapshot;
+}
+
+// ---------------------------------------------------------------- serving
+
+const store = globalThis;
+
+/**
+ * { data, access }: the numbers, and the access list from DASHBOARD_CONFIG.
+ * Built at most once an hour per server instance; requests that arrive while
+ * a build runs wait for that same build. If a rebuild fails, the previous
+ * build is served for a few more minutes before the next try.
+ */
+export async function getSnapshot() {
+  const c = store.futuresDashboard;
+  if (c && Date.now() < c.until) return c.snap;
+  if (!store.futuresDashboardBuild)
+    store.futuresDashboardBuild = (async () => {
+      const access = setting("DASHBOARD_CONFIG");
+      const data = await buildSnapshot(setting("DASHBOARD_BQ_KEY"), access);
+      const snap = { data, access };
+      store.futuresDashboard = { snap, until: Date.now() + KEEP_MS };
+      return snap;
+    })().finally(() => {
+      store.futuresDashboardBuild = null;
+    });
+  try {
+    return await store.futuresDashboardBuild;
+  } catch (e) {
+    if (!c) throw e;
+    console.error(
+      `dashboard: rebuild failed, serving the last build: ${e.message}`
+    );
+    c.until = Date.now() + RETRY_MS;
+    return c.snap;
+  }
+}
+
+/**
+ * What this person may see, or null if they are not on the list.
+ * Everyone on the list sees every count; names depend on the role:
+ *   admin       every named list
+ *   counsellor  students of their own schools
+ *   sap         students of the SAP schools
+ *   viewer      none
+ */
+export function viewFor(snap, email) {
+  const access = snap?.access || {};
+  const me = access.people?.[email];
+  if (!me) return null;
+  const { data } = snap;
+  const groups = access.groups || [];
+
+  let mayName = () => false;
+  if (me.role === "admin") mayName = () => true;
+  else if (me.role === "counsellor") {
+    const mine = new Set(
+      groups.flatMap((g) =>
+        Object.entries(g.counsellors || {})
+          .filter(([, name]) => name === me.counsellor)
+          .map(([udise]) => udise)
+      )
+    );
+    mayName = (k) => mine.has(k);
+  } else if (me.role === "sap") {
+    const sap = new Set(groups.flatMap((g) => g.udise || []));
+    mayName = (k) => sap.has(k);
+  }
+
+  return {
+    me: { name: me.name, role: me.role, counsellor: me.counsellor || null },
+    builtAt: data.builtAt,
+    ay: data.ay,
+    metrics: data.metrics,
+    schools: data.schools,
+    rows: data.rows,
+    days: data.days,
+    perDay: data.perDay,
+    // the groups' school lists (counsellors' names are staff, not students)
+    groups: groups.map((g) => ({
+      id: g.id,
+      label: g.label,
+      region: g.region || null,
+      owner: g.owner || null,
+      counsellors: g.counsellors || null,
+      udise: g.udise || null,
+    })),
+    people: data.people.filter((p) => mayName(p.k)),
+  };
+}

@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /api/
+Disallow: /dashboard
 
 Sitemap: https://futures.avantifellows.org/sitemap.xml

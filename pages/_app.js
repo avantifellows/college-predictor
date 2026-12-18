@@ -15,6 +15,10 @@ const SITE = "https://futures.avantifellows.org";
 function MyApp({ Component, pageProps }) {
   useNavHistory();
   const path = useRouter().asPath.split(/[?#]/)[0];
+  // the staff dashboard: its own page, without the student site around it
+  // (no navbar, no portal session, no page-view analytics)
+  if (path === "/dashboard" || path.startsWith("/dashboard/"))
+    return <Component {...pageProps} />;
   return (
     <>
       <Head>
