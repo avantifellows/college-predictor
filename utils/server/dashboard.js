@@ -36,6 +36,7 @@ import examsData from "../../public/data/exams/exams.json";
 const PROJECT = "avantifellows";
 const LOGINS = "`avantifellows.auth_logs.attendance-logs`";
 const STUDENTS = "`avantifellows.production_dbt_final.dim_student`";
+const ALL_INDIA = "AllIndiaStudents"; // left out, see buildSnapshot
 const DAYS = 60; // sign-ins per day, for the chart
 const KEEP_MS = 60 * 60 * 1000; // a build is served for an hour
 const RETRY_MS = 5 * 60 * 1000; // after a failed rebuild, the old one for 5 more minutes
@@ -348,7 +349,8 @@ async function buildSnapshot(key, config) {
                   student_school_district AS district,
                   student_school_region AS region,
                   student_school_state AS school_state, state,
-                  student_stream AS stream, academic_year AS ay
+                  student_stream AS stream, academic_year AS ay,
+                  student_auth_group AS auth_group
              FROM ${STUDENTS}
             WHERE CAST(enrollment_user_id AS STRING) IN (
                     SELECT DISTINCT user_id FROM ${LOGINS} WHERE platform = 'futures')
@@ -444,6 +446,12 @@ async function buildSnapshot(key, config) {
       continue;
     }
     const rec = recs.get(L.user_id);
+    // the All India programme's students have no school, region or counsellor
+    // (they come from Gurukul's Futures link); this dashboard is for schools
+    if (rec && rec.auth_group === ALL_INDIA) {
+      excluded++;
+      continue;
+    }
     const k = school(rec || {});
     const g = gradeOf(rec);
     where.set(L.user_id, [k, g]);

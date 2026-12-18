@@ -124,3 +124,6 @@ that person; the `_FILE` settings take plain JSON files.
   have no phone numbers here; this is for the next visit to their school.
 - Each student is counted once, under the school they are enrolled in
   (dim_student), not every school group they belong to.
+- Students of the All India programme (auth group AllIndiaStudents, who come
+  from Gurukul's Futures link) are left out: they have no school, region or
+  counsellor.
