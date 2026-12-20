@@ -79,10 +79,40 @@ async function batch(token, requests) {
   });
 }
 
+// the periods the dashboard switches between (GA's own date words); "all"
+// is the last 30 days. prev: the period each is compared with.
+const RANGES = {
+  all: { startDate: "29daysAgo", endDate: "today" },
+  week: { startDate: "6daysAgo", endDate: "today" },
+  today: { startDate: "today", endDate: "today" },
+};
+const PREV = {
+  week: { startDate: "13daysAgo", endDate: "7daysAgo" },
+  today: { startDate: "yesterday", endDate: "yesterday" },
+};
+const IDS = Object.keys(RANGES);
+const TOTALS = ["activeUsers", "newUsers", "sessions", "screenPageViews"];
+
+const totals = (r = {}) => ({
+  visitors: r.activeUsers || 0,
+  newVisitors: r.newUsers || 0,
+  visits: r.sessions || 0,
+  pageViews: r.screenPageViews || 0,
+});
+
 /** Counts only; nothing that names a person. */
 export async function siteUsage(token) {
-  const last30 = [{ startDate: "29daysAgo", endDate: "today" }];
-  const [[daily, week, month, sections, states], [devices, kinds]] =
+  // one report per list, over all three periods at once (GA adds a
+  // "dateRange" dimension: date_range_0, _1, _2 in RANGES' order)
+  const ranges = IDS.map((id) => ({ ...RANGES[id], name: id }));
+  const list = (dimension, metric, extra = {}) => ({
+    dateRanges: ranges,
+    dimensions: [{ name: dimension }],
+    metrics: [{ name: metric }],
+    limit: 10000,
+    ...extra,
+  });
+  const [[daily, now, before], [sections, states, devices, kinds]] =
     await Promise.all([
       batch(token, [
         {
@@ -91,29 +121,18 @@ export async function siteUsage(token) {
           metrics: [{ name: "activeUsers" }],
           limit: DAYS + 5,
         },
+        { dateRanges: ranges, metrics: TOTALS.map((name) => ({ name })) },
         {
-          dateRanges: [{ startDate: "6daysAgo", endDate: "today" }],
-          metrics: [{ name: "activeUsers" }, { name: "newUsers" }],
+          dateRanges: Object.entries(PREV).map(([id, r]) => ({
+            ...r,
+            name: id,
+          })),
+          metrics: TOTALS.map((name) => ({ name })),
         },
-        {
-          dateRanges: last30,
-          metrics: [
-            { name: "activeUsers" },
-            { name: "newUsers" },
-            { name: "sessions" },
-            { name: "screenPageViews" },
-          ],
-        },
-        {
-          dateRanges: last30,
-          dimensions: [{ name: "pagePath" }],
-          metrics: [{ name: "screenPageViews" }],
-          limit: 2000,
-        },
-        {
-          dateRanges: last30,
-          dimensions: [{ name: "region" }],
-          metrics: [{ name: "activeUsers" }],
+      ]),
+      batch(token, [
+        list("pagePath", "screenPageViews"),
+        list("region", "activeUsers", {
           dimensionFilter: {
             andGroup: {
               expressions: [
@@ -127,21 +146,9 @@ export async function siteUsage(token) {
               ],
             },
           },
-          orderBys: [{ metric: { metricName: "activeUsers" }, desc: true }],
-          limit: 12,
-        },
-      ]),
-      batch(token, [
-        {
-          dateRanges: last30,
-          dimensions: [{ name: "deviceCategory" }],
-          metrics: [{ name: "activeUsers" }],
-        },
-        {
-          dateRanges: last30,
-          dimensions: [{ name: "newVsReturning" }],
-          metrics: [{ name: "activeUsers" }],
-        },
+        }),
+        list("deviceCategory", "activeUsers"),
+        list("newVsReturning", "activeUsers"),
       ]),
     ]);
 
@@ -156,35 +163,43 @@ export async function siteUsage(token) {
   for (let i = DAYS - 1; i >= 0; i--)
     days.push(istDate(new Date(Date.now() - i * 86400e3)));
 
-  // page views by part of the site (the staff dashboard itself left out)
-  const views = {};
-  for (const r of sections) {
-    const first = r.pagePath.split(/[/?#]/)[1] || "";
-    if (first === "dashboard") continue;
-    const name = SECTIONS[first] || "Other pages";
-    views[name] = (views[name] || 0) + r.screenPageViews;
+  const inRange = (rows, id) => rows.filter((r) => r.dateRange === id);
+  const sorted = (o) => Object.entries(o).sort((a, b) => b[1] - a[1]);
+  const periods = {};
+  for (const id of IDS) {
+    // page views by part of the site (the staff dashboard itself left out)
+    const views = {};
+    for (const r of inRange(sections, id)) {
+      const first = r.pagePath.split(/[/?#]/)[1] || "";
+      if (first === "dashboard") continue;
+      const name = SECTIONS[first] || "Other pages";
+      views[name] = (views[name] || 0) + r.screenPageViews;
+    }
+    const pairs = (rows, dim) =>
+      inRange(rows, id)
+        .filter((r) => r[dim] && r[dim] !== "(not set)")
+        .map((r) => [r[dim], r.activeUsers])
+        .sort((a, b) => b[1] - a[1]);
+    periods[id] = {
+      ...totals(now.find((r) => r.dateRange === id)),
+      sections: sorted(views),
+      states: pairs(states, "region").slice(0, 12),
+      devices: pairs(devices, "deviceCategory"),
+      kinds: pairs(kinds, "newVsReturning"),
+    };
   }
+  const prev = Object.fromEntries(
+    Object.keys(PREV).map((id) => [
+      id,
+      totals(before.find((r) => r.dateRange === id)),
+    ])
+  );
 
-  const m = month[0] || {};
-  const w = week[0] || {};
   return {
     host: HOST,
-    month: {
-      visitors: m.activeUsers || 0,
-      newVisitors: m.newUsers || 0,
-      visits: m.sessions || 0,
-      pageViews: m.screenPageViews || 0,
-    },
-    week: { visitors: w.activeUsers || 0, newVisitors: w.newUsers || 0 },
     days,
     daily: days.map((d) => byDay.get(d) || 0),
-    sections: Object.entries(views).sort((a, b) => b[1] - a[1]),
-    states: states
-      .filter((r) => r.region && r.region !== "(not set)")
-      .map((r) => [r.region, r.activeUsers]),
-    devices: devices.map((r) => [r.deviceCategory, r.activeUsers]),
-    kinds: kinds
-      .filter((r) => r.newVsReturning && r.newVsReturning !== "(not set)")
-      .map((r) => [r.newVsReturning, r.activeUsers]),
+    periods,
+    prev,
   };
 }

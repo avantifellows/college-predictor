@@ -32,6 +32,8 @@ Everyone on the site, signed in or not, comes from Google Analytics
 (388416961, shared with avantifellows.org, so every report keeps to
 futures.avantifellows.org), read with the same service account as a Viewer
 on that property. Shown on the All India tab; left out if it can't be read.
+It follows the Last 7 days / Today switch ("All time" there is the last 30
+days), against the 7 days before or all of yesterday.
 
 ## Who sees what
 
