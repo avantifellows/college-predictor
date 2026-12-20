@@ -33,7 +33,9 @@ Everyone on the site, signed in or not, comes from Google Analytics
 futures.avantifellows.org), read with the same service account as a Viewer
 on that property. Shown on the All India tab; left out if it can't be read.
 It follows the Last 7 days / Today switch ("All time" there is the last 30
-days), against the 7 days before or all of yesterday.
+days), against the 7 days before or all of yesterday. "Parts of the site"
+counts people who opened each part (one GA report per part, so a person is
+counted once however many filters they click), not page views.
 
 ## Who sees what
 

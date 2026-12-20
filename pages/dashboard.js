@@ -972,9 +972,11 @@ function Site({ site, period }) {
       `${(m.visits / (m.visitors || 1)).toFixed(1)} per visitor`,
     ],
     [
-      "Pages viewed",
+      "Page views",
       "pageViews",
-      `${(m.pageViews / (m.visits || 1)).toFixed(1)} per visit`,
+      `${(m.pageViews / (m.visits || 1)).toFixed(
+        1
+      )} per visit, each filter click counts`,
     ],
   ];
   return (
@@ -1015,8 +1017,8 @@ function Site({ site, period }) {
         <List
           title="Parts of the site"
           rows={m.sections.slice(0, 10)}
-          of={total(m.sections)}
-          unit="pages viewed, % of all"
+          of={m.visitors}
+          unit="people who opened it, % of all visitors"
         />
         <List
           title="States"
