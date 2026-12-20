@@ -118,6 +118,11 @@ that person; the `_FILE` settings take plain JSON files.
 - **Tools students use**: students who used each tool at least once (what
   counts as a use is in `utils/onboarding.js`); the college predictor also
   per exam.
+- **Last 7 days · Today** (the switch above the numbers): students who
+  signed in then, of them new to Futures (first sign-in ever) or coming back
+  (signed in before), and students who used a tool for the first time then
+  (af-db's first-use times, in IST). Each against the period before: the 7
+  days before, or all of yesterday. The homepage plan stays all-time.
 - **Built a pathway**: at least one saved career → exam → college pathway.
 - **Meet on a school visit**: Backups (Class 12, saw predictor results, no
   backup exams yet) and Stuck (3+ visits, no plan step completed). Students

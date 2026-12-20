@@ -165,12 +165,25 @@ function academicYear(today) {
 // The same rows Futures itself reads for one student (utils/server/saves.js
 // loadAll), for every student at once.
 
+// af-db keeps UTC times without a zone; the IST day of one, as "YYYY-MM-DD"
+const IST_DAY = (col) =>
+  `to_char((${col} AT TIME ZONE 'UTC') AT TIME ZONE 'Asia/Kolkata', 'YYYY-MM-DD')`;
+
 async function loadSaves(db) {
   const by = new Map();
   const get = (id) => {
     const k = String(id);
     if (!by.has(k))
-      by.set(k, { used: [], stars: {}, plans: 0, quiz: false, answers: null });
+      by.set(k, {
+        used: [],
+        stars: {},
+        plans: 0,
+        quiz: false,
+        answers: null,
+        // IST day each use was first recorded: action -> day, and the first
+        // starred thing of each kind, pathway and quiz result
+        at: { used: {}, stars: {}, plans: null, quiz: null },
+      });
     return by.get(k);
   };
   const q = (sql) => db.query(sql).then((r) => r.rows);
@@ -186,27 +199,45 @@ async function loadSaves(db) {
       skipped: r.skipped || undefined,
     };
   for (const r of await q(
-    `SELECT user_id, action FROM futures_student_activity
+    `SELECT user_id, action, ${IST_DAY(
+      "coalesce(first_done_at, inserted_at)"
+    )} AS day
+       FROM futures_student_activity
       ORDER BY user_id, coalesce(first_done_at, inserted_at), id`
-  ))
-    get(r.user_id).used.push(r.action);
+  )) {
+    const s = get(r.user_id);
+    s.used.push(r.action);
+    s.at.used[r.action] = r.day;
+  }
   for (const r of await q(
-    `SELECT user_id, item_type, count(*)::int AS n
+    `SELECT user_id, item_type, count(*)::int AS n,
+            ${IST_DAY("min(inserted_at)")} AS day
        FROM futures_student_bookmarks GROUP BY 1, 2`
-  ))
-    get(r.user_id).stars[r.item_type] = new Array(r.n).fill(1);
+  )) {
+    const s = get(r.user_id);
+    s.stars[r.item_type] = new Array(r.n).fill(1);
+    s.at.stars[r.item_type] = r.day;
+  }
   // a plan with at least a career, an exam or a college (saves.js cleanPlans)
   for (const r of await q(
-    `SELECT user_id, count(*)::int AS n FROM futures_student_plans
+    `SELECT user_id, count(*)::int AS n, ${IST_DAY("min(inserted_at)")} AS day
+       FROM futures_student_plans
       WHERE career_is_any OR career_id IS NOT NULL OR exam_id IS NOT NULL
          OR college_id IS NOT NULL
       GROUP BY 1`
-  ))
-    get(r.user_id).plans = r.n;
+  )) {
+    const s = get(r.user_id);
+    s.plans = r.n;
+    s.at.plans = r.day;
+  }
   for (const r of await q(
-    `SELECT user_id FROM futures_student_career_quiz_results`
-  ))
-    get(r.user_id).quiz = true;
+    `SELECT user_id, ${IST_DAY("min(inserted_at)")} AS day
+       FROM futures_student_career_quiz_results GROUP BY 1`
+  )) {
+    const s = get(r.user_id);
+    s.quiz = true;
+    s.at.quiz = r.day;
+  }
   return by;
 }
 
@@ -270,28 +301,35 @@ function followUp(st, grade, visits) {
 
 // The tools a student has used (utils/onboarding.js lists what each recorded
 // use means), and within some of them what: "p:<predictor exam>",
-// "e:<exam page>", "c:<career page>", "s:<kind of thing starred>".
-function toolsOf(s) {
-  const t = new Set();
+// "e:<exam page>", "c:<career page>", "s:<kind of thing starred>"; each with
+// the IST day it was first used ("" if not known).
+function toolDays(s) {
+  const t = new Map();
   if (!s) return t;
+  const add = (k, day) => {
+    const d = day || "";
+    if (!t.has(k) || (d && (!t.get(k) || d < t.get(k)))) t.set(k, d);
+  };
   for (const u of s.used) {
+    const day = s.at?.used[u];
     if (u.startsWith("predictor:")) {
-      t.add("predictor");
-      t.add(`p:${u.slice("predictor:".length)}`);
+      add("predictor", day);
+      add(`p:${u.slice("predictor:".length)}`, day);
     } else if (u.startsWith("exam:")) {
-      t.add("exams");
-      t.add(`e:${u.slice("exam:".length)}`);
+      add("exams", day);
+      add(`e:${u.slice("exam:".length)}`, day);
     } else if (u.startsWith("career:")) {
-      t.add("careers");
-      t.add(`c:${u.slice("career:".length)}`);
-    } else if (TOOL_USES[u]) t.add(TOOL_USES[u]);
+      add("careers", day);
+      add(`c:${u.slice("career:".length)}`, day);
+    } else if (TOOL_USES[u]) add(TOOL_USES[u], day);
   }
-  if (s.quiz) t.add("quiz");
-  if (s.plans > 0) t.add("pathway");
+  // the quiz counts if either its result or its use was recorded
+  if (s.quiz) add("quiz", s.at?.quiz);
+  if (s.plans > 0) add("pathway", s.at?.plans);
   for (const [kind, list] of Object.entries(s.stars))
     if (list.length > 0) {
-      t.add("starred");
-      t.add(`s:${kind}`);
+      add("starred", s.at?.stars[kind]);
+      add(`s:${kind}`, s.at?.stars[kind]);
     }
   return t;
 }
@@ -329,6 +367,7 @@ async function buildSnapshot(key, config) {
   const [logins, daily, people, roster, sapRoster] = await Promise.all([
     query(`SELECT user_id, COUNT(*) AS visits,
                   COUNT(DISTINCT DATE(attendance_timestamp, 'Asia/Kolkata')) AS days,
+                  CAST(MIN(DATE(attendance_timestamp, 'Asia/Kolkata')) AS STRING) AS first_day,
                   CAST(MAX(DATE(attendance_timestamp, 'Asia/Kolkata')) AS STRING) AS last_day
              FROM ${LOGINS}
             WHERE platform = 'futures' AND user_id IS NOT NULL
@@ -439,6 +478,35 @@ async function buildSnapshot(key, config) {
   // "school|class" -> { tool's index in toolKeys: students who used it }
   const tools = {};
   const toolIx = new Map();
+  const ixOf = (t) => {
+    if (!toolIx.has(t)) toolIx.set(t, toolIx.size);
+    return toolIx.get(t);
+  };
+
+  // the recent periods (IST days, both ends included), each against the one
+  // before it: today / yesterday, the last 7 days / the 7 before those
+  const ago = (n) => istDate(new Date(Date.now() - n * 86400e3));
+  const PERIODS = [
+    { id: "today", from: today, to: today },
+    { id: "yesterday", from: ago(1), to: ago(1) },
+    { id: "week", from: ago(6), to: today },
+    { id: "prevWeek", from: ago(13), to: ago(7) },
+  ];
+  const within = (d) =>
+    PERIODS.map((P, i) => (d && d >= P.from && d <= P.to ? i : -1)).filter(
+      (i) => i >= 0
+    );
+  const loginDays = new Map(); // uid -> days signed in, last 60
+  for (const r of daily) {
+    if (!loginDays.has(r.user_id)) loginDays.set(r.user_id, []);
+    loginDays.get(r.user_id).push(r.day);
+  }
+  // "school|class" -> per period: [signed in, new to Futures, came back],
+  // and { tool's index: students who first used it then }
+  const recent = {};
+  const recentAt = (id) =>
+    (recent[id] =
+      recent[id] || PERIODS.map(() => ({ n: [0, 0, 0], tools: {} })));
 
   for (const L of logins) {
     if (exclude.has(L.user_id)) {
@@ -458,11 +526,29 @@ async function buildSnapshot(key, config) {
     const visits = Number(L.visits);
     const st = student(saves.get(L.user_id), rec);
     const used = (tools[`${k}|${g}`] = tools[`${k}|${g}`] || {});
-    for (const t of toolsOf(saves.get(L.user_id))) {
-      if (!toolIx.has(t)) toolIx.set(t, toolIx.size);
-      const i = toolIx.get(t);
+    const firsts = toolDays(saves.get(L.user_id));
+    for (const t of firsts.keys()) {
+      const i = ixOf(t);
       used[i] = (used[i] || 0) + 1;
     }
+
+    // what this student did in the recent periods
+    const seen = new Set(
+      (loginDays.get(L.user_id) || []).flatMap((d) => within(d))
+    );
+    const firstSeen = new Set(within(L.first_day));
+    for (const pi of seen) {
+      const n = recentAt(`${k}|${g}`)[pi].n;
+      n[0]++;
+      if (firstSeen.has(pi)) n[1]++;
+      else if (L.first_day < PERIODS[pi].from) n[2]++;
+    }
+    for (const [t, day] of firsts)
+      for (const pi of within(day)) {
+        const u = recentAt(`${k}|${g}`)[pi].tools;
+        const i = ixOf(t);
+        u[i] = (u[i] || 0) + 1;
+      }
     const done = st.steps.filter((x) => x.done).length;
     const ns = st.steps.filter((x) => x.id !== "scholarships");
     const row = cell(k, g);
@@ -549,6 +635,8 @@ async function buildSnapshot(key, config) {
     days,
     perDay,
     tools,
+    periods: PERIODS,
+    recent,
     toolKeys: [...toolIx.keys()],
     toolNames: Object.fromEntries(
       [...toolIx.keys()].filter((t) => NAMES[t]).map((t) => [t, NAMES[t]])
@@ -640,6 +728,8 @@ export function viewFor(snap, email) {
     days: data.days,
     perDay: data.perDay,
     tools: data.tools || {},
+    periods: data.periods || [],
+    recent: data.recent || {},
     toolKeys: data.toolKeys || [],
     toolNames: data.toolNames || {},
     // the groups' school lists (counsellors' names are staff, not students)
