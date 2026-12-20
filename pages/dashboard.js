@@ -17,6 +17,12 @@ import {
 // pages/api/dashboard/data.js, which also decides whose names a person sees.
 
 const fmt = (n) => Number(n || 0).toLocaleString("en-IN");
+const MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+// "2026-12-14" -> "14 Dec"
+const dayName = (d) => {
+  const [, m, day] = d.split("-");
+  return `${Number(day)} ${MONTHS[Number(m) - 1]}`;
+};
 const pct = (a, b) => (b ? `${Math.round((100 * a) / b)}%` : "–");
 
 const RULES = {
@@ -72,6 +78,24 @@ const COLUMNS = [
   ["predictor", "College predictor"],
   ["quiz", "Career quiz"],
   ["pathway", "Built a pathway"],
+];
+
+// the same table for a recent period (utils/server/dashboard.js "recent")
+const RECENT_COLUMNS = [
+  ["signedIn", "Signed in"],
+  ["new", "New to Futures"],
+  ["back", "Came back"],
+  ["predictor", "College predictor, 1st time"],
+  ["quiz", "Career quiz, 1st time"],
+  ["pathway", "Built a first pathway"],
+];
+
+// All time, or a recent period against the one before it (the server's
+// data.periods: 0 today, 1 yesterday, 2 last 7 days, 3 the 7 before)
+const PERIODS = [
+  { id: "all", label: "All time" },
+  { id: "week", label: "Last 7 days", i: 2, prev: "the 7 days before" },
+  { id: "today", label: "Today", i: 0, prev: "all of yesterday" },
 ];
 
 // students of the region whose school has no counsellor on the list, or
@@ -224,6 +248,7 @@ function Dashboard({ data }) {
   };
   const [nav, setNav] = useState(start);
   const [cls, setCls] = useState("all");
+  const [period, setPeriod] = useState("all");
   const [sort, setSort] = useState("signedIn");
   const [q, setQ] = useState("");
   const [help, setHelp] = useState(false);
@@ -265,6 +290,31 @@ function Dashboard({ data }) {
   };
   const total = sum(scopeRows);
 
+  // a recent period: totals of these rows in it (pi: the period's index)
+  const P = PERIODS.find((x) => x.id === period);
+  const recent = P.i !== undefined && data.periods?.length > 0;
+  const rsum = (rows, pi) => {
+    const t = { signedIn: 0, new: 0, back: 0, tools: {} };
+    for (const r of rows) {
+      if (!inCls(r[1])) continue;
+      const a = data.recent[`${r[0]}|${r[1]}`]?.[pi];
+      if (!a) continue;
+      t.signedIn += a.n[0];
+      t.new += a.n[1];
+      t.back += a.n[2];
+      for (const [i, n] of Object.entries(a.tools)) {
+        const k = data.toolKeys[i];
+        t.tools[k] = (t.tools[k] || 0) + n;
+      }
+    }
+    for (const k of ["predictor", "quiz", "pathway"]) t[k] = t.tools[k] || 0;
+    return t;
+  };
+  const now = recent ? rsum(scopeRows, P.i) : null;
+  const before = recent ? rsum(scopeRows, P.i + 1) : null;
+  const columns = recent ? RECENT_COLUMNS : COLUMNS;
+  const sortBy = columns.some(([k]) => k === sort) ? sort : "signedIn";
+
   // the table: what the current place splits into
   const level = nav.school
     ? null
@@ -289,7 +339,7 @@ function Dashboard({ data }) {
       by.get(k).schools.add(r[0]);
     }
     return [...by.entries()].map(([k, v]) => {
-      const t = sum(v.rows);
+      const t = recent ? rsum(v.rows, P.i) : sum(v.rows);
       const s = level === "school" ? sch(k) : null;
       return {
         k,
@@ -308,15 +358,22 @@ function Dashboard({ data }) {
           ),
       };
     });
-  }, [scopeRows, level, cls]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [scopeRows, level, cls, period]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const needle = q.trim().toLowerCase();
   const shown = items
     .filter((i) => !needle || i.label.toLowerCase().includes(needle))
-    .filter((i) => level !== "school" || i.t.signedIn > 0 || i.t.enrolled > 0)
-    .sort((a, b) => b.t[sort] - a.t[sort] || a.label.localeCompare(b.label));
+    .filter(
+      (i) =>
+        level !== "school" || recent || i.t.signedIn > 0 || i.t.enrolled > 0
+    )
+    .sort(
+      (a, b) => b.t[sortBy] - a.t[sortBy] || a.label.localeCompare(b.label)
+    );
   const zero =
-    level === "school" ? shown.filter((i) => i.t.signedIn === 0) : [];
+    level === "school" && !recent
+      ? shown.filter((i) => i.t.signedIn === 0)
+      : [];
   // students under no counsellor: a line under the table, not a row
   const unassigned =
     level === "counsellor" ? shown.find((i) => i.k === NO_COUNSELLOR) : null;
@@ -479,6 +536,42 @@ function Dashboard({ data }) {
 
         {help && <Glossary />}
 
+        {data.periods?.length > 0 && (
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <div
+              role="group"
+              aria-label="When"
+              className="flex gap-1 rounded-xl bg-[#f8efec] p-1"
+            >
+              {PERIODS.map((x) => (
+                <button
+                  key={x.id}
+                  type="button"
+                  onClick={() => setPeriod(x.id)}
+                  aria-pressed={period === x.id}
+                  className={`min-h-[38px] rounded-lg px-3.5 text-[13.5px] font-bold ${
+                    period === x.id
+                      ? "bg-white text-[#8f2e31] shadow-sm"
+                      : "text-[#5b4a45] hover:text-[#2f2320]"
+                  }`}
+                >
+                  {x.label}
+                </button>
+              ))}
+            </div>
+            {recent && (
+              <span className="text-[13px] text-[#6d5550]">
+                {period === "today"
+                  ? `Today so far, up to ${asOf} IST`
+                  : `${dayName(
+                      data.periods[2].from
+                    )} – today, up to ${asOf} IST`}
+                , against {P.prev}
+              </span>
+            )}
+          </div>
+        )}
+
         <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
           {crumbs.map((c, i) =>
             i < crumbs.length - 1 ? (
@@ -516,24 +609,41 @@ function Dashboard({ data }) {
           )}
         </div>
 
-        <Tiles
-          t={total}
-          who={cls === "all" ? "Class 11–12" : `Class ${cls}`}
-          schools={
-            new Set(
-              scopeRows
-                .filter((r) => inCls(r[1]) && r[ix.enrolled] > 0)
-                .map((r) => r[0])
-            ).size
-          }
-        />
+        {recent ? (
+          <RecentTiles t={now} was={before} prev={P.prev} />
+        ) : (
+          <Tiles
+            t={total}
+            who={cls === "all" ? "Class 11–12" : `Class ${cls}`}
+            schools={
+              new Set(
+                scopeRows
+                  .filter((r) => inCls(r[1]) && r[ix.enrolled] > 0)
+                  .map((r) => r[0])
+              ).size
+            }
+          />
+        )}
 
         <div className="flex flex-wrap gap-4">
-          <Steps t={total} />
-          <Daily days={data.days} counts={perDay} />
+          {!recent && <Steps t={total} />}
+          <Daily
+            days={data.days}
+            counts={perDay}
+            hi={recent ? (period === "week" ? 7 : 1) : 1}
+          />
         </div>
 
-        <Tools used={tools} n={total.signedIn} names={data.toolNames} />
+        {recent ? (
+          <Tools
+            used={now.tools}
+            n={now.signedIn}
+            names={data.toolNames}
+            recent
+          />
+        ) : (
+          <Tools used={tools} n={total.signedIn} names={data.toolNames} />
+        )}
 
         {nav.tab === "india" && !nav.region && <Site site={data.site} />}
 
@@ -569,9 +679,11 @@ function Dashboard({ data }) {
             </div>
             <Table
               rows={tableRows}
-              sort={sort}
+              sort={sortBy}
               setSort={setSort}
               first={level}
+              columns={columns}
+              recent={recent}
             />
             {unassigned && unassigned.t.signedIn > 0 && (
               <p className="border-t border-[#f0e6e1] px-5 py-3 text-[13px] text-[#6d5550]">
@@ -602,7 +714,7 @@ function Dashboard({ data }) {
           </section>
         )}
 
-        {nav.school && <ByClass rows={scopeRows} sum={sum} />}
+        {nav.school && !recent && <ByClass rows={scopeRows} sum={sum} />}
 
         {(people.length > 0 || isSap) && data.me.role !== "viewer" && (
           <People
@@ -697,6 +809,46 @@ function Tiles({ t, who, schools }) {
             {x.value}
           </div>
           <div className="mt-0.5 text-[12.5px] text-[#6d5550]">{x.sub}</div>
+        </div>
+      ))}
+    </section>
+  );
+}
+
+// a recent period's numbers, each against the period before
+function RecentTiles({ t, was, prev }) {
+  const change = (a, b) =>
+    a === b
+      ? `same as ${prev}`
+      : `${a > b ? "↑" : "↓"} ${fmt(Math.abs(a - b))} vs ${prev} (${fmt(b)})`;
+  const tiles = [
+    ["Signed in", "signedIn"],
+    ["New to Futures", "new", "first time ever"],
+    ["Came back", "back", "had signed in before"],
+    ["Used the college predictor", "predictor", "for the first time"],
+    ["Took the career quiz", "quiz", "for the first time"],
+    ["Built a pathway", "pathway", "their first"],
+  ];
+  return (
+    <section
+      aria-label="Headline numbers"
+      className="grid grid-cols-2 gap-3 sm:grid-cols-3"
+    >
+      {tiles.map(([label, k, what]) => (
+        <div
+          key={k}
+          className="rounded-2xl border border-[#eaded8] bg-white p-4"
+        >
+          <div className="text-[13px] text-[#6d5550]">
+            {label}
+            {what && <span> · {what}</span>}
+          </div>
+          <div className="mt-1 text-[28px] font-extrabold leading-tight tracking-tight">
+            {fmt(t[k])}
+          </div>
+          <div className="mt-0.5 text-[12.5px] text-[#6d5550]">
+            {change(t[k], was[k])}
+          </div>
         </div>
       ))}
     </section>
@@ -869,7 +1021,7 @@ function Site({ site }) {
   );
 }
 
-function Tools({ used, n, names }) {
+function Tools({ used, n, names, recent = false }) {
   const rows = Object.entries(TOOLS)
     .map(([id, label]) => [id, label, used[id] || 0])
     .filter(([, , v]) => v > 0)
@@ -885,23 +1037,35 @@ function Tools({ used, n, names }) {
   return (
     <section className="flex flex-col gap-3 rounded-2xl border border-[#eaded8] bg-white p-5">
       <div>
-        <h2 className="text-[17px] font-bold">Tools students use</h2>
+        <h2 className="text-[17px] font-bold">
+          {recent
+            ? "Tools students tried for the first time"
+            : "Tools students use"}
+        </h2>
         <p className="text-[13px] text-[#6d5550]">
-          Students who used each tool at least once, most used first; % of{" "}
-          {fmt(n)} signed in. Under some tools: which ones, most used first.
+          {recent
+            ? "Students who used each tool for the first time in this period, most first."
+            : `Students who used each tool at least once, most used first; % of ${fmt(
+                n
+              )} signed in.`}{" "}
+          Under some tools: which ones, most used first.
         </p>
       </div>
       {rows.length === 0 && (
-        <p className="text-sm text-[#6d5550]">No tool used here yet.</p>
+        <p className="text-sm text-[#6d5550]">
+          {recent
+            ? "No first-time use here in this period."
+            : "No tool used here yet."}
+        </p>
       )}
       {rows.map(([id, label, v]) => (
         <div key={id} className="flex flex-col gap-1.5">
           <div className="grid grid-cols-[minmax(120px,210px)_1fr_auto] items-center gap-3">
             <span className="text-sm">{label}</span>
-            <Bar value={v} of={n} color="#B52326" />
+            <Bar value={v} of={recent ? rows[0][2] : n} color="#B52326" />
             <span className="w-24 text-right text-sm tabular-nums">
               <strong>{fmt(v)}</strong>{" "}
-              <span className="text-[#6d5550]">{pct(v, n)}</span>
+              {!recent && <span className="text-[#6d5550]">{pct(v, n)}</span>}
             </span>
           </div>
           <Split parts={parts(id)} what={SPLITS[id]?.what} />
@@ -953,27 +1117,10 @@ function Daily({
   title = "Students signed in each day",
   unit = "student",
   flat = false,
+  hi = 1, // the last days, in the darker colour
 }) {
   const max = Math.max(1, ...counts);
-  const label = (d) => {
-    const [, m, day] = d.split("-");
-    return `${Number(day)} ${
-      [
-        "Jan",
-        "Feb",
-        "Mar",
-        "Apr",
-        "May",
-        "Jun",
-        "Jul",
-        "Aug",
-        "Sep",
-        "Oct",
-        "Nov",
-        "Dec",
-      ][Number(m) - 1]
-    }`;
-  };
+  const label = dayName;
   const Box = flat ? "div" : "section";
   return (
     <Box
@@ -1004,7 +1151,7 @@ function Daily({
             style={{
               height: `${(100 * n) / max}%`,
               minHeight: n ? 2 : 0,
-              background: i === counts.length - 1 ? "#B52326" : "#d9a7a3",
+              background: i >= counts.length - hi ? "#B52326" : "#d9a7a3",
             }}
           />
         ))}
@@ -1018,12 +1165,13 @@ function Daily({
   );
 }
 
-function Table({ rows, sort, setSort, first }) {
-  const grid =
-    "grid grid-cols-[minmax(190px,2fr)_repeat(8,minmax(82px,1fr))] gap-2";
+function Table({ rows, sort, setSort, first, columns, recent }) {
+  const grid = recent
+    ? "grid grid-cols-[minmax(190px,2fr)_repeat(6,minmax(82px,1fr))] gap-2"
+    : "grid grid-cols-[minmax(190px,2fr)_repeat(8,minmax(82px,1fr))] gap-2";
   return (
     <div className="overflow-x-auto">
-      <div className="min-w-[940px]">
+      <div className={recent ? "min-w-[760px]" : "min-w-[940px]"}>
         <div
           className={`${grid} items-end border-b border-[#f0e6e1] px-5 py-2`}
         >
@@ -1034,7 +1182,7 @@ function Table({ rows, sort, setSort, first }) {
               ? "Counsellor"
               : "School"}
           </span>
-          {COLUMNS.map(([k, label]) => (
+          {columns.map(([k, label]) => (
             <button
               key={k}
               type="button"
@@ -1063,20 +1211,22 @@ function Table({ rows, sort, setSort, first }) {
                 <span className="text-[12.5px] text-[#6d5550]">{r.sub}</span>
               )}
             </span>
-            {COLUMNS.map(([k]) => (
+            {columns.map(([k]) => (
               <span
                 key={k}
                 className="flex flex-col gap-1 text-[14.5px] tabular-nums"
               >
                 <span>
                   {fmt(r.t[k])}{" "}
-                  <span className="text-[12px] text-[#6d5550]">
-                    {k === "signedIn"
-                      ? r.t.enrolled
-                        ? pct(r.t.signedInEnrolled, r.t.enrolled)
-                        : ""
-                      : pct(r.t[k], r.t.signedIn)}
-                  </span>
+                  {!recent && (
+                    <span className="text-[12px] text-[#6d5550]">
+                      {k === "signedIn"
+                        ? r.t.enrolled
+                          ? pct(r.t.signedInEnrolled, r.t.enrolled)
+                          : ""
+                        : pct(r.t[k], r.t.signedIn)}
+                    </span>
+                  )}
                 </span>
               </span>
             ))}
@@ -1084,7 +1234,9 @@ function Table({ rows, sort, setSort, first }) {
         ))}
         {rows.length === 0 && (
           <p className="px-5 py-6 text-sm text-[#6d5550]">
-            Nobody signed in here yet.
+            {recent
+              ? "Nobody signed in here in this period."
+              : "Nobody signed in here yet."}
           </p>
         )}
       </div>
@@ -1359,6 +1511,10 @@ function Glossary() {
     [
       "Built a pathway",
       "Saved at least one career → exam → college pathway in Student Corner. Separate from the homepage steps.",
+    ],
+    [
+      "Last 7 days · Today",
+      "What happened in that period: students who signed in, of them new to Futures (first sign-in ever) or coming back, and students who used a tool for the first time. Each against the period before; today against all of yesterday, so early in the day today is lower. The homepage plan is all-time only.",
     ],
     [
       "Meet on a school visit",
