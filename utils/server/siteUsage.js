@@ -37,6 +37,15 @@ const SECTIONS = {
   sections: "Sections",
 };
 
+// part name -> the first path segments that make it up
+const PARTS = {};
+for (const [seg, name] of Object.entries(SECTIONS))
+  (PARTS[name] = PARTS[name] || []).push(seg);
+
+const pathIs = (matchType, value) => ({
+  filter: { fieldName: "pagePath", stringFilter: { matchType, value } },
+});
+
 const onFutures = {
   filter: {
     fieldName: "hostName",
@@ -59,6 +68,8 @@ async function batch(token, requests) {
       body: JSON.stringify({
         requests: requests.map((q) => ({ dimensionFilter: onFutures, ...q })),
       }),
+      // a slow GA must not hold up the dashboard; it is left out instead
+      signal: AbortSignal.timeout(15000),
     }
   );
   const j = await r.json();
@@ -112,45 +123,73 @@ export async function siteUsage(token) {
     limit: 10000,
     ...extra,
   });
-  const [[daily, now, before], [sections, states, devices, kinds]] =
-    await Promise.all([
-      batch(token, [
-        {
-          dateRanges: [{ startDate: `${DAYS - 1}daysAgo`, endDate: "today" }],
-          dimensions: [{ name: "date" }],
-          metrics: [{ name: "activeUsers" }],
-          limit: DAYS + 5,
-        },
-        { dateRanges: ranges, metrics: TOTALS.map((name) => ({ name })) },
-        {
-          dateRanges: Object.entries(PREV).map(([id, r]) => ({
-            ...r,
-            name: id,
-          })),
-          metrics: TOTALS.map((name) => ({ name })),
-        },
-      ]),
-      batch(token, [
-        list("pagePath", "screenPageViews"),
-        list("region", "activeUsers", {
-          dimensionFilter: {
-            andGroup: {
-              expressions: [
-                onFutures,
-                {
-                  filter: {
-                    fieldName: "country",
-                    stringFilter: { matchType: "EXACT", value: "India" },
-                  },
-                },
-              ],
+  // people per part of the site: one report each (GA can't group paths into
+  // parts and still count each person once), five to a batch
+  const parts = Object.entries(PARTS);
+  const partReports = parts.map(([, segs]) => ({
+    dateRanges: ranges,
+    metrics: [{ name: "activeUsers" }],
+    dimensionFilter: {
+      andGroup: {
+        expressions: [
+          onFutures,
+          {
+            orGroup: {
+              expressions: segs.flatMap((seg) =>
+                seg === ""
+                  ? [pathIs("EXACT", "/")]
+                  : [
+                      pathIs("EXACT", `/${seg}`),
+                      pathIs("BEGINS_WITH", `/${seg}/`),
+                    ]
+              ),
             },
           },
-        }),
-        list("deviceCategory", "activeUsers"),
-        list("newVsReturning", "activeUsers"),
-      ]),
-    ]);
+        ],
+      },
+    },
+  }));
+
+  // GA serves at most 10 requests of a property at once (a batch of 5 counts
+  // 5), so one batch at a time
+  const [daily, now, before] = await batch(token, [
+    {
+      dateRanges: [{ startDate: `${DAYS - 1}daysAgo`, endDate: "today" }],
+      dimensions: [{ name: "date" }],
+      metrics: [{ name: "activeUsers" }],
+      limit: DAYS + 5,
+    },
+    { dateRanges: ranges, metrics: TOTALS.map((name) => ({ name })) },
+    {
+      dateRanges: Object.entries(PREV).map(([id, r]) => ({
+        ...r,
+        name: id,
+      })),
+      metrics: TOTALS.map((name) => ({ name })),
+    },
+  ]);
+  const [states, devices, kinds] = await batch(token, [
+    list("region", "activeUsers", {
+      dimensionFilter: {
+        andGroup: {
+          expressions: [
+            onFutures,
+            {
+              filter: {
+                fieldName: "country",
+                stringFilter: { matchType: "EXACT", value: "India" },
+              },
+            },
+          ],
+        },
+      },
+    }),
+    list("deviceCategory", "activeUsers"),
+    list("newVsReturning", "activeUsers"),
+  ]);
+  const perPart = []; // in PARTS' order
+  for (let i = 0; i < partReports.length; i += 5)
+    perPart.push(...(await batch(token, partReports.slice(i, i + 5))));
 
   // visitors per day, oldest first, today last (IST, as GA reports it)
   const byDay = new Map(
@@ -164,17 +203,16 @@ export async function siteUsage(token) {
     days.push(istDate(new Date(Date.now() - i * 86400e3)));
 
   const inRange = (rows, id) => rows.filter((r) => r.dateRange === id);
-  const sorted = (o) => Object.entries(o).sort((a, b) => b[1] - a[1]);
   const periods = {};
   for (const id of IDS) {
-    // page views by part of the site (the staff dashboard itself left out)
-    const views = {};
-    for (const r of inRange(sections, id)) {
-      const first = r.pagePath.split(/[/?#]/)[1] || "";
-      if (first === "dashboard") continue;
-      const name = SECTIONS[first] || "Other pages";
-      views[name] = (views[name] || 0) + r.screenPageViews;
-    }
+    // people who opened each part of the site, most first
+    const sections = parts
+      .map(([name], k) => [
+        name,
+        perPart[k].find((r) => r.dateRange === id)?.activeUsers || 0,
+      ])
+      .filter(([, n]) => n > 0)
+      .sort((a, b) => b[1] - a[1]);
     const pairs = (rows, dim) =>
       inRange(rows, id)
         .filter((r) => r[dim] && r[dim] !== "(not set)")
@@ -182,7 +220,7 @@ export async function siteUsage(token) {
         .sort((a, b) => b[1] - a[1]);
     periods[id] = {
       ...totals(now.find((r) => r.dateRange === id)),
-      sections: sorted(views),
+      sections,
       states: pairs(states, "region").slice(0, 12),
       devices: pairs(devices, "deviceCategory"),
       kinds: pairs(kinds, "newVsReturning"),
