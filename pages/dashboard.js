@@ -645,7 +645,9 @@ function Dashboard({ data }) {
           <Tools used={tools} n={total.signedIn} names={data.toolNames} />
         )}
 
-        {nav.tab === "india" && !nav.region && <Site site={data.site} />}
+        {nav.tab === "india" && !nav.region && (
+          <Site site={data.site} period={period} />
+        )}
 
         {level && (
           <section className="overflow-hidden rounded-2xl border border-[#eaded8] bg-white">
@@ -904,13 +906,36 @@ function Steps({ t }) {
 }
 
 // everyone on the site, signed in or not (Google Analytics)
-function Site({ site }) {
-  // not connected, or Google Analytics couldn't be read this hour
-  if (!site) return null;
-  const m = site.month;
+function Site({ site, period }) {
+  // not connected, or Google Analytics couldn't be read this hour (or an
+  // older build's shape)
+  if (!site?.periods) return null;
+  const m = site.periods[period] || site.periods.all;
+  const was = site.prev[period]; // the period before, for week and today
+  const P = PERIODS.find((x) => x.id === period);
+  const when =
+    period === "today"
+      ? "today so far"
+      : period === "week"
+      ? "last 7 days"
+      : "last 30 days";
+  const change = (k) =>
+    !was
+      ? null
+      : m[k] === was[k]
+      ? `same as ${P.prev}`
+      : `${m[k] > was[k] ? "↑" : "↓"} ${fmt(Math.abs(m[k] - was[k]))} vs ${
+          P.prev
+        } (${fmt(was[k])})`;
   const total = (l) => l.reduce((a, [, v]) => a + v, 0);
-  const List = ({ title, rows, of, unit, color = "#B52326" }) => (
-    <div className="flex min-w-0 flex-[1_1_260px] flex-col gap-2">
+  // grow: sits in a row (a width to grow from); not when stacked in a column,
+  // where a flex basis would become a height
+  const List = ({ title, rows, of, unit, color = "#B52326", grow = true }) => (
+    <div
+      className={`flex min-w-0 flex-col gap-2 ${
+        grow ? "flex-[1_1_260px]" : ""
+      }`}
+    >
       <h3 className="text-[15px] font-bold">{title}</h3>
       {rows.map(([name, v]) => (
         <div
@@ -935,20 +960,20 @@ function Site({ site }) {
   );
   const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
   const stats = [
-    ["Visitors", m.visitors, "phones and computers that opened it"],
+    ["Visitors", "visitors", "phones and computers that opened it"],
     [
       "New visitors",
-      m.newVisitors,
+      "newVisitors",
       `${pct(m.newVisitors, m.visitors)} of visitors`,
     ],
     [
       "Visits",
-      m.visits,
+      "visits",
       `${(m.visits / (m.visitors || 1)).toFixed(1)} per visitor`,
     ],
     [
       "Pages viewed",
-      m.pageViews,
+      "pageViews",
       `${(m.pageViews / (m.visits || 1)).toFixed(1)} per visit`,
     ],
   ];
@@ -958,24 +983,23 @@ function Site({ site }) {
         <h2 className="text-[17px] font-bold">
           Everyone on the site{" "}
           <span className="text-sm font-normal text-[#6d5550]">
-            {site.host} · last 30 days
+            {site.host} · {when}
           </span>
         </h2>
         <p className="text-[13px] text-[#6d5550]">
           From Google Analytics: every visitor, signed in or not (most aren't).
           A visitor is one phone or computer, so it isn't the same count as
-          students above. This week: {fmt(site.week.visitors)} visitors,{" "}
-          {fmt(site.week.newVisitors)} of them new.
+          students above.
         </p>
       </div>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        {stats.map(([label, v, sub]) => (
+        {stats.map(([label, k, sub]) => (
           <div key={label} className="rounded-xl bg-[#fbf6f4] p-3.5">
             <div className="text-[13px] text-[#6d5550]">{label}</div>
             <div className="text-[24px] font-extrabold leading-tight tracking-tight">
-              {fmt(v)}
+              {fmt(m[k])}
             </div>
-            <div className="text-[12px] text-[#6d5550]">{sub}</div>
+            <div className="text-[12px] text-[#6d5550]">{change(k) || sub}</div>
           </div>
         ))}
       </div>
@@ -985,17 +1009,18 @@ function Site({ site }) {
         counts={site.daily}
         title="Visitors each day"
         unit="visitor"
+        hi={period === "week" ? 7 : 1}
       />
       <div className="flex flex-wrap gap-x-8 gap-y-6">
         <List
           title="Parts of the site"
-          rows={site.sections.slice(0, 10)}
-          of={total(site.sections)}
+          rows={m.sections.slice(0, 10)}
+          of={total(m.sections)}
           unit="pages viewed, % of all"
         />
         <List
           title="States"
-          rows={site.states.slice(0, 10)}
+          rows={m.states.slice(0, 10)}
           of={m.visitors}
           unit="visitors from India, % of all visitors"
           color="#5b3a34"
@@ -1003,17 +1028,19 @@ function Site({ site }) {
         <div className="flex min-w-0 flex-[1_1_220px] flex-col gap-6">
           <List
             title="New or returning"
-            rows={site.kinds.map(([k, v]) => [cap(k), v])}
-            of={total(site.kinds)}
+            rows={m.kinds.map(([k, v]) => [cap(k), v])}
+            of={total(m.kinds)}
             unit="visitors"
             color="#8f2e31"
+            grow={false}
           />
           <List
             title="Device"
-            rows={site.devices.map(([k, v]) => [cap(k), v])}
-            of={total(site.devices)}
+            rows={m.devices.map(([k, v]) => [cap(k), v])}
+            of={total(m.devices)}
             unit="visitors"
             color="#8f2e31"
+            grow={false}
           />
         </div>
       </div>
@@ -1124,8 +1151,10 @@ function Daily({
   const Box = flat ? "div" : "section";
   return (
     <Box
-      className={`flex min-w-0 flex-[1_1_420px] flex-col gap-3 ${
-        flat ? "" : "rounded-2xl border border-[#eaded8] bg-white p-5"
+      className={`flex min-w-0 flex-col gap-3 ${
+        flat
+          ? ""
+          : "flex-[1_1_420px] rounded-2xl border border-[#eaded8] bg-white p-5"
       }`}
     >
       <div>
