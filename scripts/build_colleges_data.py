@@ -28,9 +28,11 @@ the ~100 NIRF-Medical-ranked names with hand-verified pins for the
 university-umbrella cases (NIRF ranks "Banaras Hindu University"; the NMC row
 is "Institute of Medical Sciences, BHU"). PG-only institutes (PGIMER, SGPGI,
 NIMHANS, SCTIMST, ILBS) rightly match nothing — they admit no MBBS batch.
-No per-college NEET cutoff ships on the card: MCC prints institute names too
-abbreviated to match honestly ("KGMC, LUCKNOW"), and cutoffs are the
-predictor's job anyway.
+NEET closing ranks (Dec 2026): each MBBS / BDS programme carries its open-
+category All India Quota rank and its home-state quota rank, each from its
+latest year (add_neet_cutoffs). Counselling names like "KGMC, LUCKNOW" reach
+a card only through the reviewed predictor crosswalk
+(data-sources/predictor_college_crosswalk.csv), never a fuzzy match here.
 
 COVERAGE IS HONEST, NOT PADDED. Every enriched field carries its own source and
 year, because the vintages genuinely differ (AISHE 2024-25, NIRF 2025, placement
@@ -3555,6 +3557,125 @@ def add_curated_programmes(rows):
     print(f"  {len(NO_UG_ROUTE)} card(s) with no programme after Class 12")
 
 
+# ── NEET closing ranks on MBBS / BDS programmes ───────────────────────────
+NEET_CROSSWALK = "data-sources/predictor_college_crosswalk.csv"
+# the seats a student of the state competes for in its own counselling, open
+# category (management, NRI, minority, institute, ESI and the like are not):
+# the state boards' names for them
+NEET_HOME_SEATS = {
+    "State Quota",
+    "Government",        # Karnataka KEA, Rajasthan 2026: government college seats
+    "General",           # Rajasthan 2026: private colleges' state (non-management) seats
+    "Govt. Quota",       # Punjab
+    "GGSIPU Delhi Region",       # Delhi: IP University colleges
+    "Delhi University Quota",    # Delhi: DU colleges (MAMC, LHMC, UCMS, ...)
+    "Internal -Puducherry UT Domicile",  # JIPMER's Puducherry seats
+}
+# a state-quota NEET AIR below this is not a closing rank (Bihar 2025's
+# GMC Bettiah "4" is a misread); such rows are left out and listed
+NEET_AIR_FLOOR = 500
+
+
+def add_neet_cutoffs(client, rows):
+    """Each MBBS / BDS programme on a card takes two open-category NEET
+    closing ranks from neet_fact_cutoffs: the All India Quota's (MCC; a
+    deemed university's MCC seats where it has no All India Quota seat) and
+    its home-state quota's, labelled with the state and the rank's own scale
+    (Jharkhand's is JCECEB's state merit rank, never shown as an AIR). Each
+    from the latest year its track has for that college; the loosest round
+    of that year, as every other exam's card rank. A women's college with
+    no gender-neutral seat takes its girls' seats, labelled. Names reach a
+    card only through the reviewed predictor crosswalk; a counselling name
+    it doesn't link is left unmatched and listed."""
+    import csv
+    x = [r for r in csv.DictReader(open(NEET_CROSSWALK)) if r["exam"] == "NEETUG"]
+    card_of = {r["predictor_name"]: r["college_id"] for r in x if r["method"] != "none" and r["college_id"]}
+    df = client.query(f"""
+    SELECT track, college_state, institute, program, seat_type, seat_gender,
+           exam_year, rank_space, MAX(closing_rank) AS closing_rank
+    FROM `{D}.neet_fact_cutoffs`
+    WHERE program IN ('MBBS', 'BDS') AND category = 'Gen' AND IFNULL(sub_pool, '') = ''
+      AND closing_rank IS NOT NULL
+    GROUP BY 1, 2, 3, 4, 5, 6, 7, 8""").to_dataframe()
+    aiq = df.track == "All India"
+    keep = (aiq & df.seat_type.isin(["All India", "Deemed/Paid Seats Quota"])) \
+        | (~aiq & df.seat_type.isin(NEET_HOME_SEATS))
+    df = df[keep].copy()
+    bad = df[(df.rank_space == "NEET AIR") & ~aiq & (df.closing_rank < NEET_AIR_FLOOR)]
+    for b in bad.itertuples():
+        print(f"    ! left out: {b.track} {b.exam_year} {b.institute[:50]} {b.program} closing {b.closing_rank}")
+    df = df.drop(bad.index)
+    df["college_id"] = df.institute.map(card_of)
+    unmatched = df[df.college_id.isna()].drop_duplicates(["track", "institute"])
+    df = df.dropna(subset=["college_id"])
+    by_id = {r["college_id"]: r for r in rows}
+
+    def pick(g):
+        """The latest year's loosest closing rank: the gender-neutral seats,
+        else the girls' seats"""
+        g = g[g.exam_year == g.exam_year.max()]
+        gn = g[g.seat_gender == "Gender-Neutral"]
+        girls = gn.empty
+        g = g if girls else gn
+        top = g.loc[g.closing_rank.idxmax()]
+        return int(top.closing_rank), int(top.exam_year), top.rank_space, girls
+
+    n = collections.Counter()
+    no_programme = set()
+    for (cid, prog), g in df.groupby(["college_id", "program"]):
+        card = by_id.get(cid)
+        rows_ = [p for p in card["programs"]["list"] if p.get("degree") == prog] if card else []
+        if not rows_:
+            no_programme.add((cid, prog))
+            continue
+        out = {}
+        a = g[g.track == "All India"]
+        if not a.empty:
+            main = a[a.seat_type == "All India"]
+            deemed = main.empty
+            rank, yr, space, girls = pick(a if deemed else main)
+            seats = "MCC deemed-university seats" if deemed else "All India Quota"
+            out["indicative_closing_rank"] = rank
+            out["rank_label"] = f"{seats} · {space} · {yr}" + (" · girls' seats" if girls else "")
+        st = g[g.track != "All India"]
+        if not st.empty:
+            # the card's own state's track (a college is in one state's
+            # counselling); the latest if names reach two
+            own = st[st.track.map(_state_key) == _state_key(card.get("state"))]
+            st = own if not own.empty else st[st.exam_year == st.exam_year.max()]
+            track = st.iloc[0].track if st.track.nunique() == 1 else None
+            if track is None:
+                print(f"    ! {cid} {prog}: home-state rows from {sorted(st.track.unique())}, none taken")
+            else:
+                rank, yr, space, girls = pick(st)
+                out["state_closing_rank"] = rank
+                out["state_rank_label"] = (f"{track} state quota · {space} · {yr}"
+                                           + (" · girls' seats" if girls else ""))
+        if not out:
+            continue
+        for p in rows_:
+            p.update(out)
+            p.setdefault("state_closing_rank", None)
+            n[prog, "aiq" if p.get("indicative_closing_rank") is not None else "-",
+              "state" if p.get("state_closing_rank") is not None else "-"] += 1
+        note = ("Open-category NEET closing ranks: the All India Quota (MCC) and the "
+                "home-state quota, each from its latest year (named under each rank).")
+        old = card["programs"].get("rank_note")
+        if not old or note not in old:
+            card["programs"]["rank_note"] = f"{old} {note}" if old else note
+    for k, v in sorted(n.items()):
+        print(f"  NEET ranks: {k[0]} AIQ={k[1]} state={k[2]}: {v}")
+    print(f"  NEET counselling names with no reviewed card link: {len(unmatched)}")
+    for u in unmatched.sort_values(["track", "institute"]).itertuples():
+        print(f"    unmatched: {u.track} {u.exam_year} | {u.institute}")
+    for cid, prog in sorted(no_programme):
+        print(f"    ! linked card lists no {prog}: {cid}")
+
+
+def _state_key(s):
+    return re.sub(r"[^a-z]", "", str(s or "").lower().replace("&", "and").replace("(nct)", ""))
+
+
 # Universities whose B.Tech / B.E. seats are their campus colleges' own
 # counselling codes (TNEA, AP EAPCET, JAC Chandigarh, ACPC), each campus with
 # its own card, programmes and closing ranks. The university card keeps its
@@ -5200,6 +5321,7 @@ def main():
     add_curated_programmes(rows)
     relabel_non_mbbs_placement(rows)
     add_campus_cards(rows)
+    add_neet_cutoffs(client, rows)
     # the IIMs after every matching pass: pinned cards no other card shares
     # a source with, so no pass may merge or re-pin them
     have = {r["college_id"] for r in rows}

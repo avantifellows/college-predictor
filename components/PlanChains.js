@@ -246,9 +246,19 @@ export default function PlanChains({
           !(collegeById[p.college.id].entrance_exams || []).includes(tag);
         // the college card's figure: open category, on the exam the college
         // admits through
+        // AIIMS cards hold MBBS (NEET) and nursing (AIIMS's own test)
+        // ranks side by side: only the plan's exam's, never a range across
+        const aiims = (x) => x.rank_label === "AIIMS nursing";
+        const sameTest = picked.filter((x) =>
+          tag === "AIIMS-EE"
+            ? aiims(x)
+            : tag || picked.some((y) => !aiims(y))
+            ? !aiims(x)
+            : true
+        );
         const cardRanks = misfit
           ? []
-          : picked.map((x) => x.indicative_closing_rank);
+          : sameTest.map((x) => x.indicative_closing_rank);
         const lo = cardRanks.length ? Math.min(...cardRanks) : null;
         const hi = cardRanks.length ? Math.max(...cardRanks) : null;
         const branchOptions = [

@@ -56,6 +56,22 @@ export const valueCols = (list, scoreLabel = "CUET score") => {
         value: (p) => p.admission,
       },
     ];
+  // MBBS / BDS: annual seats, and one closing-rank cell holding the All
+  // India Quota rank over the home-state quota's, each named under it (a
+  // state's own merit rank is never read as an AIR). One column, not two,
+  // so the table still fits a phone. An AIIMS card's nursing rank sits in
+  // the same column under its own label.
+  if (list.some((p) => p.state_closing_rank !== undefined))
+    return [
+      ...(list.some((p) => p.seats != null)
+        ? [{ key: "seats", label: "Annual seats", value: (p) => p.seats }]
+        : []),
+      {
+        key: "neet",
+        label: "Closing rank",
+        value: (p) => p.indicative_closing_rank ?? p.state_closing_rank,
+      },
+    ];
   const score = list.some((p) => p.indicative_min_score != null);
   const rank = list.some((p) => p.indicative_closing_rank != null);
   const seats = list.some((p) => p.seats != null);
@@ -103,6 +119,27 @@ export const valueCols = (list, scoreLabel = "CUET score") => {
       value: (p) => p.indicative_closing_rank,
     },
   ];
+};
+
+// an MBBS / BDS row's NEET closing ranks, All India Quota first, each with
+// its seats, scale and year
+const NeetRanks = ({ p }) => {
+  const ranks = [
+    [p.indicative_closing_rank, p.rank_label],
+    [p.state_closing_rank, p.state_rank_label],
+  ].filter(([r]) => r != null);
+  return ranks.length ? (
+    ranks.map(([r, label], i) => (
+      <span key={i} className={`block ${i ? "mt-1.5" : ""}`}>
+        {r}
+        {label ? (
+          <span className="block text-[11px] text-[#7a6159]">{label}</span>
+        ) : null}
+      </span>
+    ))
+  ) : (
+    <Dash />
+  );
 };
 
 /** NIRF trend: a bar per year on the SCORE, with the rank labelled beside it.
@@ -231,7 +268,7 @@ export const ProgramsTable = ({ c, list = ugPrograms(c) }) => (
   <>
     {list.length ? (
       <>
-        <div className="rounded-lg border border-[#eaded8] bg-white">
+        <div className="overflow-x-auto rounded-lg border border-[#eaded8] bg-white">
           <table className="w-full text-sm">
             <thead className="bg-[#f8efec] text-[#5b1f20]">
               <tr>
@@ -290,7 +327,11 @@ export const ProgramsTable = ({ c, list = ugPrograms(c) }) => (
                           : "text-right tabular-nums"
                       }`}
                     >
-                      {col.value(p) ?? <Dash />}
+                      {col.key === "neet" ? (
+                        <NeetRanks p={p} />
+                      ) : (
+                        col.value(p) ?? <Dash />
+                      )}
                       {col.key === "admission" && p.admission_note ? (
                         <span className="block text-[11px] leading-snug text-[#7a6159]">
                           {p.admission_note}{" "}
