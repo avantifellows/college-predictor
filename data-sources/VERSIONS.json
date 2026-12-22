@@ -156,6 +156,19 @@
       "sha256": "fc2ccd53a74920c547fe5e4ee7a5f77380cfea082183994f409a711b170edcf1",
       "sheet_synced_version": null,
       "blob": "cea837bda93b0815f24fc00ee523cb1939ffea16"
+    },
+    "data-sources/curated_programmes.csv": {
+      "key": [
+        "college_id",
+        "branch"
+      ],
+      "sheet": null,
+      "version": 1,
+      "updated": "2026-12-23",
+      "rows": 8,
+      "sha256": "5e96238e043f2377f63b369bd4e42733f2b81d615898452d9050d8c42383adf5",
+      "sheet_synced_version": null,
+      "blob": "698efdf906ac79ae8a9efcfbe12cc1d4971528f3"
     }
   }
 }

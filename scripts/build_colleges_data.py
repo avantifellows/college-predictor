@@ -433,10 +433,13 @@ def match_nirf_medical_to_nmc(nirf_med, nmc):
         return st_alias.get(x, x)
 
     nmc_rows = list(nmc.itertuples())
+    # the pins' keys normalised the way the lookup is: _mnorm drops "of", so
+    # a key written "datta meghe institute of ..." never matched
+    pins = {"|".join(_mnorm(p) for p in k.split("|")): v for k, v in NIRF_MEDICAL_PINS.items()}
     by_id = {}
     for r in nirf_med[["institute_id", "institute_name", "state", "city"]].drop_duplicates().itertuples():
-        pin = (NIRF_MEDICAL_PINS.get(f"{_mnorm(r.institute_name)}|{_mnorm(r.city)}")
-               or NIRF_MEDICAL_PINS.get(_mnorm(r.institute_name)))
+        pin = (pins.get(f"{_mnorm(r.institute_name)}|{_mnorm(r.city)}")
+               or pins.get(_mnorm(r.institute_name)))
         if pin:
             by_id[r.institute_id] = pin
             continue
@@ -660,24 +663,7 @@ def ndc_new_rows(ndc, seats, dental_career, used_ids, prior_rows):
         assert cid not in used_ids, cid
         used_ids.add(cid)
 
-        g = by_college.get(r.ndc_id)
-        prog = []
-        bds = None
-        if g is not None:
-            b = g[(g.course == "BDS") & g.permitted_seats.notna()]
-            bds = int(b.permitted_seats.sum()) if len(b) else None
-        if bds is None and not pd.isna(r.bds_permitted_seats_2025_26):
-            bds = int(r.bds_permitted_seats_2025_26)
-        if bds is not None:
-            prog.append({"branch": "BDS", "years": 5, "degree": "BDS", "seats": bds,
-                         "indicative_closing_rank": None, "indicative_opening_rank": None,
-                         "career_id": dental_career})
-        if g is not None:
-            for x in g[(g.course != "BDS") & (g.permitted_seats > 0)].sort_values("speciality").itertuples():
-                prog.append({"branch": x.speciality or x.course, "years": 3, "degree": x.course,
-                             "seats": int(x.permitted_seats),
-                             "indicative_closing_rank": None, "indicative_opening_rank": None,
-                             "career_id": dental_career})
+        prog = _ndc_programs(r, by_college.get(r.ndc_id), dental_career)
         govt = r.college_type == "Govt."
         src = f"National Dental Commission ({r.fetched_on})"
         web = r.website if isinstance(r.website, str) and r.website.strip() not in ("", "-") else None
@@ -717,6 +703,71 @@ def ndc_new_rows(ndc, seats, dental_career, used_ids, prior_rows):
                              "placement": None, "accreditation": None},
         })
     return out
+
+
+def _ndc_programs(r, g, dental_career):
+    """An NDC college's programmes: the BDS with its seats (2026-27, else the
+    list's 2025-26) and each MDS speciality with seats."""
+    prog = []
+    bds = None
+    if g is not None:
+        b = g[(g.course == "BDS") & g.permitted_seats.notna()]
+        bds = int(b.permitted_seats.sum()) if len(b) else None
+    if bds is None and not pd.isna(r.bds_permitted_seats_2025_26):
+        bds = int(r.bds_permitted_seats_2025_26)
+    if bds is not None:
+        prog.append({"branch": "BDS", "years": 5, "degree": "BDS", "seats": bds,
+                     "indicative_closing_rank": None, "indicative_opening_rank": None,
+                     "career_id": dental_career})
+    if g is not None:
+        for x in g[(g.course != "BDS") & (g.permitted_seats > 0)].sort_values("speciality").itertuples():
+            prog.append({"branch": x.speciality or x.course, "years": 3, "degree": x.course,
+                         "seats": int(x.permitted_seats),
+                         "indicative_closing_rank": None, "indicative_opening_rank": None,
+                         "career_id": dental_career})
+    return prog
+
+
+def add_ndc_to_cards(rows, ndc, seats, dental_career):
+    """The NDC colleges scripts/ndc_crosswalk.json says ARE an existing card:
+    that card shows the NDC programmes. ndc_new_rows makes cards for the
+    "new" ones only, so until Dec 2026 these 28 (NIRF Dental cards from
+    add_nirf_only_cards: Maulana Azad, Manipal, JSS, ...) had none. Runs
+    after every matching pass, when those cards exist. A card that already
+    lists programmes (an ACPMEC card: Gujarat's own list, with its BDS
+    intake) keeps them."""
+    xw = json.load(open(Path(__file__).resolve().parent / "ndc_crosswalk.json"))
+    decided = {**xw.get("auto", {}), **xw.get("decisions", {})}
+    by_id = {x["college_id"]: x for x in rows}
+    by_college = {k: g for k, g in seats.groupby("ndc_id")}
+    done = kept = 0
+    for r in ndc.itertuples():
+        cid = decided[r.ndc_id]["college_id"]
+        if cid == "new":
+            continue
+        card = by_id.get(cid)
+        assert card is not None, f"ndc_crosswalk.json: no card {cid} ({r.college})"
+        if card["programs"]["list"]:
+            kept += 1
+            continue
+        prog = _ndc_programs(r, by_college.get(r.ndc_id), dental_career)
+        if not prog:
+            continue
+        src = f"National Dental Commission ({r.fetched_on})"
+        card["programs"] = {
+            "count": len(prog), "degrees": sorted({p["degree"] for p in prog}), "list": prog,
+            "source": src, "rank_note": None,
+            "seats_note": "Seats permitted by the National Dental Commission (2026-27).",
+        }
+        card["entrance_exams"] = sorted(set(card["entrance_exams"]) | {"NEET-UG"})
+        card["counselling"] = card.get("counselling") or "MCC / state NEET counselling"
+        card["data_sources"]["programs"] = src
+        # NDC's spelling stays searchable ("Maulana Azad Dental College")
+        display = re.sub(r"\s+", " ", r.college).strip()
+        if display.lower() != card["display_name"].lower():
+            card["aka"] = sorted(set(card.get("aka") or []) | {display})
+        done += 1
+    print(f"  NDC programmes on {done} existing card(s); {kept} already list their own")
 
 
 # ── MHT-CET: State CET Cell spine (Maharashtra) ─────────────────────────────
@@ -1986,6 +2037,49 @@ def _leads_agree(a, b):
             or (min(len(a), len(b)) >= 3 and (a.startswith(b) or b.startswith(a))))
 
 
+# NIRF institutes whose programmes are on a card the name matchers can't
+# reach, so add_nirf_only_cards made a second, empty card for them (the
+# NIRF Medical pins gave the NMC card the rank but not the AISHE code
+# NIRF's id carries). Each checked by hand, Dec 2026.
+# The card IS the institute and has no AISHE code: it takes NIRF's.
+NIRF_SAME_CARD = {
+    # "Chaudhary Sarwan Kumar Himachal Pardesh Krishi Vishvavidyala" is ICAR's
+    # "CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur"
+    "U-0179": "icar:csk-himachal-pradesh-krishi-vishvavidyalaya-palampur",
+    # "Govt. Medical College & Hospital" / NMC's "Government Medical College"
+    "C-29442": "nmc:government-medical-college-chandigarh",
+    # NIRF's "Pandit Bhagwat Dayal Sharma University of Health Sciences" is
+    # PGIMS Rohtak, its one MBBS college
+    "C-30767": "nmc:pt-b-d-sharma-postgraduate-institute-of-medical-sciences-roh-3cadc7",
+    "C-45515": "nmc:psg-institute-of-medical-sciences-coimbatore",
+    "C-48124": "nmc:medical-college-thiruvananthapuram",
+}
+# NIRF ranks a university (or files a college under another code) for the
+# one unit whose programmes a card carries; the card keeps its own identity
+# and NIRF's code is noted on it (_nirf_codes): its rank comes from it, and
+# no second card is made.
+NIRF_RANKS_CARD = {
+    # NIRF Pharmacy ranks MSU Baroda for its Faculty of Pharmacy (GUJCET)
+    "U-0143": "gujcet:faculty pharmacy maharaja sayajirao university vadodara",
+    # NIRF Dental: the deemed universities for their dental colleges (NDC)
+    "U-0169": "ndc:manav-rachana-dental-college-faridabad",
+    "U-0465": "ndc:meenakshi-ammal-dental-college-hospital-chennai",
+    # NIRF Medical: the deemed universities for their MBBS colleges (the
+    # NIRF Medical pins already give these cards the rank)
+    "U-0451": "C-7049",
+    "U-0295": "nmc:jawaharlal-nehru-medical-college-sawangi-meghe-wardha",
+    # Madras Medical College: NIRF files it as "... & Government General
+    # Hospital" (C-49008), AISHE and NMC as C-45415
+    "C-49008": "C-45415",
+}
+
+
+def _nirf_code(row):
+    """The AISHE code NIRF files a card under."""
+    code = row.get("aishe_code")
+    return NIRF_CODE_ALIASES.get(code, code) or next(iter(row.get("_nirf_codes", ())), None)
+
+
 def add_nirf_only_cards(client, rows):
     """A college with NIRF data gets a card even when no exam on Futures
     leads to it (private colleges admitting on board marks, state colleges
@@ -2020,7 +2114,24 @@ def add_nirf_only_cards(client, rows):
     UNION ALL SELECT aishe_code, name, state, district, website, year_of_establishment,
            standalone_type, management FROM `{D}.aishe_dim_standalone_institutions`""").to_dataframe()
     a = a.drop_duplicates("aishe_code").set_index("aishe_code")
-    have = {x["aishe_code"] for x in rows if x.get("aishe_code")}
+    # the pinned cards first, with NIRF's lists for nirf_from_aishe's choice
+    # of rank (a dental college card lists no discipline that picks Dental)
+    by_cid = {x["college_id"]: x for x in rows}
+    lists_of = dict(zip(r.aishe, r.lists))
+    for pins, same in ((NIRF_SAME_CARD, True), (NIRF_RANKS_CARD, False)):
+        for code, cid in pins.items():
+            card = by_cid.get(cid)
+            assert card is not None, f"NIRF pin {code}: no card {cid}"
+            assert not any(x.get("aishe_code") == code for x in rows), f"NIRF pin: a card holds {code}"
+            if same:
+                assert not card.get("aishe_code"), f"{cid} holds {card['aishe_code']}"
+                card["aishe_code"] = code
+            else:
+                card["_nirf_codes"] = card.get("_nirf_codes", []) + [code]
+            if not card.get("nirf"):
+                card["_nirf_lists"] = sorted(lists_of.get(code, []))
+    have = ({x["aishe_code"] for x in rows if x.get("aishe_code")}
+            | {c for x in rows for c in x.get("_nirf_codes", ())})
     ids = {x["college_id"] for x in rows}
     todo = r[~r.aishe.isin(have) & r.aishe.isin(a.index)].copy()
     todo["state"] = todo.aishe.map(a.state)
@@ -2308,6 +2419,19 @@ FORMER_CARDS = {
     "C-40235": "Krupanidhi College of Pharmacy",
     "C-40354": "Acharya and B M Reddy College of Pharmacy-Bengaluru",
     "C-40080": "Sri Adichunchanagiri College of Pharmacy",
+    # Dec 2026: NIRF-only cards that were a second, empty card for a college
+    # another card carries (NIRF_SAME_CARD / NIRF_RANKS_CARD)
+    "C-29442": "Govt. Medical College & Hospital, Chandigarh",
+    "C-30767": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
+    "C-45515": "PSG Institute of Medical Sciences and Research",
+    "C-48124": "Government Medical College, Thiruvananthapuram",
+    "C-49008": "Madras Medical College & Government General Hospital, Chennai",
+    "U-0143": "Maharaja Sayajirao University of Baroda",
+    "U-0169": "Manav Rachna International Institute of Research and Studies",
+    "U-0179": "Chaudhary Sarwan Kumar Himachal Pardesh Krishi Vishvavidyalaya",
+    "U-0295": "Datta Meghe Institute of Higher Education and Research",
+    "U-0451": "Chettinad Academy of Research and Education",
+    "U-0465": "Meenakshi Academy of Higher Education and Research",
 }
 
 
@@ -2323,13 +2447,17 @@ def keep_former_ids(rows):
     for r in rows:
         if r["college_id"] in FORMER_SLUGS:
             r["former_slugs"] = [FORMER_SLUGS[r["college_id"]]]
+    def slug(name):
+        return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", re.sub(r"['’`]", "", name.lower())))
+    found = set()
     for r in rows:
-        old = r.get("aishe_code")
-        if old in FORMER_CARDS and old not in ids:
-            r["former_ids"] = [old]
-            r["former_slugs"] = [re.sub(r"^-+|-+$", "", re.sub(
-                r"[^a-z0-9]+", "-", re.sub(r"['’`]", "", FORMER_CARDS[old].lower())))]
-    missing = set(FORMER_CARDS) - ids - {r.get("aishe_code") for r in rows}
+        # the old card's code: the card's own, or one its NIRF ids carry
+        for old in [r.get("aishe_code"), *r.get("_nirf_codes", ())]:
+            if old in FORMER_CARDS and old not in ids:
+                r["former_ids"] = r.get("former_ids", []) + [old]
+                r["former_slugs"] = r.get("former_slugs", []) + [slug(FORMER_CARDS[old])]
+                found.add(old)
+    missing = set(FORMER_CARDS) - ids - found
     if missing:
         print(f"  ! former cards with no successor: {sorted(missing)}")
 
@@ -2410,7 +2538,7 @@ def nirf_from_aishe(client, rows):
                                  if r.get("aishe_code") and "(Evening)" not in r["name"])
 
     def same_place(row):
-        x = names.get(NIRF_CODE_ALIASES.get(row["aishe_code"], row["aishe_code"]))
+        x = names.get(_nirf_code(row))
         if x is None:
             return False
         # NIRF prints no state for some (NSUT): no state, no disagreement
@@ -2423,7 +2551,7 @@ def nirf_from_aishe(client, rows):
         if re.search(r"off[- ]?campus", row["name"], re.I):
             return False
         is_campus = re.search(r"campus|centre|center|cpgs", row["name"], re.I)
-        if shared[row["aishe_code"]] > 1 or is_campus:
+        if shared[row.get("aishe_code") or _nirf_code(row)] > 1 or is_campus:
             # a campus card's district is its parent's (from the AISHE pin)
             here = card + ("" if is_campus else squash(row.get("district") or "").replace(" ", ""))
             if not any(squash(cty).replace(" ", "")[:6] in here for cty in x.cities):
@@ -2436,7 +2564,7 @@ def nirf_from_aishe(client, rows):
     sc = lambda v: round(float(v), 2) if v == v else None
     filled, refreshed = [], []
     for row in rows:
-        g = by_aishe.get(NIRF_CODE_ALIASES.get(row["aishe_code"], row["aishe_code"]))
+        g = by_aishe.get(_nirf_code(row))
         if g is None or "(Evening)" in row["name"] or not same_place(row):
             continue
         n = row["nirf"]
@@ -2501,7 +2629,7 @@ def nirf_from_aishe(client, rows):
     num = lambda v: None if v != v or v is None else int(v)
     got = collections.Counter()
     for row in rows:
-        if row["placement"] or not row["aishe_code"] or "(Evening)" in row["name"]:
+        if row["placement"] or not _nirf_code(row) or "(Evening)" in row["name"]:
             continue
         disc = set(row["disciplines"] or [])
         nl = set(row.get("_nirf_lists", ()))
@@ -2513,7 +2641,7 @@ def nirf_from_aishe(client, rows):
             + (["Engineering"] if "Engineering" in disc else []) \
             + (["Law"] if "Law" in disc else []) \
             + (["College"] if disc & {"Arts", "Science", "Commerce"} or "College" in nl else [])
-        code = NIRF_CODE_ALIASES.get(row["aishe_code"], row["aishe_code"])
+        code = _nirf_code(row)
         hit = next((d for d in want if (code, d) in pl_by), None)
         if hit is None or not same_place(row):
             continue
@@ -3091,83 +3219,133 @@ STATE_CANON = {
 }
 
 
-# ── law programmes on NIRF-Law cards no counselling we carry covers ─────────
-# NIRF Law ranks colleges that admit on their own test (AILET, SLAT, AIL-LET),
-# a state test (AP LAWCET) or CUET, none of which is a spine here, so
-# add_nirf_only_cards gives them a card with no programme and no exam. Their
-# after-Class-12 law programmes come from a hand-kept file, one row per
-# programme with the college's own admission page or prospectus as its
-# source. Law only: on a multi-discipline university (CUSAT, Lucknow, GITAM)
-# the card exists because of NIRF Law, and the rest of its catalogue is not
-# curated here. Versioned like the other hand-kept CSVs
-# (scripts/data_versions.py).
-LAW_PROGRAMMES = Path(__file__).resolve().parent.parent / "data-sources" / "law_programmes.csv"
+# ── programmes from a college's own admission pages ─────────────────────────
+# Colleges ranked by NIRF that admit on their own test, a state test or
+# Class 12 marks, none of which is a spine here: add_nirf_only_cards gives
+# them a card with no programme and no exam. Their after-Class-12
+# programmes come from hand-kept files, one row per programme with the
+# college's own admission page or prospectus as its source, versioned like
+# the other hand-kept CSVs (scripts/data_versions.py):
+#   data-sources/law_programmes.csv     NIRF-Law cards, law programmes only
+#                                       (career law-llb), Dec 2026
+#   data-sources/curated_programmes.csv any card, any subject: its own
+#                                       career_id and seats columns
+# Only the programmes a student joins after Class 12 (Futures is
+# undergraduate-first). On a multi-discipline university the rows may cover
+# one school only; programmes.source says the list is the college's own.
+CURATED_FILES = {
+    # file: (counselling label, programmes.source, data_sources.programs,
+    # programmes.rank_note)
+    "law_programmes.csv": ("Law admissions",
+                           "The college's own admission pages (law programmes only)",
+                           "College admission pages (law)",
+                           "No closing ranks: these colleges admit on their own or a state test."),
+    "curated_programmes.csv": ("College admissions",
+                               "The college's own admission pages",
+                               "College admission pages",
+                               "No closing ranks: this college admits on its own test, a state "
+                               "test or Class 12 marks."),
+}
 LAW_CAREER = "law-llb"
-# NIRF-Law cards with no programme a Class 12 student can join, with the
-# institute's own course list as the source
-LAW_NO_UG_ROUTE = {
+# cards with no programme a Class 12 student can join, with the institute's
+# own course list as the source (an institute that teaches only after a
+# degree: Ph.D., M.D., LL.M.)
+NO_UG_ROUTE = {
     "U-0103": ("No programme here you can join after Class 12. The Indian Law Institute "
                "teaches Ph.D., a one-year LL.M. (after a law degree), postgraduate diplomas "
                "and online certificate courses.",
                "https://ili.ac.in/image/banner_top/999330445Prospectus%202026-2027_revised.pdf"),
+    # Dec 2026, from each institute's own programme list
+    "U-0380": ("No programme here you can join after Class 12. NIPER Mohali teaches "
+               "M.S. (Pharm.), M.Pharm., M.Tech. (Pharm.), M.B.A. (Pharm.) and Ph.D., all "
+               "after a degree.",
+               "https://niper.gov.in/academic-programs"),
+    "U-0266": ("No degree here you can join after Class 12. Sree Chitra Tirunal Institute "
+               "teaches DM, MCh, MD, M.Tech., MPH and Ph.D., postgraduate diplomas, and "
+               "specialty nursing and medical technology diplomas.",
+               "https://www.sctimst.ac.in/academic-research/academic/academic-programs/"),
+    "U-0293": ("No programme here you can join after Class 12. ICAR-CIFE Mumbai teaches the "
+               "M.F.Sc. and Ph.D. in 11 fisheries subjects, after a degree.",
+               "https://www.cife.edu.in/academic-programs-disciplines"),
+    "S-14553": ("No programme here you can join after Class 12. MANAGE (the National Institute "
+                "of Agricultural Extension Management) teaches a two-year PGDM in Agri-Business "
+                "Management after a degree, and diplomas for extension workers.",
+                "https://www.manage.gov.in/pgdmABM/pgdmABM.asp"),
 }
 
 
-def add_law_programmes(rows):
-    """Attach data-sources/law_programmes.csv to its cards by college_id.
-    A card a spine already gives programmes or exams to is an error: that
-    spine is the source now, so the rows here should go."""
+def add_curated_programmes(rows):
+    """Attach the CURATED_FILES rows to their cards by college_id. A card a
+    spine already gives programmes or exams to is an error: that spine is
+    the source now, so the rows here should go."""
     import csv
     careers = {c["career_id"] for c in json.load(open("public/data/careers/careers.json"))}
     assert LAW_CAREER in careers, f"no career {LAW_CAREER}"
     # the tests with an Exams-tab card (its acronym is the chip CollegeView
     # links); a chip with none opens the college's admission source instead
-    carded = {e["acronym"] for e in json.load(open("public/data/exams/exams.json"))}
+    # or a chip other cards already show (JEE Main, NEET-UG, CUET: its exam search)
+    carded = ({e["acronym"] for e in json.load(open("public/data/exams/exams.json"))}
+              | {e for r in rows for e in r["entrance_exams"]})
     by_id = {r["college_id"]: r for r in rows}
-    with open(LAW_PROGRAMMES, newline="", encoding="utf-8") as fh:
-        recs = list(csv.DictReader(fh))
-    groups = {}
-    for x in recs:
-        groups.setdefault(x["college_id"], []).append(x)
-    for cid, g in groups.items():
-        card = by_id.get(cid)
-        assert card is not None, f"{LAW_PROGRAMMES.name}: no card {cid} ({g[0]['college_name']})"
-        assert not card["programs"]["list"] and not card["entrance_exams"], \
-            f"{cid} has programmes from {card['data_sources'].get('programs')}: drop its law_programmes rows"
-        lst, exams, own = [], [], {}
-        for x in g:
-            assert x["admission_source"].startswith("https://"), (cid, x["branch"])
-            lst.append({"branch": x["branch"], "years": int(x["years"]), "degree": x["degree"],
-                        "indicative_closing_rank": None, "indicative_opening_rank": None,
-                        "admission": x["admission"], "admission_note": x["admission_note"] or None,
-                        "admission_source": x["admission_source"], "career_id": LAW_CAREER})
-            for e in (s.strip() for s in x["exams"].split(";")):
-                if e and e not in exams:
-                    exams.append(e)
-                if e and e not in carded:
-                    own.setdefault(e, x["admission_source"])
-        card["programs"] = {
-            "count": len(lst), "degrees": sorted({p["degree"] for p in lst}), "list": lst,
-            "source": "The college's own admission pages (law programmes only)",
-            "branch_label": "Programme",
-            "rank_note": "No closing ranks: these colleges admit on their own or a state test.",
-        }
-        card["entrance_exams"] = exams
-        if own:
-            card["exam_sources"] = own
-        if any(x["class12_merit"] == "yes" for x in g):
-            card["class12_merit"] = True
-        # no predictor runs these admissions (CollegeView hides its link)
-        card["counselling"] = "Law admissions"
-        card["data_sources"]["programs"] = "College admission pages (law)"
-    for cid, (note, url) in LAW_NO_UG_ROUTE.items():
+    claimed = {}
+    for fname, (counselling, source, ds, rank_note) in CURATED_FILES.items():
+        path = Path(__file__).resolve().parent.parent / "data-sources" / fname
+        with open(path, newline="", encoding="utf-8") as fh:
+            recs = list(csv.DictReader(fh))
+        groups = {}
+        for x in recs:
+            groups.setdefault(x["college_id"], []).append(x)
+        for cid, g in groups.items():
+            card = by_id.get(cid)
+            assert card is not None, f"{fname}: no card {cid} ({g[0]['college_name']})"
+            assert cid not in claimed, f"{cid} is in {claimed.get(cid)} and {fname}"
+            claimed[cid] = fname
+            assert not card["programs"]["list"] and not card["entrance_exams"], \
+                f"{cid} has programmes from {card['data_sources'].get('programs')}: drop its {fname} rows"
+            lst, exams, own = [], [], {}
+            for x in g:
+                assert x["admission_source"].startswith("https://"), (cid, x["branch"])
+                career = x.get("career_id") or LAW_CAREER
+                assert career in careers, f"{fname}: {cid} {x['branch']}: no career {career}"
+                p = {"branch": x["branch"], "years": float(x["years"]), "degree": x["degree"]}
+                if p["years"].is_integer():
+                    p["years"] = int(p["years"])
+                if x.get("seats"):
+                    p["seats"] = int(x["seats"])
+                p.update({"indicative_closing_rank": None, "indicative_opening_rank": None,
+                          "admission": x["admission"], "admission_note": x["admission_note"] or None,
+                          "admission_source": x["admission_source"], "career_id": career})
+                lst.append(p)
+                for e in (s_.strip() for s_ in x["exams"].split(";")):
+                    if e and e not in exams:
+                        exams.append(e)
+                    if e and e not in carded:
+                        own.setdefault(e, x["admission_source"])
+            card["programs"] = {
+                "count": len(lst), "degrees": sorted({p["degree"] for p in lst}), "list": lst,
+                "source": source,
+                "branch_label": "Programme",
+                "rank_note": rank_note,
+            }
+            if any("seats" in p for p in lst):
+                card["programs"]["seats_note"] = "Seats as the college's admission page states them."
+            card["entrance_exams"] = exams
+            if own:
+                card["exam_sources"] = own
+            if any(x["class12_merit"] == "yes" for x in g):
+                card["class12_merit"] = True
+            # no predictor runs these admissions (CollegeView hides its link)
+            card["counselling"] = counselling
+            card["data_sources"]["programs"] = ds
+        print(f"  {fname}: {len(recs)} programmes on {len(groups)} cards")
+    for cid, (note, url) in NO_UG_ROUTE.items():
         card = by_id.get(cid)
         assert card is not None and not card["programs"]["list"], cid
+        assert url.startswith("https://"), cid
         card["ug_route"] = False
         card["ug_route_note"] = note
         card["ug_route_source"] = url
-    print(f"  law programmes: {len(recs)} on {len(groups)} NIRF-Law cards, "
-          f"{len(LAW_NO_UG_ROUTE)} card(s) with none after Class 12")
+    print(f"  {len(NO_UG_ROUTE)} card(s) with no programme after Class 12")
 
 
 def main():
@@ -4738,7 +4916,8 @@ def main():
     warn_shared_aishe(rows)
     drop_old_nirf_ranks(rows)
     keep_former_ids(rows)
-    add_law_programmes(rows)
+    add_ndc_to_cards(rows, ndc, ndc_seats, dental_career)
+    add_curated_programmes(rows)
     # the IIMs after every matching pass: pinned cards no other card shares
     # a source with, so no pass may merge or re-pin them
     have = {r["college_id"] for r in rows}
@@ -4751,6 +4930,7 @@ def main():
         x.pop("_ka_district", None)
     for x in rows:
         x.pop("_nirf_lists", None)
+        x.pop("_nirf_codes", None)
 
     def nirf_sort(z):
         n = z["nirf"]

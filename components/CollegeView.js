@@ -68,9 +68,14 @@ const EXAM_CHIP_HREF = {
   SLAT: "/exams/slat",
   "AIL-LET": "/exams/ail-let",
 };
-// cards no College Predictor covers (the IIMs and these law colleges admit
-// on their own or a state test)
-const NO_PREDICTOR = new Set(["IIM admissions", "Law admissions"]);
+// cards no College Predictor covers (the IIMs, these law colleges and the
+// colleges in data-sources/curated_programmes.csv admit on their own test, a
+// state test or Class 12 marks)
+const NO_PREDICTOR = new Set([
+  "IIM admissions",
+  "Law admissions",
+  "College admissions",
+]);
 
 // What a college page shows (pages/colleges/[slug].js loads the data):
 // who it is, a row of fact cards, then exams, programmes, placements,
