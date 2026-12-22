@@ -531,7 +531,7 @@ NEETUG,Rajasthan,"AIIMS, Jodhpur",U-0689,U-0689,"All India Institute of Medical 
 NEETUG,Madhya Pradesh,AIIMS-Bhopal,U-0687,U-0687,"All India Institute of Medical Sciences, Bhopal",name match
 NEETUG,Delhi (NCT),"University College of Medical Sciences, New Delhi",C-6430,C-6430,"University College of Medical Sciences & GTB Hospital, New Delhi",reviewed
 NEETUG,Uttarakhand,"AIIMS, Rishikesh",U-0691,U-0691,"All India Institute of Medical Sciences, Rishikesh",name match
-NEETUG,Chandigarh,"GOVERNMENT MEDICAL COLLEGE AND HOSPITAL, CHANDIGAR",nmc:government-medical-college-chandigarh,,"Government Medical College, Chandigarh",name match
+NEETUG,Chandigarh,"GOVERNMENT MEDICAL COLLEGE AND HOSPITAL, CHANDIGAR",nmc:government-medical-college-chandigarh,C-29442,"Government Medical College, Chandigarh",name match
 NEETUG,Tamil Nadu,"MADRAS MEDICAL COLLEGE, CHENNAI",C-45415,C-45415,"Madras Medical College, Chennai",exact name
 NEETUG,Odisha,"AIIMS, Bhubaneswar",U-0688,U-0688,"All India Institute of Medical Sciences, Bhubaneswar",name match
 NEETUG,Maharashtra,"AIIMS, Nagpur",U-1051,U-1051,"All India Institute of Medical Sciences, Nagpur",name match
@@ -547,7 +547,7 @@ NEETUG,Karnataka,Bangalore Medical College and Research Institute,C-40417,C-4041
 NEETUG,Andhra Pradesh,AIIMS Mangalagiri,U-0961,U-0961,"All India Institute of Medical Sciences, Mangalagiri, Vijayawada",name match
 NEETUG,Bihar,"AIIMS, Patna",U-0686,U-0686,"All India Institute of Medical Sciences, Patna",name match
 NEETUG,Uttar Pradesh,"KGMC, LUCKNOW",U-0523,U-0523,"King George Medical University, Lucknow",name match
-NEETUG,Kerala,"GOVT.MEDICAL COLLEGE, THIRUVANANTHAPURAM",nmc:medical-college-thiruvananthapuram,,"Medical College, Thiruvananthapuram",name match
+NEETUG,Kerala,"GOVT.MEDICAL COLLEGE, THIRUVANANTHAPURAM",nmc:medical-college-thiruvananthapuram,C-48124,"Medical College, Thiruvananthapuram",name match
 NEETUG,Punjab,AIIMS Bathinda,U-1114,U-1114,"All India Institute of Medical Sciences, Bhatinda",name match
 NEETUG,Delhi (NCT),"NDMC Medical College, Delhi",C-51342,C-51342,"North Delhi Muncipal Corporation Medical College, Delhi",name match
 NEETUG,Tamil Nadu,"GOVT. KILPAUK MEDICAL COLLEGE, CHENNAI",nmc:kilpauk-medical-college-chennai,,"Kilpauk Medical College, Chennai",name match
@@ -589,7 +589,7 @@ NEETUG,Kerala,"T.D. MEDICAL COLLEGE, ALLAPPUZHA",nmc:t-d-medical-college-alleppe
 NEETUG,Telangana,"ESIC Medical College, Hyderbad",nmc:employees-state-insurance-coporation-medical-college-sanath-65fcf0,,"Employees State Insurance Coporation Medical College, Sanath Nagar, Hyderabad",name match
 NEETUG,Haryana,"ESIC Medical College, Faridabad",nmc:employees-state-insurance-corporation-medical-college-farida-dc4c0e,,"Employees State Insurance Corporation Medical College, Faridabad",name match
 NEETUG,Tamil Nadu,"AIIMS, Madurai",U-1304,U-1304,"All India Institute of Medical Science, Madurai",name match
-NEETUG,Haryana,"PT. B.D. SHARMA PGIMS, ROHTAK",nmc:pt-b-d-sharma-postgraduate-institute-of-medical-sciences-roh-3cadc7,,"Pt. B D Sharma Postgraduate Institute of Medical Sciences, Rohtak (Haryana)",name match
+NEETUG,Haryana,"PT. B.D. SHARMA PGIMS, ROHTAK",nmc:pt-b-d-sharma-postgraduate-institute-of-medical-sciences-roh-3cadc7,C-30767,"Pt. B D Sharma Postgraduate Institute of Medical Sciences, Rohtak (Haryana)",name match
 NEETUG,Bihar,"PATNA MEDICAL COLLEGE, PATNA",C-43236,C-43236,"Patna Medical College, Patna",exact name
 NEETUG,Tamil Nadu,"CHENGALPATTU MEDICAL COLL, CHENGALPATTU",C-45796,C-45796,"Chengalpattu Medical College, Chengalpattu",name match
 NEETUG,Gujarat,"GOVERNMENT MEDICAL COLLEGE, SURAT",nmc:government-medical-college-surat,C-690,"Government Medical College, Surat",exact name
@@ -951,7 +951,7 @@ NEETUG,Mizoram,"ZORAM MEDICAL COLLEGE Falkawn, Academic Block",C-60907,C-60907,"
 NEETUG,Assam,"Nalbari Medical College & Hospital Dakhingaon, Nalbari",C-71175,C-71175,"Nalbari Medical College, Nalbari",reviewed
 NEETUG,Nagaland,NAGALAND INSTITUTE OF MEDICAL SCIENCE AND RESEARCH PHIREBAGIE,C-73048,C-73048,Nagaland Institute of Medical Sciences & Research,reviewed
 NEETUG,Karnataka,"GOVT. D.C. & RESEARCH INST, BANGALORE",C-40178,C-40178,"Government Dental College, Bangalore",reviewed
-NEETUG,Kerala,"GOVT. DENTAL COLLEGE, TRIVANDRUM",C-48122,C-48122,"Government Dental College, Thiruvananthapuram",reviewed
+NEETUG,Kerala,"GOVT. DENTAL COLLEGE, TRIVANDRUM",C-48122,C-48122,"Government Dental College, Thiruvananthapuram",exact name
 NEETUG,Kerala,"Government Dental College, Thrissur",ndc:govt-dental-college-thrissur,,"Govt. Dental College, Thrissur",name match
 NEETUG,Kerala,"GOVT. DENTAL COLLEGE, KOTTAYAM",ndc:govt-dental-college-kottayam,,"Govt. Dental College, Kottayam",exact name
 NEETUG,Odisha,"S.C.B. MEDICAL COLL(DENTAL), CUTTACK",ndc:s-c-b-dental-college-hospital-cuttack,,"S.C.B. Dental College & Hospital, Cuttack",name match
@@ -1008,7 +1008,7 @@ NEETUG,Maharashtra,BJMC PUNE,nmc:b-j-govt-medical-college-pune,,"B. J. Govt. Med
 NEETUG,Maharashtra,GMC MUMBAI,,,,none
 NEETUG,Kerala,"KKM- Govt. Medical College, Kozhikkode",nmc:government-medical-college-kozhikode-calicut,C-8043,"Government Medical College, Kozhikode, Calicut",name match
 NEETUG,Gujarat,B. J Medical College Ahmedabad,C-6051,C-6051,"B J Medical College, Ahmedabad",exact name
-NEETUG,Kerala,"TVM- Govt. Medical College, Thiruvananthapuram",nmc:medical-college-thiruvananthapuram,,"Medical College, Thiruvananthapuram",name match
+NEETUG,Kerala,"TVM- Govt. Medical College, Thiruvananthapuram",nmc:medical-college-thiruvananthapuram,C-48124,"Medical College, Thiruvananthapuram",name match
 NEETUG,Maharashtra,Nair MC MUMBAI,C-13881,C-13881,"Topiwala National Medical College, Mumbai",reviewed
 NEETUG,Maharashtra,Tilak MC MUMBAI,nmc:lokmanya-tilak-municipal-medical-college-sion-mumbai,,"Lokmanya Tilak Municipal Medical College, Sion, Mumbai",reviewed
 NEETUG,Kerala,"TCM- Govt. Medical College, Thrissur",C-43299,C-43299,"Government Medical College, Thrissur",name match
@@ -1267,7 +1267,7 @@ NEETUG,West Bengal,KUSUM DEVI SUNDERLAL DUGAR JAIN DENTAL COLLEGE AND HOSPITAL,n
 NEETUG,Madhya Pradesh,MAHAVEER INSTITUTE OF MEDICAL SCIENCES AND RESEARCH BHOPAL,C-71268,C-71268,"Mahaveer Institute of Medical Sciences & Research, Bhopal",name match
 NEETUG,Karnataka,"ESIC College of Nursing, Indiranagar",,,,none
 NEETUG,West Bengal,HALDIA INSTITUTE OF DENTAL SCIENCES AND RESEARCH,ndc:haldia-institute-of-dental-sciences-and-research-banbishnupu-a4d102,,"Haldia Institute of Dental Sciences and Research, Banbishnupur",exact name
-NEETUG,Punjab,"Christian Dental College, Ludhiana",C-29150,C-29150,Christian Dental College,reviewed
+NEETUG,Punjab,"Christian Dental College, Ludhiana",C-29150,C-29150,Christian Dental College,exact name
 NEETUG,Karnataka,K.S Hegde Medical Academy,C-19319,C-19319,"K S Hegde Medical Academy, Mangalore",exact name
 NEETUG,Gujarat,Government Dental College And Hospital Ahmedabad,acpmec:government dental college hospital ahmedabad,C-5910,"Government Dental College and Hospital, Ahmedabad",exact name
 NEETUG,Madhya Pradesh,AMALTAS INSTITUTE OF MEDICAL SCIENCES DEWAS,C-76653,C-76653,"Amaltas Institute of Medical Sciences, Dewas",exact name
@@ -1580,7 +1580,7 @@ NEETUG,Haryana,"Maharaja Agrasen Medical College, Agroha Hisar",C-30714,C-30714,
 NEETUG,Haryana,"Maharishi Markendeshwar College of Medical Sciences and Research (Maharishi Markendeshwar University) Sadhopur, Ambala",C-76503,C-76503,"Maharishi Markandeshwar College of Medical Sciences & Research, Sadopur",reviewed
 NEETUG,Haryana,"NC Medical College & Hospital, Israna, Panipat",nmc:n-c-medical-college-hospital-panipat,C-56803,"N.C. Medical College & Hospital, Panipat",reviewed
 NEETUG,Haryana,"PGIDS, Rohtak",C-30756,C-30756,Postgraduate Institute of Dental Sciences,reviewed
-NEETUG,Haryana,"Pandit Bhagwat Dayal Sharma PGIMS, Rohtak",nmc:pt-b-d-sharma-postgraduate-institute-of-medical-sciences-roh-3cadc7,,"Pt. B D Sharma Postgraduate Institute of Medical Sciences, Rohtak (Haryana)",reviewed
+NEETUG,Haryana,"Pandit Bhagwat Dayal Sharma PGIMS, Rohtak",nmc:pt-b-d-sharma-postgraduate-institute-of-medical-sciences-roh-3cadc7,C-30767,"Pt. B D Sharma Postgraduate Institute of Medical Sciences, Rohtak (Haryana)",reviewed
 NEETUG,Haryana,"SGT Dental College, (SGT University) Gurugram",ndc:sri-govind-tricentenary-dental-college-hospital-research-ins-a5882e,,"Sri Govind Tricentenary Dental College, Hospital & Research Institute",reviewed
 NEETUG,Haryana,"Sh. Atal Bihari Vajpayee Government Medical College, Chhainsa, Faridabad",C-68110,C-68110,"Shri Atal Bihari Vajpayee Government Medical College, Faridabad",reviewed
 NEETUG,Haryana,"Shaheed Hasan Khan Mewati Govt. Medical College, Nalhar Mewat",C-48776,C-48776,"Shaheed Hasan Khan Mewati Government Medical College, Nalhar",name match
@@ -1725,7 +1725,7 @@ NEETUG,Karnataka,Akash Institute of Medical Sciences and Research Centre,C-56655
 NEETUG,Karnataka,Al-Ameen Dental College,ndc:al-ameen-dental-college-hospital-bijapur,,"Al Ameen Dental College & Hospital, Bijapur",name match
 NEETUG,Karnataka,Al-Ameen Medical College,C-40062,C-40062,"Al-Ameen Medical College, Bijapur",exact name
 NEETUG,Karnataka,Al Badar Dental College and Hospital,ndc:al-badar-rural-dental-college-hospital-gulbarga,,"Al-Badar Rural Dental College & Hospital, Gulbarga",name match
-NEETUG,Karnataka,Bangalore Institute of Dental Sciences & Hospital,ndc:bangalore-institute-of-dental-sciences-hospital-bangalore,,"Bangalore Institute of Dental Sciences & Hospital, Bangalore",name match
+NEETUG,Karnataka,Bangalore Institute of Dental Sciences & Hospital,ndc:bangalore-institute-of-dental-sciences-hospital-bangalore,,"Bangalore Institute of Dental Sciences & Hospital, Bangalore",reviewed
 NEETUG,Karnataka,Bangalore Medical College,C-40417,C-40417,"Bangalore Medical College and Research Institute, Bangalore",exact name
 NEETUG,Karnataka,Bapuji Dental College and Hospital,C-40193,C-40193,Bapuji Dental College and Hospital,exact name
 NEETUG,Karnataka,Belgaum Institute of Medical Sciences,C-40592,C-40592,"Belagavi Institute of Medical Sciences, Belagavi",exact name
@@ -1747,7 +1747,7 @@ NEETUG,Karnataka,ESI Medical College,,,,none
 NEETUG,Karnataka,Farookh Academy of Medical Education Hospital and Research Institute,nmclive:ka-020-p-5,C-76294,FAROOKH ACADEMY OF MEDICAL EDUCATION HOSPITAL AND RESEARCH INSTITUTE,exact name
 NEETUG,Karnataka,FAROOQUIA DENTAL COLLEGE,ndc:farooqia-dental-college-hospital-mysore,,"Farooqia Dental College & Hospital, Mysore",name match
 NEETUG,Karnataka,Father Muller Institute of Med. Education & Research,C-40208,C-40208,"Father Mullers Medical College, Mangalore",reviewed
-NEETUG,Karnataka,Government Dental College and Research Institute,ndc:govt-dental-college-research-institute-bellary,,"Govt. Dental College & Research Institute, Bellary",name match
+NEETUG,Karnataka,Government Dental College and Research Institute,ndc:govt-dental-college-research-institute-bellary,,"Govt. Dental College & Research Institute, Bellary",reviewed
 NEETUG,Karnataka,Government Dental College,ndc:govt-dental-college-dibrugarh-assam,,"Govt. Dental College, Dibrugarh, Assam",exact name
 NEETUG,Karnataka,Gulbarga Institute of Medical Sciences,C-51531,C-51531,"Gulbarga Institute of Medical Sciences, Gulbarga",name match
 NEETUG,Karnataka,Hassan Institute of Medical Sciences,C-40164,C-40164,"Hassan Institute of Medical Sciences, Hassan",exact name
@@ -1856,7 +1856,7 @@ NEETUG,Tripura,RIMS Imphal,,,,none
 NEETUG,Tripura,TMC Agartala,C-9581,C-9581,"Tripura Medical College and Dr. B R A M Teaching Hospital, Agartala",name match
 NEETUG,Tripura,AGMC Agartala,C-9587,C-9587,"Agartala Government Medical College,Agartala",name match
 NEETUG,Mizoram,"Zoram Medical College (ZMCH), Falkawn",C-60907,C-60907,"Zoram Medical College, Mizoram",reviewed
-NEETUG,Chandigarh,"Government Medical College & Hospital, Sector 32, Chandigarh",C-29442,C-29442,"Govt. Medical College & Hospital, Chandigarh",reviewed
+NEETUG,Chandigarh,"Government Medical College & Hospital, Sector 32, Chandigarh",nmc:government-medical-college-chandigarh,C-29442,"Government Medical College, Chandigarh",reviewed
 ACPMEC AYUSH,,"Aarihant Ayurvedic Medical College and Research Institute, At post Bhoyan Rathod, Opp. Iffco Adalaj-Kalol Highway, Gandhinagar",acpmec:aarihant ayurvedic medical college research institute at pos,C-64166,"Aarihant Ayurvedic Medical College and Research Institute, At post Bhoyan Rathod, Opp. Iffco Adalaj-Kalol Highway, Gandhinagar",exact name
 ACPMEC AYUSH,,"Ananya College of Ayurved, Kalol, Gandhinagar",acpmec:ananya college ayurved kalol gandhinagar,C-58633,"Ananya College of Ayurved, Kalol, Gandhinagar",exact name
 ACPMEC AYUSH,,"B. G. Garaiya Ayurved College, Kalipat, Dist. Rajkot",acpmec:b g garaiya ayurved college kalipat dist rajkot,C-58331,"B. G. Garaiya Ayurved College, Kalipat, Dist. Rajkot",exact name
@@ -2067,7 +2067,7 @@ ICAR-UG,Uttar Pradesh,"Banda University of Agriculture & Technology, Banda",icar
 ICAR-UG,West Bengal,"Bidhan Chandra Krishi Vishwavidyalaya, Mohanpur",icar:bidhan-chandra-krishi-vishwavidyalaya-mohanpur,U-0568,"Bidhan Chandra Krishi Vishwavidyalaya, Mohanpur",exact name
 ICAR-UG,Bihar,"Bihar Agricultural University, Sabour",icar:bihar-agricultural-university-sabour,U-0060,"Bihar Agricultural University, Sabour",exact name
 ICAR-UG,Jharkhand,"Birsa Agricultural University, Ranchi",icar:birsa-agricultural-university-ranchi,U-0203,"Birsa Agricultural University, Ranchi",exact name
-ICAR-UG,Himachal Pradesh,"CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur",icar:csk-himachal-pradesh-krishi-vishvavidyalaya-palampur,,"CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur",exact name
+ICAR-UG,Himachal Pradesh,"CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur",icar:csk-himachal-pradesh-krishi-vishvavidyalaya-palampur,U-0179,"CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur",exact name
 ICAR-UG,Manipur,"Central Agricultural University, Imphal",icar:central-agricultural-university-imphal,U-0336,"Central Agricultural University, Imphal",exact name
 ICAR-UG,Uttar Pradesh,"Chandra Shekhar Azad University of Agriculture & Technology, Kanpur",icar:chandra-shekhar-azad-university-of-agriculture-technology-kanpur,U-0504,"Chandra Shekhar Azad University of Agriculture & Technology, Kanpur",exact name
 ICAR-UG,Haryana,"Chaudhary Charan Singh Haryana Agricultural University, Hisar",icar:chaudhary-charan-singh-haryana-agricultural-university-hisar,U-0159,"Chaudhary Charan Singh Haryana Agricultural University, Hisar",exact name

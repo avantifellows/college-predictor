@@ -25,34 +25,9 @@
   "nirf": "College #47"
  },
  {
-  "id": "C-13829",
-  "name": "Govt. Dental College, Mumbai",
-  "nirf": "Dental #21"
- },
- {
-  "id": "C-14022",
-  "name": "MGM Dental College and Hospital, Navi Mumbai",
-  "nirf": "Dental #35"
- },
- {
-  "id": "C-14028",
-  "name": "MGV's Karmaveer Bhausaheb Hiray Dental College, Nashik",
-  "nirf": "Dental #37"
- },
- {
-  "id": "C-14033",
-  "name": "Govt. Dental College, Nagpur",
-  "nirf": "Dental #20"
- },
- {
   "id": "C-16178",
   "name": "P. D. Patel Institute of Applied Sciences",
   "nirf": "College #22"
- },
- {
-  "id": "C-16436",
-  "name": "Guru nanak Institute of Dental Sciences and Research",
-  "nirf": "Dental #40"
  },
  {
   "id": "C-19103",
@@ -60,19 +35,9 @@
   "nirf": "College #42"
  },
  {
-  "id": "C-19320",
-  "name": "A.B.Shetty Memorial Institute of Dental Sciences",
-  "nirf": "Dental #6"
- },
- {
   "id": "C-20653",
   "name": "Kristu Jayanti College",
   "nirf": "College #34"
- },
- {
-  "id": "C-24504",
-  "name": "KLE Vishwanath Katti Institute of Dental Sciences",
-  "nirf": "Dental #29"
  },
  {
   "id": "C-24505",
@@ -80,39 +45,9 @@
   "nirf": "Pharmacy #50"
  },
  {
-  "id": "C-28507",
-  "name": "Maulana Azad Institute of Dental Sciences",
-  "nirf": "Dental #3"
- },
- {
-  "id": "C-29150",
-  "name": "Christian Dental College",
-  "nirf": "Dental #24"
- },
- {
   "id": "C-29284",
   "name": "Govt Home Science College",
   "nirf": "College #35"
- },
- {
-  "id": "C-29442",
-  "name": "Govt. Medical College & Hospital, Chandigarh",
-  "nirf": "Medical #34"
- },
- {
-  "id": "C-30570",
-  "name": "Vishnu Dental College, Bheemavaram",
-  "nirf": "Dental #26"
- },
- {
-  "id": "C-30756",
-  "name": "Postgraduate Institute of Dental Sciences",
-  "nirf": "Dental #12"
- },
- {
-  "id": "C-30767",
-  "name": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
-  "nirf": "Medical #50"
  },
  {
   "id": "C-35006",
@@ -123,16 +58,6 @@
   "id": "C-35007",
   "name": "JSS College of Pharmacy, Mysuru",
   "nirf": "Pharmacy #7"
- },
- {
-  "id": "C-35008",
-  "name": "JSS Dental College and Hospital",
-  "nirf": "Dental #10"
- },
- {
-  "id": "C-35422",
-  "name": "Bharati Vidyapeeth (Deemed to be University) Dental College and Hospital, Pune",
-  "nirf": "Dental #36"
  },
  {
   "id": "C-35825",
@@ -153,31 +78,6 @@
   "id": "C-36513",
   "name": "Thiagarajar College",
   "nirf": "College #20"
- },
- {
-  "id": "C-40175",
-  "name": "Coorg Institute of Dental Sciences",
-  "nirf": "Dental #31"
- },
- {
-  "id": "C-40178",
-  "name": "Government Dental College, Bangalore",
-  "nirf": "Dental #34"
- },
- {
-  "id": "C-40192",
-  "name": "College of Dental Sciences, Davanagere",
-  "nirf": "Dental #28"
- },
- {
-  "id": "C-40193",
-  "name": "Bapuji Dental College and Hospital",
-  "nirf": "Dental #37"
- },
- {
-  "id": "C-40342",
-  "name": "K L E Society's Institute of Dental Sciences",
-  "nirf": "Dental #40"
  },
  {
   "id": "C-41046",
@@ -235,26 +135,6 @@
   "nirf": "College #14"
  },
  {
-  "id": "C-45413",
-  "name": "Ragas Dental College and Hospital, Chennai",
-  "nirf": "Dental #32"
- },
- {
-  "id": "C-45515",
-  "name": "PSG Institute of Medical Sciences and Research",
-  "nirf": "Medical #43"
- },
- {
-  "id": "C-45597",
-  "name": "Adhiparasakthi Dental College and Hospital, Kancheepuram",
-  "nirf": "Dental #39"
- },
- {
-  "id": "C-45605",
-  "name": "Chettinad Dental College and Research Institute",
-  "nirf": "Dental #32"
- },
- {
   "id": "C-46330",
   "name": "Faculty of Architecture, Udupi",
   "nirf": "Architecture and Planning #27"
@@ -270,39 +150,9 @@
   "nirf": "Architecture and Planning #37"
  },
  {
-  "id": "C-48122",
-  "name": "Government Dental College, Thiruvananthapuram",
-  "nirf": "Dental #35"
- },
- {
-  "id": "C-48124",
-  "name": "Government Medical College, Thiruvananthapuram",
-  "nirf": "Medical #42"
- },
- {
-  "id": "C-49008",
-  "name": "Madras Medical College & Government General Hospital, Chennai",
-  "nirf": "Medical #16"
- },
- {
-  "id": "C-49744",
-  "name": "Saraswati Dental College and Hospital",
-  "nirf": "Dental #40"
- },
- {
   "id": "C-5838",
   "name": "Gujarat Cancer & Research Institute",
   "nirf": "Medical #44"
- },
- {
-  "id": "C-6548",
-  "name": "Mahatma Gandhi P.G. Institute of Dental Sciences",
-  "nirf": "Dental #23"
- },
- {
-  "id": "C-7240",
-  "name": "Manipal College of Dental Sciences, Mangalore, Dakshina Kannada",
-  "nirf": "Dental #11"
  },
  {
   "id": "C-7249",
@@ -310,24 +160,9 @@
   "nirf": "Pharmacy #8"
  },
  {
-  "id": "C-7254",
-  "name": "Manipal College of Dental Sciences, Mangalore, Udupi",
-  "nirf": "Dental #5"
- },
- {
-  "id": "C-8121",
-  "name": "Government Dental College, Kozhikode",
-  "nirf": "Dental #38"
- },
- {
   "id": "C-8308",
   "name": "Pachhunga University College",
   "nirf": "College #49"
- },
- {
-  "id": "C-8528",
-  "name": "Yenepoya Dental College",
-  "nirf": "Dental #31"
  },
  {
   "id": "S-14553",
@@ -338,11 +173,6 @@
   "id": "U-0006",
   "name": "Andhra University, Visakhapatnam",
   "nirf": "University #23"
- },
- {
-  "id": "U-0014",
-  "name": "International Institute of Information Technology Hyderabad",
-  "nirf": "Engineering #38"
  },
  {
   "id": "U-0020",
@@ -390,11 +220,6 @@
   "nirf": "Pharmacy #1"
  },
  {
-  "id": "U-0143",
-  "name": "Maharaja Sayajirao University of Baroda",
-  "nirf": "Pharmacy #46"
- },
- {
   "id": "U-0146",
   "name": "Nirma University",
   "nirf": "Architecture and Planning #29"
@@ -408,16 +233,6 @@
   "id": "U-0164",
   "name": "Kurukshetra University",
   "nirf": "State Public Universities #35"
- },
- {
-  "id": "U-0169",
-  "name": "Manav Rachna International Institute of Research and Studies",
-  "nirf": "Dental #33"
- },
- {
-  "id": "U-0179",
-  "name": "Chaudhary Sarwan Kumar Himachal Pardesh Krishi Vishvavidyalaya",
-  "nirf": "Agriculture #29"
  },
  {
   "id": "U-0190",
@@ -482,7 +297,7 @@
  {
   "id": "U-0295",
   "name": "Datta Meghe Institute of Higher Education and Research",
-  "nirf": "Medical #20"
+  "nirf": "Dental #36"
  },
  {
   "id": "U-0298",
@@ -570,11 +385,6 @@
   "nirf": "University #36"
  },
  {
-  "id": "U-0451",
-  "name": "Chettinad Academy of Research and Education",
-  "nirf": "Medical #49"
- },
- {
   "id": "U-0454",
   "name": "Hindustan Institute of Technology and Science (HITS)",
   "nirf": "Architecture and Planning #27"
@@ -593,11 +403,6 @@
   "id": "U-0464",
   "name": "Manonmaniam Sundaranar University, Tirunelveli",
   "nirf": "State Public Universities #33"
- },
- {
-  "id": "U-0465",
-  "name": "Meenakshi Academy of Higher Education and Research",
-  "nirf": "Dental #16"
  },
  {
   "id": "U-0473",

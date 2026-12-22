@@ -137,9 +137,9 @@
       "card": "Jawaharlal Nehru Medical College, Bhagalpur"
     },
     "chandigarh|government-medical-college-hospital-sector-32-chandigarh": {
-      "college_id": "C-29442",
+      "college_id": "nmc:government-medical-college-chandigarh",
       "name": "Government Medical College & Hospital, Sector 32, Chandigarh",
-      "card": "Govt. Medical College & Hospital, Chandigarh"
+      "card": "Government Medical College, Chandigarh"
     },
     "chhattisgarh|bharatratna-late-shri-atal-bihari-vajpayee-mgmc-rajnandgaon": {
       "college_id": "nmc:government-medical-college-bharat-ratna-shri-atal-bihari-vaj-fe8dda",
@@ -402,6 +402,11 @@
       "name": "B.L.D.E University, Bijapur",
       "card": "Shri B M Patil Medical College, Hospital & Research Centre, Vijayapura (Bijapur"
     },
+    "karnataka|bangalore-institute-of-dental-sciences-hospital": {
+      "college_id": "ndc:bangalore-institute-of-dental-sciences-hospital-bangalore",
+      "name": "Bangalore Institute of Dental Sciences & Hospital",
+      "card": "Bangalore Institute of Dental Sciences & Hospital, Bangalore"
+    },
     "karnataka|bgs-medical-college-and-hospital-bgs-mch-nagarur-dasanapura-hobli-banglore-north": {
       "college_id": "C-75088",
       "name": "BGS Medical College and Hospital(BGS MCH) Nagarur Dasanapura Hobli Banglore North",
@@ -432,6 +437,11 @@
       "college_id": "C-40208",
       "name": "Father Muller Institute of Med. Education & Research",
       "card": "Father Mullers Medical College, Mangalore"
+    },
+    "karnataka|government-dental-college-and-research-institute": {
+      "college_id": "ndc:govt-dental-college-research-institute-bellary",
+      "name": "Government Dental College and Research Institute",
+      "card": "Govt. Dental College & Research Institute, Bellary"
     },
     "karnataka|govt-d-c-research-inst-bangalore": {
       "college_id": "C-40178",

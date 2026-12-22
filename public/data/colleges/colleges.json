@@ -3475,14 +3475,111 @@
   "year_established": 1983,
   "website": "www.maids.delhi.gov.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 50,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -3533,11 +3630,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Maulana Azad Dental College & Hospital, New Delhi"
+  ]
  },
  {
   "college_id": "clat:nalsar university law hyderabad",
@@ -5538,14 +5638,111 @@
   "year_established": 1965,
   "website": "www.manipal.edu",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -5596,11 +5793,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Manipal College of Dental Sciences, Manipal"
+  ]
  },
  {
   "college_id": "du:st-stephen-s-college",
@@ -5841,14 +6041,102 @@
   "year_established": 1985,
   "website": "www.nitte.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 9,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 8,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 8,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 9,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 9,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -5899,11 +6187,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "A.B. Shetty Memorial Institute of Dental Sciences, Mangalore"
+  ]
  },
  {
   "college_id": "bhu:department-of-radio-diagnosis-imaging-ims-banaras-hindu-university",
@@ -15253,7 +15544,10 @@
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "ug_route": false,
+  "ug_route_note": "No programme here you can join after Class 12. ICAR-CIFE Mumbai teaches the M.F.Sc. and Ph.D. in 11 fisheries subjects, after a degree.",
+  "ug_route_source": "https://www.cife.edu.in/academic-programs-disciplines"
  },
  {
   "college_id": "iim:indore",
@@ -16298,7 +16592,10 @@
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "ug_route": false,
+  "ug_route_note": "No programme here you can join after Class 12. NIPER Mohali teaches M.S. (Pharm.), M.Pharm., M.Tech. (Pharm.), M.B.A. (Pharm.) and Ph.D., all after a degree.",
+  "ug_route_source": "https://niper.gov.in/academic-programs"
  },
  {
   "college_id": "U-0467",
@@ -17096,14 +17393,111 @@
   "year_established": 1986,
   "website": "https://jssuni.edu.in/jssaher/dental-college/dental-college-home.html",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -17154,11 +17548,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "JSS Dental College & Hospital, Mysore"
+  ]
  },
  {
   "college_id": "C-7242",
@@ -17471,75 +17868,6 @@
    "programs": null,
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
-   "accreditation": null
-  }
- },
- {
-  "college_id": "C-35707",
-  "aishe_code": "C-35707",
-  "name": "Sri Ramachandra Medical College and Research Institute",
-  "display_name": "Sri Ramachandra Medical College & Research Institute, Chennai",
-  "state": "Tamil Nadu",
-  "state_is_inferred": false,
-  "district": "Chennai",
-  "kind": "Constituent / University College",
-  "management": "Trust",
-  "ownership": "Private",
-  "disciplines": [],
-  "year_established": 1985,
-  "website": "-",
-  "university": "Sri Ramachandra Institute of Higher Education & Research(Deemed to be University), Chennai",
-  "entrance_exams": [
-   "NEET-UG"
-  ],
-  "counselling": "MCC / state NEET counselling",
-  "programs": {
-   "count": 1,
-   "degrees": [
-    "MBBS"
-   ],
-   "list": [
-    {
-     "branch": "MBBS",
-     "years": 5.5,
-     "degree": "MBBS",
-     "seats": 250,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
-    }
-   ],
-   "source": "NMC 2024-25",
-   "rank_note": null,
-   "seats_note": "Annual MBBS intake approved by NMC."
-  },
-  "nirf": {
-   "category": "Medical",
-   "rank": 10,
-   "score": 55.32,
-   "ranking_year": 2018,
-   "rank_history": [
-    {
-     "year": 2018,
-     "rank": 10,
-     "score": 55.32
-    }
-   ]
-  },
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "NMC 2024-25 / AISHE 2024-25",
-   "programs": "NMC 2024-25",
-   "ranking": "NIRF 2018",
-   "placement": null,
    "accreditation": null
   }
  },
@@ -18368,14 +18696,111 @@
   "year_established": 1987,
   "website": "https://manipal.edu/mcods-mangalore.html",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -18426,9 +18851,123 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
+   "accreditation": null
+  },
+  "aka": [
+   "Manipal College of Dental Sciences, Mangalore"
+  ]
+ },
+ {
+  "college_id": "nmc:saveetha-medical-college-and-hospital-kanchipuram",
+  "aishe_code": null,
+  "name": "Saveetha Medical College and Hospital, Kanchipuram",
+  "display_name": "Saveetha Medical College and Hospital, Kanchipuram",
+  "state": "Tamil Nadu",
+  "state_is_inferred": false,
+  "district": "Kanchipuram",
+  "kind": "Medical College",
+  "management": "Trust",
+  "ownership": "Private",
+  "disciplines": [],
+  "year_established": 2008,
+  "website": null,
+  "university": "Saveetha University (Deemed), Chennai",
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
+  "programs": {
+   "count": 1,
+   "degrees": [
+    "MBBS"
+   ],
+   "list": [
+    {
+     "branch": "MBBS",
+     "years": 5.5,
+     "degree": "MBBS",
+     "seats": 250,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "anesthesiology"
+    }
+   ],
+   "source": "NMC 2024-25",
+   "rank_note": null,
+   "seats_note": "Annual MBBS intake approved by NMC."
+  },
+  "nirf": {
+   "category": "Medical",
+   "rank": 11,
+   "score": 66.5,
+   "ranking_year": 2025,
+   "rank_history": [
+    {
+     "year": 2025,
+     "rank": 11,
+     "score": 66.5
+    },
+    {
+     "year": 2024,
+     "rank": 12,
+     "score": 63.72
+    },
+    {
+     "year": 2023,
+     "rank": 18,
+     "score": 60.61
+    },
+    {
+     "year": 2022,
+     "rank": 25,
+     "score": 54.73
+    },
+    {
+     "year": 2021,
+     "rank": 27,
+     "score": 52.91
+    },
+    {
+     "year": 2020,
+     "rank": 34,
+     "score": 46.49
+    }
+   ]
+  },
+  "ug_gender": {
+   "female_pct": 58.2,
+   "female": 674,
+   "male": 484,
+   "edition_year": 2025
+  },
+  "fees": null,
+  "placement": {
+   "median_salary": 930000,
+   "percentage_placed": 50.3,
+   "percentage_with_outcome": 97.9,
+   "students_placed": 72,
+   "higher_studies_selected": 68,
+   "first_year_intake": 150,
+   "includes_dual_degree": false,
+   "academic_year": "2022-23",
+   "ranking_year": 2025,
+   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "NMC 2024-25",
+   "programs": "NMC 2024-25",
+   "ranking": "NIRF 2025",
+   "placement": "NIRF 2025 (AY 2022-23)",
    "accreditation": null
   }
  },
@@ -19592,14 +20131,111 @@
   "year_established": 1980,
   "website": "https://pgids.ac.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -19650,11 +20286,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Post Graduate Institute of Dental Sciences, Rohtak"
+  ]
  },
  {
   "college_id": "C-11691",
@@ -22629,99 +23268,6 @@
   }
  },
  {
-  "college_id": "C-49008",
-  "aishe_code": "C-49008",
-  "name": "Madras Medical College & Government General Hospital, Chennai",
-  "display_name": "Madras Medical College & Government General Hospital, Chennai",
-  "state": "Tamil Nadu",
-  "state_is_inferred": false,
-  "district": "Chennai",
-  "kind": "Affiliated College",
-  "management": "State Government",
-  "ownership": "Public",
-  "disciplines": [
-   "Medicine"
-  ],
-  "year_established": 1835,
-  "website": "www.mmc.ac.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": {
-   "category": "Medical",
-   "rank": 16,
-   "score": 63.71,
-   "ranking_year": 2025,
-   "rank_history": [
-    {
-     "year": 2025,
-     "rank": 16,
-     "score": 63.71
-    },
-    {
-     "year": 2024,
-     "rank": 10,
-     "score": 64.12
-    },
-    {
-     "year": 2023,
-     "rank": 11,
-     "score": 64.43
-    },
-    {
-     "year": 2022,
-     "rank": 12,
-     "score": 60.71
-    },
-    {
-     "year": 2021,
-     "rank": 16,
-     "score": 57.88
-    },
-    {
-     "year": 2020,
-     "rank": 12,
-     "score": 58.84
-    }
-   ]
-  },
-  "ug_gender": null,
-  "fees": null,
-  "placement": {
-   "median_salary": 972000,
-   "percentage_placed": 63.6,
-   "percentage_with_outcome": 100.0,
-   "students_placed": 159,
-   "higher_studies_selected": 91,
-   "first_year_intake": 250,
-   "includes_dual_degree": false,
-   "academic_year": "2022-23",
-   "ranking_year": 2025,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
-   "is_branch_specific": false
-  },
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": "NIRF 2025",
-   "placement": "NIRF 2025 (AY 2022-23)",
-   "accreditation": null
-  }
- },
- {
   "college_id": "C-45415",
   "aishe_code": "C-45415",
   "name": "MADRAS MEDICAL COLLEGE, COLLEGE OF NURSING (Inst. Code - 163), CHENNAI",
@@ -22830,33 +23376,137 @@
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2022-23)",
    "accreditation": null
-  }
+  },
+  "former_ids": [
+   "C-49008"
+  ],
+  "former_slugs": [
+   "madras-medical-college-government-general-hospital-chennai"
+  ]
  },
  {
-  "college_id": "U-0465",
-  "aishe_code": "U-0465",
-  "name": "Meenakshi Academy of Higher Education and Research",
-  "display_name": "Meenakshi Academy of Higher Education and Research",
+  "college_id": "ndc:meenakshi-ammal-dental-college-hospital-chennai",
+  "aishe_code": null,
+  "name": "MEENAKSHI AMMAL DENTAL COLLEGE & HOSPITAL",
+  "display_name": "Meenakshi Ammal Dental College & Hospital, Chennai",
+  "aka": [
+   "MEENAKSHI AMMAL DENTAL COLLEGE & HOSPITAL"
+  ],
   "state": "Tamil Nadu",
   "state_is_inferred": false,
-  "district": "Chennai",
-  "kind": "Deemed University-Private",
-  "management": null,
+  "district": "Maduravoyal",
+  "kind": "Dental College",
+  "management": "University",
   "ownership": "Private",
-  "disciplines": [
-   "Medicine"
-  ],
-  "year_established": 2004,
-  "website": "www.maher.ac.in",
+  "disciplines": [],
+  "year_established": 1990,
+  "website": "Maduravoyal, Chennai",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 7,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 7,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -22901,8 +23551,8 @@
    "not_applicable_reason": null
   },
   "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
+   "identity": "National Dental Commission (2026-11-17)",
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
@@ -23808,7 +24458,10 @@
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "ug_route": false,
+  "ug_route_note": "No degree here you can join after Class 12. Sree Chitra Tirunal Institute teaches DM, MCh, MD, M.Tech., MPH and Ph.D., postgraduate diplomas, and specialty nursing and medical technology diplomas.",
+  "ug_route_source": "https://www.sctimst.ac.in/academic-research/academic/academic-programs/"
  },
  {
   "college_id": "icar:assam-agricultural-university-jorhat",
@@ -24260,6 +24913,117 @@
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": "NAAC"
+  }
+ },
+ {
+  "college_id": "nmc:srm-medical-college-hospital-research-centre-kancheepuram",
+  "aishe_code": null,
+  "name": "SRM Medical College Hospital & Research Centre, Kancheepuram",
+  "display_name": "SRM Medical College Hospital & Research Centre, Kancheepuram",
+  "state": "Tamil Nadu",
+  "state_is_inferred": false,
+  "district": "Kancheepuram",
+  "kind": "Medical College",
+  "management": "Trust",
+  "ownership": "Private",
+  "disciplines": [],
+  "year_established": 2005,
+  "website": null,
+  "university": "SRM Institute of Science & Technology",
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
+  "programs": {
+   "count": 1,
+   "degrees": [
+    "MBBS"
+   ],
+   "list": [
+    {
+     "branch": "MBBS",
+     "years": 5.5,
+     "degree": "MBBS",
+     "seats": 250,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "anesthesiology"
+    }
+   ],
+   "source": "NMC 2024-25",
+   "rank_note": null,
+   "seats_note": "Annual MBBS intake approved by NMC."
+  },
+  "nirf": {
+   "category": "Medical",
+   "rank": 18,
+   "score": 63.22,
+   "ranking_year": 2025,
+   "rank_history": [
+    {
+     "year": 2025,
+     "rank": 18,
+     "score": 63.22
+    },
+    {
+     "year": 2024,
+     "rank": 18,
+     "score": 62.0
+    },
+    {
+     "year": 2023,
+     "rank": 20,
+     "score": 60.47
+    },
+    {
+     "year": 2022,
+     "rank": 20,
+     "score": 57.05
+    },
+    {
+     "year": 2021,
+     "rank": 20,
+     "score": 55.74
+    },
+    {
+     "year": 2020,
+     "rank": 31,
+     "score": 49.06
+    }
+   ]
+  },
+  "ug_gender": {
+   "female_pct": 54.1,
+   "female": 568,
+   "male": 482,
+   "edition_year": 2025
+  },
+  "fees": null,
+  "placement": {
+   "median_salary": 780000,
+   "percentage_placed": 93.7,
+   "percentage_with_outcome": 100.0,
+   "students_placed": 133,
+   "higher_studies_selected": 9,
+   "first_year_intake": 150,
+   "includes_dual_degree": false,
+   "academic_year": "2022-23",
+   "ranking_year": 2025,
+   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "NMC 2024-25",
+   "programs": "NMC 2024-25",
+   "ranking": "NIRF 2025",
+   "placement": "NIRF 2025 (AY 2022-23)",
+   "accreditation": null
   }
  },
  {
@@ -25438,99 +26202,6 @@
   }
  },
  {
-  "college_id": "U-0295",
-  "aishe_code": "U-0295",
-  "name": "Datta Meghe Institute of Higher Education and Research",
-  "display_name": "Datta Meghe Institute of Higher Education and Research",
-  "state": "Maharashtra",
-  "state_is_inferred": false,
-  "district": "Nagpur",
-  "kind": "Deemed University-Private",
-  "management": null,
-  "ownership": "Private",
-  "disciplines": [
-   "Medicine"
-  ],
-  "year_established": 1990,
-  "website": "www.dmiher.edu.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": {
-   "category": "Medical",
-   "rank": 20,
-   "score": 62.37,
-   "ranking_year": 2025,
-   "rank_history": [
-    {
-     "year": 2025,
-     "rank": 20,
-     "score": 62.37
-    },
-    {
-     "year": 2024,
-     "rank": 23,
-     "score": 60.14
-    },
-    {
-     "year": 2023,
-     "rank": 25,
-     "score": 58.48
-    },
-    {
-     "year": 2022,
-     "rank": 24,
-     "score": 55.21
-    },
-    {
-     "year": 2021,
-     "rank": 34,
-     "score": 51.52
-    },
-    {
-     "year": 2020,
-     "rank": 29,
-     "score": 50.21
-    }
-   ]
-  },
-  "ug_gender": null,
-  "fees": null,
-  "placement": {
-   "median_salary": 1440000,
-   "percentage_placed": 54.4,
-   "percentage_with_outcome": 86.7,
-   "students_placed": 106,
-   "higher_studies_selected": 63,
-   "first_year_intake": 200,
-   "includes_dual_degree": false,
-   "academic_year": "2022-23",
-   "ranking_year": 2025,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
-   "is_branch_specific": false
-  },
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": "NIRF 2025",
-   "placement": "NIRF 2025 (AY 2022-23)",
-   "accreditation": null
-  }
- },
- {
   "college_id": "icar:dr-y-s-parmar-university-of-horticulture-forestry-nauni",
   "aishe_code": "U-0181",
   "name": "Dr. Y.S. Parmar University of Horticulture & Forestry, Nauni",
@@ -25648,14 +26319,102 @@
   "year_established": 1968,
   "website": "www.gdcnagpur.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 9,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 63,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -25696,9 +26455,123 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
+   "accreditation": null
+  },
+  "aka": [
+   "Govt. Dental College & Hospital, Nagpur"
+  ]
+ },
+ {
+  "college_id": "nmc:jawaharlal-nehru-medical-college-sawangi-meghe-wardha",
+  "aishe_code": null,
+  "name": "Jawaharlal Nehru Medical College, Sawangi (Meghe), Wardha",
+  "display_name": "Jawaharlal Nehru Medical College, Sawangi (Meghe), Wardha",
+  "state": "Maharashtra",
+  "state_is_inferred": false,
+  "district": "Wardha",
+  "kind": "Medical College",
+  "management": "Trust",
+  "ownership": "Private",
+  "disciplines": [],
+  "year_established": 1990,
+  "website": null,
+  "university": "Datta Meghe Instt. of Medical Sciences (Deemed University), Nagpur",
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
+  "programs": {
+   "count": 1,
+   "degrees": [
+    "MBBS"
+   ],
+   "list": [
+    {
+     "branch": "MBBS",
+     "years": 5.5,
+     "degree": "MBBS",
+     "seats": 250,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "anesthesiology"
+    }
+   ],
+   "source": "NMC 2024-25",
+   "rank_note": null,
+   "seats_note": "Annual MBBS intake approved by NMC."
+  },
+  "nirf": {
+   "category": "Medical",
+   "rank": 20,
+   "score": 62.37,
+   "ranking_year": 2025,
+   "rank_history": [
+    {
+     "year": 2025,
+     "rank": 20,
+     "score": 62.37
+    },
+    {
+     "year": 2024,
+     "rank": 23,
+     "score": 60.14
+    },
+    {
+     "year": 2023,
+     "rank": 25,
+     "score": 58.48
+    },
+    {
+     "year": 2022,
+     "rank": 24,
+     "score": 55.21
+    },
+    {
+     "year": 2021,
+     "rank": 34,
+     "score": 51.52
+    },
+    {
+     "year": 2020,
+     "rank": 29,
+     "score": 50.21
+    }
+   ]
+  },
+  "ug_gender": {
+   "female_pct": 58.4,
+   "female": 1094,
+   "male": 779,
+   "edition_year": 2025
+  },
+  "fees": null,
+  "placement": {
+   "median_salary": 1440000,
+   "percentage_placed": 54.4,
+   "percentage_with_outcome": 86.7,
+   "students_placed": 106,
+   "higher_studies_selected": 63,
+   "first_year_intake": 200,
+   "includes_dual_degree": false,
+   "academic_year": "2022-23",
+   "ranking_year": 2025,
+   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "NMC 2024-25",
+   "programs": "NMC 2024-25",
+   "ranking": "NIRF 2025",
+   "placement": "NIRF 2025 (AY 2022-23)",
    "accreditation": null
   }
  },
@@ -26205,14 +27078,102 @@
   "year_established": 1938,
   "website": "www.gdcmumbai.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 9,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 125,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 10,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -26248,11 +27209,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Govt. Dental College & Hospital, Mumbai"
+  ]
  },
  {
   "college_id": "iim:udaipur",
@@ -26730,6 +27694,117 @@
    "programs": "JoSAA 2025 Round 6",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "C-35707",
+  "aishe_code": "C-35707",
+  "name": "Sri Ramachandra Medical College and Research Institute",
+  "display_name": "Sri Ramachandra Medical College & Research Institute, Chennai",
+  "state": "Tamil Nadu",
+  "state_is_inferred": false,
+  "district": "Chennai",
+  "kind": "Constituent / University College",
+  "management": "Trust",
+  "ownership": "Private",
+  "disciplines": [],
+  "year_established": 1985,
+  "website": "-",
+  "university": "Sri Ramachandra Institute of Higher Education & Research(Deemed to be University), Chennai",
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
+  "programs": {
+   "count": 1,
+   "degrees": [
+    "MBBS"
+   ],
+   "list": [
+    {
+     "branch": "MBBS",
+     "years": 5.5,
+     "degree": "MBBS",
+     "seats": 250,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "anesthesiology"
+    }
+   ],
+   "source": "NMC 2024-25",
+   "rank_note": null,
+   "seats_note": "Annual MBBS intake approved by NMC."
+  },
+  "nirf": {
+   "category": "Medical",
+   "rank": 21,
+   "score": 61.54,
+   "ranking_year": 2025,
+   "rank_history": [
+    {
+     "year": 2025,
+     "rank": 21,
+     "score": 61.54
+    },
+    {
+     "year": 2024,
+     "rank": 20,
+     "score": 61.62
+    },
+    {
+     "year": 2023,
+     "rank": 21,
+     "score": 60.44
+    },
+    {
+     "year": 2022,
+     "rank": 15,
+     "score": 57.92
+    },
+    {
+     "year": 2021,
+     "rank": 14,
+     "score": 58.92
+    },
+    {
+     "year": 2020,
+     "rank": 13,
+     "score": 57.9
+    }
+   ]
+  },
+  "ug_gender": {
+   "female_pct": 61.0,
+   "female": 762,
+   "male": 487,
+   "edition_year": 2025
+  },
+  "fees": null,
+  "placement": {
+   "median_salary": 1250000,
+   "percentage_placed": 81.6,
+   "percentage_with_outcome": 100.0,
+   "students_placed": 195,
+   "higher_studies_selected": 44,
+   "first_year_intake": 250,
+   "includes_dual_degree": false,
+   "academic_year": "2022-23",
+   "ranking_year": 2025,
+   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "NMC 2024-25 / AISHE 2024-25",
+   "programs": "NMC 2024-25",
+   "ranking": "NIRF 2025",
+   "placement": "NIRF 2025 (AY 2022-23)",
    "accreditation": null
   }
  },
@@ -27732,14 +28807,93 @@
   "year_established": 1990,
   "website": "http://mgpgi.puducherry.gov.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 8,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 125,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -27770,11 +28924,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Mahatma Gandhi Post Graduate Institute of Dental Sciences, Puducherry"
+  ]
  },
  {
   "college_id": "icar:sher-e-kashmir-university-of-agricultural-sciences-technology-of-jammu",
@@ -28126,14 +29283,57 @@
   "year_established": 1992,
   "website": "https://cdcludhiana.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 4,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 40,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -28179,9 +29379,123 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
+   "accreditation": null
+  },
+  "aka": [
+   "Christian Dental College, Ludhiana"
+  ]
+ },
+ {
+  "college_id": "nmc:kalinga-institute-of-medical-sciences-bhubaneswar",
+  "aishe_code": null,
+  "name": "Kalinga Institute of Medical Sciences, Bhubaneswar",
+  "display_name": "Kalinga Institute of Medical Sciences, Bhubaneswar",
+  "state": "Odisha",
+  "state_is_inferred": false,
+  "district": "Bhubaneswar",
+  "kind": "Medical College",
+  "management": "Trust",
+  "ownership": "Private",
+  "disciplines": [],
+  "year_established": 2007,
+  "website": null,
+  "university": "KIIT University (Deemed), Bhubaneswar",
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
+  "programs": {
+   "count": 1,
+   "degrees": [
+    "MBBS"
+   ],
+   "list": [
+    {
+     "branch": "MBBS",
+     "years": 5.5,
+     "degree": "MBBS",
+     "seats": 250,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "anesthesiology"
+    }
+   ],
+   "source": "NMC 2024-25",
+   "rank_note": null,
+   "seats_note": "Annual MBBS intake approved by NMC."
+  },
+  "nirf": {
+   "category": "Medical",
+   "rank": 24,
+   "score": 61.0,
+   "ranking_year": 2025,
+   "rank_history": [
+    {
+     "year": 2025,
+     "rank": 24,
+     "score": 61.0
+    },
+    {
+     "year": 2024,
+     "rank": 25,
+     "score": 59.6
+    },
+    {
+     "year": 2023,
+     "rank": 26,
+     "score": 57.39
+    },
+    {
+     "year": 2022,
+     "rank": 30,
+     "score": 53.05
+    },
+    {
+     "year": 2021,
+     "rank": 36,
+     "score": 50.36
+    },
+    {
+     "year": 2020,
+     "rank": 32,
+     "score": 48.18
+    }
+   ]
+  },
+  "ug_gender": {
+   "female_pct": 55.9,
+   "female": 643,
+   "male": 507,
+   "edition_year": 2025
+  },
+  "fees": null,
+  "placement": {
+   "median_salary": 1450000,
+   "percentage_placed": 92.0,
+   "percentage_with_outcome": 100.0,
+   "students_placed": 138,
+   "higher_studies_selected": 12,
+   "first_year_intake": 150,
+   "includes_dual_degree": false,
+   "academic_year": "2022-23",
+   "ranking_year": 2025,
+   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "NMC 2024-25",
+   "programs": "NMC 2024-25",
+   "ranking": "NIRF 2025",
+   "placement": "NIRF 2025 (AY 2022-23)",
    "accreditation": null
   }
  },
@@ -30055,14 +31369,102 @@
   "year_established": 2002,
   "website": "www.vdc.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 9,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -30093,11 +31495,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2023",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Vishnu Dental College, Bhimavaram"
+  ]
  },
  {
   "college_id": "U-0686",
@@ -31188,14 +32593,111 @@
   "year_established": 1991,
   "website": "www.cods.edu",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -31226,11 +32728,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2021",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "College of Dental Sciences, Davangere"
+  ]
  },
  {
   "college_id": "icar:indira-gandhi-krishi-vishwavidyalaya-raipur",
@@ -32135,30 +33640,45 @@
   "class12_merit": true
  },
  {
-  "college_id": "U-0179",
+  "college_id": "icar:csk-himachal-pradesh-krishi-vishvavidyalaya-palampur",
   "aishe_code": "U-0179",
-  "name": "Chaudhary Sarwan Kumar Himachal Pardesh Krishi Vishvavidyalaya",
-  "display_name": "Chaudhary Sarwan Kumar Himachal Pardesh Krishi Vishvavidyalaya",
+  "name": "CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur",
+  "display_name": "CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur",
   "state": "Himachal Pradesh",
   "state_is_inferred": false,
-  "district": "Kangra",
-  "kind": "State Public University",
+  "district": "Palampur",
+  "kind": null,
   "management": null,
   "ownership": "Public",
   "disciplines": [
    "Agriculture"
   ],
-  "year_established": 1966,
-  "website": "http://www.hillagric.ac.in",
+  "year_established": null,
+  "website": null,
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "CUET (UG)"
+  ],
+  "counselling": "ICAR-UG counselling (CUET)",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 1,
+   "degrees": [
+    "B.Sc. (Hons.)"
+   ],
+   "list": [
+    {
+     "branch": "B.Sc. (Hons.) Agriculture",
+     "years": 4,
+     "degree": "B.Sc. (Hons.)",
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "indicative_min_score": 559.4,
+     "score_max": 750,
+     "career_id": "agriculture"
+    }
+   ],
+   "source": "ICAR-UG counselling 2025, rounds 1-4 and mop-up",
+   "rank_note": "Lowest open-category CUET marks that got a seat (three subjects, out of 750)."
   },
   "nirf": {
    "category": "Agriculture",
@@ -32193,12 +33713,18 @@
    "not_applicable_reason": null
   },
   "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
+   "identity": "ICAR-UG counselling 2025",
+   "programs": "ICAR-UG counselling 2025",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "former_ids": [
+   "U-0179"
+  ],
+  "former_slugs": [
+   "chaudhary-sarwan-kumar-himachal-pardesh-krishi-vishvavidyalaya"
+  ]
  },
  {
   "college_id": "iim:visakhapatnam",
@@ -32433,14 +33959,111 @@
   "year_established": 1985,
   "website": "www.kledental-bgm.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -32486,11 +34109,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "KLE Vishwanath Katti Institute of Dental Sciences, Belgaum"
+  ]
  },
  {
   "college_id": "U-0146",
@@ -34491,14 +36117,111 @@
   "year_established": 1999,
   "website": "www.cids.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 40,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -34524,11 +36247,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2021",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Coorg Institute of Dental Sciences, Virajpat"
+  ]
  },
  {
   "college_id": "U-0012",
@@ -35078,14 +36804,111 @@
   "year_established": 1992,
   "website": "www.ydc.yenepoya.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 8,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 8,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 8,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -35136,11 +36959,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Yenepoya Dental College & Hospital, Mangalore"
+  ]
  },
  {
   "college_id": "C-45605",
@@ -35159,14 +36985,111 @@
   "year_established": 2006,
   "website": "www.chettinaddental.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -35207,11 +37130,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Chettinad Dental College & Research Institute, Kancheepuram"
+  ]
  },
  {
   "college_id": "U-0461",
@@ -35762,7 +37688,10 @@
    "ranking": "NIRF 2023",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "ug_route": false,
+  "ug_route_note": "No programme here you can join after Class 12. MANAGE (the National Institute of Agricultural Extension Management) teaches a two-year PGDM in Agri-Business Management after a degree, and diplomas for extension workers.",
+  "ug_route_source": "https://www.manage.gov.in/pgdmABM/pgdmABM.asp"
  },
  {
   "college_id": "C-45413",
@@ -35781,14 +37710,111 @@
   "year_established": 1988,
   "website": "www.rdc.org",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 8,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 8,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -35814,11 +37840,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2022",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Ragas Dental College & Hospital, Chennai"
+  ]
  },
  {
   "college_id": "du:sri-guru-gobind-singh-college-of-commerce",
@@ -36858,31 +38887,92 @@
   }
  },
  {
-  "college_id": "U-0169",
-  "aishe_code": "U-0169",
-  "name": "Manav Rachna International Institute of Research and Studies",
-  "display_name": "Manav Rachna International Institute of Research and Studies",
+  "college_id": "ndc:manav-rachana-dental-college-faridabad",
+  "aishe_code": null,
+  "name": "MANAV RACHNA DENTAL COLLEGE, FARIDABAD",
+  "display_name": "Manav Rachana Dental College, Faridabad",
+  "aka": [
+   "MANAV RACHNA DENTAL COLLEGE, FARIDABAD"
+  ],
   "state": "Haryana",
   "state_is_inferred": false,
-  "district": "Faridabad",
-  "kind": "Deemed University-Private",
-  "management": null,
+  "district": "faridabad",
+  "kind": "Dental College",
+  "management": "Trust",
   "ownership": "Private",
-  "disciplines": [
-   "Engineering",
-   "Medicine"
-  ],
-  "year_established": 2009,
-  "website": "https://www.mriirs.edu.in",
+  "disciplines": [],
+  "year_established": 2006,
+  "website": "www.mrdc.ac.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 6,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -36909,19 +38999,7 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
-   "median_salary": 480000,
-   "percentage_placed": 79.8,
-   "percentage_with_outcome": 88.3,
-   "students_placed": 368,
-   "higher_studies_selected": 39,
-   "first_year_intake": 600,
-   "includes_dual_degree": false,
-   "academic_year": "2023-24",
-   "ranking_year": 2025,
-   "source": "NIRF Engineering, UG 4-year",
-   "is_branch_specific": false
-  },
+  "placement": null,
   "naac": {
    "grade": null,
    "cgpa": null,
@@ -36929,10 +39007,10 @@
    "not_applicable_reason": null
   },
   "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
+   "identity": "National Dental Commission (2026-11-17)",
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
-   "placement": "NIRF 2025 (AY 2023-24)",
+   "placement": null,
    "accreditation": null
   }
  },
@@ -37442,14 +39520,111 @@
   "year_established": 1958,
   "website": "https://gdcrib.karnataka.gov.in/english",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 60,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -37490,15 +39665,18 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Govt. Dental College, Bangalore"
+  ]
  },
  {
   "college_id": "nmc:government-medical-college-chandigarh",
-  "aishe_code": null,
+  "aishe_code": "C-29442",
   "name": "Government Medical College, Chandigarh",
   "display_name": "Government Medical College, Chandigarh",
   "state": "Chandigarh",
@@ -37593,88 +39771,13 @@
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
- },
- {
-  "college_id": "C-29442",
-  "aishe_code": "C-29442",
-  "name": "Govt. Medical College & Hospital, Chandigarh",
-  "display_name": "Govt. Medical College & Hospital, Chandigarh",
-  "state": "Chandigarh",
-  "state_is_inferred": false,
-  "district": "Chandigarh",
-  "kind": "Affiliated College",
-  "management": "State Government",
-  "ownership": "Public",
-  "disciplines": [
-   "Medicine"
+  },
+  "former_ids": [
+   "C-29442"
   ],
-  "year_established": 1991,
-  "website": "gmch.gov.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": {
-   "category": "Medical",
-   "rank": 34,
-   "score": 56.67,
-   "ranking_year": 2025,
-   "rank_history": [
-    {
-     "year": 2025,
-     "rank": 34,
-     "score": 56.67
-    },
-    {
-     "year": 2024,
-     "rank": 35,
-     "score": 56.53
-    },
-    {
-     "year": 2023,
-     "rank": 32,
-     "score": 55.34
-    },
-    {
-     "year": 2022,
-     "rank": 27,
-     "score": 54.02
-    },
-    {
-     "year": 2021,
-     "rank": 29,
-     "score": 51.9
-    },
-    {
-     "year": 2020,
-     "rank": 25,
-     "score": 52.01
-    }
-   ]
-  },
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": "NIRF 2025",
-   "placement": null,
-   "accreditation": null
-  }
+  "former_slugs": [
+   "govt-medical-college-hospital-chandigarh"
+  ]
  },
  {
   "college_id": "clat:himachal pradesh national law university shimla",
@@ -38442,14 +40545,102 @@
   "year_established": 1959,
   "website": "www.gdctvm.org",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 9,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 50,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -38490,11 +40681,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Govt. Dental College, Trivandrum"
+  ]
  },
  {
   "college_id": "C-29284",
@@ -39174,14 +41368,103 @@
   "year_established": 2003,
   "website": "www.mgmdchnavimumbai.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 9,
+   "degrees": [
+    "BDS",
+    "MDS",
+    "PG Diploma"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "PG Diploma",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -39207,11 +41490,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2022",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Mahatma Gandhi Missions Dental College & Hospital, Kamothe, Navi Mumbai"
+  ]
  },
  {
   "college_id": "clat:national law university judicial academy assam",
@@ -39530,14 +41816,102 @@
   "year_established": 1989,
   "website": "www.dchpune.bharatividyapeeth.edu",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 9,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -39568,11 +41942,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2024",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Bharati Vidyapeeth Dental College & Hospital, Pune"
+  ]
  },
  {
   "college_id": "icar:bihar-agricultural-university-sabour",
@@ -39658,6 +42035,87 @@
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": "NAAC"
+  }
+ },
+ {
+  "college_id": "U-0295",
+  "aishe_code": "U-0295",
+  "name": "Datta Meghe Institute of Higher Education and Research",
+  "display_name": "Datta Meghe Institute of Higher Education and Research",
+  "state": "Maharashtra",
+  "state_is_inferred": false,
+  "district": "Nagpur",
+  "kind": "Deemed University-Private",
+  "management": null,
+  "ownership": "Private",
+  "disciplines": [
+   "Medicine"
+  ],
+  "year_established": 1990,
+  "website": "www.dmiher.edu.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": {
+   "category": "Dental",
+   "rank": 36,
+   "score": 54.29,
+   "ranking_year": 2025,
+   "rank_history": [
+    {
+     "year": 2025,
+     "rank": 36,
+     "score": 54.29
+    },
+    {
+     "year": 2024,
+     "rank": 24,
+     "score": 53.64
+    },
+    {
+     "year": 2023,
+     "rank": 17,
+     "score": 57.63
+    },
+    {
+     "year": 2022,
+     "rank": 11,
+     "score": 61.7
+    },
+    {
+     "year": 2021,
+     "rank": 19,
+     "score": 58.38
+    },
+    {
+     "year": 2020,
+     "rank": 14,
+     "score": 60.99
+    }
+   ]
+  },
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": "NIRF 2025",
+   "placement": null,
+   "accreditation": null
   }
  },
  {
@@ -41059,14 +43517,111 @@
   "year_established": 1979,
   "website": "www.bapujidental.edu",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -41107,11 +43662,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2024",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Bapuji Dental College & Hospital, Davangere"
+  ]
  },
  {
   "college_id": "acpmec:government dental college hospital ahmedabad",
@@ -41476,92 +44034,6 @@
   }
  },
  {
-  "college_id": "C-23033",
-  "aishe_code": "C-23033",
-  "name": "Krishna Institute of Medical Sciences",
-  "display_name": "Krishna Institute of Medical Sciences, Karad",
-  "state": "Maharashtra",
-  "state_is_inferred": false,
-  "district": "Karad",
-  "kind": "Constituent / University College",
-  "management": "Trust",
-  "ownership": "Private",
-  "disciplines": [],
-  "year_established": 1984,
-  "website": "www.kvv.edu.in",
-  "university": "Krishna Institute of Medical Sciences University (Deemed), Karad",
-  "entrance_exams": [
-   "NEET-UG"
-  ],
-  "counselling": "MCC / state NEET counselling",
-  "programs": {
-   "count": 1,
-   "degrees": [
-    "MBBS"
-   ],
-   "list": [
-    {
-     "branch": "MBBS",
-     "years": 5.5,
-     "degree": "MBBS",
-     "seats": 250,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
-    }
-   ],
-   "source": "NMC 2024-25",
-   "rank_note": null,
-   "seats_note": "Annual MBBS intake approved by NMC."
-  },
-  "nirf": {
-   "category": "Medical",
-   "rank": 37,
-   "score": 46.0,
-   "ranking_year": 2020,
-   "rank_history": [
-    {
-     "year": 2020,
-     "rank": 37,
-     "score": 46.0
-    }
-   ]
-  },
-  "ug_gender": {
-   "female_pct": 47.1,
-   "female": 469,
-   "male": 527,
-   "edition_year": 2020
-  },
-  "fees": null,
-  "placement": {
-   "median_salary": 410000,
-   "percentage_placed": 77.5,
-   "percentage_with_outcome": 92.8,
-   "students_placed": 107,
-   "higher_studies_selected": 21,
-   "first_year_intake": 200,
-   "includes_dual_degree": false,
-   "academic_year": "2017-18",
-   "ranking_year": 2020,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
-   "is_branch_specific": false
-  },
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "NMC 2024-25 / AISHE 2024-25",
-   "programs": "NMC 2024-25",
-   "ranking": "NIRF 2020",
-   "placement": "NIRF 2020 (AY 2017-18)",
-   "accreditation": null
-  }
- },
- {
   "college_id": "icar:lala-lajpat-rai-university-of-veterinary-animal-sciences-hisar",
   "aishe_code": "U-0165",
   "name": "Lala Lajpat Rai University of Veterinary & Animal Sciences, Hisar",
@@ -41659,14 +44131,93 @@
   "year_established": 1991,
   "website": "https://mgvdental.kbhgroup.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 8,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 4,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -41697,11 +44248,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2022",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Mahatma Gandhi Vidya Mandir\u2019s Dental College & Hospital, Nashik"
+  ]
  },
  {
   "college_id": "du:ramanujan-college",
@@ -42370,14 +44924,102 @@
   "year_established": 1982,
   "website": "www.gdc.kozhikode.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 9,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 50,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -42403,11 +45045,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Govt. Dental College, Kozhikode"
+  ]
  },
  {
   "college_id": "iim:shillong",
@@ -42554,14 +45199,119 @@
   "year_established": 1998,
   "website": "www.iiit.ac.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "JEE Main",
+   "UGEE"
+  ],
+  "counselling": "College admissions",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 8,
+   "degrees": [
+    "B.Tech",
+    "B.Tech + MS by Research"
+   ],
+   "list": [
+    {
+     "branch": "Computer Science and Engineering",
+     "years": 4,
+     "degree": "B.Tech",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "JEE Main",
+     "admission_note": "60% in Physics, Chemistry and Maths in Class 12. Ranked on JEE Main only (IIIT Hyderabad's own JEE-mode counselling, not JoSAA). 100 seats (75 common pool, 25 diversity pool)",
+     "admission_source": "https://ugadmissions.iiit.ac.in/jee/",
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Electronics and Communication Engineering",
+     "years": 4,
+     "degree": "B.Tech",
+     "seats": 70,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "JEE Main",
+     "admission_note": "60% in Physics, Chemistry and Maths in Class 12. Ranked on JEE Main only (IIIT Hyderabad's own JEE-mode counselling, not JoSAA). 70 seats (52 common pool, 18 diversity pool)",
+     "admission_source": "https://ugadmissions.iiit.ac.in/jee/",
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "Computer Science and Engineering (dual degree)",
+     "years": 5,
+     "degree": "B.Tech + MS by Research",
+     "seats": 35,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "UGEE",
+     "admission_note": "Class 12 with Physics, Chemistry and Maths. IIIT Hyderabad's own test (UGEE); also via Olympiads and Class 12 board scores",
+     "admission_source": "https://ugadmissions.iiit.ac.in/ugee/",
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Electronics and Communication Engineering (dual degree)",
+     "years": 5,
+     "degree": "B.Tech + MS by Research",
+     "seats": 25,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "UGEE",
+     "admission_note": "Class 12 with Physics, Chemistry and Maths. IIIT Hyderabad's own test (UGEE); also via Olympiads and Class 12 board scores",
+     "admission_source": "https://ugadmissions.iiit.ac.in/ugee/",
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "Computer Science + Computational Linguistics",
+     "years": 5,
+     "degree": "B.Tech + MS by Research",
+     "seats": 15,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "UGEE",
+     "admission_note": "Class 12 with Physics, Chemistry and Maths. IIIT Hyderabad's own test (UGEE); also via Olympiads and Class 12 board scores",
+     "admission_source": "https://ugadmissions.iiit.ac.in/ugee/",
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Computer Science + Computational Natural Sciences",
+     "years": 5,
+     "degree": "B.Tech + MS by Research",
+     "seats": 15,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "UGEE",
+     "admission_note": "Class 12 with Physics, Chemistry and Maths. IIIT Hyderabad's own test (UGEE); also via Olympiads and Class 12 board scores",
+     "admission_source": "https://ugadmissions.iiit.ac.in/ugee/",
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Computer Science + Computing and Human Sciences",
+     "years": 5,
+     "degree": "B.Tech + MS by Research",
+     "seats": 15,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "UGEE",
+     "admission_note": "Class 12 with Physics, Chemistry and Maths. IIIT Hyderabad's own test (UGEE); also via Olympiads and Class 12 board scores",
+     "admission_source": "https://ugadmissions.iiit.ac.in/ugee/",
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Computer Science + Geospatial Technology",
+     "years": 5,
+     "degree": "B.Tech + MS by Research",
+     "seats": 15,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "admission": "UGEE",
+     "admission_note": "Class 12 with Physics, Chemistry and Maths. IIIT Hyderabad's own test (UGEE); also via Olympiads and Class 12 board scores",
+     "admission_source": "https://ugadmissions.iiit.ac.in/ugee/",
+     "career_id": "geographic-information-systems-gis"
+    }
+   ],
+   "source": "The college's own admission pages",
+   "branch_label": "Programme",
+   "rank_note": "No closing ranks: this college admits on its own test, a state test or Class 12 marks.",
+   "seats_note": "Seats as the college's admission page states them."
   },
   "nirf": {
    "category": "Engineering",
@@ -42624,10 +45374,13 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "College admission pages",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
+  },
+  "exam_sources": {
+   "UGEE": "https://ugadmissions.iiit.ac.in/ugee/"
   }
  },
  {
@@ -43309,6 +46062,117 @@
   }
  },
  {
+  "college_id": "C-6430",
+  "aishe_code": "C-6430",
+  "name": "University College of Medical Science & Guru Teg Bahadur Hospital",
+  "display_name": "University College of Medical Sciences & GTB Hospital, New Delhi",
+  "state": "Delhi",
+  "state_is_inferred": false,
+  "district": "Delhi",
+  "kind": "Constituent / University College",
+  "management": "Government",
+  "ownership": "Public",
+  "disciplines": [],
+  "year_established": 1971,
+  "website": "www.ucms.ac.in",
+  "university": "Delhi University",
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
+  "programs": {
+   "count": 1,
+   "degrees": [
+    "MBBS"
+   ],
+   "list": [
+    {
+     "branch": "MBBS",
+     "years": 5.5,
+     "degree": "MBBS",
+     "seats": 170,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "anesthesiology"
+    }
+   ],
+   "source": "NMC 2024-25",
+   "rank_note": null,
+   "seats_note": "Annual MBBS intake approved by NMC."
+  },
+  "nirf": {
+   "category": "Medical",
+   "rank": 38,
+   "score": 54.21,
+   "ranking_year": 2025,
+   "rank_history": [
+    {
+     "year": 2025,
+     "rank": 38,
+     "score": 54.21
+    },
+    {
+     "year": 2024,
+     "rank": 32,
+     "score": 57.65
+    },
+    {
+     "year": 2023,
+     "rank": 36,
+     "score": 54.68
+    },
+    {
+     "year": 2022,
+     "rank": 28,
+     "score": 53.62
+    },
+    {
+     "year": 2021,
+     "rank": 30,
+     "score": 51.89
+    },
+    {
+     "year": 2020,
+     "rank": 19,
+     "score": 55.0
+    }
+   ]
+  },
+  "ug_gender": {
+   "female_pct": 30.6,
+   "female": 261,
+   "male": 592,
+   "edition_year": 2025
+  },
+  "fees": null,
+  "placement": {
+   "median_salary": 1250000,
+   "percentage_placed": 92.9,
+   "percentage_with_outcome": 100.0,
+   "students_placed": 131,
+   "higher_studies_selected": 10,
+   "first_year_intake": 150,
+   "includes_dual_degree": false,
+   "academic_year": "2022-23",
+   "ranking_year": 2025,
+   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": "B++",
+   "cgpa": 2.96,
+   "cycle": 2,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "NMC 2024-25 / AISHE 2024-25",
+   "programs": "NMC 2024-25",
+   "ranking": "NIRF 2025",
+   "placement": "NIRF 2025 (AY 2022-23)",
+   "accreditation": "NAAC"
+  }
+ },
+ {
   "college_id": "C-45597",
   "aishe_code": "C-45597",
   "name": "Adhiparasakthi Dental College and Hospital, Kancheepuram",
@@ -43325,14 +46189,93 @@
   "year_established": 2005,
   "website": "www.apdch.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 8,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -43358,11 +46301,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2024",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Adhiparasakthi Dental College & Hospital, Melmaruvathur"
+  ]
  },
  {
   "college_id": "U-0155",
@@ -44989,14 +47935,111 @@
   "year_established": 2003,
   "website": "www.gnidsr.ac.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 10,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -45022,11 +48065,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2022",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Gurunanak Institute of Dental Science & Research, Kolkatta"
+  ]
  },
  {
   "college_id": "nmc:hamdard-institute-of-medical-sciences-research-new-delhi",
@@ -45250,14 +48296,102 @@
   "year_established": 1992,
   "website": "www.kledentalbengaluru.com",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 9,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 50,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Public Health Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -45288,11 +48422,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2025",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "KLE Society\u2019s Institute of Dental Sciences,Bangalore"
+  ]
  },
  {
   "college_id": "nmc:rajah-muthiah-medical-college-annamalainagar",
@@ -45412,14 +48549,102 @@
   "year_established": 1998,
   "website": "www.sdcindia.ac.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "NEET-UG"
+  ],
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 9,
+   "degrees": [
+    "BDS",
+    "MDS"
+   ],
+   "list": [
+    {
+     "branch": "BDS",
+     "years": 5,
+     "degree": "BDS",
+     "seats": 100,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Conservative Dentistry & Endodontics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral Medicine & Radiology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Oral and Maxillofacial Surgery",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 5,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Orthodonitics & Dentofacial Orthopedics",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Pediatric and Preventive Dentistry",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 3,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Periodontology",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 2,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    },
+    {
+     "branch": "Prosthodontics and Crown & Bridge",
+     "years": 3,
+     "degree": "MDS",
+     "seats": 6,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "dentistry"
+    }
+   ],
+   "source": "National Dental Commission (2026-11-17)",
+   "rank_note": null,
+   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": {
    "category": "Dental",
@@ -45450,11 +48675,14 @@
   },
   "data_sources": {
    "identity": "AISHE 2024-25",
-   "programs": null,
+   "programs": "National Dental Commission (2026-11-17)",
    "ranking": "NIRF 2023",
    "placement": null,
    "accreditation": null
-  }
+  },
+  "aka": [
+   "Saraswati Dental College, Lucknow"
+  ]
  },
  {
   "college_id": "U-0476",
@@ -46228,61 +49456,84 @@
   }
  },
  {
-  "college_id": "C-48124",
-  "aishe_code": "C-48124",
-  "name": "Government Medical College, Thiruvananthapuram",
-  "display_name": "Government Medical College, Thiruvananthapuram",
-  "state": "Kerala",
+  "college_id": "C-23033",
+  "aishe_code": "C-23033",
+  "name": "Krishna Institute of Medical Sciences",
+  "display_name": "Krishna Institute of Medical Sciences, Karad",
+  "state": "Maharashtra",
   "state_is_inferred": false,
-  "district": "Thiruvananthapuram",
-  "kind": "Affiliated College",
-  "management": "State Government",
-  "ownership": "Public",
-  "disciplines": [
-   "Medicine"
+  "district": "Karad",
+  "kind": "Constituent / University College",
+  "management": "Trust",
+  "ownership": "Private",
+  "disciplines": [],
+  "year_established": 1984,
+  "website": "www.kvv.edu.in",
+  "university": "Krishna Institute of Medical Sciences University (Deemed), Karad",
+  "entrance_exams": [
+   "NEET-UG"
   ],
-  "year_established": 1951,
-  "website": "https://tmc.kerala.gov.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "counselling": "MCC / state NEET counselling",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 1,
+   "degrees": [
+    "MBBS"
+   ],
+   "list": [
+    {
+     "branch": "MBBS",
+     "years": 5.5,
+     "degree": "MBBS",
+     "seats": 250,
+     "indicative_closing_rank": null,
+     "indicative_opening_rank": null,
+     "career_id": "anesthesiology"
+    }
+   ],
+   "source": "NMC 2024-25",
+   "rank_note": null,
+   "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": {
    "category": "Medical",
    "rank": 42,
-   "score": 52.3,
-   "ranking_year": 2024,
+   "score": 49.76,
+   "ranking_year": 2022,
    "rank_history": [
     {
-     "year": 2024,
+     "year": 2022,
      "rank": 42,
-     "score": 52.3
+     "score": 49.76
     },
     {
-     "year": 2023,
-     "rank": 44,
-     "score": 51.91
+     "year": 2021,
+     "rank": 42,
+     "score": 47.11
+    },
+    {
+     "year": 2020,
+     "rank": 37,
+     "score": 46.0
     }
    ]
   },
-  "ug_gender": null,
+  "ug_gender": {
+   "female_pct": 50.3,
+   "female": 498,
+   "male": 493,
+   "edition_year": 2022
+  },
   "fees": null,
   "placement": {
-   "median_salary": 610000,
-   "percentage_placed": 12.0,
-   "percentage_with_outcome": 100.0,
-   "students_placed": 23,
-   "higher_studies_selected": 168,
+   "median_salary": 750000,
+   "percentage_placed": 31.5,
+   "percentage_with_outcome": 62.0,
+   "students_placed": 58,
+   "higher_studies_selected": 56,
    "first_year_intake": 200,
    "includes_dual_degree": false,
-   "academic_year": "2021-22",
-   "ranking_year": 2024,
+   "academic_year": "2019-20",
+   "ranking_year": 2022,
    "source": "NIRF Medical, MBBS (UG 5-year)",
    "is_branch_specific": false
   },
@@ -46293,10 +49544,10 @@
    "not_applicable_reason": null
   },
   "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": "NIRF 2024",
-   "placement": "NIRF 2024 (AY 2021-22)",
+   "identity": "NMC 2024-25 / AISHE 2024-25",
+   "programs": "NMC 2024-25",
+   "ranking": "NIRF 2022",
+   "placement": "NIRF 2022 (AY 2019-20)",
    "accreditation": null
   }
  },
@@ -46600,7 +49851,7 @@
  },
  {
   "college_id": "nmc:medical-college-thiruvananthapuram",
-  "aishe_code": null,
+  "aishe_code": "C-48124",
   "name": "Medical College, Thiruvananthapuram",
   "display_name": "Medical College, Thiruvananthapuram",
   "state": "Kerala",
@@ -46687,7 +49938,13 @@
    "ranking": "NIRF 2024",
    "placement": "NIRF 2024 (AY 2021-22)",
    "accreditation": null
-  }
+  },
+  "former_ids": [
+   "C-48124"
+  ],
+  "former_slugs": [
+   "government-medical-college-thiruvananthapuram"
+  ]
  },
  {
   "college_id": "C-19103",
@@ -46936,101 +50193,8 @@
   }
  },
  {
-  "college_id": "C-45515",
-  "aishe_code": "C-45515",
-  "name": "PSG Institute of Medical Sciences and Research",
-  "display_name": "PSG Institute of Medical Sciences and Research",
-  "state": "Tamil Nadu",
-  "state_is_inferred": false,
-  "district": "Coimbatore",
-  "kind": "Affiliated College",
-  "management": "Private Un-Aided",
-  "ownership": "Private",
-  "disciplines": [
-   "Medicine"
-  ],
-  "year_established": 1985,
-  "website": "www.psgimsr.ac.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": {
-   "category": "Medical",
-   "rank": 43,
-   "score": 52.41,
-   "ranking_year": 2025,
-   "rank_history": [
-    {
-     "year": 2025,
-     "rank": 43,
-     "score": 52.41
-    },
-    {
-     "year": 2024,
-     "rank": 41,
-     "score": 53.11
-    },
-    {
-     "year": 2023,
-     "rank": 40,
-     "score": 53.68
-    },
-    {
-     "year": 2022,
-     "rank": 35,
-     "score": 52.44
-    },
-    {
-     "year": 2021,
-     "rank": 33,
-     "score": 51.62
-    },
-    {
-     "year": 2020,
-     "rank": 27,
-     "score": 50.44
-    }
-   ]
-  },
-  "ug_gender": null,
-  "fees": null,
-  "placement": {
-   "median_salary": 1023720,
-   "percentage_placed": 65.5,
-   "percentage_with_outcome": 100.0,
-   "students_placed": 95,
-   "higher_studies_selected": 50,
-   "first_year_intake": 150,
-   "includes_dual_degree": false,
-   "academic_year": "2022-23",
-   "ranking_year": 2025,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
-   "is_branch_specific": false
-  },
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": "NIRF 2025",
-   "placement": "NIRF 2025 (AY 2022-23)",
-   "accreditation": null
-  }
- },
- {
   "college_id": "nmc:psg-institute-of-medical-sciences-coimbatore",
-  "aishe_code": null,
+  "aishe_code": "C-45515",
   "name": "PSG Institute of Medical Sciences, Coimbatore",
   "display_name": "PSG Institute of Medical Sciences, Coimbatore",
   "state": "Tamil Nadu",
@@ -47137,7 +50301,13 @@
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2022-23)",
    "accreditation": null
-  }
+  },
+  "former_ids": [
+   "C-45515"
+  ],
+  "former_slugs": [
+   "psg-institute-of-medical-sciences-and-research"
+  ]
  },
  {
   "college_id": "du:shyam-lal-college",
@@ -49008,6 +52178,100 @@
   }
  },
  {
+  "college_id": "gujcet:faculty pharmacy maharaja sayajirao university vadodara",
+  "aishe_code": null,
+  "name": "FACULTY OF PHARMACY, THE MAHARAJA SAYAJIRAO UNIVERSITY, VADODARA",
+  "display_name": "FACULTY OF PHARMACY, THE MAHARAJA SAYAJIRAO UNIVERSITY, VADODARA",
+  "state": "Gujarat",
+  "state_is_inferred": false,
+  "district": "Vadodara",
+  "kind": null,
+  "management": "Govt-Aided",
+  "ownership": "Government-aided",
+  "disciplines": [
+   "Pharmacy"
+  ],
+  "year_established": null,
+  "website": "msubaroda.ac.in",
+  "university": null,
+  "entrance_exams": [
+   "GUJCET"
+  ],
+  "counselling": "ACPC (GUJCET)",
+  "programs": {
+   "count": 1,
+   "degrees": [
+    "B.Pharm"
+   ],
+   "list": [
+    {
+     "branch": "B.Pharm",
+     "years": 4,
+     "degree": "B.Pharm",
+     "indicative_closing_rank": 306,
+     "indicative_opening_rank": null,
+     "career_id": "pharmacy"
+    }
+   ],
+   "source": "ACPC 2024",
+   "rank_note": "Indicative open-category GUJCET closing rank."
+  },
+  "nirf": {
+   "category": "Pharmacy",
+   "rank": 46,
+   "score": 53.45,
+   "ranking_year": 2025,
+   "rank_history": [
+    {
+     "year": 2025,
+     "rank": 46,
+     "score": 53.45
+    },
+    {
+     "year": 2024,
+     "rank": 44,
+     "score": 51.93
+    },
+    {
+     "year": 2023,
+     "rank": 30,
+     "score": 55.91
+    },
+    {
+     "year": 2022,
+     "rank": 16,
+     "score": 59.28
+    },
+    {
+     "year": 2021,
+     "rank": 24,
+     "score": 53.33
+    },
+    {
+     "year": 2020,
+     "rank": 14,
+     "score": 57.68
+    }
+   ]
+  },
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": "A+",
+   "cgpa": 3.43,
+   "cycle": 4,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "ACPC 2024",
+   "programs": "ACPC 2024",
+   "ranking": "NIRF 2025",
+   "placement": null,
+   "accreditation": "NAAC"
+  }
+ },
+ {
   "college_id": "iiser:kolkata",
   "aishe_code": "U-0572",
   "name": "Indian Institute of Science Education and Research Kolkata",
@@ -49197,100 +52461,6 @@
    "programs": "NMC 2024-25",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2022-23)",
-   "accreditation": null
-  }
- },
- {
-  "college_id": "U-0143",
-  "aishe_code": "U-0143",
-  "name": "Maharaja Sayajirao University of Baroda",
-  "display_name": "Maharaja Sayajirao University of Baroda",
-  "state": "Gujarat",
-  "state_is_inferred": false,
-  "district": "Vadodara",
-  "kind": "State Public University",
-  "management": null,
-  "ownership": "Public",
-  "disciplines": [
-   "Engineering",
-   "Pharmacy"
-  ],
-  "year_established": 1881,
-  "website": "msubaroda.ac.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": {
-   "category": "Pharmacy",
-   "rank": 46,
-   "score": 53.45,
-   "ranking_year": 2025,
-   "rank_history": [
-    {
-     "year": 2025,
-     "rank": 46,
-     "score": 53.45
-    },
-    {
-     "year": 2024,
-     "rank": 44,
-     "score": 51.93
-    },
-    {
-     "year": 2023,
-     "rank": 30,
-     "score": 55.91
-    },
-    {
-     "year": 2022,
-     "rank": 16,
-     "score": 59.28
-    },
-    {
-     "year": 2021,
-     "rank": 24,
-     "score": 53.33
-    },
-    {
-     "year": 2020,
-     "rank": 14,
-     "score": 57.68
-    }
-   ]
-  },
-  "ug_gender": null,
-  "fees": null,
-  "placement": {
-   "median_salary": 415000,
-   "percentage_placed": 63.9,
-   "percentage_with_outcome": 69.8,
-   "students_placed": 366,
-   "higher_studies_selected": 34,
-   "first_year_intake": 716,
-   "includes_dual_degree": false,
-   "academic_year": "2021-22",
-   "ranking_year": 2023,
-   "source": "NIRF Engineering, UG 4-year",
-   "is_branch_specific": false
-  },
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": "NIRF 2025",
-   "placement": "NIRF 2023 (AY 2021-22)",
    "accreditation": null
   }
  },
@@ -50310,84 +53480,6 @@
   }
  },
  {
-  "college_id": "U-0451",
-  "aishe_code": "U-0451",
-  "name": "Chettinad Academy of Research and Education",
-  "display_name": "Chettinad Academy of Research and Education",
-  "state": "Tamil Nadu",
-  "state_is_inferred": false,
-  "district": "Chengalpattu",
-  "kind": "Deemed University-Private",
-  "management": null,
-  "ownership": "Private",
-  "disciplines": [
-   "Medicine"
-  ],
-  "year_established": 2008,
-  "website": "www.care.edu.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": {
-   "category": "Medical",
-   "rank": 49,
-   "score": 51.41,
-   "ranking_year": 2025,
-   "rank_history": [
-    {
-     "year": 2025,
-     "rank": 49,
-     "score": 51.41
-    },
-    {
-     "year": 2023,
-     "rank": 48,
-     "score": 50.72
-    },
-    {
-     "year": 2022,
-     "rank": 39,
-     "score": 50.35
-    }
-   ]
-  },
-  "ug_gender": null,
-  "fees": null,
-  "placement": {
-   "median_salary": 540000,
-   "percentage_placed": 36.5,
-   "percentage_with_outcome": 46.7,
-   "students_placed": 50,
-   "higher_studies_selected": 14,
-   "first_year_intake": 150,
-   "includes_dual_degree": false,
-   "academic_year": "2022-23",
-   "ranking_year": 2025,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
-   "is_branch_specific": false
-  },
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": "NIRF 2025",
-   "placement": "NIRF 2025 (AY 2022-23)",
-   "accreditation": null
-  }
- },
- {
   "college_id": "C-7049",
   "aishe_code": "C-7049",
   "name": "Chettinad Hospital and Research Institute",
@@ -50429,9 +53521,24 @@
   "nirf": {
    "category": "Medical",
    "rank": 49,
-   "score": 45.32,
-   "ranking_year": 2021,
+   "score": 51.41,
+   "ranking_year": 2025,
    "rank_history": [
+    {
+     "year": 2025,
+     "rank": 49,
+     "score": 51.41
+    },
+    {
+     "year": 2023,
+     "rank": 48,
+     "score": 50.72
+    },
+    {
+     "year": 2022,
+     "rank": 39,
+     "score": 50.35
+    },
     {
      "year": 2021,
      "rank": 49,
@@ -50440,22 +53547,22 @@
    ]
   },
   "ug_gender": {
-   "female_pct": 58.4,
-   "female": 496,
-   "male": 354,
-   "edition_year": 2021
+   "female_pct": 56.7,
+   "female": 709,
+   "male": 541,
+   "edition_year": 2025
   },
   "fees": null,
   "placement": {
-   "median_salary": 720000,
-   "percentage_placed": 69.6,
-   "percentage_with_outcome": 74.1,
-   "students_placed": 78,
-   "higher_studies_selected": 5,
+   "median_salary": 540000,
+   "percentage_placed": 36.5,
+   "percentage_with_outcome": 46.7,
+   "students_placed": 50,
+   "higher_studies_selected": 14,
    "first_year_intake": 150,
    "includes_dual_degree": false,
-   "academic_year": "2018-19",
-   "ranking_year": 2021,
+   "academic_year": "2022-23",
+   "ranking_year": 2025,
    "source": "NIRF Medical, MBBS (UG 5-year)",
    "is_branch_specific": false
   },
@@ -50468,8 +53575,8 @@
   "data_sources": {
    "identity": "NMC 2024-25 / AISHE 2024-25",
    "programs": "NMC 2024-25",
-   "ranking": "NIRF 2021",
-   "placement": "NIRF 2021 (AY 2018-19)",
+   "ranking": "NIRF 2025",
+   "placement": "NIRF 2025 (AY 2022-23)",
    "accreditation": null
   }
  },
@@ -51488,81 +54595,8 @@
   }
  },
  {
-  "college_id": "C-30767",
-  "aishe_code": "C-30767",
-  "name": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
-  "display_name": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
-  "state": "Haryana",
-  "state_is_inferred": false,
-  "district": "Rohtak",
-  "kind": "Constituent / University College",
-  "management": "State Government",
-  "ownership": "Public",
-  "disciplines": [
-   "Medicine"
-  ],
-  "year_established": 1960,
-  "website": "www.pgimsrohtak.nic.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": {
-   "category": "Medical",
-   "rank": 50,
-   "score": 50.71,
-   "ranking_year": 2024,
-   "rank_history": [
-    {
-     "year": 2024,
-     "rank": 50,
-     "score": 50.71
-    },
-    {
-     "year": 2023,
-     "rank": 49,
-     "score": 49.73
-    }
-   ]
-  },
-  "ug_gender": null,
-  "fees": null,
-  "placement": {
-   "median_salary": 1179500,
-   "percentage_placed": 21.7,
-   "percentage_with_outcome": 76.1,
-   "students_placed": 40,
-   "higher_studies_selected": 100,
-   "first_year_intake": 200,
-   "includes_dual_degree": false,
-   "academic_year": "2021-22",
-   "ranking_year": 2024,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
-   "is_branch_specific": false
-  },
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": "NIRF 2024",
-   "placement": "NIRF 2024 (AY 2021-22)",
-   "accreditation": null
-  }
- },
- {
   "college_id": "nmc:pt-b-d-sharma-postgraduate-institute-of-medical-sciences-roh-3cadc7",
-  "aishe_code": null,
+  "aishe_code": "C-30767",
   "name": "Pt. B D Sharma Postgraduate Institute of Medical Sciences, Rohtak (Haryana)",
   "display_name": "Pt. B D Sharma Postgraduate Institute of Medical Sciences, Rohtak (Haryana)",
   "state": "Haryana",
@@ -51649,7 +54683,13 @@
    "ranking": "NIRF 2024",
    "placement": "NIRF 2024 (AY 2021-22)",
    "accreditation": null
-  }
+  },
+  "former_ids": [
+   "C-30767"
+  ],
+  "former_slugs": [
+   "pandit-bhagwat-dayal-sharma-university-of-health-sciences"
+  ]
  },
  {
   "college_id": "nmc:shri-b-m-patil-medical-college-hospital-research-centre-vija-122772",
@@ -56007,6 +59047,87 @@
    "programs": null,
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "U-0451",
+  "aishe_code": "U-0451",
+  "name": "Chettinad Academy of Research and Education",
+  "display_name": "Chettinad Academy of Research and Education",
+  "state": "Tamil Nadu",
+  "state_is_inferred": false,
+  "district": "Chengalpattu",
+  "kind": "Deemed University-Private",
+  "management": null,
+  "ownership": "Private",
+  "disciplines": [
+   "Medicine"
+  ],
+  "year_established": 2008,
+  "website": "www.care.edu.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": {
+   "category": "University",
+   "rank": 61,
+   "score": 51.06,
+   "ranking_year": 2025,
+   "rank_history": [
+    {
+     "year": 2025,
+     "rank": 61,
+     "score": 51.06
+    },
+    {
+     "year": 2024,
+     "rank": 79,
+     "score": 47.8
+    },
+    {
+     "year": 2023,
+     "rank": 82,
+     "score": 44.88
+    },
+    {
+     "year": 2022,
+     "rank": 93,
+     "score": 42.04
+    },
+    {
+     "year": 2021,
+     "rank": 92,
+     "score": 39.26
+    },
+    {
+     "year": 2020,
+     "rank": 98,
+     "score": 39.97
+    }
+   ]
+  },
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": "NIRF 2025",
+   "placement": null,
    "accreditation": null
   }
  },
@@ -75642,6 +78763,80 @@
   }
  },
  {
+  "college_id": "U-0169",
+  "aishe_code": "U-0169",
+  "name": "Manav Rachna International Institute of Research and Studies",
+  "display_name": "Manav Rachna International Institute of Research and Studies",
+  "state": "Haryana",
+  "state_is_inferred": false,
+  "district": "Faridabad",
+  "kind": "Deemed University-Private",
+  "management": null,
+  "ownership": "Private",
+  "disciplines": [
+   "Engineering",
+   "Medicine"
+  ],
+  "year_established": 2009,
+  "website": "https://www.mriirs.edu.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": {
+   "category": "University",
+   "rank": 96,
+   "score": 47.3,
+   "ranking_year": 2025,
+   "rank_history": [
+    {
+     "year": 2025,
+     "rank": 96,
+     "score": 47.3
+    },
+    {
+     "year": 2024,
+     "rank": 92,
+     "score": 46.46
+    }
+   ]
+  },
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 480000,
+   "percentage_placed": 79.8,
+   "percentage_with_outcome": 88.3,
+   "students_placed": 368,
+   "higher_studies_selected": 39,
+   "first_year_intake": 600,
+   "includes_dual_degree": false,
+   "academic_year": "2023-24",
+   "ranking_year": 2025,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": "NIRF 2025",
+   "placement": "NIRF 2025 (AY 2023-24)",
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "mhtcet:06380",
   "aishe_code": "C-41451",
   "name": "Marathwada Mitra Mandal's College of Pharmacy,Thergaon( Kalewadi),Pune",
@@ -79460,6 +82655,67 @@
    "identity": "AISHE 2024-25",
    "programs": null,
    "ranking": "NIRF 2025",
+   "placement": null,
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "U-0465",
+  "aishe_code": "U-0465",
+  "name": "Meenakshi Academy of Higher Education and Research",
+  "display_name": "Meenakshi Academy of Higher Education and Research",
+  "state": "Tamil Nadu",
+  "state_is_inferred": false,
+  "district": "Chennai",
+  "kind": "Deemed University-Private",
+  "management": null,
+  "ownership": "Private",
+  "disciplines": [
+   "Medicine"
+  ],
+  "year_established": 2004,
+  "website": "www.maher.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": {
+   "category": "University",
+   "rank": 100,
+   "score": 38.45,
+   "ranking_year": 2019,
+   "rank_history": [
+    {
+     "year": 2019,
+     "rank": 100,
+     "score": 38.45
+    },
+    {
+     "year": 2018,
+     "rank": 88,
+     "score": 38.7
+    }
+   ]
+  },
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": "NIRF 2019",
    "placement": null,
    "accreditation": null
   }
@@ -85195,6 +88451,90 @@
    "ranking": "NIRF 2022",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": "NAAC"
+  }
+ },
+ {
+  "college_id": "U-0143",
+  "aishe_code": "U-0143",
+  "name": "Maharaja Sayajirao University of Baroda",
+  "display_name": "Maharaja Sayajirao University of Baroda",
+  "state": "Gujarat",
+  "state_is_inferred": false,
+  "district": "Vadodara",
+  "kind": "State Public University",
+  "management": null,
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering",
+   "Pharmacy"
+  ],
+  "year_established": 1881,
+  "website": "msubaroda.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": {
+   "category": "Engineering",
+   "rank": 149,
+   "score": 36.78,
+   "ranking_year": 2022,
+   "rank_history": [
+    {
+     "year": 2022,
+     "rank": 149,
+     "score": 36.78
+    },
+    {
+     "year": 2021,
+     "rank": 117,
+     "score": 37.3
+    },
+    {
+     "year": 2020,
+     "rank": 116,
+     "score": 36.54
+    },
+    {
+     "year": 2019,
+     "rank": 137,
+     "score": 33.45
+    }
+   ]
+  },
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 415000,
+   "percentage_placed": 63.9,
+   "percentage_with_outcome": 69.8,
+   "students_placed": 366,
+   "higher_studies_selected": 34,
+   "first_year_intake": 716,
+   "includes_dual_degree": false,
+   "academic_year": "2021-22",
+   "ranking_year": 2023,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": "NIRF 2022",
+   "placement": "NIRF 2023 (AY 2021-22)",
+   "accreditation": null
   }
  },
  {
@@ -153537,65 +156877,6 @@
   }
  },
  {
-  "college_id": "icar:csk-himachal-pradesh-krishi-vishvavidyalaya-palampur",
-  "aishe_code": null,
-  "name": "CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur",
-  "display_name": "CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur",
-  "state": "Himachal Pradesh",
-  "state_is_inferred": false,
-  "district": "Palampur",
-  "kind": null,
-  "management": null,
-  "ownership": "Public",
-  "disciplines": [
-   "Agriculture"
-  ],
-  "year_established": null,
-  "website": null,
-  "university": null,
-  "entrance_exams": [
-   "CUET (UG)"
-  ],
-  "counselling": "ICAR-UG counselling (CUET)",
-  "programs": {
-   "count": 1,
-   "degrees": [
-    "B.Sc. (Hons.)"
-   ],
-   "list": [
-    {
-     "branch": "B.Sc. (Hons.) Agriculture",
-     "years": 4,
-     "degree": "B.Sc. (Hons.)",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "indicative_min_score": 559.4,
-     "score_max": 750,
-     "career_id": "agriculture"
-    }
-   ],
-   "source": "ICAR-UG counselling 2025, rounds 1-4 and mop-up",
-   "rank_note": "Lowest open-category CUET marks that got a seat (three subjects, out of 750)."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "ICAR-UG counselling 2025",
-   "programs": "ICAR-UG counselling 2025",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
   "college_id": "mhtcet:02533",
   "aishe_code": "C-51494",
   "name": "CSMSS Chh. Shahu College of Engineering, Aurangabad",
@@ -188544,63 +191825,6 @@
    "grade": "A+",
    "cgpa": 3.31,
    "cycle": 1,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "ACPC 2024",
-   "programs": "ACPC 2024",
-   "ranking": null,
-   "placement": null,
-   "accreditation": "NAAC"
-  }
- },
- {
-  "college_id": "gujcet:faculty pharmacy maharaja sayajirao university vadodara",
-  "aishe_code": null,
-  "name": "FACULTY OF PHARMACY, THE MAHARAJA SAYAJIRAO UNIVERSITY, VADODARA",
-  "display_name": "FACULTY OF PHARMACY, THE MAHARAJA SAYAJIRAO UNIVERSITY, VADODARA",
-  "state": "Gujarat",
-  "state_is_inferred": false,
-  "district": "Vadodara",
-  "kind": null,
-  "management": "Govt-Aided",
-  "ownership": "Government-aided",
-  "disciplines": [
-   "Pharmacy"
-  ],
-  "year_established": null,
-  "website": "msubaroda.ac.in",
-  "university": null,
-  "entrance_exams": [
-   "GUJCET"
-  ],
-  "counselling": "ACPC (GUJCET)",
-  "programs": {
-   "count": 1,
-   "degrees": [
-    "B.Pharm"
-   ],
-   "list": [
-    {
-     "branch": "B.Pharm",
-     "years": 4,
-     "degree": "B.Pharm",
-     "indicative_closing_rank": 306,
-     "indicative_opening_rank": null,
-     "career_id": "pharmacy"
-    }
-   ],
-   "source": "ACPC 2024",
-   "rank_note": "Indicative open-category GUJCET closing rank."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": "A+",
-   "cgpa": 3.43,
-   "cycle": 4,
    "not_applicable_reason": null
   },
   "data_sources": {
@@ -253381,63 +256605,6 @@
   }
  },
  {
-  "college_id": "nmc:jawaharlal-nehru-medical-college-sawangi-meghe-wardha",
-  "aishe_code": null,
-  "name": "Jawaharlal Nehru Medical College, Sawangi (Meghe), Wardha",
-  "display_name": "Jawaharlal Nehru Medical College, Sawangi (Meghe), Wardha",
-  "state": "Maharashtra",
-  "state_is_inferred": false,
-  "district": "Wardha",
-  "kind": "Medical College",
-  "management": "Trust",
-  "ownership": "Private",
-  "disciplines": [],
-  "year_established": 1990,
-  "website": null,
-  "university": "Datta Meghe Instt. of Medical Sciences (Deemed University), Nagpur",
-  "entrance_exams": [
-   "NEET-UG"
-  ],
-  "counselling": "MCC / state NEET counselling",
-  "programs": {
-   "count": 1,
-   "degrees": [
-    "MBBS"
-   ],
-   "list": [
-    {
-     "branch": "MBBS",
-     "years": 5.5,
-     "degree": "MBBS",
-     "seats": 250,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
-    }
-   ],
-   "source": "NMC 2024-25",
-   "rank_note": null,
-   "seats_note": "Annual MBBS intake approved by NMC."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "NMC 2024-25",
-   "programs": "NMC 2024-25",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
   "college_id": "kcet:jawaharlal nehru new college engineering shimoga p b no 128 ",
   "aishe_code": null,
   "name": "Jawaharlal Nehru New College of Engineering, Shimoga P.B. NO. 128,NAVULE, SHIMOGA",
@@ -267241,63 +270408,6 @@
   "data_sources": {
    "identity": "National Dental Commission (2026-11-17)",
    "programs": "National Dental Commission (2026-11-17)",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
-  "college_id": "nmc:kalinga-institute-of-medical-sciences-bhubaneswar",
-  "aishe_code": null,
-  "name": "Kalinga Institute of Medical Sciences, Bhubaneswar",
-  "display_name": "Kalinga Institute of Medical Sciences, Bhubaneswar",
-  "state": "Odisha",
-  "state_is_inferred": false,
-  "district": "Bhubaneswar",
-  "kind": "Medical College",
-  "management": "Trust",
-  "ownership": "Private",
-  "disciplines": [],
-  "year_established": 2007,
-  "website": null,
-  "university": "KIIT University (Deemed), Bhubaneswar",
-  "entrance_exams": [
-   "NEET-UG"
-  ],
-  "counselling": "MCC / state NEET counselling",
-  "programs": {
-   "count": 1,
-   "degrees": [
-    "MBBS"
-   ],
-   "list": [
-    {
-     "branch": "MBBS",
-     "years": 5.5,
-     "degree": "MBBS",
-     "seats": 250,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
-    }
-   ],
-   "source": "NMC 2024-25",
-   "rank_note": null,
-   "seats_note": "Annual MBBS intake approved by NMC."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "NMC 2024-25",
-   "programs": "NMC 2024-25",
    "ranking": null,
    "placement": null,
    "accreditation": null
@@ -300647,112 +303757,6 @@
   }
  },
  {
-  "college_id": "ndc:manav-rachana-dental-college-faridabad",
-  "aishe_code": null,
-  "name": "MANAV RACHNA DENTAL COLLEGE, FARIDABAD",
-  "display_name": "Manav Rachana Dental College, Faridabad",
-  "aka": [
-   "MANAV RACHNA DENTAL COLLEGE, FARIDABAD"
-  ],
-  "state": "Haryana",
-  "state_is_inferred": false,
-  "district": "faridabad",
-  "kind": "Dental College",
-  "management": "Trust",
-  "ownership": "Private",
-  "disciplines": [],
-  "year_established": 2006,
-  "website": "www.mrdc.ac.in",
-  "university": null,
-  "entrance_exams": [
-   "NEET-UG"
-  ],
-  "counselling": "MCC / state NEET counselling",
-  "programs": {
-   "count": 6,
-   "degrees": [
-    "BDS",
-    "MDS"
-   ],
-   "list": [
-    {
-     "branch": "BDS",
-     "years": 5,
-     "degree": "BDS",
-     "seats": 100,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Conservative Dentistry & Endodontics",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 5,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Orthodonitics & Dentofacial Orthopedics",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 5,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Pediatric and Preventive Dentistry",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 3,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Periodontology",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 3,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Prosthodontics and Crown & Bridge",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 5,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    }
-   ],
-   "source": "National Dental Commission (2026-11-17)",
-   "rank_note": null,
-   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "National Dental Commission (2026-11-17)",
-   "programs": "National Dental Commission (2026-11-17)",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
   "college_id": "mhtcet:01276",
   "aishe_code": "C-51570",
   "name": "Manav School of Engineering & Technology, Gut No. 1035 Nagpur Surat Highway, NH No. 6 Tal.Vyala, Balapur, Akola, 444302",
@@ -306008,148 +309012,6 @@
   "data_sources": {
    "identity": "ACPMEC 2026-27",
    "programs": "ACPMEC 2026-27",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
-  "college_id": "ndc:meenakshi-ammal-dental-college-hospital-chennai",
-  "aishe_code": null,
-  "name": "MEENAKSHI AMMAL DENTAL COLLEGE & HOSPITAL",
-  "display_name": "Meenakshi Ammal Dental College & Hospital, Chennai",
-  "aka": [
-   "MEENAKSHI AMMAL DENTAL COLLEGE & HOSPITAL"
-  ],
-  "state": "Tamil Nadu",
-  "state_is_inferred": false,
-  "district": "Maduravoyal",
-  "kind": "Dental College",
-  "management": "University",
-  "ownership": "Private",
-  "disciplines": [],
-  "year_established": 1990,
-  "website": "Maduravoyal, Chennai",
-  "university": null,
-  "entrance_exams": [
-   "NEET-UG"
-  ],
-  "counselling": "MCC / state NEET counselling",
-  "programs": {
-   "count": 10,
-   "degrees": [
-    "BDS",
-    "MDS"
-   ],
-   "list": [
-    {
-     "branch": "BDS",
-     "years": 5,
-     "degree": "BDS",
-     "seats": 100,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Conservative Dentistry & Endodontics",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 6,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Oral & Maxillofacial Pathology and Oral Microbiology",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 6,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Oral Medicine & Radiology",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 4,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Oral and Maxillofacial Surgery",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 7,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Orthodonitics & Dentofacial Orthopedics",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 7,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Pediatric and Preventive Dentistry",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 3,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Periodontology",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 6,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Prosthodontics and Crown & Bridge",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 5,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    },
-    {
-     "branch": "Public Health Dentistry",
-     "years": 3,
-     "degree": "MDS",
-     "seats": 3,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "dentistry"
-    }
-   ],
-   "source": "National Dental Commission (2026-11-17)",
-   "rank_note": null,
-   "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "National Dental Commission (2026-11-17)",
-   "programs": "National Dental Commission (2026-11-17)",
    "ranking": null,
    "placement": null,
    "accreditation": null
@@ -379393,63 +382255,6 @@
   }
  },
  {
-  "college_id": "nmc:srm-medical-college-hospital-research-centre-kancheepuram",
-  "aishe_code": null,
-  "name": "SRM Medical College Hospital & Research Centre, Kancheepuram",
-  "display_name": "SRM Medical College Hospital & Research Centre, Kancheepuram",
-  "state": "Tamil Nadu",
-  "state_is_inferred": false,
-  "district": "Kancheepuram",
-  "kind": "Medical College",
-  "management": "Trust",
-  "ownership": "Private",
-  "disciplines": [],
-  "year_established": 2005,
-  "website": null,
-  "university": "SRM Institute of Science & Technology",
-  "entrance_exams": [
-   "NEET-UG"
-  ],
-  "counselling": "MCC / state NEET counselling",
-  "programs": {
-   "count": 1,
-   "degrees": [
-    "MBBS"
-   ],
-   "list": [
-    {
-     "branch": "MBBS",
-     "years": 5.5,
-     "degree": "MBBS",
-     "seats": 250,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
-    }
-   ],
-   "source": "NMC 2024-25",
-   "rank_note": null,
-   "seats_note": "Annual MBBS intake approved by NMC."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "NMC 2024-25",
-   "programs": "NMC 2024-25",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
   "college_id": "tnea:3795",
   "aishe_code": null,
   "name": "SRM TRP Engineering College Irungalur Manachanallur Taluk Tiruchirappalli District 621105",
@@ -391945,63 +394750,6 @@
   "data_sources": {
    "identity": "National Dental Commission (2026-11-17)",
    "programs": "National Dental Commission (2026-11-17)",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
-  "college_id": "nmc:saveetha-medical-college-and-hospital-kanchipuram",
-  "aishe_code": null,
-  "name": "Saveetha Medical College and Hospital, Kanchipuram",
-  "display_name": "Saveetha Medical College and Hospital, Kanchipuram",
-  "state": "Tamil Nadu",
-  "state_is_inferred": false,
-  "district": "Kanchipuram",
-  "kind": "Medical College",
-  "management": "Trust",
-  "ownership": "Private",
-  "disciplines": [],
-  "year_established": 2008,
-  "website": null,
-  "university": "Saveetha University (Deemed), Chennai",
-  "entrance_exams": [
-   "NEET-UG"
-  ],
-  "counselling": "MCC / state NEET counselling",
-  "programs": {
-   "count": 1,
-   "degrees": [
-    "MBBS"
-   ],
-   "list": [
-    {
-     "branch": "MBBS",
-     "years": 5.5,
-     "degree": "MBBS",
-     "seats": 250,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
-    }
-   ],
-   "source": "NMC 2024-25",
-   "rank_note": null,
-   "seats_note": "Annual MBBS intake approved by NMC."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "NMC 2024-25",
-   "programs": "NMC 2024-25",
    "ranking": null,
    "placement": null,
    "accreditation": null
@@ -446619,63 +449367,6 @@
    "ranking": null,
    "placement": null,
    "accreditation": null
-  }
- },
- {
-  "college_id": "C-6430",
-  "aishe_code": "C-6430",
-  "name": "University College of Medical Science & Guru Teg Bahadur Hospital",
-  "display_name": "University College of Medical Sciences & GTB Hospital, New Delhi",
-  "state": "Delhi",
-  "state_is_inferred": false,
-  "district": "Delhi",
-  "kind": "Constituent / University College",
-  "management": "Government",
-  "ownership": "Public",
-  "disciplines": [],
-  "year_established": 1971,
-  "website": "www.ucms.ac.in",
-  "university": "Delhi University",
-  "entrance_exams": [
-   "NEET-UG"
-  ],
-  "counselling": "MCC / state NEET counselling",
-  "programs": {
-   "count": 1,
-   "degrees": [
-    "MBBS"
-   ],
-   "list": [
-    {
-     "branch": "MBBS",
-     "years": 5.5,
-     "degree": "MBBS",
-     "seats": 170,
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
-    }
-   ],
-   "source": "NMC 2024-25",
-   "rank_note": null,
-   "seats_note": "Annual MBBS intake approved by NMC."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": "B++",
-   "cgpa": 2.96,
-   "cycle": 2,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "NMC 2024-25 / AISHE 2024-25",
-   "programs": "NMC 2024-25",
-   "ranking": null,
-   "placement": null,
-   "accreditation": "NAAC"
   }
  },
  {
