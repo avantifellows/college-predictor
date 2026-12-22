@@ -481,7 +481,7 @@ MP DTE,Madhya Pradesh,"VNS GROUP OF INSTITUTIONS, BHOPAL",,,,none
 MP DTE,Madhya Pradesh,"Vaishnavi Institutes of Technology and Science, Raisen",,,,none
 MP DTE,Madhya Pradesh,Vikrant Institute of Technology & Management Indore,,,,none
 MP DTE,Madhya Pradesh,"Vindhya Institute of Technology & Science, Satna",,,,none
-CSAB-NEUT,Andhra Pradesh,"AU College of Engineering, Andhra University, Vishakhapatnam, Andhra Pradesh",C-24004,C-24004,AU College of Engineering (A),college id
+CSAB-NEUT,Andhra Pradesh,"AU College of Engineering, Andhra University, Vishakhapatnam, Andhra Pradesh",ap-eapcet:AUCE,C-24004,"AU College of Engineering, Visakhapatnam",college id
 CSAB-NEUT,Karnataka,"BMS College Of Engg, Bangalore, Karnataka",kcet:b m s college engineering basavanagudi bangalore post box no,C-1262,"B M S College of Engineering, Basavanagudi, Bangalore (AUTONOMOUS) POST BOX NO 1908, BULL TEMPLE ROAD,BANGALORE",college id
 CSAB-NEUT,Telangana,"Chaitanya Bharati Institute of Technology, Gandipet, Hyderabad, Telangana",tg-eapcet:CBIT,C-25622,CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY,college id
 CSAB-NEUT,Tamil Nadu,"Coimbatore Institute of Technology, Coimbatore, Tamil Nadu",tnea:2007,C-36969,Coimbatore Institute of Technology (Autonomous) Civil Aerodrome Post Coimbatore District 641014,college id
@@ -502,7 +502,7 @@ CSAB-NEUT,Karnataka,"RV College of Engg., Bangalore, Karnataka",kcet:r v college
 CSAB-NEUT,Kerala,"TKM College of Engineering, Kollam, Kerala",keam:TKM,C-43683,"T K M College of Engineering, Kollam",college id
 CSAB-NEUT,Tamil Nadu,"Thanthai Periyar Govt. Institute of Technology, Vellore, Tamil Nadu",tnea:1516,,Thanthai Periyar Government Institute of Technology Bagayam Vellore District 632002,college id
 CSAB-NEUT,Telangana,"University College of Engineering (Autonomous), Osmania University, Hyderabad",,,,none
-CSAB-NEUT,Karnataka,"University of Visheswaraya College of Enginering, Bangalore, Karnataka",U-1288,U-1288,University Visvesvaraya College of Engineering,college id
+CSAB-NEUT,Karnataka,"University of Visheswaraya College of Enginering, Bangalore, Karnataka",kcet:univesity visvesvaraya college engineering k r circle bangal,U-1288,"University of Visvesvaraya College of Engineering (UVCE), Bengaluru",college id
 CSAB-NEUT,Tamil Nadu,"Alagappa Chettiar College of Engg. And Technology, Karaikudi, Sivagangai, Tamilnadu",tnea:5901,,Alagappa Chettair Government College of Engineering and Technology (Autonomous) Karaikudi Sivagangai District 630004,college id
 CSAB-NEUT,Assam,"Assam Engg, College, Guwahati, Assam",,,,none
 CSAB-NEUT,Karnataka,"Basaveswar Engineering College, Bagalkote, Karnataka",kcet:b v v sanghas basaveshwara engineering college bagalkote nij,,"B V V Sangha`s Basaveshwara Engineering College, Bagalkote (AUTONOMOUS) NIJALINGAPPA ROAD,BAGALKOT 587102",college id
@@ -575,7 +575,7 @@ CSAB-NEUT,Maharashtra,"Dr. Vishwanath Karad MIT World Peace University, Pune, Ma
 CSAB-NEUT,Maharashtra,Fr. Conceico Roadrigues Inst. Of Tech. Navi Membai,mhtcet:03197,,"Agnel Charities' FR. C. Rodrigues Institute of Technology, Vashi, Navi Mumbai",college id
 CSAB-NEUT,Telangana,"JAWAHARLAL NEHRU TECH. UNIVERSITY, HYDERABAD",U-0017,U-0017,"Jawaharlal Nehru Technological University, Hyderabad",college id
 CSAB-NEUT,Maharashtra,"Mahatma Gandhi Mission's Jawaharlal Nehru Engg College of Engg, Aurangabad",,,,none
-CSAB-NEUT,Karnataka,"UNIV. VISHVESWARAYA COLLEGE OF ENGG., K.R. CIRCLE, BANGALORE",U-1288,U-1288,University Visvesvaraya College of Engineering,college id
+CSAB-NEUT,Karnataka,"UNIV. VISHVESWARAYA COLLEGE OF ENGG., K.R. CIRCLE, BANGALORE",kcet:univesity visvesvaraya college engineering k r circle bangal,U-1288,"University of Visvesvaraya College of Engineering (UVCE), Bengaluru",college id
 CSAB-NEUT,Maharashtra,"YESHWANTRAO CHAVAN COLLEGE OF ENGG., WANADONGRI, NAGPUR",mhtcet:04167,C-18254,"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur",college id
 CSAB-NEUT,Maharashtra,"Bharti Vidyapeeth College of Engg., Dhankwadi, Pune, Maharashtra",C-35417,C-35417,Bharati Vidyapeeth Deemed University College of Engineering,college id
 CSAB-NEUT,Karnataka,"Dayanand Sagar College of Engineering, Bangalore, Karnataka",kcet:dayananda sagar college engineering bangalore shavige malles,C-1413,"Dayananda Sagar College of Engineering, Bangalore(AUTONOMOUS) SHAVIGE MALLESHWARA HILLS, KUMARASWAMY LAYOUT, BANGALORE-560078",college id
