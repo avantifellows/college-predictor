@@ -19,8 +19,10 @@ const SOURCES = {
   IAT: { name: "IISER (IAT)" },
   "ACPMEC Nursing": { name: "ACPMEC", round: "final round" },
   "ACPMEC AYUSH": { name: "ACPMEC", round: "final round" },
-  // no Year column, and the file predates the 2025 refreshes
   "JEE Main-JAC": { name: "JAC Delhi" },
+  GGSIPU: { name: "GGSIPU" },
+  "MP DTE": { name: "MP DTE" },
+  "CSAB-NEUT": { name: "CSAB-NEUT" },
   "JAC Chandigarh": { name: "JAC Chandigarh" },
   UPTAC: { name: "UPTAC" },
   HBTU: { name: "HBTU" },

@@ -342,6 +342,16 @@ const ExamForm = () => {
       [name]: selectedOption.label,
     };
 
+    // a question whose options follow this answer (CSAB-NEUT's category
+    // follows the home state) starts again when this answer changes
+    for (const field of examConfigs[selectedExam]?.fields || []) {
+      if (
+        field.optionsByField === name &&
+        formData[name] !== selectedOption.label
+      )
+        delete newFormData[field.name];
+    }
+
     // If this is JoSAA exam and the user is changing qualifiedJeeAdv
     if (selectedExam === "JoSAA" && name === "qualifiedJeeAdv") {
       // If they select "No", remove advRank if it exists
@@ -934,15 +944,20 @@ const ExamForm = () => {
     </div>
   );
 
+  const dropdownOptions = (field) => {
+    if (field.dynamicOptionsByHomeState)
+      return neetStateCategories?.[formData.homeState] || [];
+    if (field.optionsByField)
+      return field.optionsMap[formData[field.optionsByField]] || [];
+    return field.options;
+  };
+
   const renderDropdownField = (field) =>
     renderFormCard(
       `${selectedExam}-${field.name}`,
       typeof field.label === "function" ? field.label(formData) : field.label,
       <Dropdown
-        options={(field.dynamicOptionsByHomeState
-          ? neetStateCategories?.[formData.homeState] || []
-          : field.options
-        ).map((option) =>
+        options={dropdownOptions(field).map((option) =>
           typeof option === "string" ? { value: option, label: option } : option
         )}
         onChange={handleInputChange(field.name)}
@@ -960,6 +975,12 @@ const ExamForm = () => {
         .filter((field) => field.name !== "qualifiedJeeAdv")
         // the stream already answered it
         .filter((field) => !impliedOption(field, stream))
+        // A question whose options follow another answer waits for it.
+        .filter(
+          (field) =>
+            !field.optionsByField ||
+            (field.optionsMap[formData[field.optionsByField]] || []).length > 0
+        )
         // The NEET home-state category dropdown only makes sense once a home
         // state that we actually have state-quota data for is chosen.
         .filter((field) => {
