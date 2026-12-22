@@ -163,12 +163,12 @@
         "branch"
       ],
       "sheet": null,
-      "version": 1,
+      "version": 2,
       "updated": "2026-12-23",
-      "rows": 8,
-      "sha256": "5e96238e043f2377f63b369bd4e42733f2b81d615898452d9050d8c42383adf5",
+      "rows": 1160,
+      "sha256": "5f1df78b65890b64fee908af2bc67e812c286c703f9e4df629a70e13f6b5c914",
       "sheet_synced_version": null,
-      "blob": "698efdf906ac79ae8a9efcfbe12cc1d4971528f3"
+      "blob": "2e111e2941644d9807277b1e194a20d155c331ab"
     }
   }
 }
