@@ -100,7 +100,10 @@ for (const key of new Set(
       const method = !card
         ? "none"
         : exact
-        ? r["College ID"] && exact.college_id === r["College ID"]
+        ? r["College ID"] &&
+          [exact.college_id, ...(exact.former_ids || [])].includes(
+            r["College ID"]
+          )
           ? "college id"
           : "exact name"
         : linkKeyOf(name, state) in review

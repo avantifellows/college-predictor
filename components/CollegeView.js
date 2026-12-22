@@ -172,7 +172,43 @@ const LaterMba = ({ c, list }) => {
   );
 };
 
-export default function CollegeView({ c, back = "/colleges", backSlot }) {
+// A university whose engineering seats are its campus colleges' own
+// counselling codes (Anna University's CEG / ACT / MIT on TNEA): links to
+// those cards, which carry the programmes and closing ranks
+const CampusColleges = ({ c, hrefOf }) => (
+  <Section title="Engineering admissions">
+    <p className="text-sm text-[#5b3a34]">
+      Engineering admissions are through its campus colleges. Each has its own
+      page with programmes and closing ranks:
+    </p>
+    <ul className="mt-3 space-y-1.5">
+      {c.campus_colleges.map((x) => {
+        const href = hrefOf ? hrefOf(x.college_id) : null;
+        return (
+          <li key={x.college_id} className="text-sm">
+            {href ? (
+              <Link
+                href={href}
+                className="font-semibold text-[#8f2e31] underline decoration-[#e3d1cb] underline-offset-2 hover:decoration-[#8f2e31]"
+              >
+                {x.name}
+              </Link>
+            ) : (
+              <span className="font-semibold text-[#332724]">{x.name}</span>
+            )}
+          </li>
+        );
+      })}
+    </ul>
+  </Section>
+);
+
+export default function CollegeView({
+  c,
+  back = "/colleges",
+  backSlot,
+  hrefOf,
+}) {
   const ug = ugPrograms(c);
   const pg = c.programs.list.filter((p) => p.postgrad);
   const place = c.state
@@ -318,6 +354,10 @@ export default function CollegeView({ c, back = "/colleges", backSlot }) {
               ) : null}
             </p>
           </Section>
+        ) : null}
+
+        {c.campus_colleges?.length ? (
+          <CampusColleges c={c} hrefOf={hrefOf} />
         ) : null}
 
         {pg.length || c.mba_placement ? <LaterMba c={c} list={pg} /> : null}

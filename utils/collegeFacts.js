@@ -40,6 +40,10 @@ const loadIndex = () => {
       bySlug.set(s, bySlug.has(s) && bySlug.get(s) !== c ? null : c);
     }
   }
+  // a merged card's old ids still find it (a counselling file that names
+  // the card an id it has since retired)
+  for (const c of cards)
+    for (const old of c.former_ids || []) if (!byId.has(old)) byId.set(old, c);
   // names a counselling spells differently from the card ("Govt. Doon
   // Medical College" for "Doon Medical College, Dehradun"), matched within
   // the state by scripts/build_college_name_links.js

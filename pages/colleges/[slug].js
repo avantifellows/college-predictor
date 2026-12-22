@@ -12,6 +12,9 @@ import { collegeAtSlug, loadColleges, slugMap } from "../../utils/collegesData";
 export default function CollegePage() {
   const router = useRouter();
   const [college, setCollege] = useState(undefined);
+  // college_id -> page address, for the links between cards (a
+  // university's campus colleges)
+  const [slugs, setSlugs] = useState(null);
 
   useEffect(() => {
     if (!router.isReady) return;
@@ -22,6 +25,7 @@ export default function CollegePage() {
         const now = c && slugMap(all)[c.college_id];
         if (now && now !== router.query.slug)
           router.replace(`/colleges/${now}`, undefined, { shallow: true });
+        setSlugs(slugMap(all));
         setCollege(c);
       })
       .catch(() => setCollege(null));
@@ -65,6 +69,7 @@ export default function CollegePage() {
       </Head>
       <CollegeView
         c={c}
+        hrefOf={(id) => (slugs?.[id] ? `/colleges/${slugs[id]}` : null)}
         backSlot={<DetailBackLink list="/colleges" listLabel="All colleges" />}
       />
     </>

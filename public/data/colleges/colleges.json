@@ -888,19 +888,7 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
-   "median_salary": 1300000,
-   "percentage_placed": 73.6,
-   "percentage_with_outcome": 97.3,
-   "students_placed": 109,
-   "higher_studies_selected": 35,
-   "first_year_intake": 150,
-   "includes_dual_degree": false,
-   "academic_year": "2020-21",
-   "ranking_year": 2025,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
-   "is_branch_specific": false
-  },
+  "placement": null,
   "naac": {
    "grade": null,
    "cgpa": null,
@@ -911,7 +899,7 @@
    "identity": "AISHE 2024-25",
    "programs": "College admission pages",
    "ranking": "NIRF 2025",
-   "placement": "NIRF 2025 (AY 2020-21)",
+   "placement": null,
    "accreditation": null
   }
  },
@@ -15784,7 +15772,7 @@
    "includes_dual_degree": false,
    "academic_year": "2022-23",
    "ranking_year": 2025,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "source": "NIRF Medical, UG 5-year",
    "is_branch_specific": false
   },
   "naac": {
@@ -31730,16 +31718,16 @@
   "ug_gender": null,
   "fees": null,
   "placement": {
-   "median_salary": 900000,
-   "percentage_placed": 100.0,
-   "percentage_with_outcome": 100.0,
-   "students_placed": 148,
-   "higher_studies_selected": 0,
-   "first_year_intake": 150,
+   "median_salary": 600000,
+   "percentage_placed": 94.7,
+   "percentage_with_outcome": 99.5,
+   "students_placed": 1802,
+   "higher_studies_selected": 92,
+   "first_year_intake": 1860,
    "includes_dual_degree": false,
-   "academic_year": "2022-23",
+   "academic_year": "2023-24",
    "ranking_year": 2025,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "source": "NIRF Engineering, UG 4-year",
    "is_branch_specific": false
   },
   "naac": {
@@ -31752,7 +31740,7 @@
    "identity": "AISHE 2024-25",
    "programs": "College admission pages",
    "ranking": "NIRF 2025",
-   "placement": "NIRF 2025 (AY 2022-23)",
+   "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
   },
   "exam_sources": {
@@ -35645,16 +35633,16 @@
   "ug_gender": null,
   "fees": null,
   "placement": {
-   "median_salary": 150000,
-   "percentage_placed": 93.3,
+   "median_salary": 600000,
+   "percentage_placed": 55.7,
    "percentage_with_outcome": 100.0,
-   "students_placed": 140,
-   "higher_studies_selected": 10,
-   "first_year_intake": 150,
+   "students_placed": 196,
+   "higher_studies_selected": 156,
+   "first_year_intake": 365,
    "includes_dual_degree": false,
-   "academic_year": "2022-23",
+   "academic_year": "2023-24",
    "ranking_year": 2025,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "source": "NIRF Engineering, UG 4-year",
    "is_branch_specific": false
   },
   "naac": {
@@ -35667,7 +35655,7 @@
    "identity": "AISHE 2024-25",
    "programs": "College admission pages",
    "ranking": "NIRF 2025",
-   "placement": "NIRF 2025 (AY 2022-23)",
+   "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
   },
   "exam_sources": {
@@ -37817,7 +37805,33 @@
   "exam_sources": {
    "JEE Main Paper 2": "https://cac.annauniv.edu/udregulations/R2023/B.Arch%202023.pdf"
   },
-  "class12_merit": true
+  "class12_merit": true,
+  "campus_colleges": [
+   {
+    "college_id": "tnea:1",
+    "name": "College of Engineering, Guindy (CEG), Chennai"
+   },
+   {
+    "college_id": "tnea:2",
+    "name": "Alagappa College of Technology (ACT), Chennai"
+   },
+   {
+    "college_id": "tnea:4",
+    "name": "Madras Institute of Technology (MIT), Chromepet"
+   },
+   {
+    "college_id": "tnea:2025",
+    "name": "Anna University Regional Campus, Coimbatore"
+   },
+   {
+    "college_id": "tnea:5010",
+    "name": "Anna University Regional Campus, Madurai"
+   },
+   {
+    "college_id": "tnea:4020",
+    "name": "Anna University Regional Campus, Tirunelveli"
+   }
+  ]
  },
  {
   "college_id": "C-40192",
@@ -39079,18 +39093,18 @@
  },
  {
   "college_id": "C-42485",
-  "aishe_code": "C-42485",
-  "name": "JAWAHARLAL NEHRU MEMORIAL P.G. COLLEGE, BARABANKI",
+  "aishe_code": null,
+  "name": "Jawaharlal Nehru Medical College, Aligarh",
   "display_name": "Jawaharlal Nehru Medical College, Aligarh",
   "state": "Uttar Pradesh",
   "state_is_inferred": false,
   "district": "Aligarh",
-  "kind": "Affiliated College",
+  "kind": "Medical College",
   "management": "Government",
   "ownership": "Public",
   "disciplines": [],
   "year_established": 1961,
-  "website": "https://jnmpgbbk.org/",
+  "website": null,
   "university": "Aligarh Muslim University",
   "entrance_exams": [
    "NEET-UG"
@@ -39181,7 +39195,7 @@
    "not_applicable_reason": null
   },
   "data_sources": {
-   "identity": "NMC 2024-25 / AISHE 2024-25",
+   "identity": "NMC 2024-25",
    "programs": "NMC 2024-25",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2022-23)",
@@ -45345,16 +45359,16 @@
   "ug_gender": null,
   "fees": null,
   "placement": {
-   "median_salary": 780000,
-   "percentage_placed": 93.7,
-   "percentage_with_outcome": 100.0,
-   "students_placed": 133,
-   "higher_studies_selected": 9,
-   "first_year_intake": 150,
+   "median_salary": 620000,
+   "percentage_placed": 92.5,
+   "percentage_with_outcome": 97.1,
+   "students_placed": 4210,
+   "higher_studies_selected": 212,
+   "first_year_intake": 5550,
    "includes_dual_degree": false,
-   "academic_year": "2022-23",
+   "academic_year": "2023-24",
    "ranking_year": 2025,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "source": "NIRF Engineering, UG 4-year",
    "is_branch_specific": false
   },
   "naac": {
@@ -45367,7 +45381,7 @@
    "identity": "AISHE 2024-25",
    "programs": "College admission pages",
    "ranking": "NIRF 2025",
-   "placement": "NIRF 2025 (AY 2022-23)",
+   "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
   },
   "class12_merit": true
@@ -50366,16 +50380,16 @@
   "ug_gender": null,
   "fees": null,
   "placement": {
-   "median_salary": 495000,
-   "percentage_placed": 70.8,
-   "percentage_with_outcome": 73.9,
-   "students_placed": 770,
-   "higher_studies_selected": 33,
-   "first_year_intake": 1054,
+   "median_salary": 640000,
+   "percentage_placed": 93.4,
+   "percentage_with_outcome": 97.0,
+   "students_placed": 185,
+   "higher_studies_selected": 7,
+   "first_year_intake": 240,
    "includes_dual_degree": false,
    "academic_year": "2023-24",
    "ranking_year": 2025,
-   "source": "NIRF Engineering, UG 4-year",
+   "source": "NIRF Law, UG 5-year",
    "is_branch_specific": false
   },
   "naac": {
@@ -50922,16 +50936,16 @@
   "ug_gender": null,
   "fees": null,
   "placement": {
-   "median_salary": 1450000,
-   "percentage_placed": 92.0,
-   "percentage_with_outcome": 100.0,
-   "students_placed": 138,
-   "higher_studies_selected": 12,
-   "first_year_intake": 150,
+   "median_salary": 740000,
+   "percentage_placed": 34.8,
+   "percentage_with_outcome": 37.1,
+   "students_placed": 1236,
+   "higher_studies_selected": 81,
+   "first_year_intake": 3300,
    "includes_dual_degree": false,
-   "academic_year": "2022-23",
+   "academic_year": "2023-24",
    "ranking_year": 2025,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "source": "NIRF Engineering, UG 4-year",
    "is_branch_specific": false
   },
   "naac": {
@@ -50944,7 +50958,7 @@
    "identity": "AISHE 2024-25",
    "programs": "College admission pages",
    "ranking": "NIRF 2025",
-   "placement": "NIRF 2025 (AY 2022-23)",
+   "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
   },
   "exam_sources": {
@@ -53306,16 +53320,16 @@
   "ug_gender": null,
   "fees": null,
   "placement": {
-   "median_salary": 480000,
-   "percentage_placed": 64.9,
-   "percentage_with_outcome": 75.5,
-   "students_placed": 2200,
-   "higher_studies_selected": 359,
-   "first_year_intake": 4620,
+   "median_salary": 470000,
+   "percentage_placed": 88.9,
+   "percentage_with_outcome": 100.0,
+   "students_placed": 80,
+   "higher_studies_selected": 10,
+   "first_year_intake": 120,
    "includes_dual_degree": false,
    "academic_year": "2023-24",
    "ranking_year": 2025,
-   "source": "NIRF Engineering, UG 4-year",
+   "source": "NIRF Law, UG 5-year",
    "is_branch_specific": false
   },
   "naac": {
@@ -54836,16 +54850,16 @@
   "ug_gender": null,
   "fees": null,
   "placement": {
-   "median_salary": 550000,
-   "percentage_placed": 56.2,
-   "percentage_with_outcome": 65.7,
-   "students_placed": 59,
-   "higher_studies_selected": 10,
-   "first_year_intake": 110,
+   "median_salary": 367000,
+   "percentage_placed": 52.0,
+   "percentage_with_outcome": 74.5,
+   "students_placed": 51,
+   "higher_studies_selected": 22,
+   "first_year_intake": 120,
    "includes_dual_degree": false,
    "academic_year": "2023-24",
    "ranking_year": 2025,
-   "source": "NIRF Engineering, UG 4-year",
+   "source": "NIRF Law, UG 5-year",
    "is_branch_specific": false
   },
   "naac": {
@@ -58635,16 +58649,16 @@
   "ug_gender": null,
   "fees": null,
   "placement": {
-   "median_salary": 960000,
-   "percentage_placed": 53.7,
-   "percentage_with_outcome": 81.0,
-   "students_placed": 79,
-   "higher_studies_selected": 40,
-   "first_year_intake": 150,
+   "median_salary": 600000,
+   "percentage_placed": 57.6,
+   "percentage_with_outcome": 73.5,
+   "students_placed": 1405,
+   "higher_studies_selected": 388,
+   "first_year_intake": 2610,
    "includes_dual_degree": false,
-   "academic_year": "2023-24",
+   "academic_year": "2024-25",
    "ranking_year": 2026,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
+   "source": "NIRF Engineering, UG 4-year",
    "is_branch_specific": false
   },
   "naac": {
@@ -58657,7 +58671,7 @@
    "identity": "AISHE 2024-25",
    "programs": "College admission pages",
    "ranking": "NIRF 2025",
-   "placement": "NIRF 2026 (AY 2023-24)",
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": null
   },
   "class12_merit": true
@@ -65715,7 +65729,17 @@
   },
   "exam_sources": {
    "AP LAWCET": "https://svuniversity.edu.in/wp-content/uploads/2025/01/5-Year-BALL.B-Hons-Regulations.pdf"
-  }
+  },
+  "campus_colleges": [
+   {
+    "college_id": "ap-eapcet:SVUC",
+    "name": "SVU College of Engineering, Tirupati"
+   },
+   {
+    "college_id": "ap-eapcet:SVUCSS",
+    "name": "SVU College of Engineering, Tirupati (self-supporting seats)"
+   }
+  ]
  },
  {
   "college_id": "U-0376",
@@ -76234,19 +76258,7 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": {
-   "median_salary": 750000,
-   "percentage_placed": 31.5,
-   "percentage_with_outcome": 62.0,
-   "students_placed": 58,
-   "higher_studies_selected": 56,
-   "first_year_intake": 200,
-   "includes_dual_degree": false,
-   "academic_year": "2019-20",
-   "ranking_year": 2022,
-   "source": "NIRF Medical, MBBS (UG 5-year)",
-   "is_branch_specific": false
-  },
+  "placement": null,
   "naac": {
    "grade": null,
    "cgpa": null,
@@ -76257,7 +76269,7 @@
    "identity": "AISHE 2024-25",
    "programs": null,
    "ranking": "NIRF 2024",
-   "placement": "NIRF 2022 (AY 2019-20)",
+   "placement": null,
    "accreditation": null
   }
  },
@@ -87401,31 +87413,123 @@
   }
  },
  {
-  "college_id": "C-24004",
+  "college_id": "ap-eapcet:AUCE",
   "aishe_code": "C-24004",
-  "name": "AU College of Engineering (A)",
-  "display_name": "AU College of Engineering (A)",
+  "name": "AU College of Engineering, Visakhapatnam",
+  "display_name": "AU College of Engineering, Visakhapatnam",
   "state": "Andhra Pradesh",
   "state_is_inferred": false,
   "district": "Visakhapatnam",
-  "kind": "Constituent / University College",
-  "management": "State Government",
+  "kind": null,
+  "management": "Univ-Govt",
   "ownership": "Public",
   "disciplines": [
-   "Architecture",
    "Engineering"
   ],
   "year_established": 1955,
   "website": "https://www.andhrauniversity.edu.in/college/college-of-engineering/engineering-home.html",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "AP EAPCET"
+  ],
+  "counselling": "AP-EAPCET counselling (APSCHE)",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 11,
+   "degrees": [
+    "B.E. / B.Tech"
+   ],
+   "list": [
+    {
+     "branch": "Computer Science And Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 2937,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Electronics And Communication Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 4933,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Civil Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 10136,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Electrical And Electronics Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 10171,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Mechanical Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 11866,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Chemical Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 12961,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Naval Architecture And Marine Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 16954,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Instrumentation Engineering And Technology",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 17102,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Bio-Technology",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 22725,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Geo-Informatics",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 31143,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Metallurgical Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 32018,
+     "indicative_opening_rank": null,
+     "career_id": null
+    }
+   ],
+   "source": "AP-EAPCET 2025",
+   "rank_note": "Indicative open-category AP EAPCET closing rank."
   },
   "nirf": {
    "category": "Engineering",
@@ -87487,12 +87591,22 @@
    "not_applicable_reason": null
   },
   "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
+   "identity": "AP-EAPCET 2025",
+   "programs": "AP-EAPCET 2025",
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
-  }
+  },
+  "former_slugs": [
+   "a-u-college-of-engg-visakhapatnam",
+   "au-college-of-engineering-a"
+  ],
+  "aka": [
+   "A U COLLEGE OF ENGG. VISAKHAPATNAM"
+  ],
+  "former_ids": [
+   "C-24004"
+  ]
  },
  {
   "college_id": "U-0744",
@@ -88161,7 +88275,19 @@
    "source_url": "https://curaj.ac.in/sites/default/files/B.Tech%202025-26.pdf",
    "is_entry_year": true
   },
-  "placement": null,
+  "placement": {
+   "median_salary": 483000,
+   "percentage_placed": 37.8,
+   "percentage_with_outcome": 40.0,
+   "students_placed": 17,
+   "higher_studies_selected": 1,
+   "first_year_intake": 90,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
   "naac": {
    "grade": "A++",
    "cgpa": 3.54,
@@ -88172,7 +88298,7 @@
    "identity": "AISHE 2024-25",
    "programs": "JoSAA 2025 Round 6",
    "ranking": "NIRF 2025",
-   "placement": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": "NAAC"
   }
  },
@@ -91311,7 +91437,21 @@
    "ranking": "NIRF 2025",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
-  }
+  },
+  "campus_colleges": [
+   {
+    "college_id": "jac-chandigarh:university institute engineering technology panjab universit",
+    "name": "University Institute of Engineering and Technology (UIET), Chandigarh"
+   },
+   {
+    "college_id": "jac-chandigarh:dr s s bhatnagar university institute chemical engineering t",
+    "name": "Dr. S.S. Bhatnagar University Institute of Chemical Engineering and Technology, Chandigarh"
+   },
+   {
+    "college_id": "jac-chandigarh:university institute engineering technology pussg regional c",
+    "name": "UIET, Swami Sarvanand Giri Regional Centre, Hoshiarpur"
+   }
+  ]
  },
  {
   "college_id": "C-43229",
@@ -91893,13 +92033,14 @@
      "branch": "Pharmacy",
      "years": 4,
      "degree": "B.Pharm",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 3710,
+     "indicative_opening_rank": 1166,
+     "rank_label": "Girls' seats",
      "career_id": "pharmacy"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": {
    "category": "Pharmacy",
@@ -96353,8 +96494,8 @@
  {
   "college_id": "U-0811",
   "aishe_code": "U-0811",
-  "name": "Maharaja Ranjit Singh State Technical University",
-  "display_name": "Maharaja Ranjit Singh State Technical University",
+  "name": "MAHARAJA RANJIT SINGH STATE TECHNICAL UNIVERSITY",
+  "display_name": "MAHARAJA RANJIT SINGH STATE TECHNICAL UNIVERSITY",
   "state": "Punjab",
   "state_is_inferred": false,
   "district": "Bathinda",
@@ -96362,6 +96503,7 @@
   "management": null,
   "ownership": "Public",
   "disciplines": [
+   "Engineering",
    "Pharmacy"
   ],
   "year_established": 2015,
@@ -96391,7 +96533,19 @@
   },
   "ug_gender": null,
   "fees": null,
-  "placement": null,
+  "placement": {
+   "median_salary": 450000,
+   "percentage_placed": 63.6,
+   "percentage_with_outcome": 68.9,
+   "students_placed": 178,
+   "higher_studies_selected": 15,
+   "first_year_intake": 480,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
   "naac": {
    "grade": null,
    "cgpa": null,
@@ -96402,7 +96556,7 @@
    "identity": "AISHE 2024-25",
    "programs": null,
    "ranking": "NIRF 2023",
-   "placement": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": null
   }
  },
@@ -97033,15 +97187,15 @@
   }
  },
  {
-  "college_id": "U-0733",
+  "college_id": "kcet:pes university 100 feet ring road banashankari 3rd stage hos",
   "aishe_code": "U-0733",
   "name": "PES University",
   "display_name": "PES University",
   "state": "Karnataka",
   "state_is_inferred": false,
   "district": "Bengaluru Urban",
-  "kind": "State Private University",
-  "management": null,
+  "kind": null,
+  "management": "Private",
   "ownership": "Private",
   "disciplines": [
    "Engineering"
@@ -97049,14 +97203,67 @@
   "year_established": 1988,
   "website": "www.pes.edu",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "KCET"
+  ],
+  "counselling": "KEA (KCET)",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 6,
+   "degrees": [
+    "B.E. / B.Tech"
+   ],
+   "list": [
+    {
+     "branch": "B TECH IN COMPUTER SCIENCE AND ENGINEERING",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 1654,
+     "indicative_opening_rank": null,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "B TECH IN COMPUTER SCIENCE & ENGINEERING(ARTIFICAL INTELLIGENCE & MACHINE LEARNING)",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 2694,
+     "indicative_opening_rank": null,
+     "career_id": "artificial-intelligence-and-data-science"
+    },
+    {
+     "branch": "B TECH IN ELECTRONICS & COMMUNICATION ENGINEERING",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 3765,
+     "indicative_opening_rank": null,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "B TECH IN ELECTRICAL & ELECTRONICS ENGINEERING",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 8400,
+     "indicative_opening_rank": null,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "B TECH IN BIO-TECHNOLOGY",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 13360,
+     "indicative_opening_rank": null,
+     "career_id": "biotechnology"
+    },
+    {
+     "branch": "B TECH IN MECHANICAL ENGINEERING",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 15958,
+     "indicative_opening_rank": null,
+     "career_id": "mechanical-mechatronics-engineering"
+    }
+   ],
+   "source": "KEA 2025 Round 3",
+   "rank_note": "Indicative open-category KCET closing rank."
   },
   "nirf": {
    "category": "Engineering",
@@ -97107,18 +97314,28 @@
    "is_branch_specific": false
   },
   "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
+   "grade": "A+",
+   "cgpa": 3.34,
+   "cycle": 1,
    "not_applicable_reason": null
   },
   "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
+   "identity": "KEA 2025 Round 3",
+   "programs": "KEA 2025 Round 3",
    "ranking": "NIRF 2022",
    "placement": "NIRF 2025 (AY 2023-24)",
-   "accreditation": null
-  }
+   "accreditation": "NAAC"
+  },
+  "former_slugs": [
+   "pes-university-100-feet-ring-road-banashankari-3rd-stage-hosakerehalli-near-dsert-bangalore-karnataka-pin-code-560085",
+   "pes-university"
+  ],
+  "aka": [
+   "PES University 100 Feet Ring Road, Banashankari, 3rd Stage, Hosakerehalli, Near DSERT,, Bangalore KARNATAKA, pin code -560085"
+  ],
+  "former_ids": [
+   "U-0733"
+  ]
  },
  {
   "college_id": "C-41189",
@@ -99785,8 +100002,8 @@
  {
   "college_id": "U-0382",
   "aishe_code": "U-0382",
-  "name": "Punjab Technical University",
-  "display_name": "Punjab Technical University",
+  "name": "I.K. Gujral Punjab Technical University",
+  "display_name": "I.K. Gujral Punjab Technical University",
   "state": "Punjab",
   "state_is_inferred": false,
   "district": "Kapurthala",
@@ -99834,15 +100051,15 @@
   "ug_gender": null,
   "fees": null,
   "placement": {
-   "median_salary": 369000,
-   "percentage_placed": 46.3,
-   "percentage_with_outcome": 46.3,
-   "students_placed": 44,
-   "higher_studies_selected": 0,
-   "first_year_intake": 225,
+   "median_salary": 500000,
+   "percentage_placed": 72.0,
+   "percentage_with_outcome": 76.2,
+   "students_placed": 121,
+   "higher_studies_selected": 7,
+   "first_year_intake": 345,
    "includes_dual_degree": false,
-   "academic_year": "2019-20",
-   "ranking_year": 2021,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
    "source": "NIRF Engineering, UG 4-year",
    "is_branch_specific": false
   },
@@ -99856,7 +100073,7 @@
    "identity": "AISHE 2024-25",
    "programs": null,
    "ranking": "NIRF 2021",
-   "placement": "NIRF 2021 (AY 2019-20)",
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": null
   }
  },
@@ -101245,7 +101462,25 @@
    "ranking": "NIRF 2022",
    "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
-  }
+  },
+  "campus_colleges": [
+   {
+    "college_id": "ap-eapcet:JNTK",
+    "name": "JNTUK College of Engineering, Kakinada"
+   },
+   {
+    "college_id": "ap-eapcet:JNTKSF",
+    "name": "JNTUK College of Engineering, Kakinada (self-finance seats)"
+   },
+   {
+    "college_id": "ap-eapcet:JNTKSS",
+    "name": "JNTUK College of Engineering, Kakinada (self-supporting seats)"
+   },
+   {
+    "college_id": "ap-eapcet:JNTN",
+    "name": "JNTUK College of Engineering, Narasaraopet"
+   }
+  ]
  },
  {
   "college_id": "tnea:4960",
@@ -102847,7 +103082,13 @@
    "ranking": "NIRF 2022",
    "placement": "NIRF 2023 (AY 2021-22)",
    "accreditation": null
-  }
+  },
+  "campus_colleges": [
+   {
+    "college_id": "gujcet:faculty technology engineering vadodara",
+    "name": "Faculty of Technology & Engineering, Vadodara"
+   }
+  ]
  },
  {
   "college_id": "tnea:5910",
@@ -107280,15 +107521,15 @@
   }
  },
  {
-  "college_id": "C-16576",
+  "college_id": "tnea:1399",
   "aishe_code": "C-16576",
-  "name": "Chennai Institute of Technology",
-  "display_name": "Chennai Institute of Technology",
+  "name": "Chennai Institute of Technology, Kundrathur, Chennai",
+  "display_name": "Chennai Institute of Technology, Kundrathur, Chennai",
   "state": "Tamil Nadu",
   "state_is_inferred": false,
-  "district": "Kancheepuram",
-  "kind": "Affiliated College",
-  "management": "Private Un-Aided",
+  "district": "Chennai",
+  "kind": null,
+  "management": "Private/SF",
   "ownership": "Private",
   "disciplines": [
    "Engineering"
@@ -107296,14 +107537,131 @@
   "year_established": 2010,
   "website": "www.citchennai.edu.in",
   "university": null,
-  "entrance_exams": [],
-  "counselling": null,
+  "entrance_exams": [
+   "TNEA"
+  ],
+  "counselling": "TNEA (Anna University)",
   "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
+   "count": 14,
+   "degrees": [
+    "B.E. / B.Tech"
+   ],
+   "list": [
+    {
+     "branch": "COMPUTER SCIENCE AND ENGINEERING",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 3452,
+     "indicative_opening_rank": null,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 4647,
+     "indicative_opening_rank": null,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "COMPUTER SCIENCE AND ENGINEERING (AI AND MACHINE LEARNING)",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 5754,
+     "indicative_opening_rank": null,
+     "career_id": "artificial-intelligence-and-data-science"
+    },
+    {
+     "branch": "Artificial Intelligence and Data Science",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 6119,
+     "indicative_opening_rank": null,
+     "career_id": "artificial-intelligence-and-data-science"
+    },
+    {
+     "branch": "INFORMATION TECHNOLOGY",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 6158,
+     "indicative_opening_rank": null,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Computer Science and Engineering (Cyber Security)",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 6318,
+     "indicative_opening_rank": null,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "COMPUTER SCIENCE AND BUSSINESS SYSTEM",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 6784,
+     "indicative_opening_rank": null,
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "ELECTRICAL AND ELECTRONICS ENGINEERING",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 7702,
+     "indicative_opening_rank": null,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "Electronics and Communication (Advanced Communication Technology)",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 7851,
+     "indicative_opening_rank": null,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "Electronics Engineering (VLSI Design and Technology)",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 8124,
+     "indicative_opening_rank": null,
+     "career_id": "electrical-electronics-communications-engineering"
+    },
+    {
+     "branch": "Mechatronics Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 10235,
+     "indicative_opening_rank": null,
+     "career_id": "mechanical-mechatronics-engineering"
+    },
+    {
+     "branch": "BIO MEDICAL ENGINEERING",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 12400,
+     "indicative_opening_rank": null,
+     "career_id": "biomedical-engineering"
+    },
+    {
+     "branch": "MECHANICAL ENGINEERING",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 14077,
+     "indicative_opening_rank": null,
+     "career_id": "mechanical-mechatronics-engineering"
+    },
+    {
+     "branch": "CIVIL ENGINEERING",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 17330,
+     "indicative_opening_rank": null,
+     "career_id": "civil-engineering"
+    }
+   ],
+   "source": "TNEA 2025",
+   "rank_note": "Indicative open-category TNEA closing rank."
   },
   "nirf": {
    "category": "Engineering",
@@ -107334,18 +107692,28 @@
    "is_branch_specific": false
   },
   "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
+   "grade": "A+",
+   "cgpa": 3.47,
+   "cycle": 1,
    "not_applicable_reason": null
   },
   "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
+   "identity": "TNEA 2025",
+   "programs": "TNEA 2025",
    "ranking": "NIRF 2022",
    "placement": "NIRF 2025 (AY 2023-24)",
-   "accreditation": null
-  }
+   "accreditation": "NAAC"
+  },
+  "former_slugs": [
+   "chennai-institute-of-technology-autonomous-puduper-village-nandambakkam-post-kundrathur-chennai-600069",
+   "chennai-institute-of-technology"
+  ],
+  "aka": [
+   "Chennai Institute of Technology (Autonomous) Puduper Village Nandambakkam Post Kundrathur Chennai 600069"
+  ],
+  "former_ids": [
+   "C-16576"
+  ]
  },
  {
   "college_id": "tnea:2719",
@@ -108448,22 +108816,22 @@
    }
   },
   "ug_gender": {
-   "female_pct": 28.5,
-   "female": 879,
-   "male": 2208,
-   "edition_year": 2021
+   "female_pct": 25.7,
+   "female": 907,
+   "male": 2625,
+   "edition_year": 2025
   },
   "fees": null,
   "placement": {
-   "median_salary": 520000,
-   "percentage_placed": 59.9,
-   "percentage_with_outcome": 89.5,
-   "students_placed": 418,
-   "higher_studies_selected": 207,
-   "first_year_intake": 690,
+   "median_salary": 700000,
+   "percentage_placed": 59.7,
+   "percentage_with_outcome": 73.6,
+   "students_placed": 420,
+   "higher_studies_selected": 98,
+   "first_year_intake": 720,
    "includes_dual_degree": false,
-   "academic_year": "2019-20",
-   "ranking_year": 2021,
+   "academic_year": "2023-24",
+   "ranking_year": 2025,
    "source": "NIRF Engineering, UG 4-year",
    "is_branch_specific": false
   },
@@ -108477,7 +108845,7 @@
    "identity": "AISHE 2024-25",
    "programs": "JoSAA 2025 Round 6",
    "ranking": "NIRF 2021",
-   "placement": "NIRF 2021 (AY 2019-20)",
+   "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": "NAAC"
   }
  },
@@ -108751,7 +109119,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 5479,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -108759,7 +109128,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 5908,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Cse (Artificial Intelligence & Data Science)",
@@ -108767,7 +109137,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 6921,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering (Cyber Security)",
@@ -108775,7 +109146,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 8152,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Information Technology",
@@ -108783,7 +109155,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 11500,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -108791,7 +109164,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 12147,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electrical And Electronics Engineering",
@@ -108799,7 +109173,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 20962,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Mechanical Engineering",
@@ -108807,7 +109182,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 33395,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Civil Engineering",
@@ -108815,7 +109191,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 51609,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -116894,9 +117271,9 @@
  },
  {
   "college_id": "kcet:a j institute engineering technology kottar chowki boloor vi",
-  "aishe_code": null,
-  "name": "A J Institute Of Engineering And Technology.Kottar chowki Boloor Village Mangalore KOTTARA CHOWKI BOLOOR VILLAGE,DAKSHINA KANNADA",
-  "display_name": "A J Institute Of Engineering And Technology.Kottar chowki Boloor Village Mangalore KOTTARA CHOWKI BOLOOR VILLAGE,DAKSHINA KANNADA",
+  "aishe_code": "C-56446",
+  "name": "A J Institute of Engineering and Technology, Mangaluru",
+  "display_name": "A J Institute of Engineering and Technology, Mangaluru",
   "state": "Karnataka",
   "state_is_inferred": false,
   "district": "Dakshina Kannada",
@@ -116906,8 +117283,8 @@
   "disciplines": [
    "Engineering"
   ],
-  "year_established": null,
-  "website": null,
+  "year_established": 2016,
+  "website": "www.ajiet.edu.in",
   "university": null,
   "entrance_exams": [
    "KCET"
@@ -116998,50 +117375,6 @@
   "nirf": null,
   "ug_gender": null,
   "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "KEA 2025 Round 3",
-   "programs": "KEA 2025 Round 3",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
-  "college_id": "C-56446",
-  "aishe_code": "C-56446",
-  "name": "A J Institute of Engineering and Technology Mangaluru",
-  "display_name": "A J Institute of Engineering and Technology Mangaluru",
-  "state": "Karnataka",
-  "state_is_inferred": false,
-  "district": "Dakshina Kannada",
-  "kind": "Affiliated College",
-  "management": "Private Un-Aided",
-  "ownership": "Private",
-  "disciplines": [
-   "Engineering"
-  ],
-  "year_established": 2016,
-  "website": "www.ajiet.edu.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
   "placement": {
    "median_salary": 466000,
    "percentage_placed": 62.4,
@@ -117056,18 +117389,28 @@
    "is_branch_specific": false
   },
   "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
+   "grade": "B++",
+   "cgpa": 2.93,
+   "cycle": 1,
    "not_applicable_reason": null
   },
   "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
+   "identity": "KEA 2025 Round 3",
+   "programs": "KEA 2025 Round 3",
    "ranking": null,
    "placement": "NIRF 2026 (AY 2024-25)",
-   "accreditation": null
-  }
+   "accreditation": "NAAC"
+  },
+  "former_slugs": [
+   "a-j-institute-of-engineering-and-technology-kottar-chowki-boloor-village-mangalore-kottara-chowki-boloor-village-dakshina-kannada",
+   "a-j-institute-of-engineering-and-technology-mangaluru"
+  ],
+  "aka": [
+   "A J Institute Of Engineering And Technology.Kottar chowki Boloor Village Mangalore KOTTARA CHOWKI BOLOOR VILLAGE,DAKSHINA KANNADA"
+  ],
+  "former_ids": [
+   "C-56446"
+  ]
  },
  {
   "college_id": "nmc:a-j-institute-of-medical-sciences-research-centre-mangalore",
@@ -117159,7 +117502,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 18662,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -117167,7 +117511,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 19226,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Information Technology",
@@ -117175,7 +117520,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 36364,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electrical And Electronics Engineering",
@@ -117183,7 +117529,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 38604,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Mechanical Engineering",
@@ -117191,7 +117538,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 68018,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Civil Engineering",
@@ -117199,7 +117547,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 109701,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -117271,145 +117620,6 @@
      "years": 4,
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 71167,
-     "indicative_opening_rank": null,
-     "career_id": null
-    }
-   ],
-   "source": "AP-EAPCET 2025",
-   "rank_note": "Indicative open-category AP EAPCET closing rank."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AP-EAPCET 2025",
-   "programs": "AP-EAPCET 2025",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
-  "college_id": "ap-eapcet:AUCE",
-  "aishe_code": null,
-  "name": "A U COLLEGE OF ENGG. VISAKHAPATNAM",
-  "display_name": "A U COLLEGE OF ENGG. VISAKHAPATNAM",
-  "state": "Andhra Pradesh",
-  "state_is_inferred": false,
-  "district": null,
-  "kind": null,
-  "management": "Univ-Govt",
-  "ownership": "Public",
-  "disciplines": [
-   "Architecture",
-   "Engineering"
-  ],
-  "year_established": null,
-  "website": null,
-  "university": null,
-  "entrance_exams": [
-   "AP EAPCET"
-  ],
-  "counselling": "AP-EAPCET counselling (APSCHE)",
-  "programs": {
-   "count": 11,
-   "degrees": [
-    "B.Arch",
-    "B.E. / B.Tech"
-   ],
-   "list": [
-    {
-     "branch": "Computer Science And Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 2937,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Electronics And Communication Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 4933,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Civil Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 10136,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Electrical And Electronics Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 10171,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Mechanical Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 11866,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Chemical Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 12961,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Naval Architecture And Marine Engineering",
-     "years": 5,
-     "degree": "B.Arch",
-     "indicative_closing_rank": 16954,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Instrumentation Engineering And Technology",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 17102,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Bio-Technology",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 22725,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Geo-Informatics",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 31143,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Metallurgical Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 32018,
      "indicative_opening_rank": null,
      "career_id": null
     }
@@ -119686,7 +119896,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 75872,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -123773,7 +123984,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 97954,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -123781,7 +123993,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 102552,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "CIVIL ENGINEERING",
@@ -123789,7 +124002,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 106676,
      "indicative_opening_rank": null,
-     "career_id": "civil-engineering"
+     "career_id": "civil-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING)",
@@ -123797,7 +124011,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 114742,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (DATA SCIENCE)",
@@ -123805,7 +124020,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 124465,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRICAL AND ELECTRONICS ENGINEERING",
@@ -123813,7 +124029,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 134991,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -125417,7 +125634,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 70304,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -125425,7 +125643,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 78481,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -125433,7 +125652,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 107229,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electrical And Electronics Engineering",
@@ -125441,7 +125661,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 129449,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Civil Engineering",
@@ -125449,7 +125670,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 152674,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -125506,7 +125728,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 78538,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -125514,7 +125737,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 89029,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Civil Engineering",
@@ -125522,7 +125746,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 103395,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -151440,62 +151665,6 @@
   }
  },
  {
-  "college_id": "C-1310",
-  "aishe_code": "C-1310",
-  "name": "B.L.D.E.A's V.P. Dr. P.G. Halakatti College of Engg. & Tech., Vijayapura",
-  "display_name": "B.L.D.E.A's V.P. Dr. P.G. Halakatti College of Engg. & Tech., Vijayapura",
-  "state": "Karnataka",
-  "state_is_inferred": false,
-  "district": "Vijayapura",
-  "kind": "Affiliated College",
-  "management": "Private Un-Aided",
-  "ownership": "Private",
-  "disciplines": [
-   "Engineering"
-  ],
-  "year_established": 1980,
-  "website": "www.bldeacet.ac.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": {
-   "median_salary": 450000,
-   "percentage_placed": 63.4,
-   "percentage_with_outcome": 66.8,
-   "students_placed": 370,
-   "higher_studies_selected": 20,
-   "first_year_intake": 750,
-   "includes_dual_degree": false,
-   "academic_year": "2021-22",
-   "ranking_year": 2023,
-   "source": "NIRF Engineering, UG 4-year",
-   "is_branch_specific": false
-  },
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": null,
-   "placement": "NIRF 2023 (AY 2021-22)",
-   "accreditation": null
-  }
- },
- {
   "college_id": "acpmec:b m patel school nursing",
   "aishe_code": "S-13979",
   "name": "B.M. Patel School of Nursing",
@@ -152896,7 +153065,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 68076,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Artificial Intelligence And Machine Learning",
@@ -152904,7 +153074,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 87583,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -152912,7 +153083,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 102464,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -154701,7 +154873,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 13066,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING",
@@ -154709,7 +154882,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 14607,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "INFORMATION TECHNOLOGY",
@@ -154717,7 +154891,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 21619,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -154725,7 +154900,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 28291,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRICAL AND ELECTRONICS ENGINEERING",
@@ -154733,7 +154909,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 43967,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -155018,9 +155195,9 @@
  },
  {
   "college_id": "kcet:bldeas vp dr p g hallakatti college engineering technology b",
-  "aishe_code": null,
-  "name": "BLDEA's VP. Dr.P.G. Hallakatti College of Engineering & Technology, Bijapur ASHRAM ROAD,BIJAPUR - 586103",
-  "display_name": "BLDEA's VP. Dr.P.G. Hallakatti College of Engineering & Technology, Bijapur ASHRAM ROAD,BIJAPUR - 586103",
+  "aishe_code": "C-1310",
+  "name": "BLDEA's V.P. Dr. P.G. Halakatti College of Engineering and Technology, Vijayapura",
+  "display_name": "BLDEA's V.P. Dr. P.G. Halakatti College of Engineering and Technology, Vijayapura",
   "state": "Karnataka",
   "state_is_inferred": false,
   "district": "Vijayapura",
@@ -155030,8 +155207,8 @@
   "disciplines": [
    "Engineering"
   ],
-  "year_established": null,
-  "website": null,
+  "year_established": 1980,
+  "website": "www.bldeacet.ac.in",
   "university": null,
   "entrance_exams": [
    "KCET"
@@ -155114,20 +155291,42 @@
   "nirf": null,
   "ug_gender": null,
   "fees": null,
-  "placement": null,
+  "placement": {
+   "median_salary": 450000,
+   "percentage_placed": 63.4,
+   "percentage_with_outcome": 66.8,
+   "students_placed": 370,
+   "higher_studies_selected": 20,
+   "first_year_intake": 750,
+   "includes_dual_degree": false,
+   "academic_year": "2021-22",
+   "ranking_year": 2023,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
   "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
+   "grade": "A+",
+   "cgpa": 3.28,
+   "cycle": 2,
    "not_applicable_reason": null
   },
   "data_sources": {
    "identity": "KEA 2025 Round 3",
    "programs": "KEA 2025 Round 3",
    "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
+   "placement": "NIRF 2023 (AY 2021-22)",
+   "accreditation": "NAAC"
+  },
+  "former_slugs": [
+   "bldeas-vp-dr-p-g-hallakatti-college-of-engineering-technology-bijapur-ashram-road-bijapur-586103",
+   "b-l-d-e-as-v-p-dr-p-g-halakatti-college-of-engg-tech-vijayapura"
+  ],
+  "aka": [
+   "BLDEA's VP. Dr.P.G. Hallakatti College of Engineering & Technology, Bijapur ASHRAM ROAD,BIJAPUR - 586103"
+  ],
+  "former_ids": [
+   "C-1310"
+  ]
  },
  {
   "college_id": "kcet:bldeas college pharmacy bagalkote",
@@ -156273,7 +156472,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 9064,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING)",
@@ -156281,7 +156481,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 9096,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -156289,7 +156490,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 12806,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRICAL AND ELECTRONICS ENGINEERING",
@@ -156297,7 +156499,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 26033,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -163131,40 +163334,44 @@
    ],
    "list": [
     {
-     "branch": "Artificial Intelligence and Machine Learning",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
-    },
-    {
      "branch": "Computer Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 21401,
+     "indicative_opening_rank": 17126,
+     "rank_label": "Girls' seats",
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Artificial Intelligence and Machine Learning",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 23674,
+     "indicative_opening_rank": 20903,
+     "rank_label": "Girls' seats",
+     "career_id": "artificial-intelligence-and-data-science"
+    },
+    {
+     "branch": "Information Technology",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 23938,
+     "indicative_opening_rank": 23007,
+     "rank_label": "Girls' seats",
      "career_id": "computer-science-information-technology"
     },
     {
      "branch": "Electronics and Telecommunication Engg",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 30422,
+     "indicative_opening_rank": 28898,
+     "rank_label": "Girls' seats",
      "career_id": "electrical-electronics-communications-engineering"
-    },
-    {
-     "branch": "Information Technology",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -169515,7 +169722,8 @@
      "degree": "B.Pharm",
      "indicative_closing_rank": 177992,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -169629,7 +169837,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 135096,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Artificial Intelligence And Data Science",
@@ -169637,7 +169846,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 152650,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -173828,7 +174038,19 @@
    "source_url": "https://www.cuh.ac.in/pdf/Fee%20Structure.pdf",
    "is_entry_year": true
   },
-  "placement": null,
+  "placement": {
+   "median_salary": 342280,
+   "percentage_placed": 36.0,
+   "percentage_with_outcome": 55.9,
+   "students_placed": 76,
+   "higher_studies_selected": 42,
+   "first_year_intake": 235,
+   "includes_dual_degree": false,
+   "academic_year": "2023-24",
+   "ranking_year": 2025,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
   "naac": {
    "grade": "A",
    "cgpa": 3.08,
@@ -173839,7 +174061,7 @@
    "identity": "AISHE 2024-25",
    "programs": "JoSAA 2025 Round 6",
    "ranking": null,
-   "placement": null,
+   "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": "NAAC"
   }
  },
@@ -174266,6 +174488,118 @@
    "programs": "UPTAC 2026",
    "ranking": null,
    "placement": null,
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "C-27600",
+  "aishe_code": "C-27600",
+  "name": "Ch. Devi Lal State Institute of Engineering",
+  "display_name": "Ch. Devi Lal State Institute of Engineering",
+  "state": "Haryana",
+  "state_is_inferred": false,
+  "district": "Sirsa",
+  "kind": "Affiliated College",
+  "management": "State Government",
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 2003,
+  "website": "https://cdlsiet.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 271000,
+   "percentage_placed": 36.5,
+   "percentage_with_outcome": 41.6,
+   "students_placed": 50,
+   "higher_studies_selected": 7,
+   "first_year_intake": 270,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "C-58700",
+  "aishe_code": "C-58700",
+  "name": "Ch. Ranbir Singh State Institute of Engineering and Technology",
+  "display_name": "Ch. Ranbir Singh State Institute of Engineering and Technology",
+  "state": "Haryana",
+  "state_is_inferred": false,
+  "district": "Jhajjar",
+  "kind": "Affiliated College",
+  "management": "State Government",
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 2017,
+  "website": "www.crssietjhajjar.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 216000,
+   "percentage_placed": 56.1,
+   "percentage_with_outcome": 80.4,
+   "students_placed": 60,
+   "higher_studies_selected": 26,
+   "first_year_intake": 300,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": null
   }
  },
@@ -175575,167 +175909,6 @@
   "data_sources": {
    "identity": "NMC 2024-25 / AISHE 2024-25",
    "programs": "NMC 2024-25",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
-  "college_id": "tnea:1399",
-  "aishe_code": null,
-  "name": "Chennai Institute of Technology (Autonomous) Puduper Village Nandambakkam Post Kundrathur Chennai 600069",
-  "display_name": "Chennai Institute of Technology (Autonomous) Puduper Village Nandambakkam Post Kundrathur Chennai 600069",
-  "state": "Tamil Nadu",
-  "state_is_inferred": false,
-  "district": "Chennai",
-  "kind": null,
-  "management": "Private/SF",
-  "ownership": "Private",
-  "disciplines": [
-   "Engineering"
-  ],
-  "year_established": null,
-  "website": null,
-  "university": null,
-  "entrance_exams": [
-   "TNEA"
-  ],
-  "counselling": "TNEA (Anna University)",
-  "programs": {
-   "count": 14,
-   "degrees": [
-    "B.E. / B.Tech"
-   ],
-   "list": [
-    {
-     "branch": "COMPUTER SCIENCE AND ENGINEERING",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 3452,
-     "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
-    },
-    {
-     "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 4647,
-     "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
-    },
-    {
-     "branch": "COMPUTER SCIENCE AND ENGINEERING (AI AND MACHINE LEARNING)",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 5754,
-     "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
-    },
-    {
-     "branch": "Artificial Intelligence and Data Science",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 6119,
-     "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
-    },
-    {
-     "branch": "INFORMATION TECHNOLOGY",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 6158,
-     "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
-    },
-    {
-     "branch": "Computer Science and Engineering (Cyber Security)",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 6318,
-     "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
-    },
-    {
-     "branch": "COMPUTER SCIENCE AND BUSSINESS SYSTEM",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 6784,
-     "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
-    },
-    {
-     "branch": "ELECTRICAL AND ELECTRONICS ENGINEERING",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 7702,
-     "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
-    },
-    {
-     "branch": "Electronics and Communication (Advanced Communication Technology)",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 7851,
-     "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
-    },
-    {
-     "branch": "Electronics Engineering (VLSI Design and Technology)",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 8124,
-     "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
-    },
-    {
-     "branch": "Mechatronics Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 10235,
-     "indicative_opening_rank": null,
-     "career_id": "mechanical-mechatronics-engineering"
-    },
-    {
-     "branch": "BIO MEDICAL ENGINEERING",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 12400,
-     "indicative_opening_rank": null,
-     "career_id": "biomedical-engineering"
-    },
-    {
-     "branch": "MECHANICAL ENGINEERING",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 14077,
-     "indicative_opening_rank": null,
-     "career_id": "mechanical-mechatronics-engineering"
-    },
-    {
-     "branch": "CIVIL ENGINEERING",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 17330,
-     "indicative_opening_rank": null,
-     "career_id": "civil-engineering"
-    }
-   ],
-   "source": "TNEA 2025",
-   "rank_note": "Indicative open-category TNEA closing rank."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "TNEA 2025",
-   "programs": "TNEA 2025",
    "ranking": null,
    "placement": null,
    "accreditation": null
@@ -177346,6 +177519,50 @@
   "data_sources": {
    "identity": "NMC 2024-25 / AISHE 2024-25",
    "programs": "NMC 2024-25",
+   "ranking": null,
+   "placement": null,
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "C-29457",
+  "aishe_code": "C-29457",
+  "name": "College of Agricultural Engineering & Technology",
+  "display_name": "College of Agricultural Engineering & Technology",
+  "state": "Haryana",
+  "state_is_inferred": false,
+  "district": "Hisar",
+  "kind": "Constituent / University College",
+  "management": "University",
+  "ownership": null,
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 1992,
+  "website": "www.hau.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
    "ranking": null,
    "placement": null,
    "accreditation": null
@@ -180571,6 +180788,50 @@
   }
  },
  {
+  "college_id": "C-16673",
+  "aishe_code": "C-16673",
+  "name": "College of Technology, Udham Singh Nagar",
+  "display_name": "College of Technology, Udham Singh Nagar",
+  "state": "Uttarakhand",
+  "state_is_inferred": false,
+  "district": "Udham Singh Nagar",
+  "kind": "Constituent / University College",
+  "management": "University",
+  "ownership": null,
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 1962,
+  "website": "www.gbpuat.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": null,
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "wbjee:cooch behar government engineering college cooch behar",
   "aishe_code": "C-55633",
   "name": "Cooch Behar Government Engineering College, Cooch Behar",
@@ -180912,29 +181173,32 @@
      "branch": "Computer Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 41890,
+     "indicative_opening_rank": 22667,
+     "rank_label": "Girls' seats",
      "career_id": "computer-science-information-technology"
     },
     {
      "branch": "Electronics and Telecommunication Engg",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 64070,
+     "indicative_opening_rank": 43210,
+     "rank_label": "Girls' seats",
      "career_id": "electrical-electronics-communications-engineering"
     },
     {
      "branch": "Mechanical Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 95380,
+     "indicative_opening_rank": 46561,
+     "rank_label": "Girls' seats",
      "career_id": "mechanical-mechatronics-engineering"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -188435,6 +188699,62 @@
    "programs": "NMC 2024-25",
    "ranking": null,
    "placement": null,
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "U-0161",
+  "aishe_code": "U-0161",
+  "name": "Deenbandhu Chhotu Ram University of Science & Technology",
+  "display_name": "Deenbandhu Chhotu Ram University of Science & Technology",
+  "state": "Haryana",
+  "state_is_inferred": false,
+  "district": "Sonipat",
+  "kind": "State Public University",
+  "management": null,
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 1987,
+  "website": "www.dcrustm.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 400000,
+   "percentage_placed": 61.4,
+   "percentage_with_outcome": 66.5,
+   "students_placed": 275,
+   "higher_studies_selected": 23,
+   "first_year_intake": 627,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": null
   }
  },
@@ -204865,6 +205185,62 @@
   }
  },
  {
+  "college_id": "C-25171",
+  "aishe_code": "C-25171",
+  "name": "Engineering College Bikaner",
+  "display_name": "Engineering College Bikaner",
+  "state": "Rajasthan",
+  "state_is_inferred": false,
+  "district": "Bikaner",
+  "kind": "Affiliated College",
+  "management": "University",
+  "ownership": null,
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 1999,
+  "website": "www.ecb.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 400000,
+   "percentage_placed": 36.7,
+   "percentage_with_outcome": 70.3,
+   "students_placed": 110,
+   "higher_studies_selected": 101,
+   "first_year_intake": 690,
+   "includes_dual_degree": false,
+   "academic_year": "2022-23",
+   "ranking_year": 2024,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2024 (AY 2022-23)",
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "gujcet:engineering college tuwa godhara",
   "aishe_code": null,
   "name": "Engineering College, Tuwa, Godhara",
@@ -209817,7 +210193,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 5534,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING)",
@@ -209825,7 +210202,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 5873,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (DATA SCIENCE)",
@@ -209833,7 +210211,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 6488,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "INFORMATION TECHNOLOGY",
@@ -209841,7 +210220,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 8320,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -209849,7 +210229,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 10478,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND TELEMATICS",
@@ -209857,7 +210238,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 18361,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRICAL AND ELECTRONICS ENGINEERING",
@@ -209865,7 +210247,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 19320,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -212298,7 +212681,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 20408,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering (Cyber Security)",
@@ -212306,7 +212690,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 20546,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Cse (Artificial Intelligence And Machine Learning)",
@@ -212314,7 +212699,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 25218,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -212322,7 +212708,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 27223,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electrical And Electronics Engineering",
@@ -212330,7 +212717,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 50815,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -212880,6 +213268,50 @@
    "programs": null,
    "ranking": null,
    "placement": "NIRF 2025 (AY 2022-23)",
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "C-27619",
+  "aishe_code": "C-27619",
+  "name": "GIANI ZAIL SINGH CAMPUS COLLEGE OF ENGINEERING & TECHNOLOGY BATHINDA",
+  "display_name": "GIANI ZAIL SINGH CAMPUS COLLEGE OF ENGINEERING & TECHNOLOGY BATHINDA",
+  "state": "Punjab",
+  "state_is_inferred": false,
+  "district": "Bathinda",
+  "kind": "Constituent / University College",
+  "management": "State Government",
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": null,
+  "website": null,
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": null,
    "accreditation": null
   }
  },
@@ -215321,7 +215753,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 76814,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -215329,7 +215762,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 115959,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -215337,7 +215771,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 132798,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -227362,6 +227797,118 @@
   }
  },
  {
+  "college_id": "C-16635",
+  "aishe_code": "C-16635",
+  "name": "Government Engineering College Bilaspur",
+  "display_name": "Government Engineering College Bilaspur",
+  "state": "Chhattisgarh",
+  "state_is_inferred": false,
+  "district": "Bilaspur",
+  "kind": "Affiliated College",
+  "management": "State Government",
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 1964,
+  "website": "www.gecbsp.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 419000,
+   "percentage_placed": 25.5,
+   "percentage_with_outcome": 29.1,
+   "students_placed": 56,
+   "higher_studies_selected": 8,
+   "first_year_intake": 260,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "C-16641",
+  "aishe_code": "C-16641",
+  "name": "Government Engineering College Raipur",
+  "display_name": "Government Engineering College Raipur",
+  "state": "Chhattisgarh",
+  "state_is_inferred": false,
+  "district": "Raipur",
+  "kind": "Affiliated College",
+  "management": "State Government",
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 2006,
+  "website": "www.gecraipur.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 340000,
+   "percentage_placed": 28.0,
+   "percentage_with_outcome": 34.4,
+   "students_placed": 61,
+   "higher_studies_selected": 14,
+   "first_year_intake": 280,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "gujcet:government engineering college bharuch",
   "aishe_code": "C-271",
   "name": "Government Engineering College, Bharuch",
@@ -228293,6 +228840,62 @@
    "programs": "KEAM 2026",
    "ranking": null,
    "placement": null,
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "C-16645",
+  "aishe_code": "C-16645",
+  "name": "Government Engineering College, Jagdalpur",
+  "display_name": "Government Engineering College, Jagdalpur",
+  "state": "Chhattisgarh",
+  "state_is_inferred": false,
+  "district": "Bastar",
+  "kind": "Affiliated College",
+  "management": "State Government",
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 1983,
+  "website": "www.gecjdp.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 240000,
+   "percentage_placed": 1.2,
+   "percentage_with_outcome": 3.7,
+   "students_placed": 3,
+   "higher_studies_selected": 6,
+   "first_year_intake": 270,
+   "includes_dual_degree": false,
+   "academic_year": "2023-24",
+   "ranking_year": 2025,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
   }
  },
@@ -239722,6 +240325,62 @@
   }
  },
  {
+  "college_id": "C-21323",
+  "aishe_code": "C-21323",
+  "name": "Govind Ballabh Pant Institute of Engineering & Technology",
+  "display_name": "Govind Ballabh Pant Institute of Engineering & Technology",
+  "state": "Uttarakhand",
+  "state_is_inferred": false,
+  "district": "Pauri Garhwal",
+  "kind": "Affiliated College",
+  "management": "State Government",
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 1989,
+  "website": "www.gbpec.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 450000,
+   "percentage_placed": 15.9,
+   "percentage_with_outcome": 20.3,
+   "students_placed": 58,
+   "higher_studies_selected": 16,
+   "first_year_intake": 480,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "mhtcet:03233",
   "aishe_code": null,
   "name": "Govindrao Nikam College Of Pharmacy, Sawarde",
@@ -241804,6 +242463,62 @@
    "programs": "National Dental Commission (2026-11-17)",
    "ranking": null,
    "placement": null,
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "C-25166",
+  "aishe_code": "C-25166",
+  "name": "Govt. Mahila Engineering College,Ajmer",
+  "display_name": "Govt. Mahila Engineering College,Ajmer",
+  "state": "Rajasthan",
+  "state_is_inferred": false,
+  "district": "Ajmer",
+  "kind": "Constituent / University College",
+  "management": "University",
+  "ownership": null,
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 2007,
+  "website": "www.gweca.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 450000,
+   "percentage_placed": 60.6,
+   "percentage_with_outcome": 60.6,
+   "students_placed": 77,
+   "higher_studies_selected": 0,
+   "first_year_intake": 480,
+   "includes_dual_degree": false,
+   "academic_year": "2023-24",
+   "ranking_year": 2025,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
   }
  },
@@ -243973,6 +244688,62 @@
   }
  },
  {
+  "college_id": "C-10381",
+  "aishe_code": "C-10381",
+  "name": "Guru Nanak Dev Engineering College",
+  "display_name": "Guru Nanak Dev Engineering College",
+  "state": "Punjab",
+  "state_is_inferred": false,
+  "district": "Ludhiana",
+  "kind": "Affiliated College",
+  "management": "Private Aided (Government Aided)",
+  "ownership": "Government-aided",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 1956,
+  "website": "www.gndec.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 360000,
+   "percentage_placed": 75.2,
+   "percentage_with_outcome": 97.0,
+   "students_placed": 380,
+   "higher_studies_selected": 110,
+   "first_year_intake": 795,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "mhtcet:04134",
   "aishe_code": "C-18601",
   "name": "Guru Nanak Institute of Engineering & Technology,Kalmeshwar, Nagpur",
@@ -244371,7 +245142,19 @@
    "source_url": "https://www.gkv.ac.in/wp-content/uploads/2025/05/FET-brochure.pdf",
    "is_entry_year": true
   },
-  "placement": null,
+  "placement": {
+   "median_salary": 350000,
+   "percentage_placed": 52.7,
+   "percentage_with_outcome": 95.1,
+   "students_placed": 119,
+   "higher_studies_selected": 96,
+   "first_year_intake": 460,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
   "naac": {
    "grade": "B",
    "cgpa": 2.38,
@@ -244382,7 +245165,7 @@
    "identity": "AISHE 2024-25",
    "programs": "JoSAA 2025 Round 6",
    "ranking": null,
-   "placement": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": "NAAC"
   }
  },
@@ -251786,7 +252569,8 @@
      "degree": "B.Pharm",
      "indicative_closing_rank": 167514,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -251973,7 +252757,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 85892,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Comp. Sci. And Engg. (Artificial Intelligence)",
@@ -251981,7 +252766,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 137717,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -251989,7 +252775,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 139403,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -251997,7 +252784,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 166412,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Data Science",
@@ -252005,7 +252793,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 176550,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering (Cyber Security)",
@@ -252013,7 +252802,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 177906,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -262688,13 +263478,14 @@
      "branch": "Pharmacy",
      "years": 4,
      "degree": "B.Pharm",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 49744,
+     "indicative_opening_rank": 49744,
+     "rank_label": "Girls' seats",
      "career_id": "pharmacy"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -271099,7 +271890,33 @@
    "ranking": null,
    "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": null
-  }
+  },
+  "campus_colleges": [
+   {
+    "college_id": "ap-eapcet:JNTA",
+    "name": "JNTUA College of Engineering, Anantapuramu"
+   },
+   {
+    "college_id": "ap-eapcet:JNTASF",
+    "name": "JNTUA College of Engineering, Anantapuramu (self-finance seats)"
+   },
+   {
+    "college_id": "ap-eapcet:JNTASS",
+    "name": "JNTUA College of Engineering, Anantapuramu (self-supporting seats)"
+   },
+   {
+    "college_id": "ap-eapcet:JNTP",
+    "name": "JNTUA College of Engineering, Pulivendula"
+   },
+   {
+    "college_id": "ap-eapcet:JNTC",
+    "name": "JNTUA College of Engineering, Kalikiri"
+   },
+   {
+    "college_id": "ap-eapcet:JNTSKSF",
+    "name": "JNTUA Sri Kalahasteeswara Institute of Technology (self-finance seats)"
+   }
+  ]
  },
  {
   "college_id": "mhtcet:02626",
@@ -278393,7 +279210,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 62956,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING",
@@ -278401,7 +279219,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 64580,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -278409,7 +279228,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 96026,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "CIVIL ENGINEERING",
@@ -278417,7 +279237,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 112318,
      "indicative_opening_rank": null,
-     "career_id": "civil-engineering"
+     "career_id": "civil-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -278474,7 +279295,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 104157,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Cse (Artificial Intelligence And Machine Learning)",
@@ -278482,7 +279304,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 110835,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Comp. Sci. And Engg. (Artificial Intelligence)",
@@ -278490,7 +279313,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 174048,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -279458,7 +280282,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 95362,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -279466,7 +280291,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 110895,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -279474,7 +280300,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 124109,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Artificial Intelligence And Data Science",
@@ -279482,7 +280309,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 171979,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -282840,7 +283668,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 88110,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -282848,7 +283677,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 93280,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "CIVIL ENGINEERING",
@@ -282856,7 +283686,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 101083,
      "indicative_opening_rank": null,
-     "career_id": "civil-engineering"
+     "career_id": "civil-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRICAL AND ELECTRONICS ENGINEERING",
@@ -282864,7 +283695,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 140108,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -296047,13 +296879,14 @@
      "branch": "Pharmacy",
      "years": 4,
      "degree": "B.Pharm",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 42041,
+     "indicative_opening_rank": 42041,
+     "rank_label": "Girls' seats",
      "career_id": "pharmacy"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -297458,6 +298291,62 @@
    "programs": "UPTAC 2026",
    "ranking": null,
    "placement": null,
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "C-49166",
+  "aishe_code": "C-49166",
+  "name": "Lok Nayak Jai Prakash Institute of Technology",
+  "display_name": "Lok Nayak Jai Prakash Institute of Technology",
+  "state": "Bihar",
+  "state_is_inferred": false,
+  "district": "Saran",
+  "kind": "Affiliated College",
+  "management": "State Government",
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": null,
+  "website": "https://www.lnjpitchapra.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 690134,
+   "percentage_placed": 32.1,
+   "percentage_with_outcome": 42.9,
+   "students_placed": 72,
+   "higher_studies_selected": 24,
+   "first_year_intake": 268,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": null
   }
  },
@@ -299641,7 +300530,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 127761,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Comp. Sci. And Engg. (Artificial Intelligence)",
@@ -299649,7 +300539,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 131276,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Cse (Artificial Intelligence And Machine Learning)",
@@ -299657,7 +300548,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 135508,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -299665,7 +300557,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 152276,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -304038,7 +304931,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 86137,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Artificial Intelligence And Data Science",
@@ -304046,7 +304940,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 95265,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -304054,7 +304949,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 109457,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -304062,7 +304958,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 133983,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering (Data Science)",
@@ -304070,7 +304967,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 157590,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Information Technology",
@@ -304078,7 +304976,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 176598,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -304135,7 +305034,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 178804,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -304143,7 +305043,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 179571,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -304402,7 +305303,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 29267,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING)",
@@ -304410,7 +305312,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 30101,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (CYBER SECURITY)",
@@ -304418,7 +305321,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 30148,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (DATA SCIENCE)",
@@ -304426,7 +305330,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 34772,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "INFORMATION TECHNOLOGY",
@@ -304434,7 +305339,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 38282,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -304442,7 +305348,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 39021,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRICAL AND ELECTRONICS ENGINEERING",
@@ -304450,7 +305357,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 54713,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -305761,6 +306669,62 @@
   }
  },
  {
+  "college_id": "U-1210",
+  "aishe_code": "U-1210",
+  "name": "MBM University, Jodhpur",
+  "display_name": "MBM University, Jodhpur",
+  "state": "Rajasthan",
+  "state_is_inferred": false,
+  "district": "Jodhpur",
+  "kind": "State Public University",
+  "management": null,
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": null,
+  "website": "www.mbm.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 600000,
+   "percentage_placed": 59.9,
+   "percentage_with_outcome": 59.9,
+   "students_placed": 363,
+   "higher_studies_selected": 0,
+   "first_year_intake": 580,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "mhtcet:02597",
   "aishe_code": null,
   "name": "MDA School of Pharmacy, Kolpa",
@@ -305850,7 +306814,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 54468,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -305858,7 +306823,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 64734,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING",
@@ -305866,7 +306832,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 64743,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ARTIFICIAL INTELLIGENCE AND DATA SCIENCE",
@@ -305874,7 +306841,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 75454,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
@@ -305882,7 +306850,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 88753,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRICAL AND ELECTRONICS ENGINEERING",
@@ -305890,7 +306859,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 114107,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "CIVIL ENGINEERING",
@@ -305898,7 +306868,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 132249,
      "indicative_opening_rank": null,
-     "career_id": "civil-engineering"
+     "career_id": "civil-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -307510,7 +308481,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 121410,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING)",
@@ -307518,7 +308490,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 122794,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING",
@@ -307526,7 +308499,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 129810,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (DATA SCIENCE)",
@@ -307534,7 +308508,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 135466,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -308113,45 +309088,50 @@
      "branch": "Computer Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 2415,
+     "indicative_opening_rank": 1702,
+     "rank_label": "Girls' seats",
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Information Technology",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 3786,
+     "indicative_opening_rank": 3048,
+     "rank_label": "Girls' seats",
      "career_id": "computer-science-information-technology"
     },
     {
      "branch": "Electronics and Telecommunication Engg",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 4997,
+     "indicative_opening_rank": 4039,
+     "rank_label": "Girls' seats",
      "career_id": "electrical-electronics-communications-engineering"
-    },
-    {
-     "branch": "Information Technology",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
-    },
-    {
-     "branch": "Instrumentation and Control Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "instrumentation-engineering"
     },
     {
      "branch": "Mechanical Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 7391,
+     "indicative_opening_rank": 5225,
+     "rank_label": "Girls' seats",
      "career_id": "mechanical-mechatronics-engineering"
+    },
+    {
+     "branch": "Instrumentation and Control Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 7905,
+     "indicative_opening_rank": 4112,
+     "rank_label": "Girls' seats",
+     "career_id": "instrumentation-engineering"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -313408,13 +314388,14 @@
      "branch": "Architecture",
      "years": 5,
      "degree": "B.Arch",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 1559,
+     "indicative_opening_rank": 100,
+     "rank_label": "Girls' seats",
      "career_id": "architecture"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -328801,6 +329782,62 @@
    "programs": "NMC 2024-25",
    "ranking": null,
    "placement": null,
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "C-43247",
+  "aishe_code": "C-43247",
+  "name": "Muzaffarpur Institute of Technology",
+  "display_name": "Muzaffarpur Institute of Technology",
+  "state": "Bihar",
+  "state_is_inferred": false,
+  "district": "Muzaffarpur",
+  "kind": "Affiliated College",
+  "management": "State Government",
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": null,
+  "website": "https://www.mitmuzaffarpur.org",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 630000,
+   "percentage_placed": 41.4,
+   "percentage_with_outcome": 77.4,
+   "students_placed": 77,
+   "higher_studies_selected": 67,
+   "first_year_intake": 275,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": null
   }
  },
@@ -347899,103 +348936,6 @@
   }
  },
  {
-  "college_id": "kcet:pes university 100 feet ring road banashankari 3rd stage hos",
-  "aishe_code": null,
-  "name": "PES University 100 Feet Ring Road, Banashankari, 3rd Stage, Hosakerehalli, Near DSERT,, Bangalore KARNATAKA, pin code -560085",
-  "display_name": "PES University 100 Feet Ring Road, Banashankari, 3rd Stage, Hosakerehalli, Near DSERT,, Bangalore KARNATAKA, pin code -560085",
-  "state": "Karnataka",
-  "state_is_inferred": false,
-  "district": "Bengaluru Urban",
-  "kind": null,
-  "management": "Private",
-  "ownership": "Private",
-  "disciplines": [
-   "Engineering"
-  ],
-  "year_established": null,
-  "website": null,
-  "university": null,
-  "entrance_exams": [
-   "KCET"
-  ],
-  "counselling": "KEA (KCET)",
-  "programs": {
-   "count": 6,
-   "degrees": [
-    "B.E. / B.Tech"
-   ],
-   "list": [
-    {
-     "branch": "B TECH IN COMPUTER SCIENCE AND ENGINEERING",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 1654,
-     "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
-    },
-    {
-     "branch": "B TECH IN COMPUTER SCIENCE & ENGINEERING(ARTIFICAL INTELLIGENCE & MACHINE LEARNING)",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 2694,
-     "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
-    },
-    {
-     "branch": "B TECH IN ELECTRONICS & COMMUNICATION ENGINEERING",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 3765,
-     "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
-    },
-    {
-     "branch": "B TECH IN ELECTRICAL & ELECTRONICS ENGINEERING",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 8400,
-     "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
-    },
-    {
-     "branch": "B TECH IN BIO-TECHNOLOGY",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 13360,
-     "indicative_opening_rank": null,
-     "career_id": "biotechnology"
-    },
-    {
-     "branch": "B TECH IN MECHANICAL ENGINEERING",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 15958,
-     "indicative_opening_rank": null,
-     "career_id": "mechanical-mechatronics-engineering"
-    }
-   ],
-   "source": "KEA 2025 Round 3",
-   "rank_note": "Indicative open-category KCET closing rank."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "KEA 2025 Round 3",
-   "programs": "KEA 2025 Round 3",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
   "college_id": "nmc:pes-university-institute-of-medical-sciences-and-research-ba-0a1a5e",
   "aishe_code": null,
   "name": "PES University Institute of Medical Sciences and Research Bangalore",
@@ -349382,7 +350322,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 73487,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -349390,7 +350331,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 93641,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (DATA SCIENCE)",
@@ -349398,7 +350340,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 100221,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "CIVIL ENGINEERING",
@@ -349406,7 +350349,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 107189,
      "indicative_opening_rank": null,
-     "career_id": "civil-engineering"
+     "career_id": "civil-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING)",
@@ -349414,7 +350358,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 114960,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -349633,7 +350578,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 176316,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -349641,7 +350587,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 178338,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -349795,7 +350742,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 65499,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ARTIFICIAL INTELLIGENCE AND DATA SCIENCE",
@@ -349803,7 +350751,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 77816,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING",
@@ -349811,7 +350760,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 88658,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -349819,7 +350769,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 98148,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRICAL AND ELECTRONICS ENGINEERING",
@@ -349827,7 +350778,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 148294,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -350912,7 +351864,8 @@
      "degree": "Pharm.D",
      "indicative_closing_rank": 123064,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -357555,13 +358508,14 @@
      "branch": "Pharmacy",
      "years": 4,
      "degree": "B.Pharm",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 46964,
+     "indicative_opening_rank": 12252,
+     "rank_label": "Girls' seats",
      "career_id": "pharmacy"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -360457,13 +361411,14 @@
      "branch": "Pharmacy",
      "years": 4,
      "degree": "B.Pharm",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 51988,
+     "indicative_opening_rank": 51988,
+     "rank_label": "Girls' seats",
      "career_id": "pharmacy"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -361000,7 +361955,8 @@
      "degree": "B.Pharm",
      "indicative_closing_rank": 170462,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -364355,175 +365311,6 @@
   ]
  },
  {
-  "college_id": "C-26849",
-  "aishe_code": "C-26849",
-  "name": "RAJEEV GANDHI MEMORIAL COLLEGE OF ENGINEERING & TECHNOLOGY",
-  "display_name": "RAJEEV GANDHI MEMORIAL COLLEGE OF ENGINEERING & TECHNOLOGY",
-  "state": "Andhra Pradesh",
-  "state_is_inferred": false,
-  "district": "Kurnool",
-  "kind": "Affiliated College",
-  "management": "Private Un-Aided",
-  "ownership": "Private",
-  "disciplines": [
-   "Engineering"
-  ],
-  "year_established": 1995,
-  "website": "www.rgmcet.edu.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": {
-   "median_salary": 400000,
-   "percentage_placed": 69.0,
-   "percentage_with_outcome": 71.8,
-   "students_placed": 774,
-   "higher_studies_selected": 32,
-   "first_year_intake": 900,
-   "includes_dual_degree": false,
-   "academic_year": "2024-25",
-   "ranking_year": 2026,
-   "source": "NIRF Engineering, UG 4-year",
-   "is_branch_specific": false
-  },
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": null,
-   "placement": "NIRF 2026 (AY 2024-25)",
-   "accreditation": null
-  }
- },
- {
-  "college_id": "ap-eapcet:RGIT",
-  "aishe_code": null,
-  "name": "RAJIV GANDHI MEMORIAL COLLEGE OF ENGG. AND TECH.",
-  "display_name": "RAJIV GANDHI MEMORIAL COLLEGE OF ENGG. AND TECH.",
-  "state": "Andhra Pradesh",
-  "state_is_inferred": false,
-  "district": null,
-  "kind": null,
-  "management": "Private",
-  "ownership": "Private",
-  "disciplines": [
-   "Engineering"
-  ],
-  "year_established": null,
-  "website": null,
-  "university": null,
-  "entrance_exams": [
-   "AP EAPCET"
-  ],
-  "counselling": "AP-EAPCET counselling (APSCHE)",
-  "programs": {
-   "count": 8,
-   "degrees": [
-    "B.E. / B.Tech"
-   ],
-   "list": [
-    {
-     "branch": "Cse (Artificial Intelligence And Machine Learning)",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 30027,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Computer Science And Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 36016,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Electronics And Communication Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 39986,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Computer Science And Engineering (Data Science)",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 41395,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Computer Science And Engineering (Cyber Security)",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 46455,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Electrical And Electronics Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 93519,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Mechanical Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 109929,
-     "indicative_opening_rank": null,
-     "career_id": null
-    },
-    {
-     "branch": "Civil Engineering",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": 136281,
-     "indicative_opening_rank": null,
-     "career_id": null
-    }
-   ],
-   "source": "AP-EAPCET 2025",
-   "rank_note": "Indicative open-category AP EAPCET closing rank."
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AP-EAPCET 2025",
-   "programs": "AP-EAPCET 2025",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
   "college_id": "acpmec:rajkrupa institute nursing dahod",
   "aishe_code": null,
   "name": "RAJKRUPA INSTITUTE OF NURSING DAHOD",
@@ -365352,7 +366139,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 70340,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Comp. Sci. And Engg. (Artificial Intelligence)",
@@ -365360,7 +366148,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 72456,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -365368,7 +366157,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 79137,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -365843,7 +366633,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 60794,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -365851,7 +366642,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 75483,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "INFORMATION TECHNOLOGY",
@@ -365859,7 +366651,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 79739,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -368405,7 +369198,6 @@
   "management": "Private/SF",
   "ownership": "Private",
   "disciplines": [
-   "Architecture",
    "Engineering"
   ],
   "year_established": 2009,
@@ -368418,7 +369210,6 @@
   "programs": {
    "count": 11,
    "degrees": [
-    "B.Arch",
     "B.E. / B.Tech"
    ],
    "list": [
@@ -368472,8 +369263,8 @@
     },
     {
      "branch": "Naval Architecture & Ship Building Engineering",
-     "years": 5,
-     "degree": "B.Arch",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 51414,
      "indicative_opening_rank": null,
      "career_id": "architecture"
@@ -368544,7 +369335,6 @@
   "management": "Private/SF",
   "ownership": "Private",
   "disciplines": [
-   "Architecture",
    "Engineering"
   ],
   "year_established": 2010,
@@ -368557,7 +369347,6 @@
   "programs": {
    "count": 8,
    "degrees": [
-    "B.Arch",
     "B.E. / B.Tech"
    ],
    "list": [
@@ -368579,8 +369368,8 @@
     },
     {
      "branch": "Naval Architecture & Ship Building Engineering",
-     "years": 5,
-     "degree": "B.Arch",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 63951,
      "indicative_opening_rank": null,
      "career_id": "architecture"
@@ -370062,6 +370851,141 @@
   }
  },
  {
+  "college_id": "ap-eapcet:RGIT",
+  "aishe_code": "C-26849",
+  "name": "Rajeev Gandhi Memorial College of Engineering and Technology, Nandyal",
+  "display_name": "Rajeev Gandhi Memorial College of Engineering and Technology, Nandyal",
+  "state": "Andhra Pradesh",
+  "state_is_inferred": false,
+  "district": "Kurnool",
+  "kind": null,
+  "management": "Private",
+  "ownership": "Private",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 1995,
+  "website": "www.rgmcet.edu.in",
+  "university": null,
+  "entrance_exams": [
+   "AP EAPCET"
+  ],
+  "counselling": "AP-EAPCET counselling (APSCHE)",
+  "programs": {
+   "count": 8,
+   "degrees": [
+    "B.E. / B.Tech"
+   ],
+   "list": [
+    {
+     "branch": "Cse (Artificial Intelligence And Machine Learning)",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 30027,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Computer Science And Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 36016,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Electronics And Communication Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 39986,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Computer Science And Engineering (Data Science)",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 41395,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Computer Science And Engineering (Cyber Security)",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 46455,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Electrical And Electronics Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 93519,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Mechanical Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 109929,
+     "indicative_opening_rank": null,
+     "career_id": null
+    },
+    {
+     "branch": "Civil Engineering",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 136281,
+     "indicative_opening_rank": null,
+     "career_id": null
+    }
+   ],
+   "source": "AP-EAPCET 2025",
+   "rank_note": "Indicative open-category AP EAPCET closing rank."
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 400000,
+   "percentage_placed": 69.0,
+   "percentage_with_outcome": 71.8,
+   "students_placed": 774,
+   "higher_studies_selected": 32,
+   "first_year_intake": 900,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": "A+",
+   "cgpa": 3.37,
+   "cycle": 3,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AP-EAPCET 2025",
+   "programs": "AP-EAPCET 2025",
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
+   "accreditation": "NAAC"
+  },
+  "former_slugs": [
+   "rajiv-gandhi-memorial-college-of-engg-and-tech",
+   "rajeev-gandhi-memorial-college-of-engineering-technology"
+  ],
+  "aka": [
+   "RAJIV GANDHI MEMORIAL COLLEGE OF ENGG. AND TECH."
+  ],
+  "former_ids": [
+   "C-26849"
+  ]
+ },
+ {
   "college_id": "kcet:rajeev institute technology hassan plot 1 d growth centre in",
   "aishe_code": "C-1338",
   "name": "Rajeev Institute of Technology, Hassan PLOT 1-D(P-1), GROWTH CENTRE, INDUSTRIAL AREA, BANGALORE MANGALORE BYPASS ROAD",
@@ -371317,6 +372241,62 @@
    "programs": "JoSAA 2025 Round 6",
    "ranking": null,
    "placement": null,
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "U-0287",
+  "aishe_code": "U-0287",
+  "name": "Rajiv Gandhi Proudyogiki Vishwavidyalaya",
+  "display_name": "Rajiv Gandhi Proudyogiki Vishwavidyalaya",
+  "state": "Madhya Pradesh",
+  "state_is_inferred": false,
+  "district": "Bhopal",
+  "kind": "State Public University",
+  "management": null,
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 1999,
+  "website": "www.rgpv.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 710000,
+   "percentage_placed": 90.5,
+   "percentage_with_outcome": 96.6,
+   "students_placed": 532,
+   "higher_studies_selected": 36,
+   "first_year_intake": 660,
+   "includes_dual_degree": false,
+   "academic_year": "2023-24",
+   "ranking_year": 2025,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2025 (AY 2023-24)",
    "accreditation": null
   }
  },
@@ -373377,13 +374357,14 @@
      "branch": "Pharmacy",
      "years": 4,
      "degree": "B.Pharm",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 34668,
+     "indicative_opening_rank": 34668,
+     "rank_label": "Girls' seats",
      "career_id": "pharmacy"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -376641,15 +377622,15 @@
   "ug_gender": null,
   "fees": null,
   "placement": {
-   "median_salary": 400000,
-   "percentage_placed": 56.0,
-   "percentage_with_outcome": 61.5,
-   "students_placed": 204,
-   "higher_studies_selected": 20,
+   "median_salary": 450000,
+   "percentage_placed": 69.5,
+   "percentage_with_outcome": 69.5,
+   "students_placed": 171,
+   "higher_studies_selected": 0,
    "first_year_intake": 420,
    "includes_dual_degree": false,
-   "academic_year": "2023-24",
-   "ranking_year": 2025,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
    "source": "NIRF Engineering, UG 4-year",
    "is_branch_specific": false
   },
@@ -376663,7 +377644,7 @@
    "identity": "AISHE 2024-25",
    "programs": null,
    "ranking": null,
-   "placement": "NIRF 2025 (AY 2023-24)",
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": null
   }
  },
@@ -383746,7 +384727,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 70171,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -383754,7 +384736,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 75516,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electrical And Electronics Engineering",
@@ -383762,7 +384745,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 155733,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Mechanical Engineering",
@@ -383770,7 +384754,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 176725,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -385283,7 +386268,8 @@
      "degree": "Pharm.D",
      "indicative_closing_rank": 126721,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -392767,7 +393753,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 93446,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING",
@@ -392775,7 +393762,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 128897,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -393592,7 +394580,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 128450,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -393600,7 +394589,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 165423,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Cse (Artificial Intelligence & Data Science)",
@@ -393608,7 +394598,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 171184,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Comp. Sci. And Engg. (Artificial Intelligence)",
@@ -393616,7 +394607,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 172721,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -393624,7 +394616,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 179588,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -395689,7 +396682,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 33429,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (DATA SCIENCE)",
@@ -395697,7 +396691,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 36067,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING)",
@@ -395705,7 +396700,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 38761,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "INFORMATION TECHNOLOGY",
@@ -395713,7 +396709,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 49739,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -395721,7 +396718,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 54858,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -398090,7 +399088,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 31544,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING)",
@@ -398098,7 +399097,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 31628,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ARTIFICIAL INTELLIGENCE AND DATA SCIENCE",
@@ -398106,7 +399106,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 32261,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "INFORMATION TECHNOLOGY",
@@ -398114,7 +399115,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 42983,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -398122,7 +399124,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 43333,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER ENGINEERING",
@@ -398130,7 +399133,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 44447,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRICAL AND ELECTRONICS ENGINEERING",
@@ -398138,7 +399142,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 64627,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -398290,13 +399295,14 @@
      "branch": "Interior Design",
      "years": 4,
      "degree": "B.Des",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 214,
+     "indicative_opening_rank": 214,
+     "rank_label": "Girls' seats",
      "career_id": null
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -398349,7 +399355,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 43550,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING)",
@@ -398357,7 +399364,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 44639,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (CYBER SECURITY)",
@@ -398365,7 +399373,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 53381,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (DATA SCIENCE)",
@@ -398373,7 +399382,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 60283,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -398381,7 +399391,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 69079,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -400179,13 +401190,14 @@
      "branch": "Pharmacy",
      "years": 4,
      "degree": "B.Pharm",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 51395,
+     "indicative_opening_rank": 51395,
+     "rank_label": "Girls' seats",
      "career_id": "pharmacy"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -411771,6 +412783,62 @@
   }
  },
  {
+  "college_id": "U-1139",
+  "aishe_code": "U-1139",
+  "name": "Shaheed Bhagat Singh State University",
+  "display_name": "Shaheed Bhagat Singh State University",
+  "state": "Punjab",
+  "state_is_inferred": false,
+  "district": "Ferozepur",
+  "kind": "State Public University",
+  "management": null,
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 2021,
+  "website": "www.sbssu.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 350000,
+   "percentage_placed": 45.0,
+   "percentage_with_outcome": 48.3,
+   "students_placed": 54,
+   "higher_studies_selected": 4,
+   "first_year_intake": 480,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "C-48776",
   "aishe_code": "C-48776",
   "name": "SHAHEED HASAN KHAN MEWATI GOVT. MEDICAL COLLEGE, NALHAR",
@@ -417577,45 +418645,50 @@
      "branch": "Computer Science and Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 93482,
+     "indicative_opening_rank": 70470,
+     "rank_label": "Girls' seats",
      "career_id": "computer-science-information-technology"
     },
     {
      "branch": "Computer Science and Engineering (Artificial Intelligence and Data Science)",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 115839,
+     "indicative_opening_rank": 109109,
+     "rank_label": "Girls' seats",
      "career_id": "computer-science-information-technology"
     },
     {
-     "branch": "Electrical Engineering",
+     "branch": "Electronics and Telecommunication Engg",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 157364,
+     "indicative_opening_rank": 134979,
+     "rank_label": "Girls' seats",
      "career_id": "electrical-electronics-communications-engineering"
     },
     {
      "branch": "Electronics and Computer Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 166267,
+     "indicative_opening_rank": 143307,
+     "rank_label": "Girls' seats",
      "career_id": "electrical-electronics-communications-engineering"
     },
     {
-     "branch": "Electronics and Telecommunication Engg",
+     "branch": "Electrical Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 177905,
+     "indicative_opening_rank": 149260,
+     "rank_label": "Girls' seats",
      "career_id": "electrical-electronics-communications-engineering"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -430302,6 +431375,62 @@
   }
  },
  {
+  "college_id": "C-56057",
+  "aishe_code": "C-56057",
+  "name": "Sitamarhi Institute of Technology",
+  "display_name": "Sitamarhi Institute of Technology",
+  "state": "Bihar",
+  "state_is_inferred": false,
+  "district": "Sitamarhi",
+  "kind": "Affiliated College",
+  "management": "State Government",
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": null,
+  "website": "https://www.sitsitamarhi.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 520000,
+   "percentage_placed": 45.4,
+   "percentage_with_outcome": 45.4,
+   "students_placed": 104,
+   "higher_studies_selected": 0,
+   "first_year_intake": 240,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "tnea:4938",
   "aishe_code": "C-27049",
   "name": "Sivaji College of Engineering and Technology, Manivilai Post, Kanyakumari -629171.",
@@ -431027,13 +432156,14 @@
      "branch": "Architecture",
      "years": 5,
      "degree": "B.Arch",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 3083,
+     "indicative_opening_rank": 1697,
+     "rank_label": "Girls' seats",
      "career_id": "architecture"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -433081,7 +434211,6 @@
   "management": "Private/SF",
   "ownership": "Private",
   "disciplines": [
-   "Architecture",
    "Engineering"
   ],
   "year_established": 2002,
@@ -433094,14 +434223,13 @@
   "programs": {
    "count": 9,
    "degrees": [
-    "B.Arch",
     "B.E. / B.Tech"
    ],
    "list": [
     {
      "branch": "Naval Architecture & Ship Building Engineering",
-     "years": 5,
-     "degree": "B.Arch",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 35257,
      "indicative_opening_rank": null,
      "career_id": "architecture"
@@ -460118,62 +461246,6 @@
   }
  },
  {
-  "college_id": "C-1366",
-  "aishe_code": "C-1366",
-  "name": "UBDT College of Engineering, Davanagere",
-  "display_name": "UBDT College of Engineering, Davanagere",
-  "state": "Karnataka",
-  "state_is_inferred": false,
-  "district": "Davanagere",
-  "kind": "Constituent / University College",
-  "management": "University",
-  "ownership": null,
-  "disciplines": [
-   "Engineering"
-  ],
-  "year_established": 1951,
-  "website": "www.ubdtce.org",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": {
-   "median_salary": 400000,
-   "percentage_placed": 54.8,
-   "percentage_with_outcome": 56.2,
-   "students_placed": 233,
-   "higher_studies_selected": 6,
-   "first_year_intake": 440,
-   "includes_dual_degree": false,
-   "academic_year": "2024-25",
-   "ranking_year": 2026,
-   "source": "NIRF Engineering, UG 4-year",
-   "is_branch_specific": false
-  },
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": null,
-   "placement": "NIRF 2026 (AY 2024-25)",
-   "accreditation": null
-  }
- },
- {
   "college_id": "keam:UKP",
   "aishe_code": "C-43765",
   "name": "UKF College of Engineering and Technology, Kollam",
@@ -461974,9 +463046,9 @@
  },
  {
   "college_id": "kcet:university b d t college engineering davanagere p j extensio",
-  "aishe_code": null,
-  "name": "University B.D.T College of Engineering, Davanagere P J EXTENSION,HADADI ROAD,DAVENGERE",
-  "display_name": "University B.D.T College of Engineering, Davanagere P J EXTENSION,HADADI ROAD,DAVENGERE",
+  "aishe_code": "C-1366",
+  "name": "University B.D.T. College of Engineering, Davanagere",
+  "display_name": "University B.D.T. College of Engineering, Davanagere",
   "state": "Karnataka",
   "state_is_inferred": false,
   "district": "Davangere",
@@ -461986,8 +463058,8 @@
   "disciplines": [
    "Engineering"
   ],
-  "year_established": null,
-  "website": null,
+  "year_established": 1951,
+  "website": "www.ubdtce.org",
   "university": null,
   "entrance_exams": [
    "KCET"
@@ -462062,7 +463134,19 @@
   "nirf": null,
   "ug_gender": null,
   "fees": null,
-  "placement": null,
+  "placement": {
+   "median_salary": 400000,
+   "percentage_placed": 54.8,
+   "percentage_with_outcome": 56.2,
+   "students_placed": 233,
+   "higher_studies_selected": 6,
+   "first_year_intake": 440,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
   "naac": {
    "grade": null,
    "cgpa": null,
@@ -462073,9 +463157,19 @@
    "identity": "KEA 2025 Round 3",
    "programs": "KEA 2025 Round 3",
    "ranking": null,
-   "placement": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": null
-  }
+  },
+  "former_slugs": [
+   "university-b-d-t-college-of-engineering-davanagere-p-j-extension-hadadi-road-davengere",
+   "ubdt-college-of-engineering-davanagere"
+  ],
+  "aka": [
+   "University B.D.T College of Engineering, Davanagere P J EXTENSION,HADADI ROAD,DAVENGERE"
+  ],
+  "former_ids": [
+   "C-1366"
+  ]
  },
  {
   "college_id": "kcet:university b d t college engineering davangere",
@@ -464532,62 +465626,6 @@
   }
  },
  {
-  "college_id": "U-1288",
-  "aishe_code": "U-1288",
-  "name": "University Visvesvaraya College of Engineering",
-  "display_name": "University Visvesvaraya College of Engineering",
-  "state": "Karnataka",
-  "state_is_inferred": false,
-  "district": "Bengaluru Urban",
-  "kind": "State Public University",
-  "management": null,
-  "ownership": "Public",
-  "disciplines": [
-   "Engineering"
-  ],
-  "year_established": null,
-  "website": "uvce.ac.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
-  "placement": {
-   "median_salary": 742193,
-   "percentage_placed": 66.5,
-   "percentage_with_outcome": 74.2,
-   "students_placed": 523,
-   "higher_studies_selected": 60,
-   "first_year_intake": 742,
-   "includes_dual_degree": false,
-   "academic_year": "2024-25",
-   "ranking_year": 2026,
-   "source": "NIRF Engineering, UG 4-year",
-   "is_branch_specific": false
-  },
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
-   "ranking": null,
-   "placement": "NIRF 2026 (AY 2024-25)",
-   "accreditation": null
-  }
- },
- {
   "college_id": "U-0548",
   "aishe_code": "U-0548",
   "name": "University of Allahabad, Prayagraj",
@@ -464992,9 +466030,9 @@
  },
  {
   "college_id": "kcet:univesity visvesvaraya college engineering k r circle bangal",
-  "aishe_code": null,
-  "name": "Univesity of Visvesvaraya College of Engineering (A State Autonomous Public University on IIT Model) K R Circle, Bangalore",
-  "display_name": "Univesity of Visvesvaraya College of Engineering (A State Autonomous Public University on IIT Model) K R Circle, Bangalore",
+  "aishe_code": "U-1288",
+  "name": "University of Visvesvaraya College of Engineering (UVCE), Bengaluru",
+  "display_name": "University of Visvesvaraya College of Engineering (UVCE), Bengaluru",
   "state": "Karnataka",
   "state_is_inferred": false,
   "district": "Bengaluru Urban",
@@ -465005,7 +466043,7 @@
    "Engineering"
   ],
   "year_established": null,
-  "website": null,
+  "website": "uvce.ac.in",
   "university": null,
   "entrance_exams": [
    "KCET"
@@ -465080,7 +466118,19 @@
   "nirf": null,
   "ug_gender": null,
   "fees": null,
-  "placement": null,
+  "placement": {
+   "median_salary": 742193,
+   "percentage_placed": 66.5,
+   "percentage_with_outcome": 74.2,
+   "students_placed": 523,
+   "higher_studies_selected": 60,
+   "first_year_intake": 742,
+   "includes_dual_degree": false,
+   "academic_year": "2024-25",
+   "ranking_year": 2026,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
   "naac": {
    "grade": null,
    "cgpa": null,
@@ -465091,9 +466141,19 @@
    "identity": "KEA 2025 Round 3",
    "programs": "KEA 2025 Round 3",
    "ranking": null,
-   "placement": null,
+   "placement": "NIRF 2026 (AY 2024-25)",
    "accreditation": null
-  }
+  },
+  "former_slugs": [
+   "univesity-of-visvesvaraya-college-of-engineering-a-state-autonomous-public-university-on-iit-model-k-r-circle-bangalore",
+   "university-visvesvaraya-college-of-engineering"
+  ],
+  "aka": [
+   "Univesity of Visvesvaraya College of Engineering (A State Autonomous Public University on IIT Model) K R Circle, Bangalore"
+  ],
+  "former_ids": [
+   "U-1288"
+  ]
  },
  {
   "college_id": "tnea:4941",
@@ -465269,56 +466329,62 @@
    ],
    "list": [
     {
-     "branch": "Artificial Intelligence",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
-    },
-    {
      "branch": "Computer Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 25339,
+     "indicative_opening_rank": 20823,
+     "rank_label": "Girls' seats",
      "career_id": "computer-science-information-technology"
     },
     {
      "branch": "Computer Science and Technology",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 32967,
+     "indicative_opening_rank": 22441,
+     "rank_label": "Girls' seats",
      "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Information Technology",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 37812,
+     "indicative_opening_rank": 26822,
+     "rank_label": "Girls' seats",
+     "career_id": "computer-science-information-technology"
+    },
+    {
+     "branch": "Artificial Intelligence",
+     "years": 4,
+     "degree": "B.E. / B.Tech",
+     "indicative_closing_rank": 44015,
+     "indicative_opening_rank": 39488,
+     "rank_label": "Girls' seats",
+     "career_id": "artificial-intelligence-and-data-science"
     },
     {
      "branch": "Data Science",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 52422,
+     "indicative_opening_rank": 41019,
+     "rank_label": "Girls' seats",
      "career_id": "artificial-intelligence-and-data-science"
     },
     {
      "branch": "Electronics and Communication Engineering",
      "years": 4,
      "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 62418,
+     "indicative_opening_rank": 50361,
+     "rank_label": "Girls' seats",
      "career_id": "electrical-electronics-communications-engineering"
-    },
-    {
-     "branch": "Information Technology",
-     "years": 4,
-     "degree": "B.E. / B.Tech",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -469104,7 +470170,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 44590,
      "indicative_opening_rank": null,
-     "career_id": "artificial-intelligence-and-data-science"
+     "career_id": "artificial-intelligence-and-data-science",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING",
@@ -469112,7 +470179,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 45230,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "COMPUTER SCIENCE AND ENGINEERING (DATA SCIENCE)",
@@ -469120,7 +470188,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 48338,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "INFORMATION TECHNOLOGY",
@@ -469128,7 +470197,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 49481,
      "indicative_opening_rank": null,
-     "career_id": "computer-science-information-technology"
+     "career_id": "computer-science-information-technology",
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "ELECTRONICS AND COMMUNICATION ENGINEERING",
@@ -469136,7 +470206,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 61454,
      "indicative_opening_rank": null,
-     "career_id": "electrical-electronics-communications-engineering"
+     "career_id": "electrical-electronics-communications-engineering",
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "TG-EAPCET 2025",
@@ -469193,7 +470264,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 34902,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -469201,7 +470273,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 36267,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -469209,7 +470282,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 37142,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering (Cyber Security)",
@@ -469217,7 +470291,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 38667,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Cse (Artificial Intelligence And Machine Learning)",
@@ -469225,7 +470300,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 47027,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Comp. Sci. And Engg. (Artificial Intelligence)",
@@ -469233,7 +470309,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 48494,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering (Data Science)",
@@ -469241,7 +470318,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 53007,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electrical And Electronics Engineering",
@@ -469249,7 +470327,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 72487,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -469427,7 +470506,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 40397,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering (Data Science)",
@@ -469435,7 +470515,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 57586,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -469443,7 +470524,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 61373,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -469451,7 +470533,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 86713,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Information Technology",
@@ -469459,7 +470542,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 88231,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electrical And Electronics Engineering",
@@ -469467,7 +470551,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 99107,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -469613,7 +470698,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 121560,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering",
@@ -469621,7 +470707,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 124545,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Computer Science And Engineering (Data Science)",
@@ -469629,7 +470716,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 138382,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     },
     {
      "branch": "Electronics And Communication Engineering",
@@ -469637,7 +470725,8 @@
      "degree": "B.E. / B.Tech",
      "indicative_closing_rank": 158081,
      "indicative_opening_rank": null,
-     "career_id": null
+     "career_id": null,
+     "rank_label": "Girls' seats"
     }
    ],
    "source": "AP-EAPCET 2025",
@@ -470653,6 +471742,50 @@
   "data_sources": {
    "identity": "AP-EAPCET 2025",
    "programs": "AP-EAPCET 2025",
+   "ranking": null,
+   "placement": null,
+   "accreditation": null
+  }
+ },
+ {
+  "college_id": "C-61974",
+  "aishe_code": "C-61974",
+  "name": "VISHWAVIDYALAYA ENGINEERING COLLEGE, Surguja",
+  "display_name": "VISHWAVIDYALAYA ENGINEERING COLLEGE, Surguja",
+  "state": "Chhattisgarh",
+  "state_is_inferred": false,
+  "district": "Surguja",
+  "kind": "Constituent / University College",
+  "management": "University",
+  "ownership": null,
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 2010,
+  "website": "https://www.vecambikapur.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": null,
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
    "ranking": null,
    "placement": null,
    "accreditation": null
@@ -482008,6 +483141,62 @@
   }
  },
  {
+  "college_id": "U-0212",
+  "aishe_code": "U-0212",
+  "name": "Vinoba Bhave University",
+  "display_name": "Vinoba Bhave University",
+  "state": "Jharkhand",
+  "state_is_inferred": false,
+  "district": "Hazaribagh",
+  "kind": "State Public University",
+  "management": null,
+  "ownership": "Public",
+  "disciplines": [
+   "Engineering"
+  ],
+  "year_established": 1992,
+  "website": "www.vbu.ac.in",
+  "university": null,
+  "entrance_exams": [],
+  "counselling": null,
+  "programs": {
+   "count": 0,
+   "degrees": [],
+   "list": [],
+   "source": null,
+   "rank_note": null
+  },
+  "nirf": null,
+  "ug_gender": null,
+  "fees": null,
+  "placement": {
+   "median_salary": 500000,
+   "percentage_placed": 56.0,
+   "percentage_with_outcome": 62.7,
+   "students_placed": 117,
+   "higher_studies_selected": 14,
+   "first_year_intake": 210,
+   "includes_dual_degree": false,
+   "academic_year": "2023-24",
+   "ranking_year": 2025,
+   "source": "NIRF Engineering, UG 4-year",
+   "is_branch_specific": false
+  },
+  "naac": {
+   "grade": null,
+   "cgpa": null,
+   "cycle": null,
+   "not_applicable_reason": null
+  },
+  "data_sources": {
+   "identity": "AISHE 2024-25",
+   "programs": null,
+   "ranking": null,
+   "placement": "NIRF 2025 (AY 2023-24)",
+   "accreditation": null
+  }
+ },
+ {
   "college_id": "tnea:4982",
   "aishe_code": "C-27032",
   "name": "Vins Christian College of Engineering, Vins Nagar, Chunkankadai, Nagercoil, Kanyakumari-629807.",
@@ -486375,13 +487564,14 @@
      "branch": "Pharmacy",
      "years": 4,
      "degree": "B.Pharm",
-     "indicative_closing_rank": null,
-     "indicative_opening_rank": null,
+     "indicative_closing_rank": 41353,
+     "indicative_opening_rank": 24245,
+     "rank_label": "Girls' seats",
      "career_id": "pharmacy"
     }
    ],
    "source": "MHT-CET CAP 2025, rounds 1-4",
-   "rank_note": "Indicative open-category MHT-CET state merit rank."
+   "rank_note": "Indicative open-category MHT-CET state merit rank on girls' seats (a women's college)."
   },
   "nirf": null,
   "ug_gender": null,
@@ -486460,9 +487650,9 @@
  },
  {
   "college_id": "mhtcet:03214",
-  "aishe_code": null,
-  "name": "Xavier Institute Of Engineering C/O Xavier Technical Institute,Mahim,Mumbai",
-  "display_name": "Xavier Institute Of Engineering C/O Xavier Technical Institute,Mahim,Mumbai",
+  "aishe_code": "C-33830",
+  "name": "Xavier Institute of Engineering, Mahim, Mumbai",
+  "display_name": "Xavier Institute of Engineering, Mahim, Mumbai",
   "state": "Maharashtra",
   "state_is_inferred": false,
   "district": "Mumbai",
@@ -486472,8 +487662,8 @@
   "disciplines": [
    "Engineering"
   ],
-  "year_established": null,
-  "website": null,
+  "year_established": 2005,
+  "website": "www.xavier.ac.in",
   "university": null,
   "entrance_exams": [
    "MHT CET"
@@ -486524,50 +487714,6 @@
   "nirf": null,
   "ug_gender": null,
   "fees": null,
-  "placement": null,
-  "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
-   "not_applicable_reason": null
-  },
-  "data_sources": {
-   "identity": "State CET Cell, Maharashtra 2025",
-   "programs": "MHT-CET CAP 2025, rounds 1-4",
-   "ranking": null,
-   "placement": null,
-   "accreditation": null
-  }
- },
- {
-  "college_id": "C-33830",
-  "aishe_code": "C-33830",
-  "name": "Xavier Institute of Engineering, Mumbai",
-  "display_name": "Xavier Institute of Engineering, Mumbai",
-  "state": "Maharashtra",
-  "state_is_inferred": false,
-  "district": "Mumbai",
-  "kind": "Affiliated College",
-  "management": "Private Un-Aided",
-  "ownership": "Private",
-  "disciplines": [
-   "Engineering"
-  ],
-  "year_established": 2005,
-  "website": "www.xavier.ac.in",
-  "university": null,
-  "entrance_exams": [],
-  "counselling": null,
-  "programs": {
-   "count": 0,
-   "degrees": [],
-   "list": [],
-   "source": null,
-   "rank_note": null
-  },
-  "nirf": null,
-  "ug_gender": null,
-  "fees": null,
   "placement": {
    "median_salary": 650000,
    "percentage_placed": 87.1,
@@ -486582,18 +487728,28 @@
    "is_branch_specific": false
   },
   "naac": {
-   "grade": null,
-   "cgpa": null,
-   "cycle": null,
+   "grade": "A+",
+   "cgpa": 3.31,
+   "cycle": 2,
    "not_applicable_reason": null
   },
   "data_sources": {
-   "identity": "AISHE 2024-25",
-   "programs": null,
+   "identity": "State CET Cell, Maharashtra 2025",
+   "programs": "MHT-CET CAP 2025, rounds 1-4",
    "ranking": null,
    "placement": "NIRF 2025 (AY 2023-24)",
-   "accreditation": null
-  }
+   "accreditation": "NAAC"
+  },
+  "former_slugs": [
+   "xavier-institute-of-engineering-c-o-xavier-technical-institute-mahim-mumbai",
+   "xavier-institute-of-engineering-mumbai"
+  ],
+  "aka": [
+   "Xavier Institute Of Engineering C/O Xavier Technical Institute,Mahim,Mumbai"
+  ],
+  "former_ids": [
+   "C-33830"
+  ]
  },
  {
   "college_id": "mhtcet:06909",

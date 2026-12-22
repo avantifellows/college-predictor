@@ -413,6 +413,16 @@ NMC_TYPO_FIXES = {"Varansi": "Varanasi", "Odhisha": "Odisha",
                   "Reseach": "Research", "Instt. Of": "Institute of"}
 
 
+# NMC colleges whose crosswalk AISHE record is another college: NMC name ->
+# that code. The card keeps the code as its id (stars, links and the
+# reviewed name crosswalks point at it) but takes nothing from the record.
+NMC_WRONG_AISHE = {
+    # a fuzzy match to "Jawaharlal Nehru Memorial P.G. College, Barabanki"
+    # (jnmpgbbk.org); JNMC is part of AMU and has no AISHE record of its own
+    "Jawaharlal Nehru Medical College, Aligarh": "C-42485",
+}
+
+
 def clean_nmc_name(s: str) -> str:
     """NMC prints footnote markers and seat-split notes inside the name."""
     s = re.sub(r"\s*\((?=[^)]*(?:seats|Formerly))[^)]*\)", "", str(s))
@@ -917,7 +927,9 @@ def build_mhtcet(client):
     # different list, and a converted GOPENO seat would otherwise read as the
     # loosest state rank. sub_pool = '' keeps PWD / defence seats (GEN with a
     # horizontal flag) out of an "open-category" figure; the tie-break makes
-    # the pick reproducible.
+    # the pick reproducible. A women's college (Cummins Pune and Nagpur) has
+    # no all-gender seats at all: its open number is the same pick on the
+    # girls' (LOPEN) seats, labelled as such on the card (as AP / TG do).
     programs = client.query(f"""
     SELECT college_code, stream, branch_name,
            ARRAY_AGG(
@@ -925,7 +937,14 @@ def build_mhtcet(client):
                 AND NOT ENDS_WITH(quota, 'All India'),
                 STRUCT(opening_rank, closing_rank, quota), NULL)
              IGNORE NULLS ORDER BY closing_rank DESC, quota, opening_rank LIMIT 1
-           )[SAFE_OFFSET(0)] AS best
+           )[SAFE_OFFSET(0)] AS best,
+           ARRAY_AGG(
+             IF(category = 'GEN' AND gender = 'Girls' AND sub_pool = ''
+                AND NOT ENDS_WITH(quota, 'All India'),
+                STRUCT(opening_rank, closing_rank, quota), NULL)
+             IGNORE NULLS ORDER BY closing_rank DESC, quota, opening_rank LIMIT 1
+           )[SAFE_OFFSET(0)] AS girls_best,
+           LOGICAL_OR(gender = 'All' AND category = 'GEN' AND sub_pool = '') AS any_all_gender
     FROM {T}
     WHERE year = (SELECT MAX(year) FROM {T})
     GROUP BY college_code, stream, branch_name
@@ -1333,7 +1352,8 @@ def discipline_of_program(name, stream=None):
         return "Pharmacy", "D.Pharm", 2
     if "pharm" in n or st == "pharmacy":
         return "Pharmacy", "B.Pharm", 4
-    if "arch" in n or st == "architecture":
+    # Naval Architecture is a B.Tech (AU's, KEAM's ship building), not a B.Arch
+    if ("arch" in n and "naval arch" not in n) or st == "architecture":
         return "Architecture", "B.Arch", 5
     if "plan" in n and "planning" in n:
         return "Planning", "B.Plan", 4
@@ -1631,6 +1651,23 @@ AISHE_ID_PINS = {
     # Campus, South 24 Parganas), Durgapur is Paschim Bardhaman's
     "wbjee:nshm knowledge campus kolkata group institutions kolkata": "C-6269",
     "wbjee:nshm knowledge campus durgapur group institutions": "C-6143",
+    # counselling cards whose long or misspelt names miss the matcher, so
+    # add_nirf_only_cards made a second, empty card that held the NIRF rank
+    # and placement (Dec 2026). Each pair checked by hand: same institution,
+    # same town (the AISHE record's website and district); the empty card's
+    # id is in FORMER_CARDS
+    "kcet:pes university 100 feet ring road banashankari 3rd stage hos": "U-0733",  # PES University; KEA's E009 is its main (Ring Road) campus, E141 Electronic City stays its own card
+    "kcet:univesity visvesvaraya college engineering k r circle bangal": "U-1288",  # UVCE, K R Circle (KEA spells it "Univesity of")
+    "kcet:a j institute engineering technology kottar chowki boloor vi": "C-56446",  # AJIET, Mangaluru
+    "kcet:bldeas vp dr p g hallakatti college engineering technology b": "C-1310",   # BLDEA's Halakatti CET, Vijayapura (Bijapur)
+    "kcet:university b d t college engineering davanagere p j extensio": "C-1366",   # UBDT, Davanagere (KEA's E061; E066 "(H.GOV)" is a second seat list, left apart like other same-source pairs)
+    "mhtcet:03214": "C-33830",     # Xavier Institute of Engineering, Mahim, Mumbai
+    "ap-eapcet:AUCE": "C-24004",   # AU College of Engineering, Visakhapatnam
+    "ap-eapcet:RGIT": "C-26849",   # Rajeev Gandhi Memorial CET, Nandyal (Kurnool district; APSCHE prints "Rajiv")
+    "tnea:1399": "C-16576",        # Chennai Institute of Technology, Kundrathur
+    # JN Medical College, AMU has no AISHE record of its own (it is part of
+    # AMU, U-0496); the crosswalk's C-42485 is a Barabanki PG college
+    "C-42485": None,
 }
 
 
@@ -2079,6 +2116,10 @@ NIRF_LIST_TO_CARD = {
     # College Dental
     "U-0295": [("Medical", "nmc:jawaharlal-nehru-medical-college-sawangi-meghe-wardha"),
                ("Dental", "ndc:sharad-pawar-dental-college-hospital-wardha")],
+    # AMU: NIRF Medical is its JN Medical College (the card keeps the id
+    # C-42485; see NMC_WRONG_AISHE). AMU's card had shown JNMC's MBBS
+    # placement
+    "U-0496": [("Medical", "C-42485")],
 }
 
 
@@ -2407,6 +2448,9 @@ def shorten_names(rows):
     alone; the full text stays searchable (aka). Matching ran on the full
     text, whose place words guard it. Two cards that would share a short
     name keep their full ones."""
+    for r in rows:
+        if r["college_id"] in CARD_NAMES:
+            r["_short_name"] = CARD_NAMES[r["college_id"]]
     taken = collections.Counter((r["state"], plainname(r["display_name"])) for r in rows)
     shorts = collections.Counter((r["state"], plainname(r["_short_name"]))
                                  for r in rows if r.get("_short_name"))
@@ -2417,7 +2461,11 @@ def shorten_names(rows):
             continue
         k = (r["state"], plainname(s))
         if shorts[k] > 1 or taken[k]:
+            assert r["college_id"] not in CARD_NAMES, f"CARD_NAMES: {s!r} is taken"
             continue
+        if r["college_id"] in CARD_NAMES:
+            # its page address was the long name's: links to it still work
+            r["former_slugs"] = r.get("former_slugs", []) + [_slug(r["display_name"])]
         r["aka"] = sorted(set(r.get("aka", [])) | {r["display_name"]})
         r["name"] = r["display_name"] = s
         n += 1
@@ -2461,6 +2509,16 @@ FORMER_CARDS = {
     "C-48124": "Government Medical College, Thiruvananthapuram",
     "C-49008": "Madras Medical College & Government General Hospital, Chennai",
     "U-0179": "Chaudhary Sarwan Kumar Himachal Pardesh Krishi Vishvavidyalaya",
+    # the engineering cards AISHE_ID_PINS now gives these codes
+    "U-0733": "PES University",
+    "U-1288": "University Visvesvaraya College of Engineering",
+    "C-56446": "A J Institute of Engineering and Technology Mangaluru",
+    "C-1310": "B.L.D.E.A's V.P. Dr. P.G. Halakatti College of Engg. & Tech., Vijayapura",
+    "C-1366": "UBDT College of Engineering, Davanagere",
+    "C-33830": "Xavier Institute of Engineering, Mumbai",
+    "C-24004": "AU College of Engineering (A)",
+    "C-26849": "RAJEEV GANDHI MEMORIAL COLLEGE OF ENGINEERING & TECHNOLOGY",
+    "C-16576": "Chennai Institute of Technology",
 }
 
 
@@ -2476,13 +2534,36 @@ FORMER_SLUGS = {
 }
 
 
+# the counselling cards above (AISHE_ID_PINS) print an address or a
+# misspelling in their name; the page shows the college's own name, as the
+# empty NIRF card did (the counselling spelling stays searchable, aka).
+# PES University is NIRF's name for the Ring Road campus card (Electronic
+# City keeps KEA's "PES UNIVERSITY(Electronic City Campus)"); a career
+# sheet's "PES University" or "Andhra University" must still find one card
+CARD_NAMES = {
+    "kcet:pes university 100 feet ring road banashankari 3rd stage hos": "PES University",
+    "kcet:univesity visvesvaraya college engineering k r circle bangal": "University of Visvesvaraya College of Engineering (UVCE), Bengaluru",
+    "kcet:a j institute engineering technology kottar chowki boloor vi": "A J Institute of Engineering and Technology, Mangaluru",
+    "kcet:bldeas vp dr p g hallakatti college engineering technology b": "BLDEA's V.P. Dr. P.G. Halakatti College of Engineering and Technology, Vijayapura",
+    "kcet:university b d t college engineering davanagere p j extensio": "University B.D.T. College of Engineering, Davanagere",
+    "mhtcet:03214": "Xavier Institute of Engineering, Mahim, Mumbai",
+    "ap-eapcet:AUCE": "AU College of Engineering, Visakhapatnam",
+    "ap-eapcet:RGIT": "Rajeev Gandhi Memorial College of Engineering and Technology, Nandyal",
+    "tnea:1399": "Chennai Institute of Technology, Kundrathur, Chennai",
+}
+
+
+def _slug(name):
+    """A page address as utils/collegesData.js slugify makes it."""
+    return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", re.sub(r"['’`]", "", name.lower())))
+
+
 def keep_former_ids(rows):
     ids = {r["college_id"] for r in rows}
     for r in rows:
         if r["college_id"] in FORMER_SLUGS:
             r["former_slugs"] = [FORMER_SLUGS[r["college_id"]]]
-    def slug(name):
-        return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", re.sub(r"['’`]", "", name.lower())))
+    slug = _slug
     found = set()
     for r in rows:
         # the old card's code: the card's own, or one its NIRF ids carry
@@ -2565,7 +2646,8 @@ def nirf_from_aishe(client, rows):
                "pharmaceutical", "management", "research", "studies", "education", "agriculture",
                "agricultural", "new", "delhi", "be", "university", "vishwavidyalaya", "mahavidyalaya"}
     def squash(t):
-        t = t.lower().replace("orissa", "odisha").replace("bangalore", "bengaluru")
+        t = (t.lower().replace("orissa", "odisha").replace("bangalore", "bengaluru")
+             .replace("mangalore", "mangaluru"))
         return re.sub(r"[^a-z ]", "", t)
 
     shared = collections.Counter(r["aishe_code"] for r in rows
@@ -2631,7 +2713,14 @@ def nirf_from_aishe(client, rows):
                 have.sort(key=lambda c: (-latest[c], prefs.index(c)))
                 cat = have[0] if have else None
             else:
-                cat = next((c for c in prefs if (g.ranking_category == c).any()), None)
+                # the card's own subjects' lists, the most recent first: AU
+                # College of Engineering is Engineering #88 in 2025, not
+                # Architecture #11 in 2019 (a card's subjects are listed
+                # alphabetically, so the first is no choice of ours)
+                own = [c for c in dict.fromkeys(prefs[:len(prefs) - 5]) if (g.ranking_category == c).any()]
+                latest = {c: g[g.ranking_category == c].ranking_year.max() for c in own}
+                own.sort(key=lambda c: (-latest[c], prefs.index(c)))
+                cat = own[0] if own else next((c for c in prefs if (g.ranking_category == c).any()), None)
             if cat is None:
                 # ranked only in a list the card's subjects don't cover
                 # (a university ranked only in Pharmacy): no headline rank
@@ -2683,11 +2772,32 @@ def nirf_from_aishe(client, rows):
         # dental, AYUSH, nursing and allied colleges file under NIRF's Medical
         # discipline too: that filing is their own UG programme
         medical_like = disc & {"Dental", "AYUSH", "Nursing", "Paramedical"}
-        want = (["Medical"] if "NEET-UG" in row["entrance_exams"] or "Medical" in nl
-                or medical_like else []) \
-            + (["Engineering"] if "Engineering" in disc else []) \
+        others = (["Engineering"] if "Engineering" in disc else []) \
             + (["Law"] if "Law" in disc else []) \
             + (["College"] if disc & {"Arts", "Science", "Commerce"} or "College" in nl else [])
+        headline = {"Engineering": "Engineering", "Medical": "Medical", "Dental": "Medical",
+                    "Law": "Law", "College": "College"}.get((row.get("nirf") or {}).get("category"))
+        # The placement must be about the card's own subject. A university
+        # that runs a medical college files that college's MBBS outcomes
+        # under its own NIRF id (KIIT's KIMS, SOA's IMS & SUM): an
+        # engineering university's card showed MBBS salaries. MBBS figures
+        # go only on a card that is medical: ranked in Medical / Dental, a
+        # dental, AYUSH or nursing college, or one with no engineering, law
+        # or degree-college filing to show and no other subject's rank (a
+        # medical deemed university; not Jamia Hamdard, Pharmacy #1, whose
+        # MBBS college is HIMSR)
+        medical = ["Medical"] if ("NEET-UG" in row["entrance_exams"] or "Medical" in nl
+                                  or medical_like) else []
+        subject_list = (row.get("nirf") or {}).get("category") in (
+            "Engineering", "Pharmacy", "Architecture", "Architecture and Planning", "Agriculture",
+            "Law", "Management", "College")
+        if medical and not (medical_like or headline == "Medical" or not (others or subject_list)):
+            medical = []
+        want = medical + others
+        # the list the card is ranked in first (Law #14 is a law card's)
+        if headline in want:
+            want.remove(headline)
+            want.insert(0, headline)
         code = _nirf_code(row)
         hit = next((d for d in want if (code, d) in pl_by), None)
         if hit is None or not same_place(row):
@@ -2703,7 +2813,7 @@ def nirf_from_aishe(client, rows):
             "first_year_intake": num(x.first_year_intake), "includes_dual_degree": False,
             "academic_year": x.academic_year, "ranking_year": int(x.ranking_year),
             # a homoeopathy or physiotherapy college's Medical filing is its
-            # own UG, not MBBS
+            # own UG, not MBBS (and see relabel_non_mbbs_placement)
             "source": ("NIRF Medical, UG 5-year" if hit == "Medical" and medical_like
                        and not any(p.get("degree") == "MBBS" for p in row["programs"]["list"])
                        else label[hit]),
@@ -2712,6 +2822,20 @@ def nirf_from_aishe(client, rows):
         row.setdefault("data_sources", {})["placement"] = f"NIRF {int(x.ranking_year)} (AY {x.academic_year})"
         got[hit] += 1
     print(f"  placement by AISHE id: {dict(got)}")
+
+
+def relabel_non_mbbs_placement(rows):
+    """After the curated programmes: a NIRF Medical UG filing on a card whose
+    programme list has no MBBS is that institute's own 5-year UG, not MBBS
+    (NIMHANS lists nursing and allied B.Sc. only)."""
+    n = 0
+    for r in rows:
+        pl = r.get("placement")
+        if (pl and pl.get("source") == "NIRF Medical, MBBS (UG 5-year)" and r["programs"]["list"]
+                and not any(p.get("degree") == "MBBS" for p in r["programs"]["list"])):
+            pl["source"] = "NIRF Medical, UG 5-year"
+            n += 1
+    print(f"  NIRF Medical placement on a card with no MBBS, relabelled UG 5-year: {n}")
 
 
 ACPMEC_COURSES = {
@@ -3431,6 +3555,66 @@ def add_curated_programmes(rows):
     print(f"  {len(NO_UG_ROUTE)} card(s) with no programme after Class 12")
 
 
+# Universities whose B.Tech / B.E. seats are their campus colleges' own
+# counselling codes (TNEA, AP EAPCET, JAC Chandigarh, ACPC), each campus with
+# its own card, programmes and closing ranks. The university card keeps its
+# identity (NIRF rank, placement filing) and links to the campus cards rather
+# than copying their programmes: a rank on two cards would sort and compare
+# twice. Labels are the campuses' plain names (the counselling lists print
+# addresses). Checked by hand, Dec 2026.
+UNIVERSITY_CAMPUSES = {
+    "U-0439": [  # Anna University
+        ("tnea:1", "College of Engineering, Guindy (CEG), Chennai"),
+        ("tnea:2", "Alagappa College of Technology (ACT), Chennai"),
+        ("tnea:4", "Madras Institute of Technology (MIT), Chromepet"),
+        ("tnea:2025", "Anna University Regional Campus, Coimbatore"),
+        ("tnea:5010", "Anna University Regional Campus, Madurai"),
+        ("tnea:4020", "Anna University Regional Campus, Tirunelveli"),
+    ],
+    "U-0015": [  # JNTU Kakinada
+        ("ap-eapcet:JNTK", "JNTUK College of Engineering, Kakinada"),
+        ("ap-eapcet:JNTKSF", "JNTUK College of Engineering, Kakinada (self-finance seats)"),
+        ("ap-eapcet:JNTKSS", "JNTUK College of Engineering, Kakinada (self-supporting seats)"),
+        ("ap-eapcet:JNTN", "JNTUK College of Engineering, Narasaraopet"),
+    ],
+    "U-0016": [  # JNTU Anantapur
+        ("ap-eapcet:JNTA", "JNTUA College of Engineering, Anantapuramu"),
+        ("ap-eapcet:JNTASF", "JNTUA College of Engineering, Anantapuramu (self-finance seats)"),
+        ("ap-eapcet:JNTASS", "JNTUA College of Engineering, Anantapuramu (self-supporting seats)"),
+        ("ap-eapcet:JNTP", "JNTUA College of Engineering, Pulivendula"),
+        ("ap-eapcet:JNTC", "JNTUA College of Engineering, Kalikiri"),
+        ("ap-eapcet:JNTSKSF", "JNTUA Sri Kalahasteeswara Institute of Technology (self-finance seats)"),
+    ],
+    "U-0037": [  # Sri Venkateswara University
+        ("ap-eapcet:SVUC", "SVU College of Engineering, Tirupati"),
+        ("ap-eapcet:SVUCSS", "SVU College of Engineering, Tirupati (self-supporting seats)"),
+    ],
+    "U-0078": [  # Panjab University
+        ("jac-chandigarh:university institute engineering technology panjab universit",
+         "University Institute of Engineering and Technology (UIET), Chandigarh"),
+        ("jac-chandigarh:dr s s bhatnagar university institute chemical engineering t",
+         "Dr. S.S. Bhatnagar University Institute of Chemical Engineering and Technology, Chandigarh"),
+        ("jac-chandigarh:university institute engineering technology pussg regional c",
+         "UIET, Swami Sarvanand Giri Regional Centre, Hoshiarpur"),
+    ],
+    "U-0143": [  # Maharaja Sayajirao University of Baroda
+        ("gujcet:faculty technology engineering vadodara", "Faculty of Technology & Engineering, Vadodara"),
+    ],
+}
+
+
+def add_campus_cards(rows):
+    by_id = {r["college_id"]: r for r in rows}
+    for uid, campuses in UNIVERSITY_CAMPUSES.items():
+        card = by_id.get(uid)
+        assert card is not None, f"UNIVERSITY_CAMPUSES: no card {uid}"
+        for cid, _ in campuses:
+            assert cid in by_id, f"UNIVERSITY_CAMPUSES {uid}: no card {cid}"
+            assert by_id[cid]["programs"]["list"], f"UNIVERSITY_CAMPUSES {uid}: {cid} lists no programme"
+        card["campus_colleges"] = [{"college_id": cid, "name": label} for cid, label in campuses]
+    print(f"  {len(UNIVERSITY_CAMPUSES)} university card(s) link their engineering campus colleges")
+
+
 def main():
     careers_by_branch = career_lookup()
     careers_by_branch_mhtcet = career_lookup("MHT-CET")
@@ -3779,6 +3963,9 @@ def main():
     med_rows = []
     for r in nmc.itertuples():
         xr = xwalk_by_nmc.get(r.college)
+        wrong_aishe = NMC_WRONG_AISHE.get(r.college)
+        if wrong_aishe and xr is not None and xr.aishe_code == wrong_aishe:
+            xr = None
         # NIRF ids: the crosswalk's where present, plus the name-matched ones
         nids = set(list(xr.nirf_institute_ids) if xr is not None
                    and xr.nirf_institute_ids is not None else [])
@@ -3901,7 +4088,7 @@ def main():
         slug = full_slug[:60].rstrip("-")
         if len(full_slug) > 60:
             slug += "-" + hashlib.sha1(full_slug.encode()).hexdigest()[:6]
-        cid = aishe_code or f"nmc:{slug}"
+        cid = wrong_aishe or aishe_code or f"nmc:{slug}"
         if cid in used_ids:  # same AISHE row already on the tab (unlikely)
             cid = f"nmc:{slug}"
         used_ids.add(cid)
@@ -4029,13 +4216,17 @@ def main():
         # programmes: one row per branch with the open-category loosest rank
         g = mh_prog_by_code.get(r.college_code)
         lst, degrees, streams = [], set(), set()
+        # a women's college: no open all-gender seat in any branch, open
+        # girls' seats instead
+        women_only = bool(g is not None and len(g) and not g["any_all_gender"].any()
+                          and g["girls_best"].notna().any())
         if g is not None:
             for x in g.itertuples():
                 degree, years, discipline = STREAM_DEGREE.get(
                     str(x.stream), ("Degree", None, str(x.stream).title()))
                 degrees.add(degree)
                 streams.add(discipline)
-                best = x.best
+                best = x.girls_best if women_only else x.best
                 closing = opening = None
                 if best is not None and best.get("closing_rank") is not None:
                     closing = int(best["closing_rank"])
@@ -4047,6 +4238,7 @@ def main():
                     "degree": degree,
                     "indicative_closing_rank": closing,
                     "indicative_opening_rank": opening,
+                    **({"rank_label": "Girls' seats"} if women_only and closing is not None else {}),
                     "career_id": careers_by_branch_mhtcet.get(x.branch_name),
                 })
         lst.sort(key=lambda z: (z["indicative_closing_rank"] is None,
@@ -4056,7 +4248,9 @@ def main():
             "degrees": sorted(degrees),
             "list": lst,
             "source": f"MHT-CET CAP {int(r.year)}, rounds 1-4",
-            "rank_note": "Indicative open-category MHT-CET state merit rank.",
+            "rank_note": ("Indicative open-category MHT-CET state merit rank on girls' seats "
+                          "(a women's college)." if women_only
+                          else "Indicative open-category MHT-CET state merit rank."),
         }
 
         # CET Cell spacing quirks: "Institute , Andheri", double spaces
@@ -4352,6 +4546,9 @@ def main():
                     }
                     if seats is not None:
                         entry["seats"] = seats
+                    # a women's college's rank is the Girls pool's: say so
+                    if women_only and closing is not None:
+                        entry["rank_label"] = "Girls' seats"
                     lst.append(entry)
             lst.sort(key=lambda z: (z["indicative_closing_rank"] is None,
                                     z["indicative_closing_rank"] or 0, z["branch"]))
@@ -5001,6 +5198,8 @@ def main():
     keep_former_ids(rows)
     add_ndc_to_cards(rows, ndc, ndc_seats, dental_career)
     add_curated_programmes(rows)
+    relabel_non_mbbs_placement(rows)
+    add_campus_cards(rows)
     # the IIMs after every matching pass: pinned cards no other card shares
     # a source with, so no pass may merge or re-pin them
     have = {r["college_id"] for r in rows}
