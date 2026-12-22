@@ -2065,17 +2065,32 @@ NIRF_RANKS_CARD = {
 # NIRF ranks a multi-college university in one subject list for the one
 # college or faculty that teaches it. That list's rank goes on the unit's
 # card (the list NIRF ranks it in only); the university keeps its own card
-# and its other lists. AISHE code -> (NIRF list, unit card id).
+# and its other lists. AISHE code -> [(NIRF list, unit card id), ...].
 NIRF_LIST_TO_CARD = {
     # NIRF Pharmacy: MSU Baroda's Faculty of Pharmacy (GUJCET card)
-    "U-0143": ("Pharmacy", "gujcet:faculty pharmacy maharaja sayajirao university vadodara"),
+    "U-0143": [("Pharmacy", "gujcet:faculty pharmacy maharaja sayajirao university vadodara")],
     # NIRF Dental: the deemed universities' dental colleges (NDC cards)
-    "U-0169": ("Dental", "ndc:manav-rachana-dental-college-faridabad"),
-    "U-0465": ("Dental", "ndc:meenakshi-ammal-dental-college-hospital-chennai"),
+    "U-0169": [("Dental", "ndc:manav-rachana-dental-college-faridabad")],
+    "U-0465": [("Dental", "ndc:meenakshi-ammal-dental-college-hospital-chennai")],
     # NIRF Medical: the deemed universities' MBBS colleges (the NIRF Medical
     # pins already give these cards the rank)
-    "U-0451": ("Medical", "C-7049"),
-    "U-0295": ("Medical", "nmc:jawaharlal-nehru-medical-college-sawangi-meghe-wardha"),
+    "U-0451": [("Medical", "C-7049")],
+    # Datta Meghe: JN Medical College takes Medical, Sharad Pawar Dental
+    # College Dental
+    "U-0295": [("Medical", "nmc:jawaharlal-nehru-medical-college-sawangi-meghe-wardha"),
+               ("Dental", "ndc:sharad-pawar-dental-college-hospital-wardha")],
+}
+
+
+# NIRF's name for an institute that is wrong (AISHE's record says otherwise)
+NIRF_NAME_FIXES = {
+    # NIRF files KLE's Belagavi pharmacy college (AISHE "KLE College of
+    # Pharmacy, Belgaum", klepharm.edu) as "KLE College of Pharmacy-Bangalore",
+    # the name of its Bengaluru college (C-24502)
+    "C-24505": "KLE College of Pharmacy, Belagavi",
+    # NIRF's id for NIPER Mohali (city Mohali, AISHE S.A.S. Nagar, niper.gov.in)
+    # carries NIPER Hyderabad's name; Hyderabad is its own id (I-1077)
+    "U-0380": "National Institute of Pharmaceutical Education and Research, Mohali",
 }
 
 
@@ -2136,12 +2151,14 @@ def add_nirf_only_cards(client, rows):
                 card["_nirf_codes"] = card.get("_nirf_codes", []) + [code]
             if not card.get("nirf"):
                 card["_nirf_lists"] = sorted(lists_of.get(code, []))
-    for code, (lst, cid) in NIRF_LIST_TO_CARD.items():
-        card = by_cid.get(cid)
-        assert card is not None, f"NIRF_LIST_TO_CARD {code}: no card {cid}"
-        card["_nirf_list_from"] = (code, lst)
-        if not card.get("nirf"):
-            card["_nirf_lists"] = [lst]
+    for code, pairs in NIRF_LIST_TO_CARD.items():
+        for lst, cid in pairs:
+            card = by_cid.get(cid)
+            assert card is not None, f"NIRF_LIST_TO_CARD {code}: no card {cid}"
+            assert not card.get("_nirf_list_from"), f"NIRF_LIST_TO_CARD: {cid} pinned twice"
+            card["_nirf_list_from"] = (code, lst)
+            if not card.get("nirf"):
+                card["_nirf_lists"] = [lst]
     have = ({x["aishe_code"] for x in rows if x.get("aishe_code")}
             | {c for x in rows for c in x.get("_nirf_codes", ())})
     ids = {x["college_id"] for x in rows}
@@ -2231,7 +2248,9 @@ def add_nirf_only_cards(client, rows):
             est = None
         disc = sorted({_NIRF_LIST_DISCIPLINE[l] for l in lists if l in _NIRF_LIST_DISCIPLINE})
         # a list whose rank is its unit's card (NIRF_LIST_TO_CARD) isn't this card's
-        moved = {NIRF_LIST_TO_CARD[t.aishe][0]} if t.aishe in NIRF_LIST_TO_CARD else set()
+        moved = {lst for lst, _ in NIRF_LIST_TO_CARD.get(t.aishe, ())}
+        # set after the name match: the fixed name would match KLE's Gadag card
+        name = NIRF_NAME_FIXES.get(t.aishe, name)
         new.append({
             "college_id": t.aishe, "aishe_code": t.aishe, "name": name, "display_name": name,
             "state": str(info.state).title() if info.state else None, "state_is_inferred": False,
@@ -2446,9 +2465,14 @@ FORMER_CARDS = {
 
 
 # cards whose name, and so page address, changed: college id -> the old
-# address. Nov 2026: IIIT Delhi's card name now ends in "Delhi"
+# address. Nov 2026: IIIT Delhi's card name now ends in "Delhi". Dec 2026:
+# NIRF_NAME_FIXES (NIPER Mohali, KLE Belagavi), and KLE Bengaluru no longer
+# shares its name so drops its district
 FORMER_SLUGS = {
     "U-0105": "indraprastha-institute-of-information-technology",
+    "U-0380": "national-institute-of-pharmaceutical-education-and-research-hyderabad",
+    "C-24505": "kle-college-of-pharmacy-bangalore-belagavi",
+    "C-24502": "kle-college-of-pharmacy-bangalore-bengaluru-urban",
 }
 
 
@@ -2575,7 +2599,9 @@ def nirf_from_aishe(client, rows):
     filled, refreshed = [], []
     for row in rows:
         g = by_aishe.get(_nirf_code(row))
-        if g is None or "(Evening)" in row["name"] or not same_place(row):
+        # a NIRF_LIST_TO_CARD unit card was checked by hand: its name needn't
+        # carry NIRF's (Sharad Pawar Dental College is ranked as Datta Meghe)
+        if g is None or "(Evening)" in row["name"] or not (row.get("_nirf_list_from") or same_place(row)):
             continue
         # NIRF_LIST_TO_CARD: a unit card takes its one list, the university
         # card every other
@@ -3228,6 +3254,13 @@ def build_iim_rows(client):
 # else (checked by hand). The card shows no link rather than a bad one.
 DEAD_WEBSITES = {
     "sgclaw.in",  # Sikkim Govt Law College: a gambling page since 2026
+    "cuiet.info",  # Calicut University's engineering institute: casino spam since 2026
+}
+# AISHE's website for a college that moved domain (checked Dec 2026)
+WEBSITE_FIX = {
+    "C-43921": "https://www.pcc.ac.in",  # Presidency College, Chennai
+    "C-8308": "https://pucollege.edu.in",  # Pachhunga University College
+    "C-11971": "https://ladybrabourne.ac.in",  # Lady Brabourne College
 }
 
 
@@ -3303,6 +3336,18 @@ NO_UG_ROUTE = {
                 "of Agricultural Extension Management) teaches a two-year PGDM in Agri-Business "
                 "Management after a degree, and diplomas for extension workers.",
                 "https://www.manage.gov.in/pgdmABM/pgdmABM.asp"),
+    "U-0106": ("No programme here you can join after Class 12. The Institute of Liver and "
+               "Biliary Sciences teaches DM, MCh and DNB, fellowships, M.Sc. and Ph.D. Nursing, "
+               "Ph.D. and certificate courses, all after a degree or diploma.",
+               "https://www.ilbs.in/?page=internal&itemid=348"),
+    "C-5838": ("No programme here you can join after Class 12. The Gujarat Cancer & Research "
+               "Institute teaches DM, MCh, MD, fellowships and M.Sc. (Cancer Biology, Medical "
+               "Physics), and lab technology certificates after a B.Sc.",
+               "https://www.gcriindia.org/Download/Courses.pdf"),
+    "U-0304": ("No admission here after Class 12. Homi Bhabha National Institute is a research "
+               "university. Its one route after Class 12 is NISER Bhubaneswar's 5-year integrated "
+               "M.Sc., through the NEST exam; HBNI awards that degree.",
+               "https://www.niser.ac.in/acad/admission"),
 }
 
 
@@ -3336,12 +3381,18 @@ def add_curated_programmes(rows):
                 f"{cid} has programmes from {card['data_sources'].get('programs')}: drop its {fname} rows"
             lst, exams, own = [], [], {}
             for x in g:
-                assert x["admission_source"].startswith("https://"), (cid, x["branch"])
-                career = x.get("career_id") or LAW_CAREER
-                assert career in careers, f"{fname}: {cid} {x['branch']}: no career {career}"
-                p = {"branch": x["branch"], "years": float(x["years"]), "degree": x["degree"]}
-                if p["years"].is_integer():
-                    p["years"] = int(p["years"])
+                # http:// only where the college serves no https (St. Xavier's,
+                # Palayamkottai; Osmania's law college)
+                assert x["admission_source"].startswith(("https://", "http://")), (cid, x["branch"])
+                # a law row is LL.B.; another row may have no career that fits
+                career = x.get("career_id") or (LAW_CAREER if fname == "law_programmes.csv" else None)
+                assert career is None or career in careers, \
+                    f"{fname}: {cid} {x['branch']}: no career {career}"
+                # years blank: the college's page doesn't say
+                years = float(x["years"]) if x["years"] else None
+                p = {"branch": x["branch"],
+                     "years": int(years) if years is not None and years.is_integer() else years,
+                     "degree": x["degree"]}
                 if x.get("seats"):
                     p["seats"] = int(x["seats"])
                 p.update({"indicative_closing_rank": None, "indicative_opening_rank": None,
@@ -5004,6 +5055,8 @@ def main():
     for r in rows:
         if r.get("state") in STATE_CANON:
             r["state"] = STATE_CANON[r["state"]]
+        if r["college_id"] in WEBSITE_FIX:
+            r["website"] = WEBSITE_FIX[r["college_id"]]
         if r.get("website") and _site_host(r["website"]) in DEAD_WEBSITES:
             r["website"] = None
     OUT.write_text(json.dumps(rows, indent=1, allow_nan=False))

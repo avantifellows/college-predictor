@@ -74,7 +74,7 @@
    ]
   },
   "college_ids": null,
-  "has_colleges": false
+  "has_colleges": true
  },
  {
   "career_id": "actuarial-science",
@@ -140,7 +140,7 @@
    ]
   },
   "college_ids": null,
-  "has_colleges": false
+  "has_colleges": true
  },
  {
   "career_id": "aerospace-engineering",
@@ -770,7 +770,7 @@
    ]
   },
   "college_ids": null,
-  "has_colleges": false
+  "has_colleges": true
  },
  {
   "career_id": "architecture",
@@ -3112,7 +3112,7 @@
    ]
   },
   "college_ids": null,
-  "has_colleges": false
+  "has_colleges": true
  },
  {
   "career_id": "chemical-engineering",
@@ -5272,7 +5272,7 @@
    ]
   },
   "college_ids": null,
-  "has_colleges": false
+  "has_colleges": true
  },
  {
   "career_id": "energy-engineering",
@@ -5892,7 +5892,7 @@
    ]
   },
   "college_ids": null,
-  "has_colleges": false
+  "has_colleges": true
  },
  {
   "career_id": "finance",

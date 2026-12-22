@@ -9357,7 +9357,7 @@
     "slug": "pharmacy"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=MET",
   "applicants": null,
   "vacancies": null
  },
@@ -10583,7 +10583,7 @@
     "slug": "architecture"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=NATA",
   "applicants": null,
   "vacancies": null
  },
@@ -13371,7 +13371,7 @@
     "slug": "civil-engineering"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=SITEEE",
   "applicants": null,
   "vacancies": null
  },
@@ -15642,7 +15642,7 @@
     "slug": "design"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=UCEED",
   "applicants": null,
   "vacancies": null
  },
@@ -15841,7 +15841,7 @@
     "slug": "commerce"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=UGAT",
   "applicants": null,
   "vacancies": null
  },
@@ -17316,7 +17316,7 @@
     "slug": "civil-engineering"
    }
   ],
-  "colleges_link": null,
+  "colleges_link": "/colleges?exam=VITEEE",
   "applicants": null,
   "vacancies": null
  },
