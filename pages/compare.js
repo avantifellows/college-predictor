@@ -47,8 +47,12 @@ const ROWS = [
           } closing rank, open category`,
     get: (o) => o.program?.indicative_closing_rank ?? null,
     // a JoSAA rank and an MHT-CET rank are different number lines — never
-    // crown a winner across them
-    space: (o) => o.college.counselling,
+    // crown a winner across them; nor an AIIMS nursing rank and an MBBS
+    // seat's NEET rank, which share AIIMS cards
+    space: (o) =>
+      o.program?.rank_label === "AIIMS nursing"
+        ? "AIIMS nursing"
+        : o.college.counselling,
     fmt: (v) => v.toLocaleString("en-IN"),
     display: (o) => {
       const open = o.program?.indicative_opening_rank;
