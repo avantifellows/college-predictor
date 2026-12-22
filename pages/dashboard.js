@@ -238,6 +238,18 @@ function Dashboard({ data }) {
   const groups = data.groups;
   const counsellorGroup = groups.find((g) => g.counsellors);
   const sapGroup = groups.find((g) => g.udise);
+  // schools whose every student is named: counsellors' schools and SAP's
+  const listedKeys = useMemo(
+    () =>
+      new Set(
+        groups.flatMap((g) => [
+          ...Object.keys(g.counsellors || {}),
+          ...(g.udise || []),
+        ])
+      ),
+    [groups]
+  );
+  const counsellorOf = (k) => counsellorGroup?.counsellors?.[k] || "";
 
   // where a person starts: a counsellor on their own schools, Nida on hers
   const start = () => {
@@ -252,6 +264,7 @@ function Dashboard({ data }) {
   const [sort, setSort] = useState("signedIn");
   const [q, setQ] = useState("");
   const [help, setHelp] = useState(false);
+  const [list, setList] = useState("visit");
   const go = (n) => {
     setNav(n);
     setQ("");
@@ -411,16 +424,40 @@ function Dashboard({ data }) {
   // named students in this place (only those this person may see)
   const keys = new Set(scopeRows.map((r) => r[0]));
   const isSap = !!group?.udise;
-  const people = data.people
-    .filter((p) => keys.has(p.k) && inCls(p.g) && (isSap || p.rule > 0))
+  const inPlace = data.people.filter((p) => keys.has(p.k) && inCls(p.g));
+  // the counsellors' and SAP schools list every student, signed in or not,
+  // so they also get lists by pathway
+  const listedHere = inPlace.filter((p) => listedKeys.has(p.k));
+  const hasPathway = (p) => p.did.includes("pathway");
+  const lists = {
+    visit: isSap ? inPlace : inPlace.filter((p) => p.rule > 0),
+    none: listedHere.filter((p) => !hasPathway(p)),
+    built: listedHere.filter(hasPathway),
+  };
+  const kind = listedHere.length > 0 ? list : "visit";
+  const people = lists[kind]
     // by school, to plan visits
     .sort(
       (a, b) =>
         sch(a.k).name.localeCompare(sch(b.k).name) ||
-        (isSap
+        (kind === "none"
+          ? // signed in but no pathway first, then those never signed in
+            (b.visits > 0) - (a.visits > 0) ||
+            (b.last || "").localeCompare(a.last || "") ||
+            a.name.localeCompare(b.name)
+          : kind === "built" || isSap
           ? b.done - a.done || a.name.localeCompare(b.name)
           : a.rule - b.rule || (b.last || "").localeCompare(a.last || ""))
     );
+  const choices = [
+    ["visit", isSap ? "Students" : "Meet on a school visit"],
+    ...(listedHere.length > 0
+      ? [
+          ["none", "No pathway yet"],
+          ["built", "Built a pathway"],
+        ]
+      : []),
+  ];
 
   // breadcrumbs
   const crumbs = [];
@@ -718,14 +755,20 @@ function Dashboard({ data }) {
 
         {nav.school && !recent && <ByClass rows={scopeRows} sum={sum} />}
 
-        {(people.length > 0 || isSap) && data.me.role !== "viewer" && (
-          <People
-            people={people}
-            sap={isSap}
-            sch={sch}
-            oneSchool={!!nav.school}
-          />
-        )}
+        {(people.length > 0 || isSap || listedHere.length > 0) &&
+          data.me.role !== "viewer" && (
+            <People
+              people={people}
+              sap={isSap}
+              sch={sch}
+              oneSchool={!!nav.school}
+              oneCounsellor={!!nav.counsellor}
+              kind={kind}
+              choices={choices}
+              setKind={setList}
+              counsellorOf={counsellorOf}
+            />
+          )}
 
         <p className="text-[12.5px] text-[#6d5550]">
           Each student is counted once, under the school they are enrolled in (
@@ -1339,8 +1382,34 @@ function ByClass({ rows, sum }) {
   );
 }
 
-function People({ people, sap, sch, oneSchool }) {
+// what each list is, under its name
+const LIST_NOTES = {
+  none: "Class 11–12 students who haven't saved a career → exam → college pathway: those who signed in first, then those who never did",
+  built:
+    "Students who saved at least one career → exam → college pathway in Student Corner",
+};
+
+function People({
+  people,
+  sap,
+  sch,
+  oneSchool,
+  oneCounsellor,
+  kind = "visit",
+  choices = [],
+  setKind,
+  counsellorOf = () => "",
+}) {
   const [all, setAll] = useState(false);
+  const visitList = kind === "visit" && !sap;
+  const showCounsellor =
+    kind !== "visit" &&
+    !oneSchool &&
+    !oneCounsellor &&
+    people.some((p) => counsellorOf(p.k));
+  const title =
+    (choices.find((c) => c[0] === kind) || [])[1] ||
+    (sap ? "Students" : "Meet on a school visit");
   const LIMIT = 60;
   const list = all ? people : people.slice(0, LIMIT);
   const lastDay = (d) => {
@@ -1356,24 +1425,28 @@ function People({ people, sap, sch, oneSchool }) {
       "Student",
       "Class",
       "School",
+      "Counsellor",
       "Visits",
       "Last visit",
       "Steps done",
       "Steps",
       "Next step",
-      "Reason",
+      "Built a pathway",
+      ...(visitList ? ["Reason"] : []),
     ];
     const lines = people.map((p) =>
       [
         p.name,
         p.g,
         sch(p.k).name,
+        counsellorOf(p.k),
         p.visits,
-        p.last || "",
+        p.last || (p.visits ? "" : "Not signed in yet"),
         p.done,
         p.steps,
         p.next,
-        RULES[p.rule]?.text || "",
+        p.did.includes("pathway") ? "Yes" : "No",
+        ...(visitList ? [RULES[p.rule]?.text || ""] : []),
       ]
         .map(esc)
         .join(",")
@@ -1383,9 +1456,14 @@ function People({ people, sap, sch, oneSchool }) {
     });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = sap
-      ? "futures-sap-students.csv"
-      : "futures-meet-on-a-visit.csv";
+    a.download =
+      kind === "none"
+        ? "futures-no-pathway-yet.csv"
+        : kind === "built"
+        ? "futures-built-a-pathway.csv"
+        : sap
+        ? "futures-sap-students.csv"
+        : "futures-meet-on-a-visit.csv";
     a.click();
     URL.revokeObjectURL(a.href);
   };
@@ -1393,16 +1471,35 @@ function People({ people, sap, sch, oneSchool }) {
     <section className="overflow-hidden rounded-2xl border border-[#eaded8] bg-white">
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#eaded8] px-5 py-3.5">
         <div>
-          <h2 className="text-[17px] font-bold">
-            {sap ? "Students" : "Meet on a school visit"}{" "}
+          <h2 className="flex flex-wrap items-center gap-x-2 text-[17px] font-bold">
+            {choices.length > 1 ? (
+              <select
+                aria-label="Which students to list"
+                value={kind}
+                onChange={(e) => {
+                  setKind(e.target.value);
+                  setAll(false);
+                }}
+                className="-ml-2 min-h-[40px] cursor-pointer rounded-lg border border-[#eaded8] bg-white py-1 pl-2 pr-8 text-[17px] font-bold text-[#3a2c28] hover:border-[#d8c6bf] focus:outline-none focus:ring-2 focus:ring-[#B52326]/30"
+              >
+                {choices.map(([id, label]) => (
+                  <option key={id} value={id}>
+                    {label}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              title
+            )}
             <span className="text-sm font-normal text-[#6d5550]">
               {fmt(people.length)}
             </span>
           </h2>
           <p className="text-[13px] text-[#6d5550]">
-            {sap
-              ? "Everyone in Class 11–12 at these schools, signed in or not"
-              : "Students with a strong reason to talk to them in school, by school"}
+            {LIST_NOTES[kind] ||
+              (sap
+                ? "Everyone in Class 11–12 at these schools, signed in or not"
+                : "Students with a strong reason to talk to them in school, by school")}
           </p>
         </div>
         {people.length > 0 && (
@@ -1415,7 +1512,7 @@ function People({ people, sap, sch, oneSchool }) {
           </button>
         )}
       </div>
-      {!sap && (
+      {visitList && (
         <div className="flex flex-wrap gap-x-5 gap-y-1 border-b border-[#f0e6e1] px-5 py-2.5 text-[12.5px] text-[#5b4a45]">
           {Object.values(RULES).map((r) => (
             <span key={r.tag} className="inline-flex items-center gap-1.5">
@@ -1441,6 +1538,11 @@ function People({ people, sap, sch, oneSchool }) {
                   School
                 </th>
               )}
+              {showCounsellor && (
+                <th scope="col" className="px-3 py-2 font-semibold">
+                  Counsellor
+                </th>
+              )}
               <th scope="col" className="px-3 py-2 font-semibold">
                 Visits
               </th>
@@ -1453,7 +1555,7 @@ function People({ people, sap, sch, oneSchool }) {
               <th scope="col" className="px-3 py-2 font-semibold">
                 Next step on their homepage
               </th>
-              {!sap && (
+              {visitList && (
                 <th scope="col" className="px-5 py-2 font-semibold">
                   Reason
                 </th>
@@ -1473,9 +1575,12 @@ function People({ people, sap, sch, oneSchool }) {
                   </div>
                 </td>
                 {!oneSchool && <td className="px-3 py-2.5">{sch(p.k).name}</td>}
+                {showCounsellor && (
+                  <td className="px-3 py-2.5">{counsellorOf(p.k) || "–"}</td>
+                )}
                 <td className="px-3 py-2.5 tabular-nums">{p.visits}</td>
                 <td className="px-3 py-2.5 text-[#5b4a45]">
-                  {lastDay(p.last)}
+                  {p.visits ? lastDay(p.last) : "Not signed in yet"}
                 </td>
                 <td className="px-3 py-2.5 tabular-nums">
                   {p.steps ? `${p.done} of ${p.steps}` : "–"}
@@ -1483,7 +1588,7 @@ function People({ people, sap, sch, oneSchool }) {
                 <td className="px-3 py-2.5 text-[#3a2c28]">
                   {p.next || (p.steps ? "All done" : "–")}
                 </td>
-                {!sap && (
+                {visitList && (
                   <td className="px-5 py-2.5">
                     {RULES[p.rule] && (
                       <span
