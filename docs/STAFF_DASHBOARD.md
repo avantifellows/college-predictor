@@ -131,6 +131,12 @@ that person; the `_FILE` settings take plain JSON files.
 - **Meet on a school visit**: Backups (Class 12, saw predictor results, no
   backup exams yet) and Stuck (3+ visits, no plan step completed). Students
   have no phone numbers here; this is for the next visit to their school.
+- **No pathway yet / Built a pathway** (the dropdown on that list): every
+  Class 11–12 student of the counsellors' schools and the SAP schools,
+  signed in or not, split by whether they saved a pathway. "No pathway yet"
+  lists those who signed in first, then those who never did. It follows the
+  tab, counsellor and school picked above it; Download list saves the list
+  picked.
 - Each student is counted once, under the school they are enrolled in
   (dim_student), not every school group they belong to.
 - Students of the All India programme (auth group AllIndiaStudents, who come

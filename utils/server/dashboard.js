@@ -361,10 +361,18 @@ async function buildSnapshot(key, config) {
     return null;
   });
   const sapUdise = (config.groups || []).flatMap((g) => g.udise || []);
+  // schools whose students are all named (to their counsellor or SAP owner):
+  // the SAP schools and every school with a counsellor
+  const listed = [
+    ...new Set([
+      ...sapUdise,
+      ...(config.groups || []).flatMap((g) => Object.keys(g.counsellors || {})),
+    ]),
+  ];
   const exclude = new Set(config.exclude_users || []);
 
   // all of BigQuery in parallel, then af-db
-  const [logins, daily, people, roster, sapRoster] = await Promise.all([
+  const [logins, daily, people, roster, listedRoster] = await Promise.all([
     query(`SELECT user_id, COUNT(*) AS visits,
                   COUNT(DISTINCT DATE(attendance_timestamp, 'Asia/Kolkata')) AS days,
                   CAST(MIN(DATE(attendance_timestamp, 'Asia/Kolkata')) AS STRING) AS first_day,
@@ -408,7 +416,7 @@ async function buildSnapshot(key, config) {
         GROUP BY udise, grade`,
       { ay }
     ),
-    // every student of the named groups' schools (SAP), signed in or not
+    // every student of the listed schools, signed in or not
     query(
       `SELECT CAST(enrollment_user_id AS STRING) AS uid,
               student_full_name AS name, CAST(student_grade AS STRING) AS grade,
@@ -417,7 +425,7 @@ async function buildSnapshot(key, config) {
         WHERE academic_year = @ay AND student_status = 'Enrolled'
           AND student_grade IN (11, 12)
           AND student_school_udise_code IN UNNEST(@udise)`,
-      { ay, udise: sapUdise.length ? sapUdise : ["-"] }
+      { ay, udise: listed.length ? listed : ["-"] }
     ),
   ]);
   const saves = await loadSaves(pool());
@@ -473,7 +481,7 @@ async function buildSnapshot(key, config) {
   const recs = new Map(people.map((p) => [p.uid, p]));
   const where = new Map(); // uid -> [school key, grade]
   const named = new Map(); // uid -> person row for the named lists
-  const sapSet = new Set(sapUdise);
+  const listedSet = new Set(listed);
   let excluded = 0;
   // "school|class" -> { tool's index in toolKeys: students who used it }
   const tools = {};
@@ -573,7 +581,7 @@ async function buildSnapshot(key, config) {
       if (st[f]) add(row, f);
 
     const rule = followUp(st, g, visits);
-    if (rec && (rule || sapSet.has(k)))
+    if (rec && (rule || listedSet.has(k)))
       named.set(L.user_id, {
         k,
         g,
@@ -587,9 +595,9 @@ async function buildSnapshot(key, config) {
         did: ["predictor", "quiz", "pathway"].filter((f) => st[f]),
       });
   }
-  // SAP students who have not signed in yet
-  for (const r of sapRoster)
-    if (!named.has(r.uid) && !exclude.has(r.uid))
+  // students of the listed schools who have not signed in yet
+  for (const r of listedRoster)
+    if (!named.has(r.uid) && !where.has(r.uid) && !exclude.has(r.uid))
       named.set(r.uid, {
         k: school(r),
         g: r.grade,
