@@ -3900,6 +3900,8 @@ def add_neet_cutoffs(client, rows):
                 print(f"    ! {cid} {prog}: home-state rows from {sorted(st.track.unique())}, none taken")
             else:
                 rank, yr, space, girls = pick(st)
+                # "(CML)" is the board's own shorthand; the name says enough
+                space = space.replace(" (CML)", "")
                 out["state_closing_rank"] = rank
                 out["state_rank_label"] = (f"{track} state quota · {space} · {yr}"
                                            + (" · girls' seats" if girls else ""))
