@@ -240,15 +240,31 @@
   },
   {
    "value": "EBC",
-   "label": "EBC \u2014 Extremely Backward Class (Bihar)"
+   "label": "EBC \u2014 Extremely Backward Class"
   },
   {
    "value": "EWS",
-   "label": "EWS"
+   "label": "EWS \u2014 Economically Weaker Section"
+  },
+  {
+   "value": "MM",
+   "label": "MM \u2014 Muslim Minority quota"
+  },
+  {
+   "value": "NRI",
+   "label": "NRI \u2014 NRI quota"
+  },
+  {
+   "value": "RCG",
+   "label": "RCG \u2014 Reserved Category Girls"
   },
   {
    "value": "SC",
    "label": "SC \u2014 Scheduled Caste"
+  },
+  {
+   "value": "SM",
+   "label": "SM \u2014 Sikh Minority quota"
   },
   {
    "value": "ST",
@@ -256,7 +272,7 @@
   },
   {
    "value": "UR",
-   "label": "UR \u2014 General / Unreserved"
+   "label": "UR \u2014 Unreserved"
   }
  ],
  "Chhattisgarh": [
@@ -306,27 +322,39 @@
  "Haryana": [
   {
    "value": "BCA",
-   "label": "BCA \u2014 Backward Class-A"
+   "label": "BCA \u2014 Backward Classes Block-A"
   },
   {
    "value": "BCB",
-   "label": "BCB \u2014 Backward Class-B"
+   "label": "BCB \u2014 Backward Classes Block-B"
   },
   {
    "value": "EWS",
-   "label": "EWS"
+   "label": "EWS \u2014 Economically Weaker Section"
+  },
+  {
+   "value": "MGT",
+   "label": "MGT \u2014 Management quota"
+  },
+  {
+   "value": "MINORITY",
+   "label": "MINORITY \u2014 Minority quota"
+  },
+  {
+   "value": "NRI",
+   "label": "NRI \u2014 NRI quota (Categories I-VI)"
   },
   {
    "value": "OPEN_CAT",
-   "label": "OPEN_CAT \u2014 General / Unreserved"
+   "label": "OPEN_CAT \u2014 Open Category"
   },
   {
-   "value": "SC",
-   "label": "SC \u2014 Scheduled Caste"
+   "value": "OSC",
+   "label": "OSC \u2014 Other Scheduled Castes"
   },
   {
    "value": "SC_DEPRIVED",
-   "label": "SC_DEPRIVED \u2014 Deprived SC (sub-quota)"
+   "label": "SC_DEPRIVED \u2014 Deprived Scheduled Castes"
   }
  ],
  "Himachal Pradesh": [
@@ -853,104 +881,48 @@
  ],
  "Madhya Pradesh": [
   {
-   "value": "EWS/FF/OP",
-   "label": "EWS/FF/OP"
-  },
-  {
    "value": "EWS/GS/OP",
-   "label": "EWS/GS/OP"
-  },
-  {
-   "value": "EWS/PH/OP",
-   "label": "EWS/PH/OP"
-  },
-  {
-   "value": "EWS/SN/OP",
-   "label": "EWS/SN/OP"
+   "label": "EWS/GS/OP \u2014 EWS - government-school student"
   },
   {
    "value": "EWS/X/OP",
-   "label": "EWS/X/OP"
+   "label": "EWS/X/OP \u2014 EWS"
   },
   {
-   "value": "OBC/FF/OP",
-   "label": "OBC/FF/OP"
+   "value": "NRI",
+   "label": "NRI \u2014 NRI quota"
   },
   {
    "value": "OBC/GS/OP",
-   "label": "OBC/GS/OP"
-  },
-  {
-   "value": "OBC/PH/OP",
-   "label": "OBC/PH/OP"
-  },
-  {
-   "value": "OBC/SN/OP",
-   "label": "OBC/SN/OP"
+   "label": "OBC/GS/OP \u2014 OBC - government-school student"
   },
   {
    "value": "OBC/X/OP",
-   "label": "OBC/X/OP"
-  },
-  {
-   "value": "Open",
-   "label": "Open \u2014 Open (General)"
-  },
-  {
-   "value": "SC/FF/OP",
-   "label": "SC/FF/OP"
+   "label": "OBC/X/OP \u2014 OBC"
   },
   {
    "value": "SC/GS/OP",
-   "label": "SC/GS/OP"
-  },
-  {
-   "value": "SC/PH/OP",
-   "label": "SC/PH/OP"
-  },
-  {
-   "value": "SC/SN/OP",
-   "label": "SC/SN/OP"
+   "label": "SC/GS/OP \u2014 Scheduled Caste - government-school student"
   },
   {
    "value": "SC/X/OP",
-   "label": "SC/X/OP"
+   "label": "SC/X/OP \u2014 Scheduled Caste"
   },
   {
    "value": "ST/GS/OP",
-   "label": "ST/GS/OP"
-  },
-  {
-   "value": "ST/PH/OP",
-   "label": "ST/PH/OP"
-  },
-  {
-   "value": "ST/SN/OP",
-   "label": "ST/SN/OP"
+   "label": "ST/GS/OP \u2014 Scheduled Tribe - government-school student"
   },
   {
    "value": "ST/X/OP",
-   "label": "ST/X/OP"
-  },
-  {
-   "value": "UR/FF/OP",
-   "label": "UR/FF/OP"
+   "label": "ST/X/OP \u2014 Scheduled Tribe"
   },
   {
    "value": "UR/GS/OP",
-   "label": "UR/GS/OP"
-  },
-  {
-   "value": "UR/PH/OP",
-   "label": "UR/PH/OP"
-  },
-  {
-   "value": "UR/SN/OP",
-   "label": "UR/SN/OP"
+   "label": "UR/GS/OP \u2014 Unreserved - government-school student"
   },
   {
    "value": "UR/X/OP",
-   "label": "UR/X/OP"
+   "label": "UR/X/OP \u2014 Unreserved"
   }
  ],
  "Maharashtra": [
@@ -1249,32 +1221,60 @@
  ],
  "Rajasthan": [
   {
-   "value": "EWS",
-   "label": "EWS"
+   "value": "EBB",
+   "label": "EBB \u2014 EWS - general seat"
   },
   {
-   "value": "GEN",
-   "label": "GEN \u2014 General / Unreserved"
+   "value": "EBG",
+   "label": "EBG \u2014 EWS - girls' seat"
   },
   {
-   "value": "MBC",
-   "label": "MBC \u2014 MBC (Most Backward Class)"
+   "value": "MBB",
+   "label": "MBB \u2014 MBC (Most Backward Class) - general seat"
   },
   {
-   "value": "OBC",
-   "label": "OBC \u2014 OBC (Rajasthan state list)"
+   "value": "MBG",
+   "label": "MBG \u2014 MBC (Most Backward Class) - girls' seat"
   },
   {
-   "value": "SA",
-   "label": "SA"
+   "value": "OBB",
+   "label": "OBB \u2014 OBC - general seat"
   },
   {
-   "value": "SC",
-   "label": "SC \u2014 Scheduled Caste"
+   "value": "OBG",
+   "label": "OBG \u2014 OBC - girls' seat"
   },
   {
-   "value": "ST",
-   "label": "ST \u2014 Scheduled Tribe"
+   "value": "SAB",
+   "label": "SAB \u2014 Scheduled Area (TSP) - general seat"
+  },
+  {
+   "value": "SAG",
+   "label": "SAG \u2014 Scheduled Area (TSP) - girls' seat"
+  },
+  {
+   "value": "SCB",
+   "label": "SCB \u2014 Scheduled Caste - general seat"
+  },
+  {
+   "value": "SCG",
+   "label": "SCG \u2014 Scheduled Caste - girls' seat"
+  },
+  {
+   "value": "STB",
+   "label": "STB \u2014 Scheduled Tribe - general seat"
+  },
+  {
+   "value": "STG",
+   "label": "STG \u2014 Scheduled Tribe - girls' seat"
+  },
+  {
+   "value": "URB",
+   "label": "URB \u2014 Unreserved - general seat"
+  },
+  {
+   "value": "URG",
+   "label": "URG \u2014 Unreserved - girls' seat"
   }
  ],
  "Tamil Nadu": [
@@ -1685,6 +1685,54 @@
   {
    "value": "ST",
    "label": "ST \u2014 Scheduled Tribe"
+  }
+ ],
+ "Jharkhand": [
+  {
+   "value": "BC-I",
+   "label": "BC-I \u2014 Backward Class-I (Annexure-I, EBC)"
+  },
+  {
+   "value": "BC-II",
+   "label": "BC-II \u2014 Backward Class-II (Annexure-II)"
+  },
+  {
+   "value": "EWS",
+   "label": "EWS \u2014 Economically Weaker Section"
+  },
+  {
+   "value": "SC",
+   "label": "SC \u2014 Scheduled Caste"
+  },
+  {
+   "value": "ST",
+   "label": "ST \u2014 Scheduled Tribe"
+  },
+  {
+   "value": "UR",
+   "label": "UR \u2014 Unreserved"
+  }
+ ],
+ "Delhi": [
+  {
+   "value": "BCNOHS",
+   "label": "BCNOHS \u2014 Delhi OBC"
+  },
+  {
+   "value": "EWNOHS",
+   "label": "EWNOHS \u2014 Delhi EWS"
+  },
+  {
+   "value": "OPNOHS",
+   "label": "OPNOHS \u2014 Delhi General"
+  },
+  {
+   "value": "SCNOHS",
+   "label": "SCNOHS \u2014 Delhi SC"
+  },
+  {
+   "value": "STNOHS",
+   "label": "STNOHS \u2014 Delhi ST"
   }
  ]
 }

@@ -55461,8 +55461,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 2233,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 3058,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -140767,8 +140767,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
-     "state_closing_rank": 317379,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 986522,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -147943,11 +147943,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 992065,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -151817,7 +151819,9 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "dentistry"
+     "career_id": "dentistry",
+     "state_closing_rank": 3487,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -151893,7 +151897,7 @@
     }
    ],
    "source": "National Dental Commission (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": null,
@@ -156853,11 +156857,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 971373,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -160953,11 +160959,13 @@
      "seats": 250,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 995350,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -169482,11 +169490,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 2623,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -170148,11 +170158,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 1188632,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -170209,7 +170221,9 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "dentistry"
+     "career_id": "dentistry",
+     "state_closing_rank": 655405,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -170294,7 +170308,7 @@
     }
    ],
    "source": "National Dental Commission (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": null,
@@ -191969,8 +191983,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "dentistry",
-     "state_closing_rank": 284417,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 332604,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -192303,8 +192317,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "dentistry",
-     "state_closing_rank": 609887,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 632158,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -194650,7 +194664,8 @@
      "indicative_opening_rank": null,
      "career_id": "dentistry",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": null
+     "state_closing_rank": 665,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -198512,8 +198527,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
-     "state_closing_rank": 581423,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 966709,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -198572,8 +198587,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 4914,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 313215,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -199490,11 +199505,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 985887,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -199606,7 +199623,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": null
+     "state_closing_rank": 7080,
+     "state_rank_label": "Delhi state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -203838,8 +203856,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "dentistry",
-     "state_closing_rank": 523990,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 995784,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "National Dental Commission (2026-11-17)",
@@ -208107,11 +208125,13 @@
      "seats": 50,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 7228,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -208225,11 +208245,13 @@
      "seats": 50,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 23679,
+     "state_rank_label": "Madhya Pradesh state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -221797,11 +221819,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 56902,
+     "state_rank_label": "Madhya Pradesh state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -222428,11 +222452,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 57109,
+     "state_rank_label": "Madhya Pradesh state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -227049,8 +227075,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "dentistry",
-     "state_closing_rank": 481312,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 562647,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -227143,11 +227169,13 @@
      "seats": 250,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 597346,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -227202,8 +227230,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
-     "state_closing_rank": 633164,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 995553,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
@@ -233374,8 +233402,7 @@
      "indicative_opening_rank": null,
      "career_id": "dentistry",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 41470,
-     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": null
     }
    ],
    "source": "National Dental Commission (2026-11-17)",
@@ -233640,11 +233667,13 @@
      "seats": 50,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "dentistry"
+     "career_id": "dentistry",
+     "state_closing_rank": 44981,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "National Dental Commission (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": null,
@@ -240199,8 +240228,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 9735,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 10758,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -240917,8 +240946,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 13227,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 20226,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -240977,8 +241006,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 10314,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 12673,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -241217,8 +241246,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 9178,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 11576,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -241516,8 +241545,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 12257,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 13757,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -241754,8 +241783,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 9942,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 11753,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -241873,8 +241902,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 9251,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 10756,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -241993,8 +242022,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 10812,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 12358,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -242172,8 +242201,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 10660,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 13922,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -242889,11 +242918,13 @@
      "seats": 50,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 21835,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -243547,8 +243578,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 12727,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 18372,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -244025,8 +244056,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 7062,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 8020,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -245042,8 +245073,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
-     "state_closing_rank": 12377,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 14524,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -246835,8 +246866,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 40523,
-     "state_rank_label": "Madhya Pradesh state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 37402,
+     "state_rank_label": "Madhya Pradesh state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -247495,8 +247526,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 11129,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 14376,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -247555,8 +247586,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 10895,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 13013,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -249131,11 +249162,13 @@
      "seats": 50,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 18355,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -257642,7 +257675,9 @@
      "seats": 0,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "dentistry"
+     "career_id": "dentistry",
+     "state_closing_rank": 3173,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -257700,7 +257735,7 @@
     }
    ],
    "source": "National Dental Commission (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": null,
@@ -258817,11 +258852,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 730812,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -265411,11 +265448,13 @@
      "seats": 250,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 114748,
+     "state_rank_label": "Madhya Pradesh state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -275506,8 +275545,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
-     "state_closing_rank": 272821,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 992119,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -280947,8 +280986,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
-     "state_closing_rank": 614682,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 994110,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -283205,8 +283244,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 6415,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 7288,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -285321,8 +285360,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 7803,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 9816,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -289887,11 +289926,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 963367,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -301256,11 +301297,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 174506,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -305450,11 +305493,13 @@
      "seats": 50,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 873239,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -309560,11 +309605,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 2505,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -311911,11 +311958,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 397811,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -313540,7 +313589,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": null
+     "state_closing_rank": 227,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -316721,11 +316771,13 @@
      "seats": 200,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 1185598,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -318275,11 +318327,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 1177011,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -318725,11 +318779,13 @@
      "seats": 250,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 158331,
+     "state_rank_label": "Madhya Pradesh state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -324249,11 +324305,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 535089,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -325271,8 +325329,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "dentistry",
-     "state_closing_rank": 784615,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 983641,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -327200,11 +327258,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 21165,
+     "state_rank_label": "Haryana state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -328300,8 +328360,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "dentistry",
-     "state_closing_rank": 145030,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 134830,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -328605,8 +328665,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
-     "state_closing_rank": 106225,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 286890,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -333432,7 +333492,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "MCC deemed-university seats \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": null
+     "state_closing_rank": 631,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -335633,11 +335694,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 145895,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -339844,7 +339907,9 @@
      "seats": 60,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "dentistry"
+     "career_id": "dentistry",
+     "state_closing_rank": 808969,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -339920,7 +339985,7 @@
     }
    ],
    "source": "National Dental Commission (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": null,
@@ -346867,11 +346932,13 @@
      "seats": 200,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 3527,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -347670,8 +347737,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "dentistry",
-     "state_closing_rank": 455145,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 420609,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -351120,11 +351187,13 @@
      "seats": 250,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 292699,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -352472,8 +352541,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
-     "state_closing_rank": 928943,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 990218,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -354921,11 +354990,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 530223,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -356944,7 +357015,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": null
+     "state_closing_rank": 7810,
+     "state_rank_label": "Delhi state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -366119,11 +366191,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 18629,
+     "state_rank_label": "Haryana state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -367047,8 +367121,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "dentistry",
-     "state_closing_rank": 786533,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 664211,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -367173,8 +367247,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "dentistry",
-     "state_closing_rank": 471333,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 646302,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -367313,8 +367387,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
-     "state_closing_rank": 1243732,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 996131,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -367372,8 +367446,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
-     "state_closing_rank": 1310474,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 983006,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -368104,7 +368178,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": null
+     "state_closing_rank": 439,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -370240,7 +370315,8 @@
      "indicative_opening_rank": null,
      "career_id": "dentistry",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": null
+     "state_closing_rank": 38161,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -374465,11 +374541,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 996353,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -377580,8 +377658,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 5647,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 6630,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -379294,8 +379372,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "dentistry",
-     "state_closing_rank": 579866,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 741856,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "National Dental Commission (2026-11-17)",
@@ -383639,11 +383717,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 538654,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -386772,7 +386852,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": null
+     "state_closing_rank": 128,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -406410,11 +406491,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 755102,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -406528,11 +406611,13 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 825719,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -422398,11 +422483,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 827185,
+     "state_rank_label": "Haryana state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -425113,8 +425200,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 4416,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 5564,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -425854,11 +425941,13 @@
      "seats": 40,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "dentistry"
+     "career_id": "dentistry",
+     "state_closing_rank": 745998,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "National Dental Commission (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": null,
@@ -430597,7 +430686,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": null
+     "state_closing_rank": 290,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -432081,7 +432171,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": null
+     "state_closing_rank": 338,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
@@ -435398,11 +435489,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 472452,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -440324,8 +440417,8 @@
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
      "rank_label": "All India Quota \u00b7 NEET AIR \u00b7 2025",
-     "state_closing_rank": 7485,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 8528,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -448014,11 +448107,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 3498,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -465884,8 +465979,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "anesthesiology",
-     "state_closing_rank": 491431,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 975704,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC 2024-25",
@@ -467381,8 +467476,8 @@
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
      "career_id": "dentistry",
-     "state_closing_rank": 434001,
-     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2025"
+     "state_closing_rank": 962340,
+     "state_rank_label": "Rajasthan state quota \u00b7 NEET AIR \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -492619,11 +492714,13 @@
      "seats": 150,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "anesthesiology"
+     "career_id": "anesthesiology",
+     "state_closing_rank": 1173886,
+     "state_rank_label": "Bihar state quota \u00b7 NEET AIR \u00b7 2026"
     }
    ],
    "source": "NMC college list (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Annual MBBS intake approved by NMC."
   },
   "nirf": null,
@@ -495261,7 +495358,9 @@
      "seats": 100,
      "indicative_closing_rank": null,
      "indicative_opening_rank": null,
-     "career_id": "dentistry"
+     "career_id": "dentistry",
+     "state_closing_rank": 3386,
+     "state_rank_label": "Jharkhand state quota \u00b7 JCECEB state merit rank (CML) \u00b7 2026"
     },
     {
      "branch": "Conservative Dentistry & Endodontics",
@@ -495328,7 +495427,7 @@
     }
    ],
    "source": "National Dental Commission (2026-11-17)",
-   "rank_note": null,
+   "rank_note": "Open-category NEET closing ranks: the All India Quota (MCC) and the home-state quota, each from its latest year (named under each rank).",
    "seats_note": "Seats permitted by the National Dental Commission (2026-27)."
   },
   "nirf": null,

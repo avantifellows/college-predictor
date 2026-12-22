@@ -481,6 +481,11 @@ const NEET_OPEN_BUCKETS = new Set([
   "other",
 ]);
 
+// a rank scale other than the NEET AIR -> the form field that asks for it
+const NEET_RANK_INPUT = {
+  "JCECEB state merit rank (CML)": "stateMeritRank",
+};
+
 const neetSeatTypeOptions = [
   {
     value: "",
@@ -541,10 +546,13 @@ export const neetUGConfig = {
         { value: "Bihar", label: "Bihar" },
         { value: "Chandigarh", label: "Chandigarh" },
         { value: "Chhattisgarh", label: "Chhattisgarh" },
+        // GGSIPU's Delhi-region seats (DU's are in MCC's file)
+        { value: "Delhi", label: "Delhi" },
         { value: "Gujarat", label: "Gujarat" },
         { value: "Haryana", label: "Haryana" },
         { value: "Himachal Pradesh", label: "Himachal Pradesh" },
         { value: "Jammu & Kashmir", label: "Jammu & Kashmir" },
+        { value: "Jharkhand", label: "Jharkhand" },
         { value: "Karnataka", label: "Karnataka" },
         { value: "Kerala", label: "Kerala" },
         { value: "Madhya Pradesh", label: "Madhya Pradesh" },
@@ -562,6 +570,20 @@ export const neetUGConfig = {
         { value: "West Bengal", label: "West Bengal" },
         { value: "Other", label: "Other / Not listed (All India only)" },
       ],
+    },
+    {
+      // Jharkhand's state seats go by JCECEB's own state merit rank, never
+      // the NEET AIR: its rows are compared with this rank only (rank_space)
+      name: "stateMeritRank",
+      label: "JCECEB state merit rank (optional)",
+      input: integerInput(
+        "JCECEB state merit rank (optional)",
+        "Your Jharkhand state merit rank"
+      ),
+      helperText:
+        "Jharkhand's state quota seats go by JCECEB's state merit rank, not your NEET All India Rank. Without it you see Jharkhand's All India Quota seats only.",
+      optional: true,
+      showWhen: (formData) => formData.homeState === "Jharkhand",
     },
     {
       name: "category",
@@ -748,10 +770,19 @@ export const neetUGConfig = {
       // This matches JoSAA (which also yields no rows without a rank); the old
       // `return true` here wrongly showed every college when the rank was blank.
       // The one exception is a student who asked for the full list of cutoffs.
+      // A row on another scale than the NEET AIR (Jharkhand: JCECEB's state
+      // merit rank) compares with the rank the student gave on that scale,
+      // and is left out when they gave none.
       (item) => {
         if (!query.rank) return query.view === "full";
+        const space = item.rank_space || "NEET AIR";
+        const mine =
+          space === "NEET AIR"
+            ? query.rank
+            : NEET_RANK_INPUT[space] && query[NEET_RANK_INPUT[space]];
+        if (!mine) return false;
         const closingRank = parseInt(item["Closing Rank"], 10);
-        const userRank = parseInt(query.rank, 10);
+        const userRank = parseInt(mine, 10);
         if (isNaN(closingRank) || isNaN(userRank)) return false;
         return closingRank >= 0.9 * userRank;
       },

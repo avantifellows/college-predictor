@@ -9,8 +9,9 @@ const SOURCES = {
   JoSAA: { name: "JoSAA", year: "2025", round: "round 5" },
   "JEE Main-JOSAA": { name: "JoSAA", year: "2025", round: "round 5" },
   "JEE Advanced": { name: "JoSAA", year: "2025", round: "round 5" },
-  // every state's file is 2025 (the Source column); rounds differ by state
-  NEETUG: { name: "NEET UG counselling", year: "2025" },
+  // the Year column: 2025, and 2026 for the states rebuilt from their
+  // boards' round files; rounds differ by state
+  NEETUG: { name: "NEET UG counselling" },
   CLAT: { name: "CLAT", round: "final allotment list" },
   CUET: { name: "CUET (UG)" },
   BITSAT: { name: "BITSAT" },
