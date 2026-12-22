@@ -82,6 +82,11 @@ Everyone on the list sees every count. Names:
 
 To add or change a person, change `DASHBOARD_CONFIG` in Amplify and redeploy.
 
+The same list, any role, opens What's new (`/changelog`: what changed on the
+site, month by month, from `content/changelog.json` through
+`pages/api/changelog.js`). Both pages check the person with
+`utils/server/staff.js`.
+
 ## Settings
 
 Amplify environment variables (amplify.yml writes them to `.env.production`

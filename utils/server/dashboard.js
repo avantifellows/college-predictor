@@ -1,7 +1,6 @@
-import fs from "fs";
-import zlib from "zlib";
 import { SignJWT, importPKCS8 } from "jose";
 import { pool } from "./db";
+import { setting, staffMember } from "./staff";
 import { siteUsage } from "./siteUsage";
 import * as ob from "../onboarding";
 import careersData from "../../public/data/careers/careers.json";
@@ -40,23 +39,6 @@ const ALL_INDIA = "AllIndiaStudents"; // left out, see buildSnapshot
 const DAYS = 60; // sign-ins per day, for the chart
 const KEEP_MS = 60 * 60 * 1000; // a build is served for an hour
 const RETRY_MS = 5 * 60 * 1000; // after a failed rebuild, the old one for 5 more minutes
-
-// base64 of the JSON, or of the gzipped JSON
-function setting(name) {
-  const file = process.env[`${name}_FILE`];
-  if (process.env.NODE_ENV === "development" && file)
-    return JSON.parse(fs.readFileSync(file, "utf8"));
-  const v = process.env[name];
-  if (!v) throw new Error(`${name} is not set`);
-  try {
-    let buf = Buffer.from(v, "base64");
-    if (buf[0] === 0x1f && buf[1] === 0x8b) buf = zlib.gunzipSync(buf);
-    return JSON.parse(buf.toString("utf8"));
-  } catch {
-    // not the parser's message: it quotes the value, a secret
-    throw new Error(`${name} is not base64 of JSON`);
-  }
-}
 
 // ---------------------------------------------------------------- BigQuery
 // The REST API with a service account token (jose is already a dependency),
@@ -705,7 +687,7 @@ export async function getSnapshot() {
  */
 export function viewFor(snap, email) {
   const access = snap?.access || {};
-  const me = access.people?.[email];
+  const me = staffMember(access, email);
   if (!me) return null;
   const { data } = snap;
   const groups = access.groups || [];

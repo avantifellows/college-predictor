@@ -1,6 +1,5 @@
-import { getServerSession } from "next-auth/next";
-import { authOptions } from "../auth/[...nextauth]";
 import { getSnapshot, viewFor } from "../../../utils/server/dashboard";
+import { staffEmail } from "../../../utils/server/staff";
 
 // The dashboard's data for the signed-in staff member: every count, and the
 // named lists their role allows (utils/server/dashboard.js viewFor).
@@ -8,11 +7,7 @@ export default async function handler(req, res) {
   res.setHeader("Cache-Control", "private, no-store");
   if (req.method !== "GET") return res.status(405).json({ error: "method" });
 
-  const session = await getServerSession(req, res, authOptions);
-  let email = session?.user?.email?.toLowerCase();
-  // local development only: be someone on the list without Google
-  if (process.env.NODE_ENV === "development" && process.env.DASHBOARD_DEV_EMAIL)
-    email = process.env.DASHBOARD_DEV_EMAIL.toLowerCase();
+  const email = await staffEmail(req, res);
   if (!email) return res.status(401).json({ error: "signed-out" });
 
   let snap;
