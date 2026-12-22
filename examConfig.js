@@ -1,4 +1,5 @@
 import path from "path";
+import CSABNEUT_CATEGORIES from "./public/data/CSABNEUT/csabneut_categories.json";
 import {
   courseMax,
   coursePapers,
@@ -207,89 +208,101 @@ export const jeeMainJosaaConfig = {
   },
 };
 
+// a reserved-category student can take open (General / UR) seats too
+const rankReached = (query) => (item) => {
+  if (!query.rank) return true;
+  const closingRank = parseInt(item["Closing Rank"], 10);
+  const userRank = parseInt(query.rank, 10);
+  if (isNaN(closingRank) || isNaN(userRank)) return false;
+  return closingRank >= userRank;
+};
+
+// JAC Delhi: DTU, NSUT, IGDTUW and DSEU's B.Tech on the JEE Main CRL rank,
+// latest year, loosest closing over the rounds
+// (scripts/build_jacdelhi_2026.py). IIIT-Delhi admits on its own rank and
+// B.Arch on Paper 2, so neither is here.
 export const jacExamConfig = {
   code: "JEE Main",
-  name: "JEE JAC Delhi (NSUT, DTU, etc)",
+  name: "JEE JAC Delhi (DTU, NSUT, IGDTUW, DSEU)",
   searchKeys: defaultSearchKeys,
-  primaryInput: integerInput("Enter All India Rank", "Enter All India Rank"),
+  primaryInput: integerInput(
+    "Enter JEE Main Rank (CRL)",
+    "Enter JEE Main common rank (CRL)"
+  ),
   fields: [
     {
       name: "category",
       label: "Select Category",
-      // label MUST equal value here: pages/index.js submits
-      // selectedOption.label, and getFilters below compares it RAW against
-      // item.Category with no normalization. These matched the data only by
-      // coincidence — the lowercase values were dead code, so editing a label
-      // would have silently returned zero rows. (Unlike JoSAA/JEE, where the
-      // lowercase value is real: getDataPath(category) turns it into a
-      // filename.)
-      options: [
-        { value: "EWS", label: "EWS" },
-        { value: "Kashmiri Minority", label: "Kashmiri Minority" },
-        { value: "OBC", label: "OBC" },
-        { value: "General", label: "General" },
-        { value: "ST", label: "ST" },
-        { value: "SC", label: "SC" },
-      ],
+      options: ["General", "EWS", "OBC", "SC", "ST"],
     },
     {
       name: "gender",
       label: "Select Gender",
-      options: [
-        { value: "Gender-Neutral", label: "Male" },
-        { value: "Female-Only", label: "Female" },
-      ],
+      options: ["Male", "Female"],
     },
     {
       name: "homeState",
       label: "Select Your Home State",
+      helperText:
+        "Delhi if you passed Class 12 from a school in Delhi. About 15% of seats are for everyone else.",
       options: ["Delhi", "Outside Delhi"],
     },
     {
-      name: "isPWD",
-      label: "Are you a PWD Student?",
-      options: ["Yes", "No"],
-    },
-    {
-      name: "isDefenseWard",
-      label: "Are you a Defense Ward Student?",
-      // JNV Banda pilot: students didn't know the term and froze on the
-      // field — one plain line settles it
+      name: "subCategory",
+      label: "Any special quota?",
+      // JNV Banda pilot: students froze on "defense ward" without a line
       helperText:
-        "Defense ward means a child of armed forces personnel (Army, Navy, Air Force). Pick No if that's not you.",
+        "Defence ward: a child of armed forces personnel. Single girl child: a Delhi girl with no brother or sister.",
       options: [
-        { value: "No", label: "No" },
-        { value: "Yes", label: "Yes" },
+        "None",
+        "PwD",
+        "Defence ward",
+        "Kashmiri migrant",
+        "Single girl child",
       ],
     },
   ],
   legend: [
-    { key: "D", value: "Delhi" },
-    { key: "OD", value: "Outside Delhi" },
+    { key: "Delhi", value: "Seats for students who passed Class 12 in Delhi" },
+    { key: "Outside Delhi", value: "Seats for students from other states" },
+    {
+      key: "IIIT-Delhi",
+      value:
+        "Not listed: it admits on its own rank (JEE percentile plus bonus points), not the JEE Main rank",
+    },
+    {
+      key: "Defence ward",
+      value: "Seats go by priority group first, then rank",
+    },
   ],
   getDataPath: () => {
-    return path.join(process.cwd(), "public", "data", "JEE", "jac_data.json");
+    return path.join(
+      process.cwd(),
+      "public",
+      "data",
+      "JACDELHI",
+      "jacdelhi_data.json"
+    );
   },
-  getFilters: (query) => [
-    // IGDTUW's B.Arch closes on the JEE Main Paper 2 rank, not Paper 1's
-    (item) => !item["Academic Program Name"].includes("Paper 2"),
-    // "Any" means the seat is open regardless of Delhi domicile — all 9
-    // Kashmiri Minority rows are State="Any", so an exact match against the
-    // Delhi / Outside Delhi dropdown made that entire category unreachable.
-    (item) => item.State === "Any" || item.State === query.homeState,
-    (item) => item.Category === query.category,
-    (item) => item.Defense === query.isDefenseWard,
-    (item) => item.PWD === query.isPWD,
-    // a girl is considered for both pools, a boy only for gender-neutral
-    (item) =>
-      item.Gender === "Gender-Neutral" ||
-      (/female/i.test(String(query.gender || "")) &&
-        item.Gender === "Female-Only"),
-    // the full list of cutoffs has no rank to compare against
-    (item) =>
-      query.view === "full" ||
-      parseInt(item["Closing Rank"], 10) >= 0.9 * parseInt(query.rank, 10),
-  ],
+  getFilters: (query) => {
+    const female = query.gender === "Female";
+    const pools = ["None"];
+    if (female) pools.push("Women's seats");
+    if (query.subCategory && query.subCategory !== "None")
+      pools.push(query.subCategory);
+    return [
+      // Kashmiri-migrant seats are open to both regions
+      (item) => item.Quota === query.homeState || item.Quota === "All India",
+      (item) =>
+        item.Category === "Any" ||
+        item.Category === "General" ||
+        item.Category === query.category,
+      (item) => pools.includes(item["Sub Category"]),
+      // IGDTUW, the women's seats and single-girl seats
+      (item) => female || !item["Women Only"],
+      rankReached(query),
+    ];
+  },
   getSort: () => [["Closing Rank", "ASC"]],
 };
 
@@ -2488,6 +2501,246 @@ export const hbtuConfig = {
   getSort: () => [["Closing Rank", "ASC"]],
 };
 
+// GGSIPU (IP University, Delhi): B.Tech at its own schools (USICT, USAR,
+// USCT, USBAS) and affiliated colleges on the JEE Main CRL rank, latest
+// year, loosest closing over the rounds (scripts/build_ggsipu_2026.py).
+export const ggsipuConfig = {
+  name: "GGSIPU (IP University, Delhi)",
+  searchKeys: ["Institute", "Academic Program Name"],
+  primaryInput: integerInput(
+    "Enter JEE Main Rank (CRL)",
+    "Enter JEE Main common rank (CRL)"
+  ),
+  fields: [
+    {
+      name: "category",
+      label: "Select Category",
+      helperText: "OBC seats are for Delhi OBC students only.",
+      options: ["General", "EWS", "OBC", "SC", "ST"],
+    },
+    {
+      name: "homeState",
+      label: "Select Your Home State",
+      helperText: "Delhi if you passed Class 12 from a school in Delhi.",
+      options: ["Delhi", "Outside Delhi"],
+    },
+    {
+      name: "subCategory",
+      label: "Any special quota?",
+      helperText:
+        "Sikh and Jain minority seats are at GTBIT (Sikh) and SBIT and Echelon (Jain).",
+      options: [
+        "None",
+        "PwD",
+        "Defence ward",
+        "Kashmiri migrant",
+        "Sikh minority",
+        "Jain minority",
+      ],
+    },
+  ],
+  legend: [
+    { key: "Delhi", value: "Seats for students who passed Class 12 in Delhi" },
+    { key: "Outside Delhi", value: "Seats for students from other states" },
+    {
+      key: "Defence ward",
+      value: "Seats go by priority group first, then rank",
+    },
+  ],
+  getDataPath: () => {
+    return path.join(
+      process.cwd(),
+      "public",
+      "data",
+      "GGSIPU",
+      "ggsipu_data.json"
+    );
+  },
+  getFilters: (query) => {
+    const pools = ["None"];
+    if (query.subCategory && query.subCategory !== "None")
+      pools.push(query.subCategory);
+    return [
+      // minority and Kashmiri-migrant seats are All India
+      (item) => item.Quota === query.homeState || item.Quota === "All India",
+      (item) =>
+        item.Category === "Any" ||
+        item.Category === "General" ||
+        item.Category === query.category,
+      (item) => pools.includes(item["Sub Category"]),
+      rankReached(query),
+    ];
+  },
+  getSort: () => [["Closing Rank", "ASC"]],
+};
+
+// CSAB-NEUT: the reserved B.Tech seats for students of the North-Eastern
+// states and five UTs, in state colleges across India and NERIST, latest
+// year, loosest closing over the rounds (scripts/build_csabneut_2025.py).
+// Each seat belongs to one home state, and each state lists its own
+// categories, so the category question follows the home state.
+const CSABNEUT_NE_STATES = [
+  "Arunachal Pradesh",
+  "Assam",
+  "Manipur",
+  "Meghalaya",
+  "Mizoram",
+  "Nagaland",
+  "Sikkim",
+  "Tripura",
+];
+export const csabNeutConfig = {
+  name: "CSAB-NEUT (North-East and UT seats)",
+  searchKeys: ["Institute", "Academic Program Name", "State"],
+  primaryInput: integerInput(
+    "Enter JEE Main Rank (CRL)",
+    "Enter JEE Main common rank (CRL)"
+  ),
+  fields: [
+    {
+      name: "homeState",
+      label: "Select Your Home State or UT",
+      helperText:
+        "These seats are only for students from these states and UTs.",
+      options: Object.keys(CSABNEUT_CATEGORIES),
+    },
+    {
+      name: "stateCategory",
+      label: "Select Your Category (as your state lists it)",
+      // the home state's own list; shown once a home state is picked
+      optionsByField: "homeState",
+      optionsMap: CSABNEUT_CATEGORIES,
+      options: [],
+    },
+    {
+      name: "gender",
+      label: "Select Gender",
+      options: ["Male", "Female"],
+    },
+  ],
+  legend: [
+    {
+      key: "UR / Open",
+      value: "Open seats of your state: any category can take them",
+    },
+    {
+      key: "≈",
+      value:
+        "Rank rounded by the counselling body (ranks above 10 lakh; true rank within 5)",
+    },
+  ],
+  getDataPath: () => {
+    return path.join(
+      process.cwd(),
+      "public",
+      "data",
+      "CSABNEUT",
+      "csabneut_data.json"
+    );
+  },
+  getFilters: (query) => [
+    // NERIST keeps a pool for students of any North-Eastern state
+    (item) =>
+      item["Home State"] === query.homeState ||
+      (item["Home State"].startsWith("North East") &&
+        CSABNEUT_NE_STATES.includes(query.homeState)),
+    (item) =>
+      item["Open Seat"] ||
+      item.Category === query.stateCategory ||
+      (item["Also For"] || []).includes(query.stateCategory),
+    (item) =>
+      query.gender === "Female" || item["Seat Gender"] !== "Female-only",
+    rankReached(query),
+  ],
+  getSort: () => [["Closing Rank", "ASC"]],
+};
+
+// MP DTE: Madhya Pradesh's B.Tech counselling on the JEE Main CRL rank,
+// latest year, loosest closing over the first round, its upgrade and the
+// second round (scripts/build_mpdte_2026.py). MP students get the MP
+// domicile seats and private colleges' general pool; others get the All
+// India seats and the general pool's open (UR) seats.
+export const mpDteConfig = {
+  name: "MP DTE (Madhya Pradesh B.Tech)",
+  searchKeys: ["Institute", "Academic Program Name"],
+  primaryInput: integerInput(
+    "Enter JEE Main Rank (CRL)",
+    "Enter JEE Main common rank (CRL)"
+  ),
+  fields: [
+    {
+      name: "category",
+      label: "Select Category",
+      options: Object.keys(UPTAC_CATEGORY),
+    },
+    {
+      name: "subCategory",
+      label: "Any special quota?",
+      options: [
+        "None",
+        "Defence (Sainik)",
+        "Freedom fighter dependant",
+        "Divyangjan (PwD)",
+        "NCC",
+      ],
+    },
+    {
+      name: "gender",
+      label: "Select Gender",
+      options: ["Male", "Female"],
+    },
+    {
+      name: "homeState",
+      label: "Select Your Home State",
+      helperText:
+        "Madhya Pradesh if you have an MP domicile certificate. Category and special quota seats are for MP students.",
+      options: ["Madhya Pradesh", "Outside Madhya Pradesh"],
+    },
+  ],
+  legend: [
+    { key: "MP students", value: "Seats for Madhya Pradesh students" },
+    {
+      key: "Private college, general pool",
+      value:
+        "Private colleges' seats: open (UR) seats for any state, the rest for MP students",
+    },
+    {
+      key: "All India seats",
+      value:
+        "5% of seats at government and university colleges, for students from other states",
+    },
+  ],
+  getDataPath: () => {
+    return path.join(
+      process.cwd(),
+      "public",
+      "data",
+      "MPDTE",
+      "mpdte_data.json"
+    );
+  },
+  getFilters: (query) => {
+    const mp = query.homeState === "Madhya Pradesh";
+    const cat = UPTAC_CATEGORY[query.category];
+    const subs = ["None"];
+    if (query.subCategory && query.subCategory !== "None")
+      subs.push(query.subCategory);
+    return [
+      (item) =>
+        item["Open To"] === "Any" ||
+        item["Open To"] === (mp ? "MP" : "Outside MP"),
+      (item) =>
+        cat === "TFW"
+          ? item.Category === "TFW"
+          : item.Category === "GEN" || item.Category === cat,
+      (item) => subs.includes(item["Sub Category"]),
+      (item) => query.gender === "Female" || item["Seat Gender"] !== "Female",
+      rankReached(query),
+    ];
+  },
+  getSort: () => [["Closing Rank", "ASC"]],
+};
+
 export const clatConfig = {
   name: "CLAT",
   searchKeys: ["Institute", "Academic Program Name"],
@@ -2710,7 +2963,8 @@ export const cuetConfig = {
 
 export const examConfigs = {
   // Order = the predictor's exam dropdown: national routes first, then the
-  // JEE Main counsellings of Delhi and Chandigarh, then state CETs A-Z.
+  // JEE Main counsellings (Delhi, Chandigarh, U.P., M.P., North-East), then
+  // state CETs A-Z.
   "JoSAA": josaaConfig,
   "JEE Main-JOSAA": jeeMainJosaaConfig, // not in the dropdown
   "JEE Advanced": jeeAdvancedConfig, // not in the dropdown
@@ -2728,6 +2982,9 @@ export const examConfigs = {
   "JAC Chandigarh": jacChandigarhConfig,
   "UPTAC": uptacConfig,
   "HBTU": hbtuConfig,
+  "GGSIPU": ggsipuConfig,
+  "MP DTE": mpDteConfig,
+  "CSAB-NEUT": csabNeutConfig,
   "AP EAPCET": apEapcetConfig,
   "GUJCET": gujcetConfig,
   "KCET": kcetConfig,

@@ -1,7 +1,7 @@
 {
   "about": "What's new on Futures, shown at /changelog to the people the staff dashboard admits (served by pages/api/changelog.js, never from public/). A PR that changes what students see adds one plain line to its month here, in the same PR. Themes: Data, Colleges, Exams & careers, Tools, Fixes. prs: PR numbers; commits: full or short hashes of changes merged without a PR.",
   "upcoming": [
-    "More state cut-offs: Delhi (JAC Delhi and IP University), Madhya Pradesh, Bihar and the North-East",
+    "More state cut-offs, such as Bihar",
     "Fuller state medical (NEET) cut-offs",
     "MBBS cut-offs on college pages",
     "Course lists for more top colleges"
@@ -12,6 +12,10 @@
       "items": [
         { "theme": "Data", "text": "MHT CET predictor shows each seat's closing percentile, and students can enter their MHT CET percentile instead of a rank", "prs": [391] },
         { "theme": "Data", "text": "MHT CET: students from outside Maharashtra now see the All India seats open to them (2,635 cut-offs), not Maharashtra-only seats", "prs": [392] },
+        { "theme": "Data", "text": "JAC Delhi predictor now uses 2026 cut-offs for DTU, NSUT, IGDTUW and DSEU (1,207 cut-offs), with Delhi and Outside Delhi seats, women's seats and special quotas", "prs": [0] },
+        { "theme": "Data", "text": "New IP University (GGSIPU) B.Tech predictor: 2026 JEE Main closing ranks for 21 colleges such as USICT, MAIT and MSIT, for Delhi and Outside Delhi students", "prs": [0] },
+        { "theme": "Data", "text": "New Madhya Pradesh (MP DTE) B.Tech predictor: 2026 JEE Main closing ranks for 126 colleges such as SGSITS Indore, showing MP students their domicile seats and other states' students the seats open to them", "prs": [0] },
+        { "theme": "Data", "text": "New CSAB-NEUT predictor for students from the North-East and the Union Territories: 2025 closing ranks for 115 colleges, picked by home state and that state's category", "prs": [0] },
         { "theme": "Colleges", "text": "Added the 21 IIMs: each page leads with what a student can join after Class 12, with the MBA folded below", "prs": [396, 398] },
         { "theme": "Colleges", "text": "College pages now show courses for 40 more NIRF top-50 colleges, including dental colleges and IIIT Hyderabad", "prs": [416] },
         { "theme": "Colleges", "text": "Law courses added for 12 NIRF-ranked law colleges that had none, such as NLU Delhi, each from the college's own admission notice", "prs": [407] },

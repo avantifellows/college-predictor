@@ -354,6 +354,8 @@ const predictJosaaColleges = async ({
     .slice(0, MAX_RECOMMENDATIONS);
 };
 
+// the sheet's columns, answered the way the JAC Delhi form asks them, then
+// the predictor's own filters (examConfig.js jacExamConfig)
 const predictJacDelhiColleges = async ({
   category,
   gender,
@@ -369,16 +371,20 @@ const predictJacDelhiColleges = async ({
   const userRank = parseRank(rank);
   if (!userRank) return [];
 
+  const kashmiri = category === "Kashmiri Minority";
+  let subCategory = "None";
+  if (kashmiri) subCategory = "Kashmiri migrant";
+  else if (pwd === "Yes") subCategory = "PwD";
+  else if (defenseWard === "Yes") subCategory = "Defence ward";
+  const filters = jacConfig.getFilters({
+    category: kashmiri ? "General" : category,
+    gender: gender === "Female-Only" ? "Female" : "Male",
+    homeState: region,
+    subCategory,
+    rank: String(userRank),
+  });
   return data
-    .filter((item) => item.State === region)
-    .filter((item) => item.Category === category)
-    .filter((item) => item.Gender === gender)
-    .filter((item) => item.PWD === pwd)
-    .filter((item) => item.Defense === defenseWard)
-    .filter((item) => {
-      const closingRank = parseInt(item["Closing Rank"], 10);
-      return closingRank >= 0.9 * userRank;
-    })
+    .filter((item) => filters.every((f) => f(item)))
     .sort((collegeA, collegeB) => {
       const rankA = parseFloat(collegeA["Closing Rank"]) || 0;
       const rankB = parseFloat(collegeB["Closing Rank"]) || 0;

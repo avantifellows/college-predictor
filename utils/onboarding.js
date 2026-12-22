@@ -61,7 +61,8 @@ const CAREER_STREAM = {
 };
 
 // the state's own entrance exam, where Futures has its cutoffs (OJEE, JAC
-// Delhi and UPTAC fill seats on JEE Main ranks: see JEE_STATE_COUNSELLINGS)
+// Delhi, UPTAC, MP DTE and more fill seats on JEE Main ranks: see
+// JEE_STATE_COUNSELLINGS)
 const STATE_EXAM = {
   Maharashtra: "MHT CET",
   Karnataka: "KCET",
@@ -74,12 +75,23 @@ const STATE_EXAM = {
 };
 // state counsellings that take a JEE Main rank, by the student's state
 export const JEE_STATE_COUNSELLINGS = {
-  Delhi: ["JEE Main-JAC"],
+  Delhi: ["JEE Main-JAC", "GGSIPU"],
   Chandigarh: ["JAC Chandigarh"],
   Punjab: ["JAC Chandigarh"],
   "Uttar Pradesh": ["UPTAC", "HBTU"],
+  "Madhya Pradesh": ["MP DTE"],
   Odisha: ["OJEE"],
   "West Bengal": ["WBJEE JEE Main"],
+  // CSAB-NEUT's seats are for these states' and UTs' students only
+  "Arunachal Pradesh": ["CSAB-NEUT"],
+  Assam: ["CSAB-NEUT"],
+  Manipur: ["CSAB-NEUT"],
+  Meghalaya: ["CSAB-NEUT"],
+  Mizoram: ["CSAB-NEUT"],
+  Nagaland: ["CSAB-NEUT"],
+  Sikkim: ["CSAB-NEUT"],
+  Tripura: ["CSAB-NEUT"],
+  Ladakh: ["CSAB-NEUT"],
 };
 
 // what the plan says about each exam. `rank` completes "with your ___";
@@ -365,6 +377,9 @@ export const COUNSELLING_LABEL = {
   "JAC Chandigarh": "JAC Chandigarh",
   UPTAC: "UPTAC",
   HBTU: "HBTU Kanpur",
+  GGSIPU: "GGSIPU",
+  "MP DTE": "MP DTE",
+  "CSAB-NEUT": "CSAB-NEUT",
   OJEE: "OJEE",
   "WBJEE JEE Main": "WBJEEB",
 };

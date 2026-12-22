@@ -17,8 +17,9 @@
 // stream when one of its options names it.
 //
 // `key` is the examConfigs key for the counselling's cutoffs. Counsellings
-// Futures has no cutoffs for (CSAB, MP DTE, HSTES, IIIT Hyderabad, IISc,
-// IIST) aren't listed: add one with its key when its cutoffs are in.
+// Futures has no cutoffs for (CSAB's NIT special rounds, HSTES, IIIT
+// Hyderabad, IISc, IIST) aren't listed: add one with its key when its
+// cutoffs are in.
 // `hint` names one or two colleges the counselling fills. `defaultStream`
 // (on an exam or a counselling) is where a deep link to it lands.
 
@@ -39,8 +40,14 @@ export const PREDICTOR_EXAMS = [
       },
       {
         label: "JAC Delhi",
-        hint: "DTU, NSUT, etc.",
+        hint: "DTU, NSUT, IGDTUW, DSEU",
         key: "JEE Main-JAC",
+        streams: ["Engineering"],
+      },
+      {
+        label: "GGSIPU / IP University",
+        hint: "USICT, MAIT, MSIT, etc.",
+        key: "GGSIPU",
         streams: ["Engineering"],
       },
       {
@@ -59,6 +66,19 @@ export const PREDICTOR_EXAMS = [
         label: "HBTU Kanpur",
         hint: null,
         key: "HBTU",
+        streams: ["Engineering"],
+      },
+      {
+        label: "MP DTE",
+        hint: "SGSITS Indore, JEC Jabalpur, etc.",
+        key: "MP DTE",
+        streams: ["Engineering"],
+      },
+      // seats for students of the North-Eastern states and five UTs
+      {
+        label: "CSAB-NEUT",
+        hint: "North-East and UT students: Jadavpur, PSG, NERIST, etc.",
+        key: "CSAB-NEUT",
         streams: ["Engineering"],
       },
       {

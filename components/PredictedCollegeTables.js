@@ -84,14 +84,14 @@ const expandedFields = {
       format: (value) => (value != null ? `${value}%` : "N/A"),
     },
   ],
+  // JAC Delhi (latest year; JEE Main CRL ranks, loosest over the rounds)
   "JEE Main-JAC": [
-    { key: "Closing Rank", label: "Closing Rank" },
-    { key: "State", label: "State" },
+    { key: "Year", label: "Data Year" },
+    { key: "quota_label", label: "Seats" },
     { key: "Category", label: "Category" },
-    { key: "Gender", label: "Gender" },
-    { key: "Defense", label: "Defense Quota" },
-    { key: "PWD", label: "PWD Status" },
-    { key: "Category_Key", label: "Category Key" },
+    { key: "Sub Category", label: "Seat pool" },
+    { key: "Defence Priority", label: "Defence priority (last admitted)" },
+    { key: "Round", label: "Round" },
   ],
   "JEE Advanced": [
     { key: "Opening Rank", label: "Opening Rank" },
@@ -187,6 +187,36 @@ const expandedFields = {
     { key: "Quota", label: "Quota" },
     { key: "Category", label: "Category" },
     { key: "Sub Category", label: "Special quota" },
+    { key: "Round", label: "Round" },
+    { key: "Opening Rank", label: "Opening Rank (JEE Main)" },
+  ],
+  // GGSIPU (latest year; JEE Main CRL ranks, loosest over the rounds)
+  GGSIPU: [
+    { key: "Year", label: "Data Year" },
+    { key: "Institute Type", label: "Institute Type" },
+    { key: "quota_label", label: "Seats" },
+    { key: "Category", label: "Category" },
+    { key: "Sub Category", label: "Special quota" },
+    { key: "Category Code", label: "GGSIPU category code" },
+    { key: "Round", label: "Round" },
+    { key: "Opening Rank", label: "Opening Rank (JEE Main)" },
+  ],
+  // CSAB-NEUT (latest year; JEE Main CRL ranks, loosest over the rounds)
+  "CSAB-NEUT": [
+    { key: "Year", label: "Data Year" },
+    { key: "State", label: "College's State" },
+    { key: "Home State", label: "Seats for students of" },
+    { key: "Category", label: "Category" },
+    { key: "Seat Gender", label: "Seat Gender" },
+    { key: "Round", label: "Round" },
+    { key: "opening_rank", label: "Opening Rank (JEE Main)" },
+  ],
+  // MP DTE (latest year; JEE Main CRL ranks, loosest over three rounds)
+  "MP DTE": [
+    { key: "Year", label: "Data Year" },
+    { key: "Institute Type", label: "Institute Type" },
+    { key: "Quota", label: "Seats" },
+    { key: "Seat Code", label: "DTE seat code" },
     { key: "Round", label: "Round" },
     { key: "Opening Rank", label: "Opening Rank (JEE Main)" },
   ],
@@ -436,6 +466,22 @@ const ExpandedRowComponent = ({ item, fields, exam, colSpan, asCard }) => {
     </tr>
   );
 };
+
+// JAC Delhi / GGSIPU seat quotas in plain words
+const DELHI_QUOTA_LABEL = {
+  Delhi: "Delhi seats",
+  "Outside Delhi": "Outside Delhi seats",
+  "All India": "All India seats",
+};
+const delhiQuotaLabel = (quota) => DELHI_QUOTA_LABEL[quota] || quota;
+// "OBC", "OBC · PwD", "General · Women's seats", "Kashmiri migrant"
+const seatLabel = (item) =>
+  [
+    item.Category !== "Any" && item.Category,
+    item["Sub Category"] !== "None" && item["Sub Category"],
+  ]
+    .filter(Boolean)
+    .join(" · ");
 
 const ROWS_PER_PAGE_INITIAL = 30; // Variable for initial rows
 const getJeeExamType = (item) => item?.Exam || item?.exam_type || "";
@@ -925,13 +971,11 @@ const PredictedCollegesTable = ({
       },
     ],
     "JEE Main-JAC": [
-      { key: "state", label: "State" },
       { key: "institute", label: "Institute" },
       { key: "academic_program_name", label: "Program" },
-      { key: "closing_rank", label: "Closing Rank" },
-      { key: "Category", label: "Category" },
-      // shown only when a girl's results mix both pools (check below)
-      { key: "seat_gender", label: "Seat Gender" },
+      { key: "quota_label", label: "Seats" },
+      { key: "seat_label", label: "Category" },
+      { key: "closing_rank", label: "Closing Rank (JEE Main)" },
     ],
     "JEE Advanced": [
       { key: "state", label: "State" },
@@ -990,6 +1034,27 @@ const PredictedCollegesTable = ({
     UPTAC: [
       { key: "institute", label: "Institute" },
       { key: "academic_program_name", label: "Program" },
+      { key: "closing_rank", label: "Closing Rank (JEE Main)" },
+    ],
+    GGSIPU: [
+      { key: "institute", label: "Institute" },
+      { key: "academic_program_name", label: "Program" },
+      { key: "quota_label", label: "Seats" },
+      { key: "seat_label", label: "Category" },
+      { key: "closing_rank", label: "Closing Rank (JEE Main)" },
+    ],
+    "CSAB-NEUT": [
+      { key: "institute", label: "Institute" },
+      { key: "academic_program_name", label: "Program" },
+      { key: "Category", label: "Category" },
+      // "≈" marks a rank the counselling body printed rounded
+      { key: "closing_rank", label: "Closing Rank (JEE Main)" },
+    ],
+    "MP DTE": [
+      { key: "institute", label: "Institute" },
+      { key: "academic_program_name", label: "Program" },
+      { key: "Quota", label: "Seats" },
+      { key: "seat_label", label: "Category" },
       { key: "closing_rank", label: "Closing Rank (JEE Main)" },
     ],
     BITSAT: [
@@ -1197,6 +1262,44 @@ const PredictedCollegesTable = ({
         closing_rank: item["Closing Rank"],
       };
     }
+    // JAC Delhi and GGSIPU: Delhi / Outside Delhi / All India seats, and
+    // the category with its special pool ("OBC · PwD")
+    if (exam === "GGSIPU") {
+      return {
+        ...item,
+        institute: item["Institute"],
+        academic_program_name: item["Academic Program Name"],
+        closing_rank: item["Closing Rank"],
+        quota_label: delhiQuotaLabel(item.Quota),
+        seat_label: seatLabel(item),
+      };
+    }
+    if (exam === "CSAB-NEUT") {
+      const approx = (v) => (item["Rank Approx"] ? `≈ ${v}` : v);
+      return {
+        ...item,
+        institute: item["Institute"],
+        academic_program_name: item["Academic Program Name"],
+        closing_rank: approx(item["Closing Rank"]),
+        opening_rank: approx(item["Opening Rank"]),
+      };
+    }
+    if (exam === "MP DTE") {
+      const cat = { GEN: "UR", TFW: "Fee waiver" }[item.Category];
+      return {
+        ...item,
+        institute: item["Institute"],
+        academic_program_name: item["Academic Program Name"],
+        closing_rank: item["Closing Rank"],
+        seat_label: [
+          cat || item.Category,
+          item["Sub Category"] !== "None" && item["Sub Category"],
+          item["Seat Gender"] === "Female" && "Women's seats",
+        ]
+          .filter(Boolean)
+          .join(" · "),
+      };
+    }
     if (exam === "BITSAT") {
       return {
         ...item,
@@ -1394,24 +1497,15 @@ const PredictedCollegesTable = ({
         Category: item["Seat Type"] || item["Category"] || "",
       };
     }
-    // Handle JEE Main-JAC (uses JAC data with different fields)
+    // JAC Delhi (jacdelhi_data.json)
     if (exam === "JEE Main-JAC") {
       return {
         ...item,
         institute: item["Institute"],
-        state: item["State"],
         academic_program_name: item["Academic Program Name"],
         closing_rank: item["Closing Rank"],
-        "State": item["State"],
-        "Closing Rank": item["Closing Rank"],
-        "Category": item["Category"],
-        "Gender": item["Gender"],
-        "Defense": item["Defense"],
-        "PWD": item["PWD"],
-        "Category_Key": item["Category_Key"],
-        Category: item["Category"] || "",
-        seat_gender:
-          item["Gender"] === "Female-Only" ? "Women-only" : "Open to all",
+        quota_label: delhiQuotaLabel(item.Quota),
+        seat_label: seatLabel(item),
       };
     }
     if (exam === "NEETUG") {
@@ -1843,7 +1937,7 @@ const PredictedCollegesTable = ({
     // fullData — `data` is just the visible page, and the tightest 30
     // closings are usually all gender-neutral even when women-only seats sit
     // further down the list.
-    if (isJosaaExam || exam === "JEE Main-JAC") {
+    if (isJosaaExam) {
       const seen = new Set();
       for (const row of fullData.length ? fullData : displayData) {
         seen.add(String(transformData(row).seat_gender ?? ""));
