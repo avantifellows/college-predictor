@@ -1312,7 +1312,6 @@ NEETUG,Kerala,"TCM- Govt. Medical College, Thrissur",C-43299,C-43299,"Government
 NEETUG,Maharashtra,GMC NAGPUR,nmc:government-medical-college-nagpur,,"Government Medical College, Nagpur",name match
 NEETUG,Kerala,"KTM- Govt. Medical College, Kottayam",nmc:government-medical-college-kottayam,,"Government Medical College, Kottayam",name match
 NEETUG,West Bengal,"INSTITUTE OF PG MEDICAL EDUCATION AND RESEARCH, KOLKATA",C-16428,C-16428,"Institute of Postgraduate Medical Education & Research, Kolkata",reviewed
-NEETUG,Madhya Pradesh,MAHATMA GANDHI MEMORIAL MEDICAL COLLEGE INDORE,C-67183,C-67183,"M G M Medical College, Indore",reviewed
 NEETUG,Gujarat,Government Medical College Vadodara,C-75883,C-75883,"Medical College, Baroda",name match
 NEETUG,West Bengal,"NILRATAN SIRCAR MEDICAL COLLEGE, KOLKATA",nmc:nilratan-sircar-medical-college-kolkata,,"Nilratan Sircar Medical College, Kolkata",exact name
 NEETUG,Kerala,"MLP- Govt. Medical College, Manjeri",nmc:government-medical-college-manjeri-malapuram-dist,C-55350,"Government Medical College, Manjeri, Malapuram Dist.",reviewed
@@ -1327,7 +1326,6 @@ NEETUG,Kerala,"CMC- Govt. Medical College, Ernakulam",C-49794,C-49794,"Governmen
 NEETUG,Telangana,"GANDHI MEDICAL COLLEGE, SECUNDERABAD",C-30606,C-30606,"Gandhi Medical College, Secunderabad",exact name
 NEETUG,Maharashtra,RGMC KALVA THANE,nmc:rajiv-gandhi-medical-college-and-chhatrapati-shivaji-maharaj-c9c3ff,,"Rajiv Gandhi Medical College and Chhatrapati Shivaji Maharaj Hospital, Thane",name match
 NEETUG,Maharashtra,ESIC MC ANDHERI MUMBAI,nmclive:mh-021-g-1,,"ESIC MEDICAL COLLEGE AND HOSPITAL, ANDHERI",reviewed
-NEETUG,Madhya Pradesh,GANDHI MEDICAL COLLEGE BHOPAL,C-68927,C-68927,"Gandhi Medical College, Bhopal",exact name
 NEETUG,Kerala,"PKM- Government Medical College, Palakkad",nmc:government-medical-college-institute-of-integrated-medical-s-a424d3,,"Government Medical College (Institute of Integrated Medical Sciences), Yakkara, Palakkad",name match
 NEETUG,Gujarat,Government Medical College Surat,nmc:government-medical-college-surat,C-690,"Government Medical College, Surat",exact name
 NEETUG,Punjab,"Government Medical College, Patiala",nmc:government-medical-college-patiala,C-29191,"Government Medical College, Patiala",exact name
@@ -1348,9 +1346,7 @@ NEETUG,Gujarat,Pandit Deendayal Upadhyay Medical College Rajkot,nmc:pandit-deend
 NEETUG,Andhra Pradesh,"Kurnool Medical College, Kurnool",C-30373,C-30373,"Kurnool Medical College, Kurnool",exact name
 NEETUG,Maharashtra,GGMC GONDIA,nmc:government-medical-college-gondia,,"Government Medical College, Gondia",reviewed
 NEETUG,Maharashtra,"MGIMS MC SEVAGRAM,WARDHA",C-14034,C-14034,"Mahatma Gandhi Institute of Medical Sciences, Sevagram, Wardha",reviewed
-NEETUG,Madhya Pradesh,NETAJI SUBHASH CHANDRA BOSE MEDICAL COLLEGE JABALPUR,C-57489,C-57489,"Netaji Subhash Chandra Bose Medical College, Jabalpur",exact name
 NEETUG,Maharashtra,GMC AKOLA,nmc:government-medical-college-akola,,"Government Medical College, Akola",name match
-NEETUG,Madhya Pradesh,GAJRA RAJA MEDICAL COLLEGE GWALIOR,C-34847,C-34847,"Gajra Raja Medical College, Gwalior",exact name
 NEETUG,Maharashtra,B HIRE MC DHULE,nmc:sri-bhausaheb-hire-government-medical-college-dhule,,"Sri Bhausaheb Hire Government Medical College, Dhule",reviewed
 NEETUG,Maharashtra,DR.S.C.GMC NANDED,nmc:dr-shankarrao-chavan-govt-medical-college-nanded,,"Dr. Shankarrao Chavan Govt. Medical College, Nanded",reviewed
 NEETUG,West Bengal,ESI PGI MSR AND ESIC MEDICAL COLLEGE JOKA KOLKATA,nmc:employees-state-insurance-corporation-medical-college-joka-k-047b20,,"Employees State Insurance Corporation Medical College, Joka, Kolkata",name match
@@ -1374,7 +1370,6 @@ NEETUG,Punjab,"Government Medical College, Amritsar",nmc:government-medical-coll
 NEETUG,West Bengal,DIAMOND HARBOUR GOVT MEDICAL COLLEGE AND HOSPITAL,C-61428,C-61428,"Diamond Harbour Government Medical College and Hospital, West Bengal",name match
 NEETUG,Kerala,"AMC- Amala Institute of Medical Sciences, Thrissur",C-43290,C-43290,"Amala Institute of Medical Sciences, Thrissur",name match
 NEETUG,Gujarat,Government Medical College Bhavnagar,C-7198,C-7198,"Government Medical College, Bhavnagar",exact name
-NEETUG,Madhya Pradesh,SHYAM SHAH MEDICAL COLLEGE REWA,nmc:shyam-shah-medical-college-rewa,,"Shyam Shah Medical College, Rewa",exact name
 NEETUG,Maharashtra,GMC ALIBAUG,C-67556,C-67556,"Government Medical College, Alibag",name match
 NEETUG,West Bengal,"NORTH BENGAL MEDICAL COLLEGE AND HOSPITAL, DARJEELING",C-16414,C-16414,"North Bengal Medical College, Darjeeling",reviewed
 NEETUG,Maharashtra,K J Somaiya MC MUMBAI,nmc:kj-somaiyya-medical-college-research-centre-mumbai,,"KJ Somaiyya Medical College & Research Centre, Mumbai",name match
@@ -1386,7 +1381,6 @@ NEETUG,Maharashtra,GMC JALGAON,C-62661,C-62661,"Government Medical College, Jalg
 NEETUG,Punjab,"ESIC Medical College, Bharat Nagar",nmclive:pb-005-g-1,,ESIC Medical College Ludhiana,reviewed
 NEETUG,Punjab,Guru Gobind Singh Medical College Faridkot,C-29238,C-29238,"Guru Govind Singh Medical College, Faridkot",name match
 NEETUG,Telangana,"KAKATIYA MEDICAL COLLEGE, WARANGAL",C-30626,C-30626,"Kakatiya Medical College, Warangal",exact name
-NEETUG,Madhya Pradesh,BUNDELKHAND MEDICAL COLLEGE SAGAR,C-63132,C-63132,"Bundelkhand Medical College, Sagar",exact name
 NEETUG,Kerala,"MMC- Malankara Orthodox Syrian Church MediCollege, Kolenchery",C-11594,C-11594,"Malankara Orthodox Syrian Church Medical College, Kolenchery",name match
 NEETUG,Telangana,"APOLLO INSTITUTE OF MEDICAL SCIENCES AND RESEARCH, HYD",C-60509,C-60509,"Apollo Institute of Medical Sciences and Research, Hyderabad",reviewed
 NEETUG,Punjab,Dayanand Medical College and Hospital Ludhiana,nmc:dayanand-medical-college-hospital-ludhiana,C-29255,"Dayanand Medical College & Hospital, Ludhiana",name match
@@ -1397,7 +1391,6 @@ NEETUG,Kerala,"BCM- Believers Church Medical College Hospital, Thiruvalla",C-557
 NEETUG,Maharashtra,GMC DHARASHIV,C-69673,C-69673,"Government Medical College, Osmanabad",reviewed
 NEETUG,West Bengal,PRAFULLA CHANDRA SEN GOVERNMENT MEDICAL COLLEGE,C-68897,C-68897,Prafulla Chandra Sen Government Medical College & Hospital,name match
 NEETUG,West Bengal,SARAT CHANDRA CHATTOPADHYAY GOVERNMENT MEDICAL COLLEGE AND HOSPITAL,C-67873,C-67873,Sarat Chandra Chattopadhyay Government Medical College & Hospital,name match
-NEETUG,Madhya Pradesh,ATAL BIHARI VAJPAYEE GOVERNMENT MEDICAL COLLEGE VIDISHA,nmc:government-medical-college-vidisha-mp,,"Government Medical College, Vidisha, MP",reviewed
 NEETUG,Kerala,"EMC- MES Medical College, Perinthalmanna",C-8089,C-8089,"M E S Medical College , Perintalmanna Malappuram Distt.Kerala",reviewed
 NEETUG,Kerala,"TVD- Govt. Dental College, Thiruvananthapuram",C-48122,C-48122,"Government Dental College, Thiruvananthapuram",reviewed
 NEETUG,Maharashtra,GMC AMARAVATI,C-73659,C-73659,"Government Medical College, Amravati",name match
@@ -1410,7 +1403,6 @@ NEETUG,Kerala,"TCD- Govt. Dental College, Thrissur",ndc:govt-dental-college-thri
 NEETUG,West Bengal,DEBEN MAHATA GOVERNMENT MEDICAL COLLEGE AND HOSPITAL,nmc:purulia-government-medical-college-hospital,,Purulia Government Medical College & Hospital,reviewed
 NEETUG,Andhra Pradesh,"Government Medical College, Srikakulam",nmc:rajiv-gandhi-institute-of-medical-sciences-srikakulam,,"Rajiv Gandhi Institute of Medical Sciences, Srikakulam",reviewed
 NEETUG,Gujarat,GMERS Medical College Gotri Vadodara,nmc:gmers-medical-college-gotri-vadodara,C-58352,"GMERS Medical College, Gotri, Vadodara",exact name
-NEETUG,Madhya Pradesh,GOVERMENT MEDICAL COLLEGE RATLAM,C-63133,C-63133,"Government Medical College, Ratlam",name match
 NEETUG,Maharashtra,GMC NANDURBAR,C-66894,C-66894,"Government Medical College, Nandurbar",name match
 NEETUG,West Bengal,RAIGANJ GOVT MEDICAL COLLEGE AND HOSPITAL,C-61429,C-61429,"Raiganj Government Medical College & Hospital, Raiganj",name match
 NEETUG,Kerala,"KTD- Govt. Dental College, Kottayam",ndc:govt-dental-college-kottayam,,"Govt. Dental College, Kottayam",name match
@@ -1428,29 +1420,22 @@ NEETUG,West Bengal,"MAHARAJA JITENDRA NARAYAN MEDICAL COLLEGE AND HOSPITAL, COOC
 NEETUG,Andhra Pradesh,"NRI Medical College, Chinnakakani",C-67797,C-67797,"NRI Medical College, Guntur",reviewed
 NEETUG,Maharashtra,GMC HINGOLI,nmc:government-medical-college-hingoli,,"Government Medical College, Hingoli",name match
 NEETUG,Maharashtra,GMC WASHIM,C-73812,C-73812,"Government Medical College, Washim",name match
-NEETUG,Madhya Pradesh,NANDKUMAR SINGH CHOUHAN GOVERNMENT MEDICAL COLLEGE KHANDWA,nmc:government-medical-college-khandwa-mp,C-64457,"Government Medical College, Khandwa, MP",reviewed
 NEETUG,West Bengal,"KPC MEDICAL COLLEGE AND HOSPITAL, JADAVPUR",C-16383,C-16383,"KPC Medical College, Jadavpur, Kolkata",name match
-NEETUG,Madhya Pradesh,SHRIMANT RAJMATA VIJAYARAJE SCINDIA MEDICAL COLLEGE SHIVPURI,nmc:government-medical-college-shivpuri-mp,,"Government Medical College, Shivpuri, MP",reviewed
 NEETUG,Punjab,"Christian Medical College, Ludhiana",C-29209,C-29209,"Christian Medical College, Ludhiana",exact name
 NEETUG,Kerala,"KEM- Kerala Medical College, Palakkad",nmclive:kl-022-p-3,C-55774,"Kerala Medical College, Mangode",reviewed
-NEETUG,Madhya Pradesh,CHHINDWARA INSTITUTE OF MEDICAL SCIENCES CHHINDWARA,nmc:government-medical-college-chhindwara-mp,,"Government Medical College, Chhindwara, MP",name match
 NEETUG,Andhra Pradesh,"Government Medical College, Vizianagaram",C-74545,C-74545,"Government medical college, vizianagaram",exact name
-NEETUG,Madhya Pradesh,GOVERNMENT MEDICAL COLLEGE DATIA,nmc:government-medical-college-datia-mp,C-62614,"Government Medical College, Datia, MP",name match
 NEETUG,Maharashtra,SKN MED.COL PUNE,nmc:smt-kashibai-navale-medical-college-and-general-hospital-pun-0fa677,,"Smt. Kashibai Navale Medical College and General Hospital, Pune",name match
 NEETUG,Maharashtra,GMC BHANDARA,nmc:government-medical-college-bhandara,,"Government Medical College, Bhandara",name match
-NEETUG,Madhya Pradesh,BIRSA MUNDA GOVERNMENT MEDICAL COLLEGE SHAHDOL,nmc:government-medical-college-shahdol-mp,C-62608,"Government Medical College, Shahdol, MP",reviewed
 NEETUG,Andhra Pradesh,"Government Medical College, Machilipatnam",nmc:government-medical-college-machilipatnam,C-74551,"Government Medical College, Machilipatnam",exact name
 NEETUG,Kerala,"MMH- Malabar Medical College Hospital, Kozhikkode",nmc:malabar-medical-college-kozhikode-calicut,,"Malabar Medical College, Kozhikode, Calicut",name match
 NEETUG,West Bengal,JAGANNATH GUPTA INSTITUTE OF MEDICAL SCIENCES AND HOSPITAL,nmclive:wb-017-p-3,,Jagannath Gupta Institute of Medical Sciences and Hospital,reviewed
 NEETUG,Kerala,"KCM- KMCT Medical College, Mukkom",C-8250,C-8250,"KMCT Medical College, Kozhikode, Calicut",reviewed
-NEETUG,Madhya Pradesh,GOVERNMENT MEDICAL COLLEGE SATNA,C-71213,C-71213,"Government Medical College, Satna",exact name
 NEETUG,Maharashtra,GMC GADCHIROLI,C-74093,C-74093,"Government Medical College, Gadchiroli",name match
 NEETUG,Maharashtra,SYMBIOSIS MEDICAL COLLEGE FOR WOMEN PUNE,C-64576,C-64576,"Symbiosis Medical College for Women, Pune",exact name
 NEETUG,Punjab,"Gian Sagar Medical College & Hospital, Banur",C-29185,C-29185,"Gian Sagar Medical College & Hospital, Patiala",name match
 NEETUG,Maharashtra,Terna MC NERUL NAVI MUMBAI,C-13892,C-13892,"Terna Medical College, Navi Mumbai",name match
 NEETUG,Punjab,"RIMT Medical College and Hospital, Mandi Gobindgarh",nmc:rimt-medical-college-and-hospital,,RIMT Medical College and Hospital,reviewed
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, NIZAMABAD",nmc:government-medical-college-nizamabad,C-53973,"Government Medical College, Nizamabad",name match
-NEETUG,Madhya Pradesh,SUNDERLAL PATWA GOVERNMENT MEDICAL COLLEGE MANDSAUR,C-73713,C-73713,Sundarlal Patwa Govt. Medical College,exact name
 NEETUG,Andhra Pradesh,"Government Medical College, Paderu",C-77074,C-77074,"Government Medical College, Paderu",exact name
 NEETUG,Maharashtra,V PAWAR MC NASIK,nmc:dr-vasantrao-pawar-med-col-hosp-research-centre-nasik-prev-n-f7dafa,,"Dr. Vasantrao Pawar Med. Col. Hosp. & Research Centre, Nasik (Prev. NDMVP Samaj Medical College)",name match
 NEETUG,Maharashtra,RAMCHANDRA INST MC,nmc:shri-ramchandra-institute-of-medical-sciences,,Shri Ramchandra Institute of Medical Sciences,reviewed
@@ -1459,9 +1444,7 @@ NEETUG,Andhra Pradesh,"Alluri Seetharama Raju Academy of Medical Sciences, Eluru
 NEETUG,Andhra Pradesh,"Dr. Pinnamaneni Siddhartha Institute of Medical Sciences, Gannavaram",,,,none
 NEETUG,West Bengal,"DR. R. AHMED DENTAL COLLEGE AND HOSPITAL, KOLKATA",ndc:dr-r-ahmed-dental-college-hospital-calcutta,,"Dr. R. Ahmed Dental College & Hospital, Calcutta",name match
 NEETUG,West Bengal,I Q CITY MEDICAL COLLEGE,C-57101,C-57101,"IQ-City Medical College, Burdwan",name match
-NEETUG,Madhya Pradesh,GOVERNMENT MEDICAL COLLEGE SEONI,C-73307,C-73307,"Government Medical College, Seoni",exact name
 NEETUG,Gujarat,GMERS Medical College Junagadh,nmc:gmers-medical-college-junagadh,C-51933,"GMERS Medical College, Junagadh",exact name
-NEETUG,Madhya Pradesh,VIRENDRA KUMAR SAKHLECHA GOVERNMENT MEDICAL COLLEGE NEEMUCH,C-73326,C-73326,Virendra Kumar Sakhlecha Government Medical College,name match
 NEETUG,Kerala,"SMC- Dr. Somervell Memorial CSI Medical College, Karakonam",nmc:dr-somervel-memorial-csi-hospital-medical-college-karakonam-327186,,"Dr. Somervel Memorial CSI Hospital & Medical College, Karakonam, Thiruvananthapuram",name match
 NEETUG,Andhra Pradesh,"Government Medical College, Nandyal",C-72521,C-72521,"Government Medical College, Nandyal",exact name
 NEETUG,Karnataka,"Kasturba Medical College, Manipal Univ.",C-7242,C-7242,"Kasturba Medical College, Manipal",name match
@@ -1504,13 +1487,11 @@ NEETUG,Andhra Pradesh,"Narayana Medical College, Nellore",C-30698,C-30698,"Naray
 NEETUG,Andhra Pradesh,"Gayatri Vidya Parishad Inst. of Health Care and Medical Technology, Visakhapatnam",C-66709,C-66709,"Gayathri Vidya Parishad Institute of Health Care & Medical Technology, Visakhapatnam",name match
 NEETUG,Andhra Pradesh,"NRI Institute of Medical Sciences, Visakhapatnam",C-30450,C-30450,"NRI Institute of Medical Sciences, Visakhapatnam",exact name
 NEETUG,Gujarat,GMERS Medical College Vadnagar,nmc:gmers-medical-college-vadnagar-mehsana,,"GMERS Medical College, Vadnagar, Mehsana",name match
-NEETUG,Madhya Pradesh,RD GARDI MEDICAL COLLEGE UJJAIN,C-31670,C-31670,"Ruxmaniben Deepchand Gardi Medical College, Ujjain",reviewed
 NEETUG,Maharashtra,WALAWALKAR MC RATNAGIRI,nmc:b-k-l-walawalkar-rural-medical-college-ratnagiri,,"B.K.L. Walawalkar Rural Medical College, Ratnagiri",reviewed
 NEETUG,Kerala,"DMM- Dr. Moopens Medical College, Meppadi",C-76436,C-76436,"DM Wayanad Institute of Medical Sciences, Wayanad, Kerala",reviewed
 NEETUG,Andhra Pradesh,"Apollo Institute of Medical Sciences and Research, Chittoor",C-65261,C-65261,"Apollo Institute of Medical Sciences and Research, Chittoor",exact name
 NEETUG,Gujarat,GMERS Medical College Navsari,nmc:government-medical-college-navsari,,"Government Medical College, Navsari",reviewed
 NEETUG,West Bengal,KRISHNANAGAR INSTITUTE OF MEDICAL SCIENCE PRIVATE LIMITED,nmc:krishnanagar-institute-of-medical-sciences-pvt-ltd-krishnana-2bf1bf,,"Krishnanagar Institute of Medical Sciences Pvt. Ltd Krishnanagar, Nadia (WB)",reviewed
-NEETUG,Madhya Pradesh,SRI AUROBINDO INSTITUTE OF MEDICAL SCIENCE INDORE,nmc:sri-aurobindo-medical-college-and-post-graduate-institute-in-868d0f,,"Sri Aurobindo Medical College and Post Graduate Institute , Indore",name match
 NEETUG,West Bengal,EAST WEST INSTITUTE OF MEDICAL SCIENCES AND RESEARCH,C-74520,C-74520,"East West Institute of Medical Sciences and Research, Burdwan",name match
 NEETUG,West Bengal,JAKIR HOSAIN MEDICAL COLLEGE & RESEARCH INSTITUTE,C-7102,C-7102,"Jakir Hossain Medical College, Burdwan",name match
 NEETUG,Kerala,"KDM- P K Das Institute of Medical Sciences, Ottapalam",C-55177,C-55177,"P K Das Institute of Medical Sciences, Palakkad, Kerala",reviewed
@@ -1518,7 +1499,6 @@ NEETUG,Kerala,"AZC- Azeezia Institute of Medi Science, Meyyannoor",C-48104,C-481
 NEETUG,Gujarat,GMERS Medical College Rajpipla,nmc:gmers-medical-college-rajpipla,C-69146,"GMERS Medical College, Rajpipla",exact name
 NEETUG,Gujarat,GMERS Medical College Porbandar,nmc:government-medical-college-porbandar,,"Government Medical College, Porbandar",reviewed
 NEETUG,Maharashtra,SMBT MC NASHIK NANDIHILLS,C-50714,C-50714,"SMBT Institute of Medical Sciences & Research Centre, Nandihills, Nashik",name match
-NEETUG,Madhya Pradesh,GOVERNMENT AUTONOMOUS COLLEGE OF DENTISTRY INDORE,ndc:college-of-dentistry-indore,,College of Dentistry- Indore,name match
 NEETUG,Maharashtra,DR R GODE MC AMARAVATI,C-70850,C-70850,"Dr. Rajendra Gode Medical College, Amravati",reviewed
 NEETUG,Maharashtra,GDC MUMBAI,C-13829,C-13829,"Govt. Dental College, Mumbai",reviewed
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, SIDDIPET",C-60243,C-60243,"Government Medical College, Siddipet",name match
@@ -1528,7 +1508,6 @@ NEETUG,Punjab,"Government Dental College, Patiala",ndc:govt-dental-college-hospi
 NEETUG,Andhra Pradesh,"P.E.S. Institute of Medical Sciences and Research, Kuppam",C-30394,C-30394,"P E S Institute Of Medical Sciences and Research, Kuppam",exact name
 NEETUG,Maharashtra,SMT.S.N.KATKADE MC KOPERGAON,nmclive:mh-077-p-3,C-76478,Smt Sakhubai Narayanrao Katkade Medical College and Research Center,name match
 NEETUG,Kerala,"MZM- Mount Zion Medical College, Pathanamthitta",C-55543,C-55543,"Mount Zion Medical College, Chayalode, Ezhamkulam Adoor, Pathanamthitta",name match
-NEETUG,Madhya Pradesh,CHIRAYU MEDICAL COLLEGE AND HOSPITAL BHOPAL,C-48204,C-48204,"Chirayu Medical College and Hospital, Bairagarh, Bhopal",name match
 NEETUG,Kerala,"PIM- Palakkad Institute of Medical Sciences, Walayar",nmclive:kl-030-p-3,C-73562,"Palakkad Institute of Medical Sciences, Palakkad",name match
 NEETUG,Kerala,"AAM- Al Azhar Medical college, Thodupuzha",nmc:al-azhar-medical-college-and-super-speciality-hospital-thodu-39dcde,,"Al-Azhar Medical College and Super Speciality Hospital, Thodupuzha",name match
 NEETUG,Andhra Pradesh,"Santhiram Medical College, Nandyal",C-30560,C-30560,"Santhiram Medical College, Nandyal",exact name
@@ -1542,7 +1521,6 @@ NEETUG,Maharashtra,DNY TASGAONKAR MC KARJAT,C-68191,C-68191,Dr. N Y Tasgaonkar I
 NEETUG,Gujarat,Surat Municipal Institute of Medical Education & Research,C-493,C-493,"Surat Municipal Institute of Medical Education & Research, Surat",name match
 NEETUG,Maharashtra,SSPM MC KUDAL SINDHUDURG,nmc:sindhudurg-shikshan-prasarak-mandal-sspm-medical-college-lif-fb0725,C-64612,"Sindhudurg Shikshan Prasarak Mandal (SSPM) Medical College & Lifetime Hospital, Padave, Sindhudurg",reviewed
 NEETUG,Maharashtra,GDC NAGPUR,C-14033,C-14033,"Govt. Dental College, Nagpur",reviewed
-NEETUG,Madhya Pradesh,PEOPLES COLLEGE OF MEDICAL SCIENCE BHOPAL,nmc:peoples-college-of-medical-sciences-research-centre-bhanpur-e2ae18,,"Peoples College of Medical Sciences & Research Centre, Bhanpur, Bhopal",name match
 NEETUG,Andhra Pradesh,"Viswabharathi Medical College, Kurnool",C-58698,C-58698,Viswabharathi Medical College,name match
 NEETUG,Punjab,Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar,C-29146,C-29146,"Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",name match
 NEETUG,Andhra Pradesh,Anna Gowri Medical College and Hospital,nmclive:ap-004-p-3,C-76673,Anna Gowri Medical College and Hospital,exact name
@@ -1551,40 +1529,32 @@ NEETUG,Maharashtra,GDC CH. SAMBHAJINAGAR,ndc:govt-dental-college-hospital-aurang
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, SURYAPET",nmc:government-medical-college-suryapet,C-63275,"Government Medical College, Suryapet",name match
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, SANGAREDDY",C-69813,C-69813,"Government Medical College, Sangareddy",name match
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, QUTHBULLAPUR",C-74865,C-74865,"Government medical College, Quthbullapur",name match
-NEETUG,Madhya Pradesh,LN MEDICAL COLLEGE BHOPAL,nmc:l-n-medical-college-and-research-centre-bhopal,,"L.N. Medical College and Research Centre, Bhopal",name match
 NEETUG,Punjab,"Government Dental College, Amritsar",ndc:pb-govt-dental-college-hospital-amritsar,,"Pb. Govt. Dental College & Hospital, Amritsar",name match
 NEETUG,Maharashtra,GDC JALGAON,ndc:govt-dental-college-hospital-jalgaon,,"Govt. Dental College & Hospital, Jalgaon",reviewed
 NEETUG,Telangana,DECCAN COLLEGE OF MEDICAL SCIENCES,C-30644,C-30644,"Deccan College of Medical Sciences, Hyderabad",name match
 NEETUG,Gujarat,GCS Medical College Ahmedabad,nmc:gcs-medical-college-ahmedabad,,"GCS Medical College, Ahmedabad",exact name
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, NALGONDA",nmc:government-medical-college-nalgonda,C-62603,"Government Medical College, Nalgonda",name match
-NEETUG,Madhya Pradesh,LNCT MEDICAL COLLEGE AND SEWAKUNJ HOSPITAL INDORE,nmc:lnct-medical-college-sewakunj-hospital-indore,,"LNCT Medical College & Sewakunj Hospital, Indore",name match
 NEETUG,Punjab,"Adesh Institute of Medical Sciences & Research, Bathinda",C-29187,C-29187,"Adesh Institute of Medical Sciences & Research, Bhatinda",name match
 NEETUG,Gujarat,Narendra Modi Medical College Ahmedabad,nmc:ahmedabad-municipal-coporation-medical-education-trust-medic-7dc5b5,,"Ahmedabad Municipal Coporation Medical Education Trust Medical College, Ahmedabad",reviewed
 NEETUG,West Bengal,KUSUM DEVI SUNDERLAL DUGAR JAIN DENTAL COLLEGE AND HOSPITAL,ndc:kusum-devi-sunderlal-dugar-jain-dental-college-hospital-kolk-c5502e,,"Kusum Devi Sunderlal Dugar Jain Dental College & Hospital, Kolkata",name match
-NEETUG,Madhya Pradesh,MAHAVEER INSTITUTE OF MEDICAL SCIENCES AND RESEARCH BHOPAL,C-71268,C-71268,"Mahaveer Institute of Medical Sciences & Research, Bhopal",name match
 NEETUG,Karnataka,"ESIC College of Nursing, Indiranagar",,,,none
 NEETUG,West Bengal,HALDIA INSTITUTE OF DENTAL SCIENCES AND RESEARCH,ndc:haldia-institute-of-dental-sciences-and-research-banbishnupu-a4d102,,"Haldia Institute of Dental Sciences and Research, Banbishnupur",exact name
 NEETUG,Punjab,"Christian Dental College, Ludhiana",C-29150,C-29150,Christian Dental College,exact name
 NEETUG,Karnataka,K.S Hegde Medical Academy,C-19319,C-19319,"K S Hegde Medical Academy, Mangalore",exact name
 NEETUG,Gujarat,Government Dental College And Hospital Ahmedabad,acpmec:government dental college hospital ahmedabad,C-5910,"Government Dental College and Hospital, Ahmedabad",exact name
-NEETUG,Madhya Pradesh,AMALTAS INSTITUTE OF MEDICAL SCIENCES DEWAS,C-76653,C-76653,"Amaltas Institute of Medical Sciences, Dewas",exact name
 NEETUG,Telangana,"S.V.S. MEDICAL COLLEGE, MAHABUBNAGAR",C-30671,C-30671,"S V S Medical College, Mehboobnagar",name match
 NEETUG,Gujarat,C. U. Shah Medical College Surendranagar,nmc:cu-shah-medical-college-surendra-nagar,,"CU Shah Medical College, Surendra Nagar",reviewed
 NEETUG,Maharashtra,VEDANTA MC PALGHAR,C-59655,C-59655,"Vedantaa Institute of Medical Sciences, Palghar, Maharashtra",name match
-NEETUG,Madhya Pradesh,RAM KRISHNA MEDICAL COLLEGE HOSPITAL AND RESEARCH CENTRE BHOPAL,C-75050,C-75050,"Ram Krishna College Hospital & Research Centre, Bhopal",exact name
 NEETUG,Gujarat,Banas Medical College & Research Institute Palanpur,C-60388,C-60388,"Banas Medical College and Research Institute, Palanpur, Gujarat",name match
 NEETUG,Maharashtra,MGM DC NEW MUMBAI,C-14022,C-14022,"MGM Dental College and Hospital, Navi Mumbai",reviewed
 NEETUG,Karnataka,"ESIC College of Nursing, Gulbarga",,,,none
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, KARIMNAGAR",C-73125,C-73125,"Government Medical College, Karimnagar",name match
-NEETUG,Madhya Pradesh,RKDF MEDICAL COLLEGE HOSPITAL AND RESEARCH CENTRE BHOPAL,nmc:rkdf-medical-college-hospital-research-centre-jatkhedi-bhopa-c2d730,,"RKDF Medical College Hospital & Research Centre, Jatkhedi, Bhopal",name match
-NEETUG,Madhya Pradesh,SUKH SAGAR MEDICAL COLLEGE AND HOSPITAL JABALPUR,C-69414,C-69414,"Sukh Sagar Medical College & Hospital, Jabalpur ^",name match
 NEETUG,West Bengal,SANAKA INSTITUTE OF DENTAL SCIENCES,ndc:sanaka-institute-of-dental-sciences-durgapur,,"Sanaka Institute of Dental Sciences, Durgapur",name match
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, MAHESHWARAM",C-75007,C-75007,"Government Medical College, Maheshwaram",name match
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, NAGARKURNOOL",C-72476,C-72476,"Government Medical College, Nagarkurnool",name match
 NEETUG,Telangana,"SINGARENI INSTITUTE OF MEDICAL SCEINCES, RAMAGUNDAM",C-71661,C-71661,"Government Medical College, Ramagundam",reviewed
 NEETUG,Karnataka,"JSS Medical College, Mysuru",C-35009,C-35009,"JSS Medical College, Mysore",name match
 NEETUG,Gujarat,Kiran Medical College Surat,C-70238,C-70238,Kiran Medical College,name match
-NEETUG,Madhya Pradesh,SCHOOL OF MEDICAL SCIENCE SRI SATYA SAI UNIVERSITY OF TECHNOLOGY AND MEDICAL SCIENCES SEHORE,nmc:school-of-medical-sciences-sri-satya-sai-university-of-techn-e5a67b,,"School of Medical Sciences, Sri Satya Sai University of Technology and Medical Sciences, Sehore (MP)",name match
 NEETUG,Gujarat,Dr. M. K. Shah Medical College And Research Centre,nmc:dr-m-k-shah-medical-college-research-centre-ahmedabad,C-58231,"Dr. M.K. Shah Medical College & Research Centre, Ahmedabad",name match
 NEETUG,Kerala,"PMD- Pushpagiri College of Dental Science, Thiruvalla",ndc:pushpagiri-college-of-dental-sciences-tiruvalla,,"Pushpagiri College of Dental Sciences, Tiruvalla",name match
 NEETUG,Gujarat,Pramukhswami Medical College Karamsad,C-1215,C-1215,"Pramukhswami Medical College, Karmsad",exact name
@@ -1628,7 +1598,6 @@ NEETUG,Telangana,"GOVT MEDICAL COLLEGE, NARAYANPET",nmc:government-medical-colle
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, BHADRADRI KOTHAGUDEM",C-73154,C-73154,"Government Medical College, Bhadradri Kothagudem",name match
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, MEDAK",nmc:government-medical-college-medak,,Government Medical College Medak,name match
 NEETUG,Maharashtra,MGVM DC NASIK,mhtcet:05154,C-41939,"Mahatma Gandhi Vidya Mandir's Pharmacy College, Panchavati, Nashik",reviewed
-NEETUG,Madhya Pradesh,SRI AUROBINDO COLLEGE OF DENTISTRY INDORE,ndc:sri-aurobindo-college-of-dentistry-indore,,"Sri Aurobindo College of Dentistry, Indore",exact name
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, NIRMAL",nmc:government-medical-college-nirmal,C-70934,"Government Medical College, Nirmal",name match
 NEETUG,Telangana,"GOVT MEDICAL COLLEGE, JAYASHANKAR BHUPALPALLY",C-70835,C-70835,"Government Medical College, Jayashankar Bhupalpally",name match
 NEETUG,Maharashtra,CSMSS DC CH. SAMBHAJINAGAR,,,,none
@@ -1672,7 +1641,6 @@ NEETUG,Telangana,AYAAN INSTITUTE OF MEDICAL SCIENCES,C-63337,C-63337,"Ayaan Inst
 NEETUG,Maharashtra,ACPM DC DHULE,ndc:annasaheb-chudaman-patil-memorial-dental-college-dhule,,"Annasaheb Chudaman Patil Memorial Dental College, Dhule",reviewed
 NEETUG,Gujarat,A.M.C Dental College And Hospital Ahmedabad,acpmec:a m c dental college hospital ahmedabad,,"A.M.C Dental College and Hospital, Ahmedabad",exact name
 NEETUG,Maharashtra,"Mahatma Gandhi Mission Medical College, Vashi",C-76616,C-76616,"Mahatma Gandhi Mission Medical College, Vashi",exact name
-NEETUG,Madhya Pradesh,COLLEGE OF DENTAL SCIENCES AND HOSPITAL RAU INDORE,ndc:college-of-dental-sciences-hospital-indore,,"College of Dental Sciences & Hospital, Indore",reviewed
 NEETUG,Gujarat,Manubhai Patel Dental College & Hospital Vadodara,acpmec:manubhai patel dental college hospital vadodara,C-7151,"Manubhai Patel Dental College & Hospital, Vadodara",exact name
 NEETUG,Gujarat,Siddhpur Dental College and Hospital Siddhpur,acpmec:siddhpur dental college hospital siddhpur,,"Siddhpur Dental College and Hospital, Siddhpur",exact name
 NEETUG,Maharashtra,SMBT DC SANGAMNER,ndc:s-m-b-t-dental-college-hospital-amrutnagar,,"S.M.B.T. Dental College & Hospital, Amrutnagar",reviewed
@@ -1683,7 +1651,6 @@ NEETUG,Andhra Pradesh,"Nimra Institute of Medical Sciences, Vijayawada",C-57010,
 NEETUG,Maharashtra,"Mahatma Gandhi Mission Medical College, Nerul",nmc:mahatma-gandhi-missions-medical-college-navi-mumbai,C-44884,"Mahatma Gandhi Missions Medical College, Navi Mumbai",reviewed
 NEETUG,Karnataka,Sri Siddhartha Academy T Begur,C-62731,C-62731,"Sri siddhartha Institute of Medical Sciences & Research Centre, Bangalore",reviewed
 NEETUG,Maharashtra,KORE DC KOLHAPUR,ndc:tatyasaheb-kore-dental-college-research-centre-new-pargaon,,"Tatyasaheb Kore Dental College & Research Centre, New Pargaon",reviewed
-NEETUG,Madhya Pradesh,PEOPLES COLLEGE OF DENTAL SCIENCES AND RESEARCH CENTRE BHOPAL,ndc:peoples-college-of-dental-sciences-research-centre-bhopal,,"Peoples College of Dental Sciences & Research Centre, Bhopal",name match
 NEETUG,Maharashtra,SMBT DC NASIK,ndc:smbt-institute-of-dental-sciences-and-research-nandihills-na-b1466f,,"SMBT Institute of Dental Sciences and Research, Nandihills, Nashik",reviewed
 NEETUG,Maharashtra,MIDSR DC LATUR,ndc:maharashtra-institute-of-dental-sciences-research-dental-col-be22a9,,Maharashtra Institute of Dental Sciences & Research (Dental College),reviewed
 NEETUG,Tamil Nadu,"Sri Ramachandra Med. College and Res. Inst., Chennai",C-35707,C-35707,"Sri Ramachandra Medical College & Research Institute, Chennai",name match
@@ -1694,23 +1661,18 @@ NEETUG,Karnataka,"Manipal College of Dental Sce., Manipal",C-7254,C-7254,"Manipa
 NEETUG,Haryana,"MM Inst. Med. and Research, Mullana",nmc:maharishi-markandeshwar-institute-of-medical-sciences-resear-6aa9dd,U-0168,"Maharishi Markandeshwar Institute Of Medical Sciences & Research, Mullana, Ambala",reviewed
 NEETUG,Maharashtra,VYWS DC AMRAVATI,ndc:vidarbha-youth-welfare-society-s-dental-college-hospital-amr-37a581,,"Vidarbha Youth Welfare Society’s Dental College & Hospital, Amravati",reviewed
 NEETUG,Karnataka,"Yenepoya Medical College, Mangalore",C-8526,C-8526,"Yenepoya Medical College, Mangalore",exact name
-NEETUG,Madhya Pradesh,MODERN DENTAL COLLEGE AND RESEARCH CENTRE INDORE,ndc:modern-dental-college-research-centre-indore,,"Modern Dental College & Research Centre, Indore",name match
 NEETUG,Haryana,Amrita School of Medicine Faridabad,C-76263,C-76263,Amrita School of Medicine,name match
-NEETUG,Madhya Pradesh,RISHIRAJ COLLEGE OF DENTAL SCIENCES AND RESEARCH CENTRE BHOPAL,ndc:rishiraj-college-of-dental-sciences-research-centre-bhopal,,"Rishiraj College of Dental Sciences & Research Centre, Bhopal",name match
 NEETUG,Tamil Nadu,SRI LALITHAMBIGAI MEDICAL COLLEGE & HOSPITAL,C-68272,C-68272,"Faculty of Medicine , Sri Lalithambigai Medical College and Hospital",reviewed
-NEETUG,Madhya Pradesh,PEOPLES DENTAL ACADAMY BHOPAL,ndc:people-s-dental-academy-bhopal,,"People’s Dental Academy, Bhopal",reviewed
 NEETUG,Karnataka,Raja Rajeswari Medical College Bengaluru,C-40063,C-40063,"Raja Rajeswari Medical College & Hospital, Bangalore",name match
 NEETUG,Maharashtra,SDKS DC NAGPUR,ndc:swargiya-dadasaheb-kalmegh-smruti-dental-college-hospital-na-44344d,,"Swargiya Dadasaheb Kalmegh Smruti Dental College & Hospital, Nagpur",reviewed
 NEETUG,Gujarat,Dharamsinh Desai Institute of Dental Sciences Nadiad,acpmec:faculty dental science nadiad,,"Faculty of Dental Science, Nadiad",reviewed
 NEETUG,Punjab,"Shaheed Kartar Singh Sarabha Dental College, Sarabha(Ldh)",ndc:shaheed-kartar-singh-sarabha-dental-college-hospital-ludhian-183fac,,"Shaheed Kartar Singh Sarabha Dental College & Hospital, Ludhiana",reviewed
 NEETUG,Maharashtra,"Dr. DYP Edu. Soc. Deemed Uni., Kolhapur",nmc:dr-d-y-patil-medical-college-kolhapur,,"Dr. D Y Patil Medical College, Kolhapur",name match
 NEETUG,Maharashtra,"YOGITA DC KHED, RATNAGIRI",ndc:yogita-dental-college-hospital-ratnagiri,,"Yogita Dental College & Hospital, Ratnagiri",reviewed
-NEETUG,Madhya Pradesh,INDEX INSTITUTE OF DENTAL SCIENCES INDORE,ndc:index-institute-of-dental-sciences-indore,,"Index Institute of Dental Sciences, Indore",exact name
 NEETUG,Telangana,"Malla Reddy Institute of Medical Sciences, Hyderabad",C-58539,C-58539,"Malla Reddy Institute of Medical Sciences, Hyderabad",exact name
 NEETUG,Kerala,"TRD- Travancore DentalCollege, Kollam",ndc:travancore-dental-college,,Travancore Dental College,name match
 NEETUG,Punjab,"Luxmi Bai Instt. of Dental Sciences & Hospital, Patiala",ndc:luxmi-bai-institute-of-dental-sciences-hospital-patiala,,"Luxmi Bai Institute of Dental Sciences & Hospital, Patiala",name match
 NEETUG,Gujarat,SBKS Med. Inst. and Res. Centre,nmc:sbks-medical-instt-research-centre-vadodra,,"SBKS Medical Instt. & Research Centre, Vadodra",name match
-NEETUG,Madhya Pradesh,HITKARINI DENTAL COLLEGE AND HOSPITAL JABALPUR,ndc:hitkarini-dental-college-hospital-jabalpur,,"Hitkarini Dental College & Hospital, Jabalpur",name match
 NEETUG,Maharashtra,KAMBE DC AKOLA,ndc:dr-rajesh-ramdasji-kambe-dental-college-hospital-akola,,"Dr. Rajesh Ramdasji Kambe Dental College & Hospital, Akola",reviewed
 NEETUG,Maharashtra,YCM DC AHILYANAGAR(A'NAGAR),ndc:late-shri-yashwantrao-chavan-memorial-medical-rural-developm-302289,,"Late Shri Yashwantrao Chavan Memorial Medical & Rural Development Foundation's Dental College & Hospital, Ahmednagar",reviewed
 NEETUG,Telangana,"Malla Reddy Medical College for Women, Hyderabad",C-48681,C-48681,"Mallareddy Medical College for Women, Hyderabad",reviewed
@@ -1720,8 +1682,6 @@ NEETUG,Punjab,"Adesh Institute of Dental Sciences & Research, Bathinda",ndc:ades
 NEETUG,Karnataka,"Manipal College of Dental Science, Mangalore",C-7240,C-7240,"Manipal College of Dental Sciences, Mangalore, Dakshina Kannada",reviewed
 NEETUG,Gujarat,Karnavati School of Dentistry Uvarsad Gandhinagar,acpmec:karnavati school dentistry uvarsad gandhinagar,C-5911,"Karnavati School of Dentistry, Uvarsad, Gandhinagar",exact name
 NEETUG,Gujarat,Goenka Research Institute of Dental Science Piplaj Dist.,acpmec:goenka research institute dental science piplaj dist gandhin,C-47899,"Goenka Research Institute of Dental Science, Piplaj, Dist. Gandhinagar",name match
-NEETUG,Madhya Pradesh,MAHARANA PRATAP COLLEGE OF DENTISTRY AND RESEARCH CENTER GWALIOR,ndc:maharana-pratap-college-of-dentistry-research-centre-gwalior,,"Maharana Pratap College of Dentistry & Research Centre, Gwalior",name match
-NEETUG,Madhya Pradesh,RKDF DENTAL COLLEGE AND RESEARCH CENTRE BHOPAL,ndc:rkdf-dental-college-research-centre-bhopal,,"RKDF Dental College & Research Centre, Bhopal",name match
 NEETUG,Maharashtra,"Bharati Vidyapeeth DU Medical College, Dhankawadi",nmc:bharati-vidyapeeth-university-medical-college-pune,,"Bharati Vidyapeeth University Medical College, Pune",reviewed
 NEETUG,Kerala,"PSD- PSM College of Dental Sciences, Thrissur",ndc:psm-college-of-dental-sciences-research-trichur,,"PSM College of Dental Sciences & Research, Trichur",name match
 NEETUG,Maharashtra,YCM DC AHILYANAGAR,ndc:late-shri-yashwantrao-chavan-memorial-medical-rural-developm-302289,,"Late Shri Yashwantrao Chavan Memorial Medical & Rural Development Foundation's Dental College & Hospital, Ahmednagar",reviewed
@@ -1729,7 +1689,6 @@ NEETUG,Kerala,"Amrita School of Dentistry, Kochi",ndc:amrita-school-of-dentistry
 NEETUG,Maharashtra,SD DC PARBHANI,ndc:saraswati-danwantri-dental-college-hospital-parbhani,,"Saraswati Danwantri Dental College & Hospital, Parbhani",reviewed
 NEETUG,Gujarat,Narsinhbhai Patel Dental College & Hospital Visnagar,acpmec:narsinhbhai patel dental college hospital visnagar,C-6734,"Narsinhbhai Patel Dental College & Hospital, Visnagar",exact name
 NEETUG,Maharashtra,DATTA MEGHE MEDICAL COLLEGE WANADONGRI HINGNA NAGPUR,nmc:datta-meghe-medical-college-nagpur,,"Datta Meghe Medical College, Nagpur",reviewed
-NEETUG,Madhya Pradesh,MANSAROVAR DENTAL COLLEGE BHOPAL,ndc:mansarover-dental-college-bhopal,,"Mansarover Dental College, Bhopal",name match
 NEETUG,Maharashtra,"Dr. DY Patil Medical College and Hospt., Pune",nmc:dr-d-y-patil-medical-college-hospital-and-research-centre-pi-9ccb0f,C-43244,"Dr. D Y Patil Medical College, Hospital and Research Centre, Pimpri, Pune",name match
 NEETUG,Maharashtra,"Krishna Inst. of Med. Scie., Karad",C-23033,C-23033,"Krishna Institute of Medical Sciences, Karad",reviewed
 NEETUG,Punjab,"Guru Nanak Dev Dental College, Sunam",ndc:guru-nanak-dev-dental-college-research-institute-sunam,,"Guru Nanak Dev Dental College & Research Institute, Sunam",name match
@@ -1738,7 +1697,6 @@ NEETUG,Maharashtra,"JLN Medical College, Datta Meghe",nmc:jawaharlal-nehru-medic
 NEETUG,Maharashtra,"Dr. DY Patil Medical College, Navi Mumbai",nmc:padmashree-dr-d-y-patil-medical-college-navi-mumbai,,"Padmashree Dr. D.Y.Patil Medical College, Navi Mumbai",name match
 NEETUG,Maharashtra,HEDGEWAR DC HINGOLI,ndc:dr-hedgewar-smruti-rugna-seva-mandals-dental-college-hospita-df7abe,,"Dr. Hedgewar Smruti Rugna Seva Mandals Dental College & Hospital, Hingoli",reviewed
 NEETUG,Gujarat,Vaidik Dental College & Research Centre Daman,acpmec:vaidik dental college research centre daman,,"Vaidik Dental College & Research Centre, Daman",exact name
-NEETUG,Madhya Pradesh,BHABHA COLLEGE OF DENTAL SCIENCES BHOPAL,ndc:bhabha-college-of-dental-sciences-bhopal,,"Bhabha College of Dental Sciences, Bhopal",exact name
 NEETUG,Tamil Nadu,VELS MEDICAL COLLEGE & HOSPITAL,nmc:vels-medical-college-hospital,,VELS Medical College & Hospital,exact name
 NEETUG,Tamil Nadu,"Saveetha Medical College, Chennai",nmc:saveetha-medical-college-and-hospital-kanchipuram,,"Saveetha Medical College and Hospital, Kanchipuram",reviewed
 NEETUG,Kerala,"AAD- Al Azhar Dental College, Thodupuzha",ndc:al-azhar-dental-college-kerala,,"Al-Azhar Dental College, Kerala",name match
@@ -1751,7 +1709,6 @@ NEETUG,Punjab,"Genesis Institute of Dental Sciences & Research, Ferozepur",ndc:g
 NEETUG,Punjab,"Rayat-Bahra Dental College & Hospital, Sahauran",ndc:rayat-bahra-dental-college-mohali,,"Rayat Bahra Dental College, Mohali",reviewed
 NEETUG,Kerala,"EID- Educare Institute of Dental Sciences, Malappuram",ndc:educare-institute-of-dental-sciences-malappuram,,"Educare Institute of Dental Sciences, Malappuram",name match
 NEETUG,Punjab,"Gian Sagar Dental College & Hospital, Banur",ndc:gian-sagar-dental-college-hospital,,Gian Sagar Dental College & Hospital,reviewed
-NEETUG,Madhya Pradesh,GURU GOVIND SINGH COLLEGE OF DENTAL SCIENCE AND RESEARCH CENTRE BURHANPUR,ndc:guru-gobind-singh-college-of-dental-science-research-centre-7e8115,,"Guru Gobind Singh College of Dental Science & Research Centre, Burhanpur",name match
 NEETUG,Maharashtra,ADITYA DC BEED,ndc:aditya-dental-college-beed,,"Aditya Dental College, Beed",reviewed
 NEETUG,Gujarat,College of Dental Science and Hospital Amargadh Dist.,acpmec:college dental science hospital amargadh dist bhavnagar,,"College of Dental Science and Hospital, Amargadh, Dist. Bhavnagar",name match
 NEETUG,Kerala,"MLD- Malabar Dental College, Edappal",ndc:malabar-dental-college-research-centre-malappuram,,"Malabar Dental College & Research Centre, Malappuram",name match
@@ -1808,83 +1765,6 @@ NEETUG,Telangana,"Malla Reddy Dental College For Women, Hyderabad",ndc:malla-red
 NEETUG,Tamil Nadu,SATHYABAMA UNIV. Dental College and Hospt. Chennai,ndc:sathyabama-university-dental-college-and-hospital-chennai,,"Sathyabama University Dental College and Hospital, Chennai",name match
 NEETUG,Tamil Nadu,"VMS Dental College, Salem",ndc:vinayaka-mission-s-sankarachariyar-dental-college-salem,,"Vinayaka Mission’s Sankarachariyar Dental College, Salem",name match
 NEETUG,Tamil Nadu,Thaimoogambigai Dental College and Hsopt. Chennai,ndc:thai-moogambigai-dental-college-hospital-chennai,,"Thai Moogambigai Dental College & Hospital, Chennai",reviewed
-NEETUG,Rajasthan,"American Int. Inst. of Med. Sc., Udaipur",C-65215,C-65215,"American International Institute of Medical Sciences, Bedwas",reviewed
-NEETUG,Rajasthan,"Ananta Institute of Med. Sc., Rajsamand",C-55886,C-55886,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",name match
-NEETUG,Rajasthan,"Darshan Dental College, Udaipur",ndc:darshan-dental-college-hospital-udaipur,,"Darshan Dental College & Hospital, Udaipur",name match
-NEETUG,Rajasthan,"Daswani Dental College, Kota",ndc:daswani-dental-college-research-centre-kota,,"Daswani Dental College & Research Centre, Kota",name match
-NEETUG,Rajasthan,"Dr.SS Tantia Dental College, Hospital and Research Center, Sriganganagar",ndc:dr-s-s-tantia-dental-college-hospital-and-research-centre,,Dr. S. S. Tantia Dental College Hospital and Research Centre,reviewed
-NEETUG,Rajasthan,"Dr.SS Tantia Medical College, Hospital and Research Center, Sriganganagar",nmc:dr-s-s-tantia-medical-college-hospital-research-centre,,Dr S S Tantia Medical College Hospital & Research Centre,reviewed
-NEETUG,Rajasthan,"ESIC Medical College, Alwar",C-76402,C-76402,"Employees State Insurance Corporation Medical College,Alwar",name match
-NEETUG,Rajasthan,"Eklavya Dental College, Kotputli",ndc:eklavya-dental-college-hospital-kotputli,,"Eklavya Dental College & Hospital, Kotputli",name match
-NEETUG,Rajasthan,"GMC, Alwar",C-71134,C-71134,"Government Medical College, Alwar",name match
-NEETUG,Rajasthan,"GMC, Banswara",C-74054,C-74054,"Government Medical College, Banswara",name match
-NEETUG,Rajasthan,"GMC, Baran",C-74107,C-74107,"Government Medical College, Baran",name match
-NEETUG,Rajasthan,"GMC, Barmer",C-61650,C-61650,"Government Medical College, Barmer",name match
-NEETUG,Rajasthan,"GMC, Bharatpur",nmc:government-medical-college-bharatpur-rajasthan,C-61797,"Government Medical College, Bharatpur, Rajasthan",name match
-NEETUG,Rajasthan,"GMC, Bhilwara",nmc:government-medical-college-bhilwara-rajasthan,,"Government Medical College, Bhilwara, Rajasthan",name match
-NEETUG,Rajasthan,"GMC, Bundi",nmc:government-medical-college-bundi,C-71558,"Government Medical College, Bundi",name match
-NEETUG,Rajasthan,"GMC, Chittorgarh",C-69483,C-69483,"Government Medical College, Chittorgarh",name match
-NEETUG,Rajasthan,"GMC, Churu",nmc:government-medical-college-churu,,"Government Medical College, Churu",name match
-NEETUG,Rajasthan,"GMC, Dausa",C-71130,C-71130,"Government Medical College, Dausa",name match
-NEETUG,Rajasthan,"GMC, Dholpur",nmc:government-medical-college-dholpur,,"Government Medical College, Dholpur",name match
-NEETUG,Rajasthan,"GMC, Dungarpur",C-60920,C-60920,"Government Medical College, Dungarpur",name match
-NEETUG,Rajasthan,"GMC, Hanumangarh",C-71132,C-71132,"Government Medical College, Hanumangarh",name match
-NEETUG,Rajasthan,"GMC, Jhunjhunu",C-74513,C-74513,"Government Medical College, Jhunjhunu",name match
-NEETUG,Rajasthan,"GMC, Karauli",C-71131,C-71131,"Government Medical College, Karauli",name match
-NEETUG,Rajasthan,"GMC, Kota",nmc:government-medical-college-kota,C-54352,"Government Medical College, Kota",name match
-NEETUG,Rajasthan,"GMC, Nagaur",C-74298,C-74298,"Government Medical College, Nagaur",name match
-NEETUG,Rajasthan,"GMC, Pali",nmc:government-medical-college-pali-rajasthan,C-62133,"Government Medical College, Pali, Rajasthan",name match
-NEETUG,Rajasthan,"GMC, Sawai Madhopur",C-73980,C-73980,"Government Medical College, Sawai Madhopur",name match
-NEETUG,Rajasthan,"GMC, Sirohi",nmc:government-medical-college-sirohi,,"Government Medical College, Sirohi",name match
-NEETUG,Rajasthan,"GMC, Sriganganagar",C-69401,C-69401,"Government Medical College, Sri Ganganagar",reviewed
-NEETUG,Rajasthan,"Geetanjali Dental College, Udaipur",ndc:geetanjali-dental-research-institute-udaipur,,"Geetanjali Dental & Research Institute, Udaipur",name match
-NEETUG,Rajasthan,"Geetanjali MC, Udaipur (Gen. Seat) - Court Order",nmclive:rj-010-p-3,,"Geetanjali Medical College & Hospital,Udaipur",reviewed
-NEETUG,Rajasthan,"Geetanjali MC, Udaipur (Mgmt. Seat) - Court Order",nmclive:rj-010-p-3,,"Geetanjali Medical College & Hospital,Udaipur",reviewed
-NEETUG,Rajasthan,"JIET Medical College, Jodhpur",C-75451,C-75451,JIET Medical College and Hospital,name match
-NEETUG,Rajasthan,"JLN MC, Ajmer",nmc:jawaharlal-nehru-medical-college-ajmer,,"Jawaharlal Nehru Medical College, Ajmer",reviewed
-NEETUG,Rajasthan,"JMC, Jhalawar",C-47141,C-47141,"Jhalawar Medical College, Jhalawar",name match
-NEETUG,Rajasthan,"JNU Institute for Med. Sc. & RC, Jaipur",C-58259,C-58259,"Jaipur National University Institute of Medical Sciences and Research Centre, Jagatpura, Jaipur",name match
-NEETUG,Rajasthan,"Jaipur Dental College, Jaipur",ndc:jaipur-dental-college-jaipur,,"Jaipur Dental College, Jaipur",exact name
-NEETUG,Rajasthan,"MG Dental College, Jaipur",ndc:mahatma-gandhi-dental-college-hospital-sitapura-jaipur,,"Mahatma Gandhi Dental College & Hospital, Sitapura, Jaipur",reviewed
-NEETUG,Rajasthan,"MG MC, Jaipur",C-49500,C-49500,"Mahatma Gandhi Medical College and Hospital, Sitapur, Jaipur",reviewed
-NEETUG,Rajasthan,"Maharaja Gangasingh DC, Ganganagar",ndc:maharaja-ganga-singh-dental-college-research-centre-sri-gang-a3e5b7,,"Maharaja Ganga Singh Dental College & Research Centre, Sri Ganganagar",reviewed
-NEETUG,Rajasthan,"NIMS Dental College, Jaipur",ndc:nims-dental-college-jaipur,,"NIMS Dental College, Jaipur",exact name
-NEETUG,Rajasthan,"NIMS, Jaipur",nmc:national-institute-of-medical-science-research-jaipur,,"National Institute of Medical Science & Research, Jaipur",name match
-NEETUG,Rajasthan,"Pacific Dental College & Hospital, Udaipur",ndc:pacific-dental-college-udaipur,,"Pacific Dental College, udaipur",reviewed
-NEETUG,Rajasthan,"Pacific Dental College & RC, Udaipur",ndc:pacific-dental-college-research-centre,,Pacific Dental College & Research Centre,reviewed
-NEETUG,Rajasthan,"Pacific Insti. of MS, Udaipur",nmc:pacific-institute-of-medical-sciences-umarda-udaipur,,"Pacific Institute of Medical Sciences, Umarda, Udaipur",reviewed
-NEETUG,Rajasthan,"Pacific MC & Hospital, Udaipur",U-0758,U-0758,"Pacific Medical College & Hospital, Bhilo Ka Bedla, Udaipur",name match
-NEETUG,Rajasthan,"RNT MC, Udaipur",C-47214,C-47214,"R N T Medical College, Udaipur",name match
-NEETUG,Rajasthan,"RR Dental College, Udaipur",ndc:r-r-dental-college-hospital-udaipur,,"R.R. Dental College & Hospital, Udaipur",name match
-NEETUG,Rajasthan,"RUHS CMS, Jaipur",C-51045,C-51045,"RUHS College of Medical Sciences, Jaipur",reviewed
-NEETUG,Rajasthan,"RUHS College of Dental Sciences, Jaipur",ndc:govt-dental-college-hospital-jaipur,,"Govt. Dental College & Hospital, Jaipur",name match
-NEETUG,Rajasthan,"Rajasthan Dental College, Jaipur",ndc:rajasthan-dental-college-hospital-jaipur,,"Rajasthan Dental College & Hospital, Jaipur",name match
-NEETUG,Rajasthan,"S.K. GMC, Sikar",C-64689,C-64689,"Shri Kalyan Govt. Medical College, Sikar, Rajasthan",name match
-NEETUG,Rajasthan,"SMS MC, Jaipur",C-47118,C-47118,"SMS Medical College, Jaipur",name match
-NEETUG,Rajasthan,"SN MC, Jodhpur",nmc:dr-sn-medical-college-jodhpur,,"Dr SN Medical College, Jodhpur",name match
-NEETUG,Rajasthan,"SP MC, Bikaner",nmc:sardar-patel-medical-college-bikaner,,"Sardar Patel Medical College, Bikaner",reviewed
-NEETUG,Rajasthan,"Sudha Medical College and Hospital, Kota",C-74694,C-74694,"Sudha Medical College, Kota, Rajasthan",name match
-NEETUG,Rajasthan,"Surendra Dental College, Ganganagar",ndc:surendera-dental-college-research-institute-sri-ganganagar,,"Surendera Dental College & Research Institute, Sri Ganganagar",name match
-NEETUG,Rajasthan,"Vyas Dental College, Jodhpur",ndc:vyas-dental-college-hospital-jodhpur,,"Vyas Dental College & Hospital, Jodhpur",name match
-NEETUG,Rajasthan,"Vyas Medical College & Hospital, Jodhpur",nmc:vyas-medical-college-hospital-jodhpur-rajasthan,C-74590,"Vyas Medical College & Hospital Jodhpur, Rajasthan",name match
-NEETUG,Haryana,"Adesh Medical College & Hospital, Shahbad (M), Kurukshetra",C-59564,C-59564,"Adesh Medical College and Hospital, Shahabad, Kurukshetra, Haryana",name match
-NEETUG,Haryana,"Bhagat Phool Singh Govt. Medical College For Women, Khanpur Kalan, Sonepat",nmc:bps-government-medical-college-for-women-sonepat,,"BPS Government Medical College for Women, Sonepat",reviewed
-NEETUG,Haryana,"ESIC Medical College, NIT, Faridabad",nmc:employees-state-insurance-corporation-medical-college-farida-dc4c0e,,"Employees State Insurance Corporation Medical College, Faridabad",name match
-NEETUG,Haryana,"Faculty of Medicine & Health Sciences, SGT University, Gurugram",nmc:faculty-of-medicine-and-health-sciences-gurgaon-formarly-sgg-aee650,,"Faculty of Medicine and Health Sciences, Gurgaon (Formarly SGGST Medical College & R Centre,Gurgaon)",name match
-NEETUG,Haryana,"J.N. Kapoor, D.A.V Centenary Dental College, Yamunanagar",ndc:d-a-v-centenary-dental-college-yamuna-nagar,,"D.A.V. Centenary Dental College, Yamuna nagar",name match
-NEETUG,Haryana,"Jan Nayak Ch. Devi Lal Dental College, Sirsa",ndc:jan-nayak-ch-devi-lal-dental-college-sirsa,,"Jan Nayak Ch. Devi Lal Dental College, Sirsa",exact name
-NEETUG,Haryana,"Maharaja Agrasen Medical College, Agroha Hisar",C-30714,C-30714,"Maharaja Agrasen Medical College, Agroha",exact name
-NEETUG,Haryana,"Maharishi Markendeshwar College of Medical Sciences and Research (Maharishi Markendeshwar University) Sadhopur, Ambala",C-76503,C-76503,"Maharishi Markandeshwar College of Medical Sciences & Research, Sadopur",reviewed
-NEETUG,Haryana,"NC Medical College & Hospital, Israna, Panipat",nmc:n-c-medical-college-hospital-panipat,C-56803,"N.C. Medical College & Hospital, Panipat",reviewed
-NEETUG,Haryana,"PGIDS, Rohtak",C-30756,C-30756,Postgraduate Institute of Dental Sciences,reviewed
-NEETUG,Haryana,"Pandit Bhagwat Dayal Sharma PGIMS, Rohtak",nmc:pt-b-d-sharma-postgraduate-institute-of-medical-sciences-roh-3cadc7,C-30767,"Pt. B D Sharma Postgraduate Institute of Medical Sciences, Rohtak (Haryana)",reviewed
-NEETUG,Haryana,"SGT Dental College, (SGT University) Gurugram",ndc:sri-govind-tricentenary-dental-college-hospital-research-ins-a5882e,,"Sri Govind Tricentenary Dental College, Hospital & Research Institute",reviewed
-NEETUG,Haryana,"Sh. Atal Bihari Vajpayee Government Medical College, Chhainsa, Faridabad",C-68110,C-68110,"Shri Atal Bihari Vajpayee Government Medical College, Faridabad",reviewed
-NEETUG,Haryana,"Shaheed Hasan Khan Mewati Govt. Medical College, Nalhar Mewat",C-48776,C-48776,"Shaheed Hasan Khan Mewati Government Medical College, Nalhar",name match
-NEETUG,Haryana,"Sudha Rustagi College Of Dental Sciences & Research, Faridabad",ndc:sudha-rustagi-college-of-dental-sciences-research-faridabad,,"Sudha Rustagi College of Dental Sciences & Research,Faridabad",exact name
-NEETUG,Haryana,"Swami Devi Dayal Hospital & Dental College, Punchkula",ndc:swami-devi-dyal-hospital-dental-college-panchkula,,"Swami Devi Dyal Hospital & Dental College, Panchkula",reviewed
-NEETUG,Haryana,"World College Of Medical Sciences And Research, Jhajjar",nmc:world-college-of-medical-sciences-researc-jhajjar-haryana,,"World College of Medical Sciences & Researc, Jhajjar, Haryana",name match
-NEETUG,Haryana,"Yamuna Institute Of Dental Sciences & Research Gadholi, Yamunanagar",ndc:yamuna-institute-of-dental-sciences-research-yamuna-nagar,,"Yamuna Institute of Dental Sciences & Research, Yamuna Nagar",name match
 NEETUG,Odisha,"BB MCH, BALANGIR",nmc:government-medical-college-hospital-renamed-as-bhima-bhoi-me-2522ca,,"Government Medical College & Hospital (Renamed as Bhima Bhoi Medical College & Hospital), Balangir",reviewed
 NEETUG,Odisha,"DRIEMS Institute of Health Sciences & Hospital, Hairapari",nmc:driems-institute-of-health-sciences-and-hospital-kairapari,,"DRIEMS Institute of Health Sciences and Hospital, Kairapari",name match
 NEETUG,Odisha,"FM MCH, BALASORE",nmc:government-medical-college-hospital-renamed-as-fakir-mohan-m-a93bbf,,"Government Medical College & Hospital (Renamed as Fakir Mohan Medical College & Hospital), Balasore",reviewed
@@ -1904,19 +1784,6 @@ NEETUG,Odisha,"SCB MCH, CUTTACK",C-39664,C-39664,"SCB Medical College, Cuttack",
 NEETUG,Odisha,"SJMCH, PURI",C-67361,C-67361,"Sri Jagannath Medical College & Hospital, Puri",name match
 NEETUG,Odisha,"SLN MCH, KORAPUT",C-61858,C-61858,"Saheed Laxman Nayak Medical College & Hospital, Koraput",name match
 NEETUG,Odisha,"VIMSAR, BURLA",U-1296,U-1296,"Veer Surendra Sai Institute of Medical Sciences and Research, Burla",reviewed
-NEETUG,Bihar,A.N.M.M.C. GAYA,nmc:anugrah-narayan-magadh-medical-college-gaya,,"Anugrah Narayan Magadh Medical College, Gaya",name match
-NEETUG,Bihar,"B.M.I.M.S,PAWAPURI, NALANDA",nmc:vardhman-institute-of-medical-sciences-pawapuri-nalanda,,"Vardhman Institute of Medical Sciences, Pawapuri, Nalanda",reviewed
-NEETUG,Bihar,D.M.C.LAHERIASARAI,C-8756,C-8756,"Darbhanga Medical College, Lehriasarai",name match
-NEETUG,Bihar,"ESIC MC & H, BIHTA, PATNA",C-69114,C-69114,"Employees State Insurance Corporation Medical College, Patna",name match
-NEETUG,Bihar,G.D.C. RAHUI NALANDA,ndc:government-dental-college-hospital-nalanda,,"Government Dental College & Hospital, Nalanda",reviewed
-NEETUG,Bihar,G.M.C. PURNEA,C-74535,C-74535,"Government Medical College, Purnea",name match
-NEETUG,Bihar,"G.M.C., BETTIAH",C-49581,C-49581,"Government Medical College, Bettiah",name match
-NEETUG,Bihar,I.G.I.M.S. PATNA,U-0065,U-0065,"Indira Gandhi Institute of Medical Sciences, Sheikhpura, Patna",name match
-NEETUG,Bihar,J.K.T.M.C.& H. MADHEPURA,nmc:jannayak-karpoori-thakur-medical-college-hospital-madhepura-c70a44,,"Jannayak Karpoori Thakur Medical College & Hospital, Madhepura, Bihar",name match
-NEETUG,Bihar,J.L.N.M.C. BHAGALPUR,nmc:jawaharlal-nehru-medical-college-bhagalpur,,"Jawaharlal Nehru Medical College, Bhagalpur",reviewed
-NEETUG,Bihar,N.M.C. PATNA,C-43569,C-43569,"Nalanda Medical College, Patna",name match
-NEETUG,Bihar,P.M.C.PATNA,C-43236,C-43236,"Patna Medical College, Patna",name match
-NEETUG,Bihar,S.K.M.C. MUZAFFARPUR,C-43249,C-43249,"Shri Krishna Medical College, Muzzafarpur",name match
 NEETUG,Chhattisgarh,Bharatratna Late shri Atal Bihari Vajpayee MGMC Rajnandgaon,nmc:government-medical-college-bharat-ratna-shri-atal-bihari-vaj-fe8dda,,"Government Medical College (Bharat Ratna Shri Atal Bihari Vajpyee Memorial Med. Col.), Rajnandgaon",reviewed
 NEETUG,Chhattisgarh,"Chhattisgarh Institute of Medical Sciences, Bilaspur",C-33014,C-33014,"Chhattisgarh Institute of Medical Sciences, Bilaspur",exact name
 NEETUG,Chhattisgarh,"GOVERNMENT MEDICAL COLLEGE, AMBIKAPUR",nmc:government-medical-college-ambikapur-surguja-chhattisgarh,C-61386,"Government Medical College, Ambikapur (Surguja), Chhattisgarh",name match
@@ -2115,6 +1982,89 @@ NEETUG,Karnataka,Vydehi Institute of Dental Sciences and Research Centre,ndc:vyd
 NEETUG,Karnataka,Vydehi Institute of Medical Science and Research Centre,C-40421,C-40421,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",name match
 NEETUG,Karnataka,Yadgiri Institute of Medical Sciences,C-68885,C-68885,"Yadgiri Institute of Medical Sciences, Yadgiri",name match
 NEETUG,Karnataka,Yenepoya Medical College,C-8526,C-8526,"Yenepoya Medical College, Mangalore",exact name
+NEETUG,Assam,"Assam Medical College, Dibrugarh",nmc:assam-medial-college-dibrugarh,,"Assam Medial College, Dibrugarh",reviewed
+NEETUG,Assam,"Dhubri Medical College, Dhubri",C-70987,C-70987,"Dhubri Medical College, Dhubri",exact name
+NEETUG,Assam,"Diphu Medical College, Diphu",C-63918,C-63918,"Diphu Medical College & Hospital, Diphu, Assam",name match
+NEETUG,Assam,"Gauhati Medical College, Guwahati",C-17298,C-17298,"Gauhati Medical College, Guwahati",exact name
+NEETUG,Assam,"Government Dental College, Dibrugarh",ndc:govt-dental-college-dibrugarh-assam,,"Govt. Dental College, Dibrugarh, Assam",name match
+NEETUG,Assam,"Jorhat Medical College, Jorhat",C-48732,C-48732,"Jorhat Medical College & Hospital , Jorhat",exact name
+NEETUG,Assam,"Kokrajhar Medical College, Kokrajhar",C-71187,C-71187,Kokrajhar Medical College,name match
+NEETUG,Assam,"Nagaon Medical College, Nagaon",C-71232,C-71232,Nagaon Medical College,name match
+NEETUG,Assam,"Nalbari Medical College, Nalbari",C-71175,C-71175,"Nalbari Medical College, Nalbari",exact name
+NEETUG,Assam,"Regional Dental College, Guwahati",ndc:regional-dental-college-guwahati,,"Regional Dental College, Guwahati",exact name
+NEETUG,Assam,"Silchar Medical College, Silchar",C-26432,C-26432,"Silchar Medical College, Silchar",exact name
+NEETUG,Assam,"Tinsukia Medical College, Tinsukia",nmc:tinsukia-medical-college-assam-pin-786146,,Tinsukia Medical College - Assam Pin - 786146,name match
+NEETUG,Bihar,A.N.M.M.C. GAYA,nmc:anugrah-narayan-magadh-medical-college-gaya,,"Anugrah Narayan Magadh Medical College, Gaya",name match
+NEETUG,Bihar,"B.M.I.M.S,PAWAPURI, NALANDA",nmc:vardhman-institute-of-medical-sciences-pawapuri-nalanda,,"Vardhman Institute of Medical Sciences, Pawapuri, Nalanda",reviewed
+NEETUG,Bihar,"BUDDHA HOSPITAL AND RESEARCH INSTITUTE, GAYA-DOBHI ROAD, NH-22, KHARANTI MORE, GAYA-823004",nmclive:br-025-p-3,,Buddha Hospital and Research Institute,reviewed
+NEETUG,Bihar,BUDDHA INST. OF DENTAL SCIENCE & HOSPITAL,ndc:buddha-institute-of-dental-sciences-hospital-kankarbagh-patn-c5ba79,,"Buddha Institute of Dental Sciences & Hospital, Kankarbagh, Patna",reviewed
+NEETUG,Bihar,D.M.C.LAHERIASARAI,C-8756,C-8756,"Darbhanga Medical College, Lehriasarai",name match
+NEETUG,Bihar,"ESIC MC & H, BIHTA, PATNA",C-69114,C-69114,"Employees State Insurance Corporation Medical College, Patna",name match
+NEETUG,Bihar,G.M.C. PURNEA,C-74535,C-74535,"Government Medical College, Purnea",name match
+NEETUG,Bihar,"G.M.C., BETTIAH",C-49581,C-49581,"Government Medical College, Bettiah",name match
+NEETUG,Bihar,"Government Medical College Chapra, Saran",nmclive:br-030-g-1,,"Government Medical College, Chapra, Saran",exact name
+NEETUG,Bihar,"HIMALAYA MEDICAL COLLEGE & HOSPITAL, PALIGANJ, PATNA",C-75434,C-75434,"Himalaya Medical College and Hospital , Patna, Bihar",reviewed
+NEETUG,Bihar,I.G.I.M.S. PATNA,U-0065,U-0065,"Indira Gandhi Institute of Medical Sciences, Sheikhpura, Patna",name match
+NEETUG,Bihar,J.K.T.M.C.& H. MADHEPURA,nmc:jannayak-karpoori-thakur-medical-college-hospital-madhepura-c70a44,,"Jannayak Karpoori Thakur Medical College & Hospital, Madhepura, Bihar",name match
+NEETUG,Bihar,J.L.N.M.C. BHAGALPUR,nmc:jawaharlal-nehru-medical-college-bhagalpur,,"Jawaharlal Nehru Medical College, Bhagalpur",reviewed
+NEETUG,Bihar,"K K MEDICAL COLLEGE AND HOSPITAL , LODIPUR, CHHABILAPUR, RAJGIR, NALANDA",nmclive:br-027-p-4,,K.K . Medical College & Hospital,reviewed
+NEETUG,Bihar,K.M.C. KATIHAR,C-29573,C-29573,"Katihar Medical College, Katihar",reviewed
+NEETUG,Bihar,KURMA SANSKRITI MEDICAL COLLEGE AND HOSPITAL KURMA JEHANABAD,nmclive:br-028-p-3,,Kurma Sanskriti Medical College and Hospital,reviewed
+NEETUG,Bihar,"LORD BUDHA KOSHI MEDICAL COLLEGE & HOSPITAL, SAHARSA",C-74420,C-74420,"Lord Buddha Koshi Medical College and Hospital, Saharsa",reviewed
+NEETUG,Bihar,"MADHUBANI MEDICAL COLLEGE , MADHUBANI",C-64469,C-64469,"Madhubani Medical College, Madhubani",exact name
+NEETUG,Bihar,"MAMTA MEDICAL COLLEGE AND HOSPITAL,CHINTAMANPUR, DURUNDHA, SIWAN",nmclive:br-029-p-3,,MAMTA MEDICAL COLLEGE & HOSPITAL,reviewed
+NEETUG,Bihar,"MGMMC & LSK HOS, KISHANGANJ",nmc:mata-gujri-memorial-medical-college-kishanganj,,"Mata Gujri Memorial Medical College, Kishanganj",reviewed
+NEETUG,Bihar,MITHILA MINORITY DENTAL COLLEGE & HOSPITAL,ndc:mithila-minority-dental-college-hospital-darbhanga,,"Mithila Minority Dental College & Hospital, Darbhanga",reviewed
+NEETUG,Bihar,"Mahabodhi Medical College and Hospital, Naknupa, Sherghati, GAYAJI",nmclive:br-013-p-3,,MAHABODHI MEDICAL COLLEGE & HOSPITAL,reviewed
+NEETUG,Bihar,"N.M.C &.H, SASARAM",nmc:narayan-medical-college-hospital-sasaram,,"Narayan Medical College & Hospital, Sasaram",reviewed
+NEETUG,Bihar,N.M.C. PATNA,C-43569,C-43569,"Nalanda Medical College, Patna",name match
+NEETUG,Bihar,NETAJI SUBHAS MEDICAL COLLEGE & HOSPITAL,C-65528,C-65528,"Netaji Subhas Medical College & Hospital, Amhara, Bihta, Patna",reviewed
+NEETUG,Bihar,"P.D.C, Patna",ndc:patna-dental-college-hospital-patna,,"Patna Dental College & Hospital, Patna",reviewed
+NEETUG,Bihar,P.M.C.PATNA,C-43236,C-43236,"Patna Medical College, Patna",name match
+NEETUG,Bihar,"RDJM MEDICAL COLLEGE & HOSPITAL, TURKI, MUZAFFARPUR",C-73768,C-73768,Radha Devi Jageshwari Memorial Medical College and Hospital,reviewed
+NEETUG,Bihar,S.K.M.C. MUZAFFARPUR,C-43249,C-43249,"Shri Krishna Medical College, Muzzafarpur",name match
+NEETUG,Bihar,SARJUG DENTAL COLLEGE & HOSPITAL LAHERIASARAI,ndc:sarjug-dental-college-darbhanga,,"Sarjug Dental College, Darbhanga",reviewed
+NEETUG,Bihar,"SHRI NARAYAN MEDICAL INSTITUTE & HOSPITAL, SAHARSA",C-74359,C-74359,Shree Narayan Medical Institute and Hospital,reviewed
+NEETUG,Bihar,"SHRINIVAS (G) EDUCATIONAL & RESEARCH INSTITUTE OF MEDICAL SCIENCES, CHAPRA-GARKHA HIGHWAY, SARAN-841311",nmclive:br-026-p-3,,SHRINIVAS G EDUCATIONAL & RESEARCH INSTITUTE OF MEDICAL SCIENCES,reviewed
+NEETUG,Bihar,"SHYAMLAL CHANDRASHEKHAR MEDICAL COLLEGE, KHAGARIA",nmclive:br-022-p-3,,SHYAMLAL CHANDRASHEKHAR MEDICAL COLLEGE & S P N M HOPSITAL,reviewed
+NEETUG,Bihar,"Shri Ram Janki Medical College and Hospital , Samastipur",nmclive:br-031-g-1,,Sri ram janki medical college samastipur,reviewed
+NEETUG,Bihar,"VIRAAT RAMAYAN INSTITUTE OF MEDICAL SCIENCES,KOYLA BELWA, PS CHAKIA, EAST CHAMPARAN",nmclive:br-024-p-5,,VIRAAT RAMAYAN INSTITUTE OF MEDICAL SCIENCES,reviewed
+NEETUG,Chandigarh,"Government Medical College & Hospital, Sector 32, Chandigarh",nmc:government-medical-college-chandigarh,C-29442,"Government Medical College, Chandigarh",reviewed
+NEETUG,Delhi,"Army College of Medical Science, Delhi Cantt, New Delhi",C-32857,C-32857,"Army College of Medical Sciences, New Delhi",reviewed
+NEETUG,Delhi,College of Nursing Hindu Rao Hospital,,,,none
+NEETUG,Delhi,College of Nursing Kasturba Hospital,,,,none
+NEETUG,Delhi,"Dr. BSA Hospital, Medical College, Sector 6, Rohini, Delhi",C-55888,C-55888,"Dr. Baba Saheb Ambedkar Medical College, Rohini, Delhi",reviewed
+NEETUG,Delhi,Impact Paramedical and Health Institute,,,,none
+NEETUG,Delhi,Lakshmi Bai Batra College Of Nursing,,,,none
+NEETUG,Delhi,M R Bharti School of Nursing,,,,none
+NEETUG,Delhi,Maharaja Agarsain College of Nursing,,,,none
+NEETUG,Delhi,"NDMC Medical College at Hindu Rao Hospital, Malka Ganj, Delhi",C-51342,C-51342,"North Delhi Muncipal Corporation Medical College, Delhi",reviewed
+NEETUG,Delhi,Panna Dai College of Nursing,,,,none
+NEETUG,Delhi,Saviour College of Nursing,,,,none
+NEETUG,Delhi,St. Stephens College Of Nursing,,,,none
+NEETUG,Delhi,Sushila School of Nursing,,,,none
+NEETUG,Haryana,"Adesh Medical College & Hospital, Shahbad (M), Kurukshetra",C-59564,C-59564,"Adesh Medical College and Hospital, Shahabad, Kurukshetra, Haryana",name match
+NEETUG,Haryana,"Al-Falah School of Medical Science & Research Centre, Faridabad",nmc:al-falah-school-of-medical-sciences-research-centre-faridaba-dda471,,"Al Falah School of Medical Sciences & Research Centre, Faridabad",reviewed
+NEETUG,Haryana,"Bhagat Phool Singh Govt. Medical College For Women, Khanpur Kalan, Sonepat",nmc:bps-government-medical-college-for-women-sonepat,,"BPS Government Medical College for Women, Sonepat",reviewed
+NEETUG,Haryana,"ESIC Medical College, NIT, Faridabad",nmc:employees-state-insurance-corporation-medical-college-farida-dc4c0e,,"Employees State Insurance Corporation Medical College, Faridabad",name match
+NEETUG,Haryana,"Faculty of Medicine & Health Sciences, SGT University, Gurugram",nmc:faculty-of-medicine-and-health-sciences-gurgaon-formarly-sgg-aee650,,"Faculty of Medicine and Health Sciences, Gurgaon (Formarly SGGST Medical College & R Centre,Gurgaon)",name match
+NEETUG,Haryana,"J.N. Kapoor, D.A.V Centenary Dental College, Yamunanagar",ndc:d-a-v-centenary-dental-college-yamuna-nagar,,"D.A.V. Centenary Dental College, Yamuna nagar",name match
+NEETUG,Haryana,"Jan Nayak Ch. Devi Lal Dental College, Sirsa",ndc:jan-nayak-ch-devi-lal-dental-college-sirsa,,"Jan Nayak Ch. Devi Lal Dental College, Sirsa",exact name
+NEETUG,Haryana,"Maharaja Agrasen Medical College, Agroha Hisar",C-30714,C-30714,"Maharaja Agrasen Medical College, Agroha",exact name
+NEETUG,Haryana,"Maharishi Chyawan Government Medical College, Koriawas, Narnaul",nmclive:hr-009-g-1,C-76887,"Maharishi Chyawan Medical College, Koriawas",reviewed
+NEETUG,Haryana,"Maharishi Markendeshwar College of Medical Sciences and Research (Maharishi Markendeshwar University) Sadhopur, Ambala",C-76503,C-76503,"Maharishi Markandeshwar College of Medical Sciences & Research, Sadopur",reviewed
+NEETUG,Haryana,"NC Medical College & Hospital, Israna, Panipat",nmc:n-c-medical-college-hospital-panipat,C-56803,"N.C. Medical College & Hospital, Panipat",reviewed
+NEETUG,Haryana,"PGIDS, Rohtak",C-30756,C-30756,Postgraduate Institute of Dental Sciences,reviewed
+NEETUG,Haryana,"Pandit Bhagwat Dayal Sharma PGIMS, Rohtak",nmc:pt-b-d-sharma-postgraduate-institute-of-medical-sciences-roh-3cadc7,C-30767,"Pt. B D Sharma Postgraduate Institute of Medical Sciences, Rohtak (Haryana)",reviewed
+NEETUG,Haryana,"Pt. Neki Ram Sharma Government Medical College, Bhiwani",nmclive:hr-013-g-1,C-76498,"PT NEKI RAM SHARMA GOVERNMENT MEDICAL COLLEGE, BHIWANI",exact name
+NEETUG,Haryana,"SGT Dental College, (SGT University) Gurugram",ndc:sri-govind-tricentenary-dental-college-hospital-research-ins-a5882e,,"Sri Govind Tricentenary Dental College, Hospital & Research Institute",reviewed
+NEETUG,Haryana,"Sanskaram School of Medical Sciences, Jhajjar (Sanskaram University)",nmclive:hr-018-p-1,,Sanskaram School of Medical Sciences,reviewed
+NEETUG,Haryana,"Sh. Atal Bihari Vajpayee Government Medical College, Chhainsa, Faridabad",C-68110,C-68110,"Shri Atal Bihari Vajpayee Government Medical College, Faridabad",reviewed
+NEETUG,Haryana,"Shaheed Hasan Khan Mewati Govt. Medical College, Nalhar Mewat",C-48776,C-48776,"Shaheed Hasan Khan Mewati Government Medical College, Nalhar",name match
+NEETUG,Haryana,"Sudha Rustagi College Of Dental Sciences & Research, Faridabad",ndc:sudha-rustagi-college-of-dental-sciences-research-faridabad,,"Sudha Rustagi College of Dental Sciences & Research,Faridabad",exact name
+NEETUG,Haryana,"Swami Devi Dayal Hospital & Dental College, Punchkula",ndc:swami-devi-dyal-hospital-dental-college-panchkula,,"Swami Devi Dyal Hospital & Dental College, Panchkula",reviewed
+NEETUG,Haryana,"World College Of Medical Sciences And Research, Jhajjar",nmc:world-college-of-medical-sciences-researc-jhajjar-haryana,,"World College of Medical Sciences & Researc, Jhajjar, Haryana",name match
+NEETUG,Haryana,"Yamuna Institute Of Dental Sciences & Research Gadholi, Yamunanagar",ndc:yamuna-institute-of-dental-sciences-research-yamuna-nagar,,"Yamuna Institute of Dental Sciences & Research, Yamuna Nagar",name match
 NEETUG,Himachal Pradesh,Dr RadhaKrishanan Govt Medical College Hamirpur,C-60474,C-60474,"Dr. Radhakrishnan Government Medical College, Hamirpur, H.P",name match
 NEETUG,Himachal Pradesh,Dr Rajendra Prasad Govt Medical College Tanda Kangra,nmc:dr-rajendar-prasad-government-medical-college-tanda-h-p,,"Dr. Rajendar Prasad Government Medical College, Tanda, H.P",name match
 NEETUG,Himachal Pradesh,Dr Yashwant Parmar Govt Medical College Nahan Sirmour,nmc:government-medical-college-nahan-sirmour-h-p,,"Government Medical College, Nahan, Sirmour H.P.",reviewed
@@ -2133,27 +2083,134 @@ NEETUG,Jammu & Kashmir,GMC-KATHUA,C-63247,C-63247,"Government Medical College, K
 NEETUG,Jammu & Kashmir,GMC-RAJOURI,nmc:government-medical-college-rajouri-j-k,C-62121,"Government Medical College, Rajouri, J&K",name match
 NEETUG,Jammu & Kashmir,GMC-UDHAMPUR,nmc:government-medical-college-udhampur,C-71154,Government Medical College Udhampur,name match
 NEETUG,Jammu & Kashmir,SKIMSMC-SRINAGAR,,,,none
-NEETUG,Assam,"Assam Medical College, Dibrugarh",nmc:assam-medial-college-dibrugarh,,"Assam Medial College, Dibrugarh",reviewed
-NEETUG,Assam,"Gauhati Medical College, Guwahati",C-17298,C-17298,"Gauhati Medical College, Guwahati",exact name
-NEETUG,Assam,"Tinsukia Medical College, Tinsukia",nmc:tinsukia-medical-college-assam-pin-786146,,Tinsukia Medical College - Assam Pin - 786146,name match
-NEETUG,Assam,"Silchar Medical College, Silchar",C-26432,C-26432,"Silchar Medical College, Silchar",exact name
-NEETUG,Assam,"Nalbari Medical College, Nalbari",C-71175,C-71175,"Nalbari Medical College, Nalbari",exact name
-NEETUG,Assam,"Nagaon Medical College, Nagaon",C-71232,C-71232,Nagaon Medical College,name match
-NEETUG,Assam,"Jorhat Medical College, Jorhat",C-48732,C-48732,"Jorhat Medical College & Hospital , Jorhat",exact name
-NEETUG,Assam,"Dhubri Medical College, Dhubri",C-70987,C-70987,"Dhubri Medical College, Dhubri",exact name
-NEETUG,Assam,"Diphu Medical College, Diphu",C-63918,C-63918,"Diphu Medical College & Hospital, Diphu, Assam",name match
-NEETUG,Assam,"Kokrajhar Medical College, Kokrajhar",C-71187,C-71187,Kokrajhar Medical College,name match
-NEETUG,Assam,"Regional Dental College, Guwahati",ndc:regional-dental-college-guwahati,,"Regional Dental College, Guwahati",exact name
-NEETUG,Assam,"Government Dental College, Dibrugarh",ndc:govt-dental-college-dibrugarh-assam,,"Govt. Dental College, Dibrugarh, Assam",name match
-NEETUG,Manipur,RIMS,C-9435,C-9435,"Regional Institute of Medical Sciences, Imphal",name match
-NEETUG,Manipur,JNIMS,C-9403,C-9403,"Jawaharlal Nehru Institute of Medical Sciences, Porompet, Imphal",name match
+NEETUG,Jharkhand,"Awadh Dental College & Hospital, Jamshedpur",ndc:awadh-dental-college-hospital-jamshedpur,,"Awadh Dental College & Hospital, Jamshedpur",exact name
+NEETUG,Jharkhand,"Birsa Institute of Medical Sciences & Research, Khunti",nmclive:jh-011-p-3,,Birsa Institute of Medical Sciences and Research,reviewed
+NEETUG,Jharkhand,"Dental Institute, Rajendra Institute of Medical Sciences, Ranchi",ndc:dental-institute-rajendra-institute-of-medical-sciences-ranc-f6db57,,"Dental Institute Rajendra Institute of Medical Sciences, Ranchi",exact name
+NEETUG,Jharkhand,"Hazaribagh College of Dental Sciences & Hospital, Hazaribagh",ndc:hazaribag-college-of-dental-sciences-and-hospital-hazaribag,,"Hazaribag College of Dental Sciences and Hospital, Hazaribag",reviewed
+NEETUG,Jharkhand,"Laxmi Chandravansi Medical College & Hospital, Bishrampur, Palamu",C-67840,C-67840,Laxmi Chandravansi Medical College & Hospital,reviewed
+NEETUG,Jharkhand,"Mahatma Gandhi Memorial (M.G.M.) Medical College, Jamshedpur",C-43561,C-43561,"M G M Medical College, Jamshedpur",reviewed
+NEETUG,Jharkhand,"Manipal TATA Medical College (MTMC), Jamshedpur",C-64128,C-64128,"Manipal Tata Medical College,Baridih Jameshedpur",reviewed
+NEETUG,Jharkhand,"Medinirai Medical College (Previously Palamu Medical College), Palamu",nmc:palamu-medical-college-palamu,,"Palamu Medical College, Palamu",reviewed
+NEETUG,Jharkhand,"Netaji Subhas Medical College and Hospital, Adityapur, Seraikela-Kharsawan",nmclive:jh-006-p-4,,NETAJI SUBHAS MEDICAL COLLEGE AND HOSPITAL,reviewed
+NEETUG,Jharkhand,"Rajendra Institute of Medical Sciences (RIMS), Ranchi",C-43265,C-43265,"Rajendra Institute of Medical Sciences, Ranchi",reviewed
+NEETUG,Jharkhand,"Shaheed Nirmal Mahto Medical College, Dhanbad",nmc:shaheed-nirmal-mahto-medical-college-hospital-dhanbad-formel-5f5e41,,"Shaheed Nirmal Mahto Medical College & Hospital, Dhanbad (formely known as Patliputra Medical College, Dhanbad)",reviewed
+NEETUG,Jharkhand,"Sheikh Bhikhari Medical College & Hospital, Hazaribagh",nmclive:jh-002-g-1,C-63482,"Sheikh Bhikhari Medical College & Hospital, Hazaribag",reviewed
+NEETUG,Jharkhand,"Sido Kanhu Medical College & Hospital, Dumka",nmclive:jh-010-p-3,,Sido Kanhu Medical College and Hospital,reviewed
+NEETUG,Jharkhand,"Vananchal Dental College and Hospital, Garhwa",ndc:vananchal-dental-college-hospital-garhwa,,"Vananchal Dental College & Hospital, Garhwa",reviewed
+NEETUG,Madhya Pradesh,AMALTAS INSTITUTE OF MEDICAL SCIENCES DEWAS,C-76653,C-76653,"Amaltas Institute of Medical Sciences, Dewas",exact name
+NEETUG,Madhya Pradesh,ATAL BIHARI VAJPAYEE GOVERNMENT MEDICAL COLLEGE VIDISHA,nmc:government-medical-college-vidisha-mp,,"Government Medical College, Vidisha, MP",reviewed
+NEETUG,Madhya Pradesh,BHABHA COLLEGE OF DENTAL SCIENCES BHOPAL,ndc:bhabha-college-of-dental-sciences-bhopal,,"Bhabha College of Dental Sciences, Bhopal",exact name
+NEETUG,Madhya Pradesh,BIRSA MUNDA GOVERNMENT MEDICAL COLLEGE SHAHDOL,nmc:government-medical-college-shahdol-mp,C-62608,"Government Medical College, Shahdol, MP",reviewed
+NEETUG,Madhya Pradesh,BUNDELKHAND MEDICAL COLLEGE SAGAR,C-63132,C-63132,"Bundelkhand Medical College, Sagar",exact name
+NEETUG,Madhya Pradesh,CHHINDWARA INSTITUTE OF MEDICAL SCIENCES CHHINDWARA,nmc:government-medical-college-chhindwara-mp,,"Government Medical College, Chhindwara, MP",name match
+NEETUG,Madhya Pradesh,CHIRAYU MEDICAL COLLEGE AND HOSPITAL BHOPAL,C-48204,C-48204,"Chirayu Medical College and Hospital, Bairagarh, Bhopal",name match
+NEETUG,Madhya Pradesh,COLLEGE OF DENTAL SCIENCES AND HOSPITAL RAU INDORE,ndc:college-of-dental-sciences-hospital-indore,,"College of Dental Sciences & Hospital, Indore",reviewed
+NEETUG,Madhya Pradesh,"Dr. Laxminarayan Pandey Government Medical College, Ratlam",C-63133,C-63133,"Government Medical College, Ratlam",reviewed
+NEETUG,Madhya Pradesh,ESIC MEDICAL COLLEGE AND HOSPITAL INDORE,nmclive:mp-004-g-1,C-76468,"ESIC MEDICAL COLLEGE AND HOSPITAL,INDORE",exact name
+NEETUG,Madhya Pradesh,GAJRA RAJA MEDICAL COLLEGE GWALIOR,C-34847,C-34847,"Gajra Raja Medical College, Gwalior",exact name
+NEETUG,Madhya Pradesh,GANDHI MEDICAL COLLEGE BHOPAL,C-68927,C-68927,"Gandhi Medical College, Bhopal",exact name
+NEETUG,Madhya Pradesh,GOVERNMENT AUTONOMOUS COLLEGE OF DENTISTRY INDORE,ndc:college-of-dentistry-indore,,College of Dentistry- Indore,name match
+NEETUG,Madhya Pradesh,GOVERNMENT MEDICAL COLLEGE DATIA,nmc:government-medical-college-datia-mp,C-62614,"Government Medical College, Datia, MP",name match
+NEETUG,Madhya Pradesh,GOVERNMENT MEDICAL COLLEGE SATNA,C-71213,C-71213,"Government Medical College, Satna",exact name
+NEETUG,Madhya Pradesh,GOVERNMENT MEDICAL COLLEGE SEONI,C-73307,C-73307,"Government Medical College, Seoni",exact name
+NEETUG,Madhya Pradesh,GOVERNMENT MEDICAL COLLEGE SHEOPUR,nmclive:mp-007-g-1,,"GOVERMENT MEDICAL COLLEGE, SHEOPUR",reviewed
+NEETUG,Madhya Pradesh,GOVERNMENT MEDICAL COLLEGE SINGRAULI,nmclive:mp-008-g-1,C-75848,GOVERNMENT MEDICAL COLLEGE SINGRAULI,exact name
+NEETUG,Madhya Pradesh,HITKARINI DENTAL COLLEGE AND HOSPITAL JABALPUR,ndc:hitkarini-dental-college-hospital-jabalpur,,"Hitkarini Dental College & Hospital, Jabalpur",name match
+NEETUG,Madhya Pradesh,INDEX INSTITUTE OF DENTAL SCIENCES INDORE,ndc:index-institute-of-dental-sciences-indore,,"Index Institute of Dental Sciences, Indore",exact name
+NEETUG,Madhya Pradesh,INDEX MEDICAL COLLEGE HOSPITAL AND RESEARCH CENTER INDORE,nmc:index-medical-college-hospital-research-centre-indore,,"Index Medical College Hospital & Research Centre, Indore",reviewed
+NEETUG,Madhya Pradesh,LN MEDICAL COLLEGE BHOPAL,nmc:l-n-medical-college-and-research-centre-bhopal,,"L.N. Medical College and Research Centre, Bhopal",name match
+NEETUG,Madhya Pradesh,LNCT MEDICAL COLLEGE AND SEWAKUNJ HOSPITAL INDORE,nmc:lnct-medical-college-sewakunj-hospital-indore,,"LNCT Medical College & Sewakunj Hospital, Indore",name match
+NEETUG,Madhya Pradesh,MAHARANA PRATAP COLLEGE OF DENTISTRY AND RESEARCH CENTER GWALIOR,ndc:maharana-pratap-college-of-dentistry-research-centre-gwalior,,"Maharana Pratap College of Dentistry & Research Centre, Gwalior",name match
+NEETUG,Madhya Pradesh,MAHATMA GANDHI MEMORIAL MEDICAL COLLEGE INDORE,C-67183,C-67183,"M G M Medical College, Indore",reviewed
+NEETUG,Madhya Pradesh,MAHAVEER INSTITUTE OF MEDICAL SCIENCES AND RESEARCH BHOPAL,C-71268,C-71268,"Mahaveer Institute of Medical Sciences & Research, Bhopal",name match
+NEETUG,Madhya Pradesh,MANSAROVAR DENTAL COLLEGE BHOPAL,ndc:mansarover-dental-college-bhopal,,"Mansarover Dental College, Bhopal",name match
+NEETUG,Madhya Pradesh,MANSAROVAR MEDICAL COLLEGE AND MGU HOSPITAL SEHORE,nmclive:mp-023-p-4,,MANSAROVAR MEDICAL COLLEGE AND MGU HOSPITAL,reviewed
+NEETUG,Madhya Pradesh,MODERN DENTAL COLLEGE AND RESEARCH CENTRE INDORE,ndc:modern-dental-college-research-centre-indore,,"Modern Dental College & Research Centre, Indore",name match
+NEETUG,Madhya Pradesh,NANDKUMAR SINGH CHOUHAN GOVERNMENT MEDICAL COLLEGE KHANDWA,nmc:government-medical-college-khandwa-mp,C-64457,"Government Medical College, Khandwa, MP",reviewed
+NEETUG,Madhya Pradesh,NETAJI SUBHASH CHANDRA BOSE MEDICAL COLLEGE JABALPUR,C-57489,C-57489,"Netaji Subhash Chandra Bose Medical College, Jabalpur",exact name
+NEETUG,Madhya Pradesh,PEOPLES COLLEGE OF DENTAL SCIENCES AND RESEARCH CENTRE BHOPAL,ndc:peoples-college-of-dental-sciences-research-centre-bhopal,,"Peoples College of Dental Sciences & Research Centre, Bhopal",name match
+NEETUG,Madhya Pradesh,PEOPLES COLLEGE OF MEDICAL SCIENCE BHOPAL,nmc:peoples-college-of-medical-sciences-research-centre-bhanpur-e2ae18,,"Peoples College of Medical Sciences & Research Centre, Bhanpur, Bhopal",name match
+NEETUG,Madhya Pradesh,PEOPLES DENTAL ACADAMY BHOPAL,ndc:people-s-dental-academy-bhopal,,"People’s Dental Academy, Bhopal",reviewed
+NEETUG,Madhya Pradesh,RAM KRISHNA MEDICAL COLLEGE HOSPITAL AND RESEARCH CENTRE BHOPAL,C-75050,C-75050,"Ram Krishna College Hospital & Research Centre, Bhopal",exact name
+NEETUG,Madhya Pradesh,RD GARDI MEDICAL COLLEGE UJJAIN,C-31670,C-31670,"Ruxmaniben Deepchand Gardi Medical College, Ujjain",reviewed
+NEETUG,Madhya Pradesh,RISHIRAJ COLLEGE OF DENTAL SCIENCES AND RESEARCH CENTRE BHOPAL,ndc:rishiraj-college-of-dental-sciences-research-centre-bhopal,,"Rishiraj College of Dental Sciences & Research Centre, Bhopal",name match
+NEETUG,Madhya Pradesh,RKDF DENTAL COLLEGE AND RESEARCH CENTRE BHOPAL,ndc:rkdf-dental-college-research-centre-bhopal,,"RKDF Dental College & Research Centre, Bhopal",name match
+NEETUG,Madhya Pradesh,RKDF MEDICAL COLLEGE HOSPITAL AND RESEARCH CENTRE BHOPAL,nmc:rkdf-medical-college-hospital-research-centre-jatkhedi-bhopa-c2d730,,"RKDF Medical College Hospital & Research Centre, Jatkhedi, Bhopal",name match
+NEETUG,Madhya Pradesh,SCHOOL OF MEDICAL SCIENCE SRI SATYA SAI UNIVERSITY OF TECHNOLOGY AND MEDICAL SCIENCES SEHORE,nmc:school-of-medical-sciences-sri-satya-sai-university-of-techn-e5a67b,,"School of Medical Sciences, Sri Satya Sai University of Technology and Medical Sciences, Sehore (MP)",name match
+NEETUG,Madhya Pradesh,SHRIMANT RAJMATA VIJAYARAJE SCINDIA MEDICAL COLLEGE SHIVPURI,nmc:government-medical-college-shivpuri-mp,,"Government Medical College, Shivpuri, MP",reviewed
+NEETUG,Madhya Pradesh,SHYAM SHAH MEDICAL COLLEGE REWA,nmc:shyam-shah-medical-college-rewa,,"Shyam Shah Medical College, Rewa",exact name
+NEETUG,Madhya Pradesh,SRI AUROBINDO COLLEGE OF DENTISTRY INDORE,ndc:sri-aurobindo-college-of-dentistry-indore,,"Sri Aurobindo College of Dentistry, Indore",exact name
+NEETUG,Madhya Pradesh,SRI AUROBINDO INSTITUTE OF MEDICAL SCIENCE INDORE,nmc:sri-aurobindo-medical-college-and-post-graduate-institute-in-868d0f,,"Sri Aurobindo Medical College and Post Graduate Institute , Indore",name match
+NEETUG,Madhya Pradesh,SUKH SAGAR MEDICAL COLLEGE AND HOSPITAL JABALPUR,C-69414,C-69414,"Sukh Sagar Medical College & Hospital, Jabalpur ^",name match
+NEETUG,Madhya Pradesh,SUNDERLAL PATWA GOVERNMENT MEDICAL COLLEGE MANDSAUR,C-73713,C-73713,Sundarlal Patwa Govt. Medical College,exact name
+NEETUG,Madhya Pradesh,VIRENDRA KUMAR SAKHLECHA GOVERNMENT MEDICAL COLLEGE NEEMUCH,C-73326,C-73326,Virendra Kumar Sakhlecha Government Medical College,name match
 NEETUG,Manipur,CMC,,,,none
+NEETUG,Manipur,JNIMS,C-9403,C-9403,"Jawaharlal Nehru Institute of Medical Sciences, Porompet, Imphal",name match
+NEETUG,Manipur,RIMS,C-9435,C-9435,"Regional Institute of Medical Sciences, Imphal",name match
 NEETUG,Manipur,SAHS,C-67467,C-67467,Shija Academy of Health Sciences,name match
+NEETUG,Mizoram,"Zoram Medical College (ZMCH), Falkawn",C-60907,C-60907,"Zoram Medical College, Mizoram",reviewed
+NEETUG,Rajasthan,"American Int. Inst. of Med. Sc., Udaipur",C-65215,C-65215,"American International Institute of Medical Sciences, Bedwas",reviewed
+NEETUG,Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",C-55886,C-55886,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",exact name
+NEETUG,Rajasthan,"Arya Medical College and Hospital, Jaipur",nmclive:rj-003-p-3,C-76789,Arya Medical College and Hospital,reviewed
+NEETUG,Rajasthan,"Balvir Singh Tomar Institute of Medical Sciences and Research, Science Tech City, Jaipur",nmclive:rj-004-p-3,C-76786,Balvir Singh Tomar Institute of Medical Sciences and Research,reviewed
+NEETUG,Rajasthan,"Bharat Vikas Institute of Medical Sciences, Kota",nmclive:rj-049-p-4,,BHARAT VIKAS INSTITUTE OF MEDICAL SCIENCES,reviewed
+NEETUG,Rajasthan,"Darshan Dental College & Hospital, Udaipur",ndc:darshan-dental-college-hospital-udaipur,,"Darshan Dental College & Hospital, Udaipur",exact name
+NEETUG,Rajasthan,"Daswani Dental College and Research Centre, Kota",ndc:daswani-dental-college-research-centre-kota,,"Daswani Dental College & Research Centre, Kota",reviewed
+NEETUG,Rajasthan,"Dr B. S. Tomar Institute of Medical Sciences and Research, Jagatpura, Jaipur",nmclive:rj-050-p-3,,Dr. B. S. Tomar Institute of Medical Sciences and Research,reviewed
+NEETUG,Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",nmc:dr-s-s-tantia-medical-college-hospital-research-centre,,Dr S S Tantia Medical College Hospital & Research Centre,reviewed
+NEETUG,Rajasthan,"Dr SN Medical College, Jodhpur",nmc:dr-sn-medical-college-jodhpur,,"Dr SN Medical College, Jodhpur",exact name
+NEETUG,Rajasthan,"Dr. S. S. Tantia Dental College, Hospital & Research Centre Sri Ganganagar",ndc:dr-s-s-tantia-dental-college-hospital-and-research-centre,,Dr. S. S. Tantia Dental College Hospital and Research Centre,reviewed
+NEETUG,Rajasthan,"ESIC Medical College and Hospital, Jaipur",nmclive:rj-008-g-1,,"ESIC MEDICAL COLLEGE AND HOSPITAL, JAIPUR",exact name
+NEETUG,Rajasthan,"Eklavya Dental College, Kotputli",ndc:eklavya-dental-college-hospital-kotputli,,"Eklavya Dental College & Hospital, Kotputli",name match
+NEETUG,Rajasthan,"Geetanjali Dental And Research Institute, Udaipur",ndc:geetanjali-dental-research-institute-udaipur,,"Geetanjali Dental & Research Institute, Udaipur",reviewed
+NEETUG,Rajasthan,"Geetanjali Institute of Medical Sciences, Jaipur",C-76403,C-76403,"Geetanjali Institute of Medical Sciences, Udaipur",reviewed
+NEETUG,Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",nmclive:rj-010-p-3,,"Geetanjali Medical College & Hospital,Udaipur",exact name
+NEETUG,Rajasthan,"Government Dental College, Jodhpur",ndc:government-dental-college-jodhpur,,"Government Dental College, Jodhpur",exact name
+NEETUG,Rajasthan,"Government Medical College, Alwar",C-71134,C-71134,"Government Medical College, Alwar",exact name
+NEETUG,Rajasthan,"Government Medical College, Baran",C-74107,C-74107,"Government Medical College, Baran",exact name
+NEETUG,Rajasthan,"Government Medical College, Barmer",C-61650,C-61650,"Government Medical College, Barmer",exact name
+NEETUG,Rajasthan,"Government Medical College, Bundi",nmc:government-medical-college-bundi,C-71558,"Government Medical College, Bundi",exact name
+NEETUG,Rajasthan,"Government Medical College, Chittorgarh",C-69483,C-69483,"Government Medical College, Chittorgarh",exact name
+NEETUG,Rajasthan,"Government Medical College, Churu",nmc:government-medical-college-churu,,"Government Medical College, Churu",exact name
+NEETUG,Rajasthan,"Government Medical College, Dausa",C-71130,C-71130,"Government Medical College, Dausa",exact name
+NEETUG,Rajasthan,"Government Medical College, Dungarpur",C-60920,C-60920,"Government Medical College, Dungarpur",exact name
+NEETUG,Rajasthan,"Government Medical College, Jaisalmer",nmclive:rj-024-g-5,C-76587,"Government Medical College, Jaisalmer",exact name
+NEETUG,Rajasthan,"Government Medical College, Karauli",C-71131,C-71131,"Government Medical College, Karauli",exact name
+NEETUG,Rajasthan,"Government Medical College, Kota",nmc:government-medical-college-kota,C-54352,"Government Medical College, Kota",exact name
+NEETUG,Rajasthan,"Government Medical College, Nagaur",C-74298,C-74298,"Government Medical College, Nagaur",exact name
+NEETUG,Rajasthan,"Government Medical College, Sirohi",nmc:government-medical-college-sirohi,,"Government Medical College, Sirohi",exact name
+NEETUG,Rajasthan,"Government Medical College, Sri Ganganagar",C-69401,C-69401,"Government Medical College, Sri Ganganagar",exact name
+NEETUG,Rajasthan,"Government Medical College, Tonk",nmclive:rj-032-g-1,C-76590,"Government medical college, tonk",exact name
+NEETUG,Rajasthan,"JIET Medical College and Hospital, Jodhpur",C-75451,C-75451,JIET Medical College and Hospital,reviewed
+NEETUG,Rajasthan,"JNU Institute for Medical Sciences & Research Centre , Jaipur",C-58259,C-58259,"Jaipur National University Institute of Medical Sciences and Research Centre, Jagatpura, Jaipur",reviewed
+NEETUG,Rajasthan,"Jaipur Dental College, Jaipur",ndc:jaipur-dental-college-jaipur,,"Jaipur Dental College, Jaipur",exact name
+NEETUG,Rajasthan,"Jawaharlal Nehru Medical College, Ajmer",nmc:jawaharlal-nehru-medical-college-ajmer,,"Jawaharlal Nehru Medical College, Ajmer",exact name
+NEETUG,Rajasthan,"Jhalawar Medical College, Jhalawar",C-47141,C-47141,"Jhalawar Medical College, Jhalawar",exact name
+NEETUG,Rajasthan,"Maharaja Ganga Singh Dental College & Research Centre, Sri Ganganagar",ndc:maharaja-ganga-singh-dental-college-research-centre-sri-gang-a3e5b7,,"Maharaja Ganga Singh Dental College & Research Centre, Sri Ganganagar",exact name
+NEETUG,Rajasthan,"Mahatma Gandhi Dental College and Hospital, Jaipur",ndc:mahatma-gandhi-dental-college-hospital-sitapura-jaipur,,"Mahatma Gandhi Dental College & Hospital, Sitapura, Jaipur",reviewed
+NEETUG,Rajasthan,"Mahatma Gandhi Medical College and Hospital, Sitapura, Jaipur",C-49500,C-49500,"Mahatma Gandhi Medical College and Hospital, Sitapur, Jaipur",reviewed
+NEETUG,Rajasthan,"NIMS Dental College and Hospital, Jaipur",ndc:nims-dental-college-jaipur,,"NIMS Dental College, Jaipur",reviewed
+NEETUG,Rajasthan,"National Institute of Medical Sciences & Research (NIMS), Jaipur",nmc:national-institute-of-medical-science-research-jaipur,,"National Institute of Medical Science & Research, Jaipur",reviewed
+NEETUG,Rajasthan,"Pacific Dental College and Hospital, Udaipur",ndc:pacific-dental-college-udaipur,,"Pacific Dental College, udaipur",reviewed
+NEETUG,Rajasthan,"Pacific Dental College and Research Centre, Udaipur",ndc:pacific-dental-college-research-centre,,Pacific Dental College & Research Centre,reviewed
+NEETUG,Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",nmc:pacific-institute-of-medical-sciences-umarda-udaipur,,"Pacific Institute of Medical Sciences, Umarda, Udaipur",exact name
+NEETUG,Rajasthan,"Pacific Medical College & Hospital, Bhilo Ka Bedla, Udaipur",U-0758,U-0758,"Pacific Medical College & Hospital, Bhilo Ka Bedla, Udaipur",exact name
+NEETUG,Rajasthan,"Prince Medical College & Hospital, Sikar",nmclive:rj-051-p-4,,Prince Medical College & Hospital,reviewed
+NEETUG,Rajasthan,"R N T Medical College, Udaipur",C-47214,C-47214,"R N T Medical College, Udaipur",exact name
+NEETUG,Rajasthan,"R.R. Dental College & Hospital, Udaipur",ndc:r-r-dental-college-hospital-udaipur,,"R.R. Dental College & Hospital, Udaipur",exact name
+NEETUG,Rajasthan,"RUHS College of Dental Sciences, Jaipur",ndc:govt-dental-college-hospital-jaipur,,"Govt. Dental College & Hospital, Jaipur",name match
+NEETUG,Rajasthan,"Rajasthan Dental College, Jaipur",ndc:rajasthan-dental-college-hospital-jaipur,,"Rajasthan Dental College & Hospital, Jaipur",name match
+NEETUG,Rajasthan,"SMS Medical College, Jaipur",C-47118,C-47118,"SMS Medical College, Jaipur",exact name
+NEETUG,Rajasthan,"SURENDERA DENTAL COLLEGE & RESEARCH INSTITUTE, SRI GANGANAGAR",ndc:surendera-dental-college-research-institute-sri-ganganagar,,"Surendera Dental College & Research Institute, Sri Ganganagar",exact name
+NEETUG,Rajasthan,"Sardar Patel Medical College, Bikaner",nmc:sardar-patel-medical-college-bikaner,,"Sardar Patel Medical College, Bikaner",exact name
+NEETUG,Rajasthan,"Shri Kalyan Govt. Medical College, Sikar",C-64689,C-64689,"Shri Kalyan Govt. Medical College, Sikar, Rajasthan",exact name
+NEETUG,Rajasthan,"Shri jagannath Pahadiya Medical College, Bharatpur",nmc:government-medical-college-bharatpur-rajasthan,C-61797,"Government Medical College, Bharatpur, Rajasthan",reviewed
+NEETUG,Rajasthan,"Sudha Medical College, Kota",C-74694,C-74694,"Sudha Medical College, Kota, Rajasthan",exact name
+NEETUG,Rajasthan,"Vyas Dental College, Jodhpur",ndc:vyas-dental-college-hospital-jodhpur,,"Vyas Dental College & Hospital, Jodhpur",name match
+NEETUG,Rajasthan,"Vyas Medical College & Hospital, Jodhpur",nmc:vyas-medical-college-hospital-jodhpur-rajasthan,C-74590,"Vyas Medical College & Hospital Jodhpur, Rajasthan",name match
+NEETUG,Tripura,AGMC Agartala,C-9587,C-9587,"Agartala Government Medical College,Agartala",name match
 NEETUG,Tripura,RIMS Imphal,,,,none
 NEETUG,Tripura,TMC Agartala,C-9581,C-9581,"Tripura Medical College and Dr. B R A M Teaching Hospital, Agartala",name match
-NEETUG,Tripura,AGMC Agartala,C-9587,C-9587,"Agartala Government Medical College,Agartala",name match
-NEETUG,Mizoram,"Zoram Medical College (ZMCH), Falkawn",C-60907,C-60907,"Zoram Medical College, Mizoram",reviewed
-NEETUG,Chandigarh,"Government Medical College & Hospital, Sector 32, Chandigarh",nmc:government-medical-college-chandigarh,C-29442,"Government Medical College, Chandigarh",reviewed
 ACPMEC AYUSH,,"Aarihant Ayurvedic Medical College and Research Institute, At post Bhoyan Rathod, Opp. Iffco Adalaj-Kalol Highway, Gandhinagar",acpmec:aarihant ayurvedic medical college research institute at pos,C-64166,"Aarihant Ayurvedic Medical College and Research Institute, At post Bhoyan Rathod, Opp. Iffco Adalaj-Kalol Highway, Gandhinagar",exact name
 ACPMEC AYUSH,,"Ananya College of Ayurved, Kalol, Gandhinagar",acpmec:ananya college ayurved kalol gandhinagar,C-58633,"Ananya College of Ayurved, Kalol, Gandhinagar",exact name
 ACPMEC AYUSH,,"B. G. Garaiya Ayurved College, Kalipat, Dist. Rajkot",acpmec:b g garaiya ayurved college kalipat dist rajkot,C-58331,"B. G. Garaiya Ayurved College, Kalipat, Dist. Rajkot",exact name

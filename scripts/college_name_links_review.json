@@ -121,6 +121,14 @@
       "name": "B.M.I.M.S,PAWAPURI, NALANDA",
       "card": "Vardhman Institute of Medical Sciences, Pawapuri, Nalanda"
     },
+    "bihar|buddha-hospital-and-research-institute-gaya-dobhi-road-nh-22-kharanti-more-gaya-823004": {
+      "college_id": "nmclive:br-025-p-3",
+      "name": "BUDDHA HOSPITAL AND RESEARCH INSTITUTE, GAYA-DOBHI ROAD, NH-22, KHARANTI MORE, GAYA-823004"
+    },
+    "bihar|buddha-inst-of-dental-science-hospital": {
+      "college_id": "ndc:buddha-institute-of-dental-sciences-hospital-kankarbagh-patn-c5ba79",
+      "name": "BUDDHA INST. OF DENTAL SCIENCE & HOSPITAL"
+    },
     "bihar|g-d-c-rahui-nalanda": {
       "college_id": "ndc:government-dental-college-hospital-nalanda",
       "name": "G.D.C. RAHUI NALANDA",
@@ -131,10 +139,86 @@
       "name": "Government DentalCollege and Hospital Paithna Bhaganbigha Rahui Nalanda",
       "card": "Government Dental College & Hospital, Nalanda"
     },
+    "bihar|himalaya-medical-college-hospital-paliganj-patna": {
+      "college_id": "C-75434",
+      "name": "HIMALAYA MEDICAL COLLEGE & HOSPITAL, PALIGANJ, PATNA"
+    },
     "bihar|j-l-n-m-c-bhagalpur": {
       "college_id": "nmc:jawaharlal-nehru-medical-college-bhagalpur",
       "name": "J.L.N.M.C. BHAGALPUR",
       "card": "Jawaharlal Nehru Medical College, Bhagalpur"
+    },
+    "bihar|k-k-medical-college-and-hospital-lodipur-chhabilapur-rajgir-nalanda": {
+      "college_id": "nmclive:br-027-p-4",
+      "name": "K K MEDICAL COLLEGE AND HOSPITAL , LODIPUR, CHHABILAPUR, RAJGIR, NALANDA"
+    },
+    "bihar|k-m-c-katihar": {
+      "college_id": "C-29573",
+      "name": "K.M.C. KATIHAR"
+    },
+    "bihar|kurma-sanskriti-medical-college-and-hospital-kurma-jehanabad": {
+      "college_id": "nmclive:br-028-p-3",
+      "name": "KURMA SANSKRITI MEDICAL COLLEGE AND HOSPITAL KURMA JEHANABAD"
+    },
+    "bihar|lord-budha-koshi-medical-college-hospital-saharsa": {
+      "college_id": "C-74420",
+      "name": "LORD BUDHA KOSHI MEDICAL COLLEGE & HOSPITAL, SAHARSA"
+    },
+    "bihar|mahabodhi-medical-college-and-hospital-naknupa-sherghati-gayaji": {
+      "college_id": "nmclive:br-013-p-3",
+      "name": "Mahabodhi Medical College and Hospital, Naknupa, Sherghati, GAYAJI"
+    },
+    "bihar|mamta-medical-college-and-hospital-chintamanpur-durundha-siwan": {
+      "college_id": "nmclive:br-029-p-3",
+      "name": "MAMTA MEDICAL COLLEGE AND HOSPITAL,CHINTAMANPUR, DURUNDHA, SIWAN"
+    },
+    "bihar|mgmmc-lsk-hos-kishanganj": {
+      "college_id": "nmc:mata-gujri-memorial-medical-college-kishanganj",
+      "name": "MGMMC & LSK HOS, KISHANGANJ"
+    },
+    "bihar|mithila-minority-dental-college-hospital": {
+      "college_id": "ndc:mithila-minority-dental-college-hospital-darbhanga",
+      "name": "MITHILA MINORITY DENTAL COLLEGE & HOSPITAL"
+    },
+    "bihar|n-m-c-h-sasaram": {
+      "college_id": "nmc:narayan-medical-college-hospital-sasaram",
+      "name": "N.M.C &.H, SASARAM"
+    },
+    "bihar|netaji-subhas-medical-college-hospital": {
+      "college_id": "C-65528",
+      "name": "NETAJI SUBHAS MEDICAL COLLEGE & HOSPITAL"
+    },
+    "bihar|p-d-c-patna": {
+      "college_id": "ndc:patna-dental-college-hospital-patna",
+      "name": "P.D.C, Patna"
+    },
+    "bihar|rdjm-medical-college-hospital-turki-muzaffarpur": {
+      "college_id": "C-73768",
+      "name": "RDJM MEDICAL COLLEGE & HOSPITAL, TURKI, MUZAFFARPUR"
+    },
+    "bihar|sarjug-dental-college-hospital-laheriasarai": {
+      "college_id": "ndc:sarjug-dental-college-darbhanga",
+      "name": "SARJUG DENTAL COLLEGE & HOSPITAL LAHERIASARAI"
+    },
+    "bihar|shri-narayan-medical-institute-hospital-saharsa": {
+      "college_id": "C-74359",
+      "name": "SHRI NARAYAN MEDICAL INSTITUTE & HOSPITAL, SAHARSA"
+    },
+    "bihar|shri-ram-janki-medical-college-and-hospital-samastipur": {
+      "college_id": "nmclive:br-031-g-1",
+      "name": "Shri Ram Janki Medical College and Hospital , Samastipur"
+    },
+    "bihar|shrinivas-g-educational-research-institute-of-medical-sciences-chapra-garkha-highway-saran-841311": {
+      "college_id": "nmclive:br-026-p-3",
+      "name": "SHRINIVAS (G) EDUCATIONAL & RESEARCH INSTITUTE OF MEDICAL SCIENCES, CHAPRA-GARKHA HIGHWAY, SARAN-841311"
+    },
+    "bihar|shyamlal-chandrashekhar-medical-college-khagaria": {
+      "college_id": "nmclive:br-022-p-3",
+      "name": "SHYAMLAL CHANDRASHEKHAR MEDICAL COLLEGE, KHAGARIA"
+    },
+    "bihar|viraat-ramayan-institute-of-medical-sciences-koyla-belwa-ps-chakia-east-champaran": {
+      "college_id": "nmclive:br-024-p-5",
+      "name": "VIRAAT RAMAYAN INSTITUTE OF MEDICAL SCIENCES,KOYLA BELWA, PS CHAKIA, EAST CHAMPARAN"
     },
     "chandigarh|government-medical-college-hospital-sector-32-chandigarh": {
       "college_id": "nmc:government-medical-college-chandigarh",
@@ -215,10 +299,62 @@
       "name": "University College of Medical Sciences, New Delhi",
       "card": "University College of Medical Sciences & GTB Hospital, New Delhi"
     },
+    "delhi|army-college-of-medical-science-delhi-cantt-new-delhi": {
+      "college_id": "C-32857",
+      "name": "Army College of Medical Science, Delhi Cantt, New Delhi"
+    },
+    "delhi|college-of-nursing-hindu-rao-hospital": {
+      "college_id": null,
+      "name": "College of Nursing Hindu Rao Hospital"
+    },
+    "delhi|college-of-nursing-kasturba-hospital": {
+      "college_id": null,
+      "name": "College of Nursing Kasturba Hospital"
+    },
     "delhi|delhi-technological-university-dtu": {
       "college_id": "U-0098",
       "name": "Delhi Technological University (DTU)",
       "card": "Delhi Technological University"
+    },
+    "delhi|dr-bsa-hospital-medical-college-sector-6-rohini-delhi": {
+      "college_id": "C-55888",
+      "name": "Dr. BSA Hospital, Medical College, Sector 6, Rohini, Delhi"
+    },
+    "delhi|impact-paramedical-and-health-institute": {
+      "college_id": null,
+      "name": "Impact Paramedical and Health Institute"
+    },
+    "delhi|lakshmi-bai-batra-college-of-nursing": {
+      "college_id": null,
+      "name": "Lakshmi Bai Batra College Of Nursing"
+    },
+    "delhi|m-r-bharti-school-of-nursing": {
+      "college_id": null,
+      "name": "M R Bharti School of Nursing"
+    },
+    "delhi|maharaja-agarsain-college-of-nursing": {
+      "college_id": null,
+      "name": "Maharaja Agarsain College of Nursing"
+    },
+    "delhi|ndmc-medical-college-at-hindu-rao-hospital-malka-ganj-delhi": {
+      "college_id": "C-51342",
+      "name": "NDMC Medical College at Hindu Rao Hospital, Malka Ganj, Delhi"
+    },
+    "delhi|panna-dai-college-of-nursing": {
+      "college_id": null,
+      "name": "Panna Dai College of Nursing"
+    },
+    "delhi|saviour-college-of-nursing": {
+      "college_id": null,
+      "name": "Saviour College of Nursing"
+    },
+    "delhi|st-stephens-college-of-nursing": {
+      "college_id": null,
+      "name": "St. Stephens College Of Nursing"
+    },
+    "delhi|sushila-school-of-nursing": {
+      "college_id": null,
+      "name": "Sushila School of Nursing"
     },
     "gujarat|ananya-colege-of-medicine-and-research": {
       "college_id": "C-70391",
@@ -303,6 +439,10 @@
       "college_id": null,
       "name": "Govt Medical College Badaun"
     },
+    "haryana|al-falah-school-of-medical-science-research-centre-faridabad": {
+      "college_id": "nmc:al-falah-school-of-medical-sciences-research-centre-faridaba-dda471",
+      "name": "Al-Falah School of Medical Science & Research Centre, Faridabad"
+    },
     "haryana|bhagat-phool-singh-govt-medical-college-for-women-khanpur-kalan-sonepat": {
       "college_id": "nmc:bps-government-medical-college-for-women-sonepat",
       "name": "Bhagat Phool Singh Govt. Medical College For Women, Khanpur Kalan, Sonepat",
@@ -311,6 +451,10 @@
     "haryana|gdc": {
       "college_id": null,
       "name": "GDC"
+    },
+    "haryana|maharishi-chyawan-government-medical-college-koriawas-narnaul": {
+      "college_id": "nmclive:hr-009-g-1",
+      "name": "Maharishi Chyawan Government Medical College, Koriawas, Narnaul"
     },
     "haryana|maharishi-markendeshwar-college-of-medical-sciences-and-research-maharishi-markendeshwar-university-sadhopur-ambala": {
       "college_id": "C-76503",
@@ -336,6 +480,10 @@
       "college_id": "C-30756",
       "name": "PGIDS, Rohtak",
       "card": "Postgraduate Institute of Dental Sciences"
+    },
+    "haryana|sanskaram-school-of-medical-sciences-jhajjar-sanskaram-university": {
+      "college_id": "nmclive:hr-018-p-1",
+      "name": "Sanskaram School of Medical Sciences, Jhajjar (Sanskaram University)"
     },
     "haryana|sgt-dental-college-sgt-university-gurugram": {
       "college_id": "ndc:sri-govind-tricentenary-dental-college-hospital-research-ins-a5882e",
@@ -376,20 +524,68 @@
       "college_id": null,
       "name": "SKIMSMC-SRINAGAR"
     },
+    "jharkhand|birsa-institute-of-medical-sciences-research-khunti": {
+      "college_id": "nmclive:jh-011-p-3",
+      "name": "Birsa Institute of Medical Sciences & Research, Khunti"
+    },
     "jharkhand|dental-institue-rims": {
       "college_id": "ndc:dental-institute-rajendra-institute-of-medical-sciences-ranc-f6db57",
       "name": "Dental Institue, RIMS",
       "card": "Dental Institute Rajendra Institute of Medical Sciences, Ranchi"
+    },
+    "jharkhand|hazaribagh-college-of-dental-sciences-hospital-hazaribagh": {
+      "college_id": "ndc:hazaribag-college-of-dental-sciences-and-hospital-hazaribag",
+      "name": "Hazaribagh College of Dental Sciences & Hospital, Hazaribagh"
+    },
+    "jharkhand|laxmi-chandravansi-medical-college-hospital-bishrampur-palamu": {
+      "college_id": "C-67840",
+      "name": "Laxmi Chandravansi Medical College & Hospital, Bishrampur, Palamu"
+    },
+    "jharkhand|mahatma-gandhi-memorial-m-g-m-medical-college-jamshedpur": {
+      "college_id": "C-43561",
+      "name": "Mahatma Gandhi Memorial (M.G.M.) Medical College, Jamshedpur"
+    },
+    "jharkhand|manipal-tata-medical-college-mtmc-jamshedpur": {
+      "college_id": "C-64128",
+      "name": "Manipal TATA Medical College (MTMC), Jamshedpur"
     },
     "jharkhand|medinirai-medical-college-previously-known-as-palamu-medical-college-palamu": {
       "college_id": "nmc:palamu-medical-college-palamu",
       "name": "Medinirai Medical College (previously Known as Palamu Medical College), Palamu",
       "card": "Palamu Medical College, Palamu"
     },
+    "jharkhand|medinirai-medical-college-previously-palamu-medical-college-palamu": {
+      "college_id": "nmc:palamu-medical-college-palamu",
+      "name": "Medinirai Medical College (Previously Palamu Medical College), Palamu"
+    },
+    "jharkhand|netaji-subhas-medical-college-and-hospital-adityapur-seraikela-kharsawan": {
+      "college_id": "nmclive:jh-006-p-4",
+      "name": "Netaji Subhas Medical College and Hospital, Adityapur, Seraikela-Kharsawan"
+    },
     "jharkhand|phulo-jhano-medical-college-dumka": {
       "college_id": "nmc:dumka-medical-college-dighi-dumka",
       "name": "Phulo Jhano Medical College, Dumka",
       "card": "Dumka Medical College, Dighi Dumka"
+    },
+    "jharkhand|rajendra-institute-of-medical-sciences-rims-ranchi": {
+      "college_id": "C-43265",
+      "name": "Rajendra Institute of Medical Sciences (RIMS), Ranchi"
+    },
+    "jharkhand|shaheed-nirmal-mahto-medical-college-dhanbad": {
+      "college_id": "nmc:shaheed-nirmal-mahto-medical-college-hospital-dhanbad-formel-5f5e41",
+      "name": "Shaheed Nirmal Mahto Medical College, Dhanbad"
+    },
+    "jharkhand|sheikh-bhikhari-medical-college-hospital-hazaribagh": {
+      "college_id": "nmclive:jh-002-g-1",
+      "name": "Sheikh Bhikhari Medical College & Hospital, Hazaribagh"
+    },
+    "jharkhand|sido-kanhu-medical-college-hospital-dumka": {
+      "college_id": "nmclive:jh-010-p-3",
+      "name": "Sido Kanhu Medical College & Hospital, Dumka"
+    },
+    "jharkhand|vananchal-dental-college-and-hospital-garhwa": {
+      "college_id": "ndc:vananchal-dental-college-hospital-garhwa",
+      "name": "Vananchal Dental College and Hospital, Garhwa"
     },
     "karnataka|ab-shetty-memorial-inst-of-dental-sce-mangaluru": {
       "college_id": "C-19320",
@@ -759,15 +955,31 @@
       "name": "COLLEGE OF DENTAL SCIENCES AND HOSPITAL RAU INDORE",
       "card": "College of Dental Sciences & Hospital, Indore"
     },
+    "madhya-pradesh|dr-laxminarayan-pandey-government-medical-college-ratlam": {
+      "college_id": "C-63133",
+      "name": "Dr. Laxminarayan Pandey Government Medical College, Ratlam"
+    },
+    "madhya-pradesh|government-medical-college-sheopur": {
+      "college_id": "nmclive:mp-007-g-1",
+      "name": "GOVERNMENT MEDICAL COLLEGE SHEOPUR"
+    },
     "madhya-pradesh|govt-medical-college-ratlam-gram-banjali": {
       "college_id": "C-63133",
       "name": "Govt Medical College Ratlam, Gram Banjali",
       "card": "Government Medical College, Ratlam"
     },
+    "madhya-pradesh|index-medical-college-hospital-and-research-center-indore": {
+      "college_id": "nmc:index-medical-college-hospital-research-centre-indore",
+      "name": "INDEX MEDICAL COLLEGE HOSPITAL AND RESEARCH CENTER INDORE"
+    },
     "madhya-pradesh|mahatma-gandhi-memorial-medical-college-indore": {
       "college_id": "C-67183",
       "name": "MAHATMA GANDHI MEMORIAL MEDICAL COLLEGE INDORE",
       "card": "M G M Medical College, Indore"
+    },
+    "madhya-pradesh|mansarovar-medical-college-and-mgu-hospital-sehore": {
+      "college_id": "nmclive:mp-023-p-4",
+      "name": "MANSAROVAR MEDICAL COLLEGE AND MGU HOSPITAL SEHORE"
     },
     "madhya-pradesh|nandkumar-singh-chouhan-government-medical-college-khandwa": {
       "college_id": "nmc:government-medical-college-khandwa-mp",
@@ -1321,6 +1533,34 @@
       "name": "American Int. Inst. of Med. Sc., Udaipur",
       "card": "American International Institute of Medical Sciences, Bedwas"
     },
+    "rajasthan|arya-medical-college-and-hospital-jaipur": {
+      "college_id": "nmclive:rj-003-p-3",
+      "name": "Arya Medical College and Hospital, Jaipur"
+    },
+    "rajasthan|balvir-singh-tomar-institute-of-medical-sciences-and-research-science-tech-city-jaipur": {
+      "college_id": "nmclive:rj-004-p-3",
+      "name": "Balvir Singh Tomar Institute of Medical Sciences and Research, Science Tech City, Jaipur"
+    },
+    "rajasthan|bharat-vikas-institute-of-medical-sciences-kota": {
+      "college_id": "nmclive:rj-049-p-4",
+      "name": "Bharat Vikas Institute of Medical Sciences, Kota"
+    },
+    "rajasthan|daswani-dental-college-and-research-centre-kota": {
+      "college_id": "ndc:daswani-dental-college-research-centre-kota",
+      "name": "Daswani Dental College and Research Centre, Kota"
+    },
+    "rajasthan|dr-b-s-tomar-institute-of-medical-sciences-and-research-jagatpura-jaipur": {
+      "college_id": "nmclive:rj-050-p-3",
+      "name": "Dr B. S. Tomar Institute of Medical Sciences and Research, Jagatpura, Jaipur"
+    },
+    "rajasthan|dr-s-s-tantia-dental-college-hospital-research-centre-sri-ganganagar": {
+      "college_id": "ndc:dr-s-s-tantia-dental-college-hospital-and-research-centre",
+      "name": "Dr. S. S. Tantia Dental College, Hospital & Research Centre Sri Ganganagar"
+    },
+    "rajasthan|dr-s-s-tantia-medical-college-hospital-research-centre-sri-ganganagar": {
+      "college_id": "nmc:dr-s-s-tantia-medical-college-hospital-research-centre",
+      "name": "Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar"
+    },
     "rajasthan|dr-ss-tantia-dental-college-hospital-and-research-center-sriganganagar": {
       "college_id": "ndc:dr-s-s-tantia-dental-college-hospital-and-research-centre",
       "name": "Dr.SS Tantia Dental College, Hospital and Research Center, Sriganganagar",
@@ -1330,6 +1570,14 @@
       "college_id": "nmc:dr-s-s-tantia-medical-college-hospital-research-centre",
       "name": "Dr.SS Tantia Medical College, Hospital and Research Center, Sriganganagar",
       "card": "Dr S S Tantia Medical College Hospital & Research Centre"
+    },
+    "rajasthan|geetanjali-dental-and-research-institute-udaipur": {
+      "college_id": "ndc:geetanjali-dental-research-institute-udaipur",
+      "name": "Geetanjali Dental And Research Institute, Udaipur"
+    },
+    "rajasthan|geetanjali-institute-of-medical-sciences-jaipur": {
+      "college_id": "C-76403",
+      "name": "Geetanjali Institute of Medical Sciences, Jaipur"
     },
     "rajasthan|geetanjali-mc-udaipur-gen-seat-court-order": {
       "college_id": "nmclive:rj-010-p-3",
@@ -1365,15 +1613,31 @@
       "name": "JAWAHAR LAL NEHRU MEDICAL, AJMER",
       "card": "Jawaharlal Nehru Medical College, Ajmer"
     },
+    "rajasthan|jiet-medical-college-and-hospital-jodhpur": {
+      "college_id": "C-75451",
+      "name": "JIET Medical College and Hospital, Jodhpur"
+    },
     "rajasthan|jln-mc-ajmer": {
       "college_id": "nmc:jawaharlal-nehru-medical-college-ajmer",
       "name": "JLN MC, Ajmer",
       "card": "Jawaharlal Nehru Medical College, Ajmer"
     },
+    "rajasthan|jnu-institute-for-medical-sciences-research-centre-jaipur": {
+      "college_id": "C-58259",
+      "name": "JNU Institute for Medical Sciences & Research Centre , Jaipur"
+    },
     "rajasthan|maharaja-gangasingh-dc-ganganagar": {
       "college_id": "ndc:maharaja-ganga-singh-dental-college-research-centre-sri-gang-a3e5b7",
       "name": "Maharaja Gangasingh DC, Ganganagar",
       "card": "Maharaja Ganga Singh Dental College & Research Centre, Sri Ganganagar"
+    },
+    "rajasthan|mahatma-gandhi-dental-college-and-hospital-jaipur": {
+      "college_id": "ndc:mahatma-gandhi-dental-college-hospital-sitapura-jaipur",
+      "name": "Mahatma Gandhi Dental College and Hospital, Jaipur"
+    },
+    "rajasthan|mahatma-gandhi-medical-college-and-hospital-sitapura-jaipur": {
+      "college_id": "C-49500",
+      "name": "Mahatma Gandhi Medical College and Hospital, Sitapura, Jaipur"
     },
     "rajasthan|mg-dental-college-jaipur": {
       "college_id": "ndc:mahatma-gandhi-dental-college-hospital-sitapura-jaipur",
@@ -1384,6 +1648,22 @@
       "college_id": "C-49500",
       "name": "MG MC, Jaipur",
       "card": "Mahatma Gandhi Medical College and Hospital, Sitapur, Jaipur"
+    },
+    "rajasthan|national-institute-of-medical-sciences-research-nims-jaipur": {
+      "college_id": "nmc:national-institute-of-medical-science-research-jaipur",
+      "name": "National Institute of Medical Sciences & Research (NIMS), Jaipur"
+    },
+    "rajasthan|nims-dental-college-and-hospital-jaipur": {
+      "college_id": "ndc:nims-dental-college-jaipur",
+      "name": "NIMS Dental College and Hospital, Jaipur"
+    },
+    "rajasthan|pacific-dental-college-and-hospital-udaipur": {
+      "college_id": "ndc:pacific-dental-college-udaipur",
+      "name": "Pacific Dental College and Hospital, Udaipur"
+    },
+    "rajasthan|pacific-dental-college-and-research-centre-udaipur": {
+      "college_id": "ndc:pacific-dental-college-research-centre",
+      "name": "Pacific Dental College and Research Centre, Udaipur"
     },
     "rajasthan|pacific-dental-college-hospital-udaipur": {
       "college_id": "ndc:pacific-dental-college-udaipur",
@@ -1400,10 +1680,18 @@
       "name": "Pacific Insti. of MS, Udaipur",
       "card": "Pacific Institute of Medical Sciences, Umarda, Udaipur"
     },
+    "rajasthan|prince-medical-college-hospital-sikar": {
+      "college_id": "nmclive:rj-051-p-4",
+      "name": "Prince Medical College & Hospital, Sikar"
+    },
     "rajasthan|ruhs-cms-jaipur": {
       "college_id": "C-51045",
       "name": "RUHS CMS, Jaipur",
       "card": "RUHS College of Medical Sciences, Jaipur"
+    },
+    "rajasthan|shri-jagannath-pahadiya-medical-college-bharatpur": {
+      "college_id": "nmc:government-medical-college-bharatpur-rajasthan",
+      "name": "Shri jagannath Pahadiya Medical College, Bharatpur"
     },
     "rajasthan|sjp-medical-college-bharatpur": {
       "college_id": "nmc:government-medical-college-bharatpur-rajasthan",

@@ -78,6 +78,46 @@ const cases = [
     },
   },
   {
+    // Jharkhand's state seats are on JCECEB's state merit rank: shown only
+    // when the student gives that rank, and compared with it, not the AIR
+    name: "NEETUG Jharkhand state merit rank",
+    path: "/api/exam-result?exam=NEETUG&program=MBBS&category=Open&homeState=Jharkhand&rank=5000&stateMeritRank=120",
+    expectJsonArray: true,
+    validate: (rows) => {
+      const jh = rows.filter(
+        (row) => row.State === "Jharkhand" && !/^aiq/.test(row.Source || "")
+      );
+      if (!jh.length) {
+        throw new Error(
+          "Expected Jharkhand state quota rows with a state rank"
+        );
+      }
+      if (
+        jh.some(
+          (row) =>
+            row.rank_space !== "JCECEB state merit rank (CML)" ||
+            Number(row["Closing Rank"]) < 0.9 * 120
+        )
+      ) {
+        throw new Error("Jharkhand rows not compared on the state merit rank");
+      }
+    },
+  },
+  {
+    name: "NEETUG Jharkhand without a state rank",
+    path: "/api/exam-result?exam=NEETUG&program=MBBS&category=Open&homeState=Jharkhand&rank=5000",
+    expectJsonArray: true,
+    validate: (rows) => {
+      const jhState = (row) =>
+        row.State === "Jharkhand" && !/^aiq/.test(row.Source || "");
+      if (rows.some(jhState)) {
+        throw new Error(
+          "Jharkhand state rows shown without a JCECEB state merit rank"
+        );
+      }
+    },
+  },
+  {
     name: "TGEAPCET API",
     path: "/api/exam-result?exam=TGEAPCET&category=OC&gender=Male&region=OU&rank=10000",
     expectJsonArray: true,

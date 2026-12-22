@@ -371,6 +371,7 @@ const expandedFields = {
     { key: "Category Label", label: "Category (expanded)" },
     { key: "Closing Rank", label: "Closing Rank" },
     { key: "Round", label: "Round" },
+    { key: "Year", label: "Data Year" },
   ],
 };
 
@@ -1565,6 +1566,11 @@ const PredictedCollegesTable = ({
           neetCollegeTypeFromSeatType(item["Seat Type"]),
         academic_program_name: item["Academic Program Name"] || "",
         closing_rank: item["Closing Rank"] || "",
+        // a rank on another scale than the NEET AIR names it (Jharkhand)
+        rank_scale_label:
+          item.rank_space && item.rank_space !== "NEET AIR"
+            ? item.rank_space.replace(/ \(CML\)$/, "")
+            : "",
         category: item["Category"] || "",
         round: item["Round"] || "",
         "State": item["State"],
@@ -2507,6 +2513,15 @@ const PredictedCollegesTable = ({
         {getDisplayValue(column, transformedItem)}
         <span className="ml-1.5 whitespace-nowrap text-xs text-[#7a6a65]">
           {transformedItem.rank_list_label}
+        </span>
+      </span>
+    ) : exam === "NEETUG" &&
+      column.key === "closing_rank" &&
+      transformedItem.rank_scale_label ? (
+      <span>
+        {getDisplayValue(column, transformedItem)}
+        <span className="ml-1.5 whitespace-nowrap text-xs text-[#7a6a65]">
+          {transformedItem.rank_scale_label}
         </span>
       </span>
     ) : exam === "KCET" &&
