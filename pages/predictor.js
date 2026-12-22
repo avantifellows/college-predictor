@@ -967,12 +967,35 @@ const ExamForm = () => {
       field.helperText
     );
 
+  // a number the student types (Bihar UGEAC's category rank), not a choice
+  const renderNumberField = (field) =>
+    renderFormCard(
+      `${selectedExam}-${field.name}`,
+      field.input.label,
+      <input
+        type="number"
+        step={field.input.step}
+        min={field.input.min}
+        value={formData[field.name] || ""}
+        onChange={(e) => {
+          const value = e.target.value;
+          setFormData((prev) => ({ ...prev, [field.name]: value }));
+        }}
+        onKeyDown={blockNumberKeys(field.input.allowDecimal)}
+        className={inputClass(false)}
+        placeholder={field.input.placeholder}
+      />,
+      field.helperText
+    );
+
   const renderFields = () => {
     if (!selectedExam || !config) return null;
     return (
       config.fields
         // JoSAA asks about JEE Advanced on its own, just before the inputs
         .filter((field) => field.name !== "qualifiedJeeAdv")
+        // a question that only some answers need (showWhen)
+        .filter((field) => !field.showWhen || field.showWhen(formData))
         // the stream already answered it
         .filter((field) => !impliedOption(field, stream))
         // A question whose options follow another answer waits for it.
@@ -993,7 +1016,9 @@ const ExamForm = () => {
             neetStateCategories[hs].length > 0
           );
         })
-        .map(renderDropdownField)
+        .map((field) =>
+          field.input ? renderNumberField(field) : renderDropdownField(field)
+        )
     );
   };
 

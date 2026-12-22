@@ -1160,6 +1160,155 @@ STATE_SPECS = {
                        "Institute of Infrastructure, Tech., Research & Management (IITRAM), Maninagar, Ahmedabad":
                            "Institute of Infrastructure Technology Research and Management (IITRAM)",
                    }),
+    # MP DTE: B.Tech on the JEE Main CRL rank, first round, its upgrade and
+    # the second round (the leftover round on Class 12 marks and the branch
+    # sliding list are not JEE ranks). The open number is the UR/X/OP seat:
+    # MP students' seats at government, aided and university institutes;
+    # the general pool at private colleges, whose UR seats any state's
+    # student can take. Each rank names its pool (rank_label).
+    "MP DTE": dict(table="mpdte_fact_cutoffs", year="year", name="institute",
+                   code=None, branch="COALESCE(branch, branch_code)", ctype="institute_type",
+                   district=None, university=None, stream=None,
+                   open_where=("round_code IN ('RF', 'FU', 'SR') AND rank_basis = 'JEE Main CRL rank' "
+                               "AND category_raw = 'UR/X/OP' AND NOT tfw "
+                               "AND quota IN ('MP domicile', 'General pool (private)')"),
+                   all_where="round_code IN ('RF', 'FU', 'SR') AND rank_basis = 'JEE Main CRL rank'",
+                   label_sql=("CASE quota WHEN 'MP domicile' THEN \"MP students' seats\" "
+                              "ELSE 'General pool (any state)' END"),
+                   ownership_by_type={"Government": "Public", "Government aided": "Government-aided",
+                                      "Private": "Private",
+                                      # university departments' self-financing B.Tech (state universities)
+                                      "University / self-financing": "Public"},
+                   nirf_cats=["Engineering"], key_keeps_brackets=True,
+                   label="JEE Main", counselling="MP DTE", map_exam="MP-DTE",
+                   state="Madhya Pradesh", source="MP DTE {y}",
+                   rank_note=("Indicative open-category JEE Main CRL closing rank: MP students' "
+                              "seats at government colleges, the general pool at private ones.")),
+    # GGSIPU (IP University) B.Tech on the JEE Main CRL rank, Delhi-region
+    # general seats (category code OPNOHS), loosest over the rounds. Shifts
+    # are separate seats. Its four university schools get their own cards
+    # (the university card links to them, as Anna University's does); the
+    # affiliated colleges sit in Delhi, Greater Noida, Sonipat, Faridabad.
+    "GGSIPU": dict(table="ipucet_fact_cutoffs", year="year",
+                   name="CONCAT(institute, ', ', institute_city)",
+                   code=None,
+                   branch="CONCAT(programme, IF(shift IS NULL, '', CONCAT(' (', shift, ')')))",
+                   ctype="institute_type", district=None, university=None, stream=None,
+                   state_col="institute_state",
+                   open_where="rank_basis = 'JEE Main CRL rank' AND category_code = 'OPNOHS'",
+                   all_where="rank_basis = 'JEE Main CRL rank'",
+                   label_sql="'Delhi seats'",
+                   # IPU's affiliated B.Tech colleges are all self-financing
+                   ownership_by_type={"GGSIPU university school": "Public", "Affiliated college": "Private"},
+                   nirf_cats=["Engineering"],
+                   label="JEE Main", counselling="GGSIPU counselling", map_exam="GGSIPU",
+                   state="Delhi", source="GGSIPU {y}",
+                   rank_note="Indicative JEE Main CRL closing rank, Delhi-region general seats."),
+    # Bihar (BCECEB): UGEAC fills the government engineering colleges'
+    # B.Tech seats on the UGEAC state merit rank (JEE Main results re-ranked
+    # among UGEAC's applicants: NOT a JEE rank); BCECE fills nursing,
+    # pharmacy, paramedical and agriculture seats on its own group lists.
+    # The open number: UR seats, common merit list, general (not women's)
+    # seats, no fee-waiver seat, the regular rounds (no mop-up), each
+    # counselling's latest year. Every rank names its merit list
+    # (rank_label, rank_scale), and a course two lists fill (UGEAC and
+    # BCECE PCM's leftover seats; BCECE's joint and agriculture lists) shows
+    # the first list in label_priority. Admission is for Bihar residents
+    # only (UGEAC prospectus 5.5).
+    "BCECEB": dict(ownership="Public",
+                   table="bceceb_fact_cutoffs", year="year", name="institute",
+                   code=None, branch="course", ctype=None,
+                   district="district", university=None, stream=None,
+                   aishe_col="aishe_code",
+                   year_by_stream="counselling",
+                   open_where=("category_raw = 'UR' AND rank_list = 'common' AND NOT tfw "
+                               "AND (seat_type = 'General' OR seat_type IS NULL) "
+                               "AND round != 'Mop-up round'"),
+                   label_sql=("CASE rank_basis "
+                              "WHEN 'UGEAC state merit rank' THEN 'UGEAC rank (Bihar)' "
+                              "WHEN 'BCECE PCM group rank' THEN 'BCECE PCM rank' "
+                              "WHEN 'BCECE PCB group rank' THEN 'BCECE PCB rank' "
+                              "WHEN 'BCECE joint PCM/PCB merit rank' THEN 'BCECE joint PCM/PCB rank' "
+                              "WHEN 'BCECE Agriculture group rank' THEN 'BCECE Agriculture rank' END"),
+                   label_is_scale=True,
+                   label_priority=["UGEAC rank (Bihar)", "BCECE PCM rank", "BCECE joint PCM/PCB rank",
+                                   "BCECE PCB rank", "BCECE Agriculture rank"],
+                   # the exam each list ranks: UGEAC re-ranks JEE Main
+                   label_exam={"UGEAC rank (Bihar)": "JEE Main"},
+                   label_counselling={"UGEAC rank (Bihar)": "BCECEB (UGEAC)"},
+                   course_map="BCECEB_COURSES",
+                   nirf_cats=["Engineering", "Pharmacy"],
+                   label="BCECE", counselling="BCECEB (BCECE)", map_exam="BCECEB",
+                   state="Bihar", source="BCECEB {y}",
+                   rank_note=("Indicative open-category closing rank on each course's own merit "
+                              "list: UGEAC rank (Bihar) for B.Tech, never a JEE rank; BCECE group "
+                              "ranks for the other courses.")),
+}
+
+# Bihar's course names as BCECEB prints them -> (branch, discipline, degree,
+# years). Years only where the course's own regulator fixes them; the
+# paramedical degrees' length varies, so it is left blank.
+_BT = ("Engineering", "B.Tech", 4)
+BCECEB_COURSES = {
+    "3-D ANIMATION & GRAPHICS": ("3D Animation and Graphics", *_BT),
+    "AERONAUTICAL ENGG": ("Aeronautical Engineering", *_BT),
+    "AGRICULTURE ENGINEERING": ("Agricultural Engineering", "Agriculture", "B.Tech", 4),
+    "ARTIFICIAL INTELLIGENCE & MACHINE LEARNING": ("Artificial Intelligence and Machine Learning", *_BT),
+    "BIOINFORMATICS (BI)": ("Bioinformatics", *_BT),
+    "BIOMEDICAL ROBOTIC ENGG": ("Biomedical and Robotic Engineering", *_BT),
+    "CHEMICAL ENGG": ("Chemical Engineering", *_BT),
+    "CHEMICAL ENGINEERING (PLASTIC AND POLYMER)": ("Chemical Engineering (Plastic and Polymer)", *_BT),
+    "CHEMICAL TECHNOLOGY (LEATHER TECH)": ("Chemical Technology (Leather Technology)", *_BT),
+    "CIVIL ENGG WITH COMPUTER APPLICATION": ("Civil Engineering with Computer Application", *_BT),
+    "CIVIL ENGINEERING": ("Civil Engineering", *_BT),
+    "COMPUTER SC. & ENGINEERING": ("Computer Science and Engineering", *_BT),
+    "COMPUTER SCIENCE & ENGG (ARTIFICAL INTELLIGENCE & MACHINE LEARNING)":
+        ("Computer Science and Engineering (AI and Machine Learning)", *_BT),
+    "COMPUTER SCIENCE & ENGG (ARTIFICAL INTELLIGENCE)":
+        ("Computer Science and Engineering (Artificial Intelligence)", *_BT),
+    "COMPUTER SCIENCE & ENGG (CYBER SECURITY)": ("Computer Science and Engineering (Cyber Security)", *_BT),
+    "COMPUTER SCIENCE & ENGG (DATA SCIENCE)": ("Computer Science and Engineering (Data Science)", *_BT),
+    "COMPUTER SCIENCE & ENGG (INTERNET OF THINGS & CYBER SECURITY INCLUDING BLOCK CHAIN ARTIFICAL INTELLIGENCE TECHNOLOGY)":
+        ("Computer Science and Engineering (IoT, Cyber Security incl. Blockchain, AI)", *_BT),
+    "COMPUTER SCIENCE & ENGG (INTERNET OF THINGS)": ("Computer Science and Engineering (Internet of Things)", *_BT),
+    "COMPUTER SCIENCE & ENGG (NETWORKS)": ("Computer Science and Engineering (Networks)", *_BT),
+    "COMPUTER SCIENCE AND TECHNOLOGY": ("Computer Science and Technology", *_BT),
+    "DAIRY TECH (OPEN)": ("Dairy Technology", *_BT),
+    "DAIRY TECH SELF FINANCE": ("Dairy Technology (self-financed seats)", *_BT),
+    "ELECTRICAL & ELECTRONICS ENGINEERING": ("Electrical and Electronics Engineering", *_BT),
+    "ELECTRICAL ENGINEERING": ("Electrical Engineering", *_BT),
+    "ELECTRO & COMMUNICATION ENGINEERING": ("Electronics and Communication Engineering", *_BT),
+    "ELECTRO AND COMMUNICATION ENGINEERING (ACT)":
+        ("Electronics and Communication Engineering (Advanced Communication Technology)", *_BT),
+    "ELECTRONICS AND INSTRUMENTATION ENGG": ("Electronics and Instrumentation Engineering", *_BT),
+    "ELECTRONICS ENGG. (VLSI DESIGN & TECHNOLOGY)": ("Electronics Engineering (VLSI Design and Technology)", *_BT),
+    "FIRE TECHNOLOGY & SAFETY": ("Fire Technology and Safety", *_BT),
+    "FOOD PROCESSING & PRESERVATION": ("Food Processing and Preservation", *_BT),
+    "FOOD TECHNOLOGY": ("Food Technology", *_BT),
+    "FOOD TECHNOLOGY AND MANAGEMENT": ("Food Technology and Management", *_BT),
+    "I.T.": ("Information Technology", *_BT),
+    "MECHANICAL AND SMART MANUFACTURING": ("Mechanical and Smart Manufacturing", *_BT),
+    "MECHANICAL ENGINEERING": ("Mechanical Engineering", *_BT),
+    "MECHATRONICS ENGG": ("Mechatronics Engineering", *_BT),
+    "MINING ENGG": ("Mining Engineering", *_BT),
+    "Mathematics and Computing": ("Mathematics and Computing", *_BT),
+    "PETROCHEMICAL ENGINEERING": ("Petrochemical Engineering", *_BT),
+    "ROBOTICS AND AUTOMATION": ("Robotics and Automation", *_BT),
+    # BCECE joint / PCB / agriculture lists
+    "Agri Sc.": ("B.Sc. (Hons.) Agriculture", "Agriculture", "B.Sc. (Hons.)", 4),
+    "B.SC (Horticulture)": ("B.Sc. (Hons.) Horticulture", "Agriculture", "B.Sc. (Hons.)", 4),
+    "Forestry & Environmental Sciences": ("Forestry and Environmental Sciences", "Agriculture", "B.Sc. (Hons.)", 4),
+    "Bio-Tech": ("Biotechnology", "Agriculture", "B.Tech", 4),
+    "Agri Engg.": ("Agricultural Engineering", "Agriculture", "B.Tech", 4),
+    "B.SC IN POULTRY PRODUCTION": ("Poultry Production", "Agriculture", "B.Sc.", None),
+    "B.Sc. Nursing": ("B.Sc. Nursing", "Nursing", "B.Sc. Nursing", 4),
+    "B.Pharma": ("Pharmacy", "Pharmacy", "B.Pharm", 4),
+    "B.Ph.T.": ("Physiotherapy", "Paramedical", "BPT", None),
+    "B.Th.O.": ("Occupational Therapy", "Paramedical", "BOT", None),
+    "B. O.T. TECH.": ("Operation Theatre Technology", "Paramedical", "Bachelor", None),
+    "B. OPTOMETRY": ("Optometry", "Paramedical", "B.Optom", None),
+    "B.M. LAB TECH": ("Medical Laboratory Technology", "Paramedical", "Bachelor", None),
+    "B.R.I.TECH.": ("Radiology and Imaging Technology", "Paramedical", "Bachelor", None),
 }
 
 # CLAT's table has no state column; NLU names carry the city
@@ -1398,6 +1547,9 @@ def build_state_spines(client):
                       f"(SELECT {grp} AS g, {sp['year']} AS y FROM {T}) GROUP BY g)")
         else:
             latest = f"{sp['year']} = (SELECT MAX({sp['year']}) FROM {T})"
+        # a rank's own label (its seat pool, or its merit list) is part of
+        # the branch's key: one branch, one number per label
+        label = sp.get("label_sql") or "''"
         q = f"""
         SELECT {sp['name']} AS college_name,
                CAST({code} AS STRING) AS college_code,
@@ -1406,6 +1558,7 @@ def build_state_spines(client):
                CAST({uni} AS STRING) AS university,
                CAST({stream} AS STRING) AS stream,
                {sp['branch']} AS branch,
+               {label} AS rank_label,
                {rank_expr} AS closing_rank,
                {girls_expr} AS girls_rank,
                MAX({seats}) AS seats,
@@ -1413,22 +1566,31 @@ def build_state_spines(client):
         FROM {T}
         WHERE {latest}
           AND ({sp['open_where']})
-        GROUP BY 1, 2, 3, 4, 5, 6, 7
+        GROUP BY 1, 2, 3, 4, 5, 6, 7, 8
         """
         df = client.query(q).to_dataframe()
         # colleges that publish NO open-category row still belong on the tab
+        # (a source that names each college's state or AISHE code: those too)
+        extra = "".join(f", ANY_VALUE(CAST({sp[k]} AS STRING)) AS {k[:-4]}_v"
+                        for k in ("state_col", "aishe_col") if sp.get(k))
         allq = f"""
         SELECT {sp['name']} AS college_name, CAST({code} AS STRING) AS college_code,
                ANY_VALUE(CAST({ctype} AS STRING)) AS college_type,
                ANY_VALUE(CAST({dist} AS STRING)) AS district,
                ANY_VALUE(CAST({uni} AS STRING)) AS university,
                ANY_VALUE(CAST({stream} AS STRING)) AS stream,
-               MAX({sp['year']}) AS year
+               MAX({sp['year']}) AS year{extra}
         FROM {T} WHERE {latest}
           AND ({sp.get('all_where', 'TRUE')})
         GROUP BY 1, 2
         """
         allc = client.query(allq).to_dataframe()
+        if sp.get("label_sql"):
+            # a college fills a branch from one pool: two labels on one
+            # branch would be two numbers for one seat
+            dup = df.groupby(["college_name", "branch"]).rank_label.nunique()
+            if not sp.get("label_priority"):
+                assert (dup <= 1).all(), dup[dup > 1]
         if exam == "AP EAPCET":
             df["branch"] = df["branch"].map(lambda b: ap_legend.get(str(b), str(b)))
         if gcol and len(df):
@@ -1670,6 +1832,48 @@ AISHE_ID_PINS = {
     # JN Medical College, AMU has no AISHE record of its own (it is part of
     # AMU, U-0496); the crosswalk's C-42485 is a Barabanki PG college
     "C-42485": None,
+    # Dec 2026 state loads (MP DTE, GGSIPU, BCECEB), each checked by hand
+    # against the AISHE record's name, district and website. The name
+    # matcher missed these (AISHE's own spelling or address) or picked a
+    # sister institution's record; None = AISHE has no record of its own
+    "mp-dte:dr a p j abdul kalam uit jhabua": "C-56187",  # Dr APJ Abdul Kalam UIT Jhabua (RGPV)
+    "mp-dte:ips academy institute engineering science indore off campus ": "C-73878",  # IPS Academy IES Indore Off Campus I
+    "mp-dte:ips academy institute engineering science indore": "C-36010",  # the IES, not IPS Academy's umbrella record C-31513
+    "mp-dte:nowgong engineering college nowgong nec": "C-62609",  # Engineering College Nowgong, Chhatarpur (necnowgong.in)
+    "mp-dte:rewa institute technology rewa": "C-31827",  # "Rewa Institut of Tecnology", Ratahara (ritrewa.in); not Rewa Engineering College
+    "mp-dte:prashantee institute technology science ujjain": "C-35950",  # AISHE spells it Prashanti
+    "mp-dte:radha raman institute technology science bhopal": "C-35920",
+    "mp-dte:rajeev gandhi prodyogiki mahavidhyalaya bhopal": "C-35112",  # Rajeev Gandhi Prodhogiki College, Saliya (rgpm.in)
+    "mp-dte:sagar institute science technology sistec bhopal": "C-36296",  # Gandhi Nagar (sistecgn.ac.in)
+    "mp-dte:sagar institute science technology research sistec r bhopal": "C-35967",  # est. 2009 (sistecr.ac.in), not the 2025 record C-77022
+    "mp-dte:sagar institute science technology engineering sistec e bhop": "C-35929",
+    "mp-dte:shri dadaji institute technology science khandwa": "C-36266",  # AISHE spells it Sri Dadaji
+    "mp-dte:shri ram group institution faculty engineering pharmacy mba ": "C-36058",
+    "mp-dte:takshshila institute engineering technology jabalpur": "C-35945",  # AISHE spells it Takshila
+    "mp-dte:technocrats institute technology excellence bhopal": "C-36035",  # not the pharmacy wing C-36074
+    "mp-dte:technocrats institute technology bhopal": "C-36306",
+    "mp-dte:vns group institutions bhopal": "C-36061",
+    "mp-dte:vaishnavi institutes technology science raisen": "C-36089",  # AISHE: Misrod, Bhopal (vitsbhopal.com)
+    "mp-dte:university institute technology rgpv bhopal": "C-35953",
+    "mp-dte:university institute technology rgpv shivpuri": "C-63926",  # "Shivpuri Institute of Technology" (uitshivpuri.rgpv.ac.in)
+    "mp-dte:jabalpur engineering college jabalpur jec": "C-36305",  # "Government Engineering College, Gokulpur, Jabalpur" (jecjabalpur.ac.in)
+    "mp-dte:lakshmi narain college technology bhopal": "C-36022",  # LNCT Bhopal (1994), the record NIRF ranks; C-35288 is a second LNCT entry
+    "mp-dte:lakshmi narain college technology science rit indore": None,  # the matcher gave it LNCT Bhopal's code; AISHE has no LNCTS Indore
+    "mp-dte:technocrats institute technology computer science engineerin": None,  # no record of its own
+    "mp-dte:millennium college technology bhopal": None,
+    "ggsipu:greater noida institute technology greater noida": "C-63486",  # GNIT, GGSIPU-affiliated (gnitipu.in); not the MBA institute C-46256
+    "ggsipu:delhi institute sciences technology nangli poona delhi": "C-32928",  # "DIRD (Sister Branch)", Nangli Poona
+    "ggsipu:fairfield institute management technology kapashera new delh": "C-32897",
+    "ggsipu:hmr institute technology management hamidpur delhi": "C-32846",
+    # UPTAC's GNIOT is the AKTU engineering institute (gniot.net.in); the
+    # matcher had given it the GGSIPU college's code
+    "uptac:greater noida institute technology gautam buddh nagar": "C-46231",
+    # BCECEB's codemap found no AISHE record for these four; the matcher
+    # gave GMCH Purnea's nursing college NMCH Patna's, and Ara RPCAU Pusa's
+    "bceceb:b sc nursing college gmch purnea": None,
+    "bceceb:college agricultural engineering ara": None,
+    "bceceb:college agricultural biotechnology sabour": None,
+    "bceceb:college forestry environmental sciences munger": None,
 }
 
 
@@ -1907,7 +2111,11 @@ def fill_from_aishe(client, rows):
                            for w in _mnorm(str(d)).split() if len(w) > 3}
         for r in here:
             pinned = r["college_id"] in AISHE_ID_PINS
-            if pinned and AISHE_ID_PINS[r["college_id"]] not in info.index:
+            # a code the source itself gives is a pin to that record
+            pin_code = (AISHE_ID_PINS[r["college_id"]] if pinned
+                        else r["aishe_code"] if r.get("_aishe_from_source") else None)
+            pinned = pinned or bool(pin_code)
+            if pinned and pin_code not in info.index:
                 continue
             ids = set() if pinned else hits.get(r["college_id"], set()) or by_squash.get(
                 _squash(r["display_name"]), set())
@@ -1931,7 +2139,7 @@ def fill_from_aishe(client, rows):
             x = cands[0] if len(cands) == 1 else None
             how = "name" if x is not None else None
             if pinned:
-                x, how = row_of(AISHE_ID_PINS[r["college_id"]]), "pin"
+                x, how = row_of(pin_code), "pin"
             elif x is None:
                 x, how = _second_pass(r, ai, row_of, state_districts)
             if how:
@@ -2339,6 +2547,11 @@ def _counselling(cid):
     return _COUNSELLING_OF.get(pre, pre.upper())
 
 
+# sources whose ranks carry their seat pool as rank_label (STATE_SPECS
+# label_sql), by _counselling: the name a merged card shows them under
+_POOL_LABELLED = {"MP-DTE": "MP DTE", "GGSIPU": "GGSIPU"}
+
+
 def merge_duplicate_cards(rows):
     """One card per college. Two sources can each make a card for the same
     college (GKCIET Malda via JoSAA and WBJEE; an agricultural university via
@@ -2348,7 +2561,9 @@ def merge_duplicate_cards(rows):
     Same-source pairs stay apart: they are campuses or seat types (NIE
     North/South, ICT Jalna, BVM aided/self-financed). Evening colleges share
     the morning college's code and are never merged."""
-    order = {"JoSAA": 0, "ICAR": 1}
+    # the Dec 2026 state loads come last, so a college another list already
+    # carries keeps its card and page address (GNIOT stays the UPTAC card)
+    order = {"JoSAA": 0, "ICAR": 1, "MP-DTE": 3, "GGSIPU": 3, "BCECEB": 3}
     by = {}
     for r in rows:
         if r.get("aishe_code") and "(Evening)" not in r["name"]:
@@ -2364,6 +2579,12 @@ def merge_duplicate_cards(rows):
             for p in row["programs"]["list"]:
                 if p.get("indicative_closing_rank") is not None and not p.get("rank_label"):
                     p["rank_label"] = lab
+                elif (p.get("indicative_closing_rank") is not None and lab in _POOL_LABELLED
+                      and not p["rank_label"].startswith(_POOL_LABELLED[lab])):
+                    # a seat pool's label names its counselling too once
+                    # the card shows another's ranks ("MP DTE · MP
+                    # students' seats" beside JoSAA's)
+                    p["rank_label"] = f"{_POOL_LABELLED[lab]} · {p['rank_label']}"
         for r in rest:
             _absorb(keep, r)
             drop.add(r["college_id"])
@@ -2521,6 +2742,16 @@ FORMER_CARDS = {
     "C-24004": "AU College of Engineering (A)",
     "C-26849": "RAJEEV GANDHI MEMORIAL COLLEGE OF ENGINEERING & TECHNOLOGY",
     "C-16576": "Chennai Institute of Technology",
+    # Dec 2026: NIRF-only cards for colleges that MP DTE and BCECEB now
+    # carry with programmes and closing ranks
+    "C-36022": "Lakshmi Narain College of Technology",
+    "C-36223": "Rewa Engineering College",
+    "C-36033": "Rustamji Institute of Technology",
+    "C-35965": "Samrat Ashok Technological Institute, Vidisha",
+    "C-36192": "Ujjain Engineering College",
+    "C-49166": "Lok Nayak Jai Prakash Institute of Technology",
+    "C-43247": "Muzaffarpur Institute of Technology",
+    "C-56057": "Sitamarhi Institute of Technology",
 }
 
 
@@ -2857,27 +3088,44 @@ ACPMEC_OWNERSHIP = {"Government": "Public", "Government-aided": "Government-aide
                     "Self-financed": "Private"}
 
 
-# ── JAC Delhi (DTU, NSUT, IIIT Delhi, IGDTUW) ─────────────────────────────
-# JAC Delhi fills the four Delhi state universities' B.Tech seats on the JEE
-# Main rank. The predictor's table (public/data/JEE/jac_data.json) splits
-# seats into a Delhi and an Outside Delhi quota; a card shows the Outside
-# Delhi number, the one open to a student from any state (IIIT Delhi and
-# IGDTUW publish some branches for Delhi only: those show the Delhi rank).
-# Each university is keyed by its AISHE code, so the predictor's rows
-# ("College ID" in jac_data.json) and the card are the same college.
-JAC_DELHI = "public/data/JEE/jac_data.json"
+# ── JAC Delhi (DTU, NSUT, IGDTUW, IIIT Delhi, DSEU) ───────────────────────
+# JAC Delhi fills five Delhi universities' B.Tech seats on the JEE Main CRL
+# rank (external_data_sources.jacdelhi_fact_cutoffs, the predictor's source
+# too: scripts/build_jacdelhi_2026.py). A card shows the latest year's
+# Outside Delhi number, the one open to a student from any state: the plain
+# General pool (no women's, PwD, defence or pooled seat), loosest over the
+# rounds. B.Arch rides JEE Main Paper 2 (labelled). IIIT-Delhi admits on its
+# own merit list (JEE percentile plus bonus points); the JEE rank JAC prints
+# for it is "for reference", so it is labelled so and kept out of Compare's
+# and Plans' JEE ranks (rank_scale). NSUT's East / West campus and DSEU's
+# campus seats are separate seats and name their campus. Each university is
+# keyed by its AISHE code, so the predictor's rows ("College ID") and the
+# card are the same college.
 JAC_DELHI_AISHE = {
-    "Delhi Technological University (DTU)": "U-0098",
-    "Netaji Subhas University of Technology (NSUT)": "U-1056",
-    "Indraprastha Institute of Information Technology Delhi (IIIT Delhi)": "U-0105",
-    "Indira Gandhi Delhi Technical University for Women (IGDTUW)": "U-0685",
+    "DTU": ("U-0098", "Delhi Technological University (DTU)"),
+    "NSUT": ("U-1056", "Netaji Subhas University of Technology (NSUT)"),
+    "IIIT-Delhi": ("U-0105", "Indraprastha Institute of Information Technology Delhi (IIIT Delhi)"),
+    "IGDTUW": ("U-0685", "Indira Gandhi Delhi Technical University for Women (IGDTUW)"),
+    "DSEU": ("U-1146", "Delhi Skill and Entrepreneurship University (DSEU)"),
 }
+IIITD_REFERENCE = "JEE rank for reference only"
 
 
 def build_jacdelhi_rows(client, careers_by_branch):
-    rows_in = json.load(open(JAC_DELHI))
-    codes = sorted(set(JAC_DELHI_AISHE.values()))
     from google.cloud import bigquery
+    jac = client.query(f"""
+    SELECT year, institute_short, campus, programme, degree, rank_basis,
+           MAX(closing_rank) AS closing_rank
+    FROM `{D}.jacdelhi_fact_cutoffs`
+    WHERE year = (SELECT MAX(year) FROM `{D}.jacdelhi_fact_cutoffs`)
+      AND quota = 'Outside Delhi' AND base_category = 'GEN' AND sub_category IS NULL
+      AND NOT pooled AND closing_rank IS NOT NULL
+      AND (iiitd_list IS NULL OR iiitd_list = 'Without Bonus')
+    GROUP BY 1, 2, 3, 4, 5, 6""").to_dataframe()
+    assert set(jac.institute_short) == set(JAC_DELHI_AISHE), set(jac.institute_short) ^ set(JAC_DELHI_AISHE)
+    year = int(jac.year.max())
+    careers_jac = career_lookup("JAC-Delhi")
+    codes = sorted(c for c, _ in JAC_DELHI_AISHE.values())
     a = client.query(f"""
     SELECT aishe_code, name, district, website, year_of_establishment AS est,
            university_type AS kind
@@ -2886,66 +3134,70 @@ def build_jacdelhi_rows(client, careers_by_branch):
         query_parameters=[bigquery.ArrayQueryParameter("codes", "STRING", codes)])).to_dataframe()
     info = {r.aishe_code: r for r in a.itertuples()}
     out = []
-    for inst, code in JAC_DELHI_AISHE.items():
-        open_rows = [r for r in rows_in if r["Institute"] == inst and r["Category"] == "General"
-                     and r["Gender"] == "Gender-Neutral" and r["Defense"] == "No" and r["PWD"] == "No"]
-        # one quota throughout: Outside Delhi, the seats any state's student
-        # competes for. A programme with no Outside-Delhi row in JAC's list
-        # (IIIT-Delhi's CSE and CSAI in 2024) is listed without a rank,
-        # not with a Delhi-quota one.
-        best = {}
-        for r in open_rows:
-            prog = r["Academic Program Name"]
-            best.setdefault(prog, None)
-            if r["State"] != "Outside Delhi":
-                continue
-            rank, prep = parse_rank(r["Closing Rank"])
-            if rank is None or prep:
-                continue
-            best[prog] = rank
+    for short, (code, inst) in JAC_DELHI_AISHE.items():
         lst = []
-        for prog, rank in best.items():
-            base = re.sub(r"\s*\([A-Z][A-Za-z/. -]*\)$", "", prog).strip()
-            arch = "B.Arch" in prog
-            lst.append({
-                "branch": base if not arch else "Architecture (B.Arch)",
-                "years": 5 if arch or "integrated MBA" in prog else 4,
+        for x in jac[jac.institute_short == short].itertuples():
+            prog = str(x.programme)
+            campus = x.campus if isinstance(x.campus, str) else None
+            arch = x.rank_basis == "JEE Main Paper 2"
+            branch = "Architecture (B.Arch)" if arch else prog
+            if campus and campus != "Main Campus":
+                branch += f" ({campus})"
+            p = {
+                "branch": branch,
+                "years": 5 if arch or x.degree == "B.Tech + MBA" else 4,
                 "degree": "B.Arch" if arch else "B.Tech",
-                "indicative_closing_rank": rank,
+                "indicative_closing_rank": int(x.closing_rank),
                 "indicative_opening_rank": None,
-                "career_id": careers_by_branch.get(base),
-            })
+                "career_id": careers_jac.get(prog) or careers_by_branch.get(prog),
+            }
+            if arch:
+                p["rank_label"] = "JEE Main Paper 2"
+                p["rank_scale"] = "JEE Main Paper 2 CRL"
+            if short == "IIIT-Delhi":
+                p["rank_label"] = IIITD_REFERENCE
+                p["rank_scale"] = IIITD_REFERENCE
+            lst.append(p)
         lst.sort(key=lambda z: (z["indicative_closing_rank"] is None,
                                 z["indicative_closing_rank"] or 0, z["branch"]))
         i = info.get(code)
+        assert i is not None, f"JAC Delhi: no AISHE record {code}"
         name = re.sub(r"\s*\([^)]*\)$", "", inst).strip()
         try:
-            est = int(float(i.est)) if i is not None else None
+            est = int(float(i.est))
         except (TypeError, ValueError):
             est = None
-        src = "JAC Delhi 2024"
+        src = f"JAC Delhi {year}"
+        note = ("Indicative open-category JEE Main CRL closing rank, Outside Delhi seats "
+                "(B.Arch: Paper 2 rank).")
+        if short == "IIIT-Delhi":
+            note = ("IIIT-Delhi admits on its own merit list (JEE Main percentile plus bonus "
+                    "points); the JEE Main CRL JAC Delhi prints at its cut-off, Outside Delhi "
+                    "seats, is for reference only.")
         out.append({
             "college_id": code, "aishe_code": code, "name": name, "display_name": name,
             "state": "Delhi", "state_is_inferred": False,
-            "district": (str(i.district).strip().title() if i is not None and i.district else None),
-            "kind": (i.kind if i is not None else None) or "State Public University",
+            "district": (str(i.district).strip().title() if i.district else None),
+            "kind": i.kind or "State Public University",
             "management": "Government", "ownership": "Public",
             "disciplines": ["Architecture", "Engineering"] if any(p["degree"] == "B.Arch" for p in lst) else ["Engineering"],
             "year_established": est if est and 1800 <= est <= 2026 else None,
-            "website": (str(i.website).strip().rstrip("/") if i is not None and i.website
+            "website": (str(i.website).strip().rstrip("/") if i.website
                         and str(i.website).strip() not in ("-", "NA") else None),
-            "university": None, "entrance_exams": ["JEE Main"], "counselling": "JAC Delhi",
+            "university": None, "entrance_exams": ["JEE Main"],
+            # IIIT-Delhi's seats go by its own merit list: no JAC Delhi
+            # predictor link (components/CollegeView.js)
+            "counselling": ("JAC Delhi (own merit list)" if short == "IIIT-Delhi"
+                            else "JAC Delhi"),
             "programs": {"count": len(lst), "degrees": sorted({p["degree"] for p in lst}),
-                         "list": lst, "source": src,
-                         "rank_note": ("Indicative open-category JEE Main closing rank, "
-                                       "Outside Delhi quota (B.Arch: Paper 2 rank).")},
+                         "list": lst, "source": src, "rank_note": note},
             "nirf": None, "ug_gender": None, "fees": None, "placement": None,
             "naac": {"grade": None, "cgpa": None, "cycle": None, "not_applicable_reason": None},
             "data_sources": {"identity": "AISHE 2024-25", "programs": src, "ranking": None,
                              "placement": None, "accreditation": None},
             "aka": [inst],
         })
-    print(f"  JAC Delhi: {len(out)} colleges, {sum(x['programs']['count'] for x in out)} programmes")
+    print(f"  JAC Delhi: {len(out)} colleges, {sum(x['programs']['count'] for x in out)} programmes ({year})")
     return out
 
 
@@ -3721,7 +3973,40 @@ UNIVERSITY_CAMPUSES = {
     "U-0143": [  # Maharaja Sayajirao University of Baroda
         ("gujcet:faculty technology engineering vadodara", "Faculty of Technology & Engineering, Vadodara"),
     ],
+    "U-0099": [  # GGSIPU: B.Tech at its own schools, on IPU counselling
+        ("ggsipu:university school information communication technology ggsip",
+         "University School of Information, Communication & Technology (USICT), Dwarka"),
+        ("ggsipu:university school automation robotics ggsipu east delhi camp",
+         "University School of Automation & Robotics (USAR), East Delhi Campus"),
+        ("ggsipu:university school chemical technology ggsipu dwarka new delh",
+         "University School of Chemical Technology (USCT), Dwarka"),
+        ("ggsipu:university school basic applied sciences ggsipu dwarka new d",
+         "University School of Basic & Applied Sciences (USBAS), Dwarka"),
+    ],
+    "U-0287": [  # RGPV: its own institutes' B.Tech seats, on MP DTE
+        ("mp-dte:university institute technology rgpv bhopal", "University Institute of Technology (UIT RGPV), Bhopal"),
+        ("mp-dte:school information technology rgpv bhopal", "School of Information Technology, RGPV, Bhopal"),
+        ("mp-dte:university institute technology rgpv shivpuri", "University Institute of Technology, Shivpuri"),
+        ("mp-dte:university institute technology shahdol constituent college ", "University Institute of Technology, Shahdol"),
+        ("mp-dte:dr a p j abdul kalam uit jhabua", "Dr. A.P.J. Abdul Kalam University Institute of Technology, Jhabua"),
+    ],
+    # Bihar Agricultural University: its colleges' seats are BCECEB's
+    # (BCECE agriculture group); the 2 ICAR rows stay on the university card
+    "icar:bihar-agricultural-university-sabour": [
+        ("bceceb:bihar agricultural college sabour", "Bihar Agricultural College, Sabour"),
+        ("bceceb:college agricultural biotechnology sabour", "College of Agricultural Biotechnology, Sabour"),
+        ("bceceb:bhola paswan shastri agricultural college purnea", "Bhola Paswan Shastri Agricultural College, Purnea"),
+        ("bceceb:mandan bharti agricultural college agwanpur saharsa", "Mandan Bharti Agricultural College, Saharsa"),
+        ("bceceb:dr kalam agricultural college arrabari kishanganj", "Dr. Kalam Agricultural College, Kishanganj"),
+        ("bceceb:nalanda college horticulture noorsarai", "Nalanda College of Horticulture, Noorsarai"),
+        ("bceceb:veer kunwar singh college agriculture dumraon", "Veer Kunwar Singh College of Agriculture, Dumraon"),
+        ("bceceb:college agricultural engineering ara", "College of Agricultural Engineering, Ara"),
+        ("bceceb:college forestry environmental sciences munger", "College of Forestry and Environmental Sciences, Munger"),
+    ],
 }
+
+# the subject a university's campus colleges admit to, when not engineering
+CAMPUS_SUBJECT = {"icar:bihar-agricultural-university-sabour": "Agriculture"}
 
 
 def add_campus_cards(rows):
@@ -3733,7 +4018,9 @@ def add_campus_cards(rows):
             assert cid in by_id, f"UNIVERSITY_CAMPUSES {uid}: no card {cid}"
             assert by_id[cid]["programs"]["list"], f"UNIVERSITY_CAMPUSES {uid}: {cid} lists no programme"
         card["campus_colleges"] = [{"college_id": cid, "name": label} for cid, label in campuses]
-    print(f"  {len(UNIVERSITY_CAMPUSES)} university card(s) link their engineering campus colleges")
+        if uid in CAMPUS_SUBJECT:
+            card["campus_subject"] = CAMPUS_SUBJECT[uid]
+    print(f"  {len(UNIVERSITY_CAMPUSES)} university card(s) link their campus colleges")
 
 
 def main():
@@ -4464,7 +4751,12 @@ def main():
         def cid_of(row):
             c = row.college_code
             if sp.get("key_by_name") or not (isinstance(c, str) and c and c != "None"):
-                return _mnorm(row.college_name)[:60]
+                # MP DTE's "Technocrats Institute of Technology (Excellence)"
+                # is not "Technocrats Institute of Technology": its bracket
+                # stays in the key
+                nm = (re.sub(r"[()]", " ", str(row.college_name)) if sp.get("key_keeps_brackets")
+                      else row.college_name)
+                return _mnorm(nm)[:60]
             return c
         if exam == "KCET":
             # KEA's pharmacy and agriculture lists print the postal address
@@ -4487,6 +4779,29 @@ def main():
             raw_sp = allc.groupby("college_code").raw_name.agg(lambda v: {str(x) for x in v})
             spellings = pd.Series({c: sorted(set(v) | raw_sp.get(c, set())) for c, v in spellings.items()})
         allc = allc.drop_duplicates(subset=["college_code"], keep="first")
+        # a source whose course names need a hand map (Bihar's) names each
+        # course's branch, discipline, degree and length there
+        course_map = globals()[sp["course_map"]] if sp.get("course_map") else None
+        if course_map is not None:
+            unknown = set(prog.branch.astype(str)) - set(course_map)
+            assert not unknown, f"{exam}: courses not in {sp['course_map']}: {sorted(unknown)}"
+
+        def prog_info(x):
+            """(branch shown, discipline, degree, years) of a programme row."""
+            if course_map is not None:
+                return course_map[str(x.branch)]
+            disc, degree, years = discipline_of_program(x.branch, x.stream if sp["stream"] else None)
+            return (sp.get("branch_labels", {}).get(str(x.branch), str(x.branch)), disc, degree, years)
+        if sp.get("label_priority") and len(prog):
+            # one row per course: the first merit list in label_priority
+            # that fills it (UGEAC before BCECE PCM's leftover seats)
+            order = {lab: i for i, lab in enumerate(sp["label_priority"])}
+            assert set(prog.rank_label) <= set(order), set(prog.rank_label) - set(order)
+            prog = prog.assign(_shown=[prog_info(x)[0] for x in prog.itertuples()],
+                               _pri=prog.rank_label.map(order))
+            prog = (prog.sort_values(["college_code", "_shown", "_pri"])
+                        .drop_duplicates(subset=["college_code", "_shown"], keep="first")
+                        .drop(columns=["_shown", "_pri"]))
         prog_by_code = {c: g for c, g in prog.groupby("college_code")}
         careers_here = careers_by_spine[exam]
 
@@ -4507,8 +4822,7 @@ def main():
         # still has its stream)
         disc_by_code = {}
         for code_, g_ in prog_by_code.items():
-            disc_by_code[code_] = {discipline_of_program(x.branch, x.stream if sp["stream"] else None)[0]
-                                   for x in g_.itertuples()}
+            disc_by_code[code_] = {prog_info(x)[1] for x in g_.itertuples()}
         for x in allc.itertuples():
             if not disc_by_code.get(x.college_code):
                 disc_by_code[x.college_code] = {discipline_of_program("", x.stream if sp["stream"] else None)[0]}
@@ -4650,7 +4964,7 @@ def main():
             women_only = bool(g is not None and len(g) and g["women_only"].all())
             if g is not None:
                 for x in g.itertuples():
-                    disc, degree, years = discipline_of_program(x.branch, x.stream if sp["stream"] else None)
+                    shown, disc, degree, years = prog_info(x)
                     if exam == "CLAT":
                         degree, years, disc = str(x.branch), 5, "Law"
                     degrees.add(degree)
@@ -4658,7 +4972,7 @@ def main():
                     closing = None if pd.isna(x.closing_rank) else int(x.closing_rank)
                     seats = None if pd.isna(x.seats) else int(x.seats)
                     entry = {
-                        "branch": sp.get("branch_labels", {}).get(str(x.branch), str(x.branch)),
+                        "branch": shown,
                         "years": years,
                         "degree": degree,
                         "indicative_closing_rank": closing,
@@ -4670,6 +4984,14 @@ def main():
                     # a women's college's rank is the Girls pool's: say so
                     if women_only and closing is not None:
                         entry["rank_label"] = "Girls' seats"
+                    # the rank's own pool or merit list ("MP students'
+                    # seats", "UGEAC rank (Bihar)"); a merit list that is
+                    # not the card's exam's own rank is its rank_scale too,
+                    # so Compare and Plans never read it as a JEE rank
+                    if sp.get("label_sql") and closing is not None and x.rank_label:
+                        entry["rank_label"] = x.rank_label
+                        if sp.get("label_is_scale"):
+                            entry["rank_scale"] = x.rank_label
                     lst.append(entry)
             lst.sort(key=lambda z: (z["indicative_closing_rank"] is None,
                                     z["indicative_closing_rank"] or 0, z["branch"]))
@@ -4687,7 +5009,7 @@ def main():
             }
             display = re.sub(r"\s+,", ",", re.sub(r"\s{2,}", " ", str(r.college_name))).strip()
             others = [n for n in spellings.get(r.college_code, []) if n != r.college_name]
-            state = sp["state"]
+            state = getattr(r, "state_v", None) or sp["state"]
             for part, st in sp.get("state_by_name", {}).items():
                 if part in display:
                     state = st
@@ -4695,12 +5017,22 @@ def main():
                 state = next((st for city, st in NLU_CITY_STATE.items() if city in display), None)
             ka_district = (_kcet_town(getattr(r, "raw_name", r.college_name))[1]
                            if exam == "KCET" else None)
+            # the source's own AISHE code (Bihar's, each checked by name and
+            # district): the card takes that record, never a name match
+            src_aishe = getattr(r, "aishe_v", None)
+            src_aishe = src_aishe if isinstance(src_aishe, str) and src_aishe not in ("", "None") else None
+            # the exams and counselling of the lists the card's ranks are on
+            labels = {p.get("rank_label") for p in lst} - {None}
+            exams_here = sorted({sp.get("label_exam", {}).get(lab, sp["label"]) for lab in labels}) or [sp["label"]]
+            counselling = next((c for lab, c in sp.get("label_counselling", {}).items() if lab in labels),
+                               sp["counselling"])
             spine_rows.append({
                 # the town's district, for the AISHE match's place check
                 # (dropped before the file is written)
                 "_ka_district": ka_district,
                 "college_id": f"{sp['map_exam'].lower()}:{r.college_code}",
-                "aishe_code": None,
+                "aishe_code": src_aishe,
+                "_aishe_from_source": bool(src_aishe),
                 "name": display,
                 "display_name": display,
                 "state": state,
@@ -4715,7 +5047,8 @@ def main():
                                and r.college_type not in ("None", "Unknown") else None),
                 # sources without a college type: the spec says what every
                 # college in it is (the NLUs, Chandigarh's institutes, HBTU)
-                "ownership": (generic_ownership(r.college_type)
+                "ownership": (sp.get("ownership_by_type", {}).get(r.college_type)
+                              or generic_ownership(r.college_type)
                               or sp.get("ownership_by_name", {}).get(r.college_name)
                               or sp.get("ownership")
                               or ("Public" if exam == "KCET"
@@ -4726,8 +5059,8 @@ def main():
                 "website": None,
                 "university": (r.university if isinstance(r.university, str)
                                and r.university != "None" else None),
-                "entrance_exams": [sp["label"]],
-                "counselling": sp["counselling"],
+                "entrance_exams": exams_here,
+                "counselling": counselling,
                 "programs": programs,
                 "nirf": nirf_block,
                 "ug_gender": None,
@@ -5332,6 +5665,7 @@ def main():
     rows += iim_rows
     for x in rows:
         x.pop("_ka_district", None)
+        x.pop("_aishe_from_source", None)
     for x in rows:
         x.pop("_nirf_lists", None)
         x.pop("_nirf_codes", None)

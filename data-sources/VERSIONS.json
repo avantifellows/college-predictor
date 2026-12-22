@@ -71,12 +71,12 @@
         "branch_raw"
       ],
       "sheet": null,
-      "version": 5,
+      "version": 6,
       "updated": "2026-12-23",
-      "rows": 3699,
-      "sha256": "d77519f3a3780012e99d73ac2681cded3f1d4ef24581f0bdb19f9d66ab4b3587",
+      "rows": 3756,
+      "sha256": "cab3f0266f464bbc8eb5293d249203a362d040371988729ebaa3d901a849c7c0",
       "sheet_synced_version": null,
-      "blob": "eb0a10de806e05a85e2561adadeca5cf5ed8ec22"
+      "blob": "dd163d73f08032892707cdbc7bd0155ae7900159"
     },
     "data-sources/career_quiz_statements.csv": {
       "key": [

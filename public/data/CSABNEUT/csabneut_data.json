@@ -17,7 +17,7 @@
   "Closing Rank": "654914",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "C-24004"
+  "College ID": "ap-eapcet:AUCE"
  },
  {
   "Institute": "AU College of Engineering, Andhra University, Vishakhapatnam, Andhra Pradesh",
@@ -34,7 +34,7 @@
   "Closing Rank": "213819",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "C-24004"
+  "College ID": "ap-eapcet:AUCE"
  },
  {
   "Institute": "AU College of Engineering, Andhra University, Vishakhapatnam, Andhra Pradesh",
@@ -51,7 +51,7 @@
   "Closing Rank": "234961",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "C-24004"
+  "College ID": "ap-eapcet:AUCE"
  },
  {
   "Institute": "BMS College Of Engg, Bangalore, Karnataka",
@@ -924,7 +924,7 @@
   "Closing Rank": "472005",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "U-1288"
+  "College ID": "kcet:univesity visvesvaraya college engineering k r circle bangal"
  },
  {
   "Institute": "University of Visheswaraya College of Enginering, Bangalore, Karnataka",
@@ -941,7 +941,7 @@
   "Closing Rank": "317322",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "U-1288"
+  "College ID": "kcet:univesity visvesvaraya college engineering k r circle bangal"
  },
  {
   "Institute": "University of Visheswaraya College of Enginering, Bangalore, Karnataka",
@@ -958,7 +958,7 @@
   "Closing Rank": "444651",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "U-1288"
+  "College ID": "kcet:univesity visvesvaraya college engineering k r circle bangal"
  },
  {
   "Institute": "Alagappa Chettiar College of Engg. And Technology, Karaikudi, Sivagangai, Tamilnadu",
@@ -3172,7 +3172,8 @@
   "Opening Rank": "995641",
   "Closing Rank": "995641",
   "Rank Approx": false,
-  "Year": "2025"
+  "Year": "2025",
+  "College ID": "C-16635"
  },
  {
   "Institute": "Gramaudyogik Shikshan Mandal's Marathwada Institute of Technology, Aurangabad, Maharashtra",
@@ -3645,7 +3646,7 @@
   "Closing Rank": "678749",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "C-36192"
+  "College ID": "mp-dte:ujjain engineering college formerly government engg college "
  },
  {
   "Institute": "Assam Engg, College, Guwahati, Assam",
@@ -3877,7 +3878,8 @@
   "Opening Rank": "642243",
   "Closing Rank": "642243",
   "Rank Approx": false,
-  "Year": "2025"
+  "Year": "2025",
+  "College ID": "mp-dte:jabalpur engineering college jabalpur jec"
  },
  {
   "Institute": "Jabalpur Engineering College, Jabalpur, Madhya Pradesh",
@@ -3893,7 +3895,8 @@
   "Opening Rank": "682602",
   "Closing Rank": "682602",
   "Rank Approx": false,
-  "Year": "2025"
+  "Year": "2025",
+  "College ID": "mp-dte:jabalpur engineering college jabalpur jec"
  },
  {
   "Institute": "Jadavpur University, Kolkata, West Bengal",
@@ -4992,7 +4995,7 @@
   "Closing Rank": "736697",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "U-1288"
+  "College ID": "kcet:univesity visvesvaraya college engineering k r circle bangal"
  },
  {
   "Institute": "University of Visheswaraya College of Enginering, Bangalore, Karnataka",
@@ -5009,7 +5012,7 @@
   "Closing Rank": "535246",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "U-1288"
+  "College ID": "kcet:univesity visvesvaraya college engineering k r circle bangal"
  },
  {
   "Institute": "University of Visheswaraya College of Enginering, Bangalore, Karnataka",
@@ -5026,7 +5029,7 @@
   "Closing Rank": "423529",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "U-1288"
+  "College ID": "kcet:univesity visvesvaraya college engineering k r circle bangal"
  },
  {
   "Institute": "Veermata Jijabai Technological Institute (VJTI), Matunga East, Mumbai",
@@ -5293,7 +5296,8 @@
   "Opening Rank": "598731",
   "Closing Rank": "598731",
   "Rank Approx": false,
-  "Year": "2025"
+  "Year": "2025",
+  "College ID": "mp-dte:jabalpur engineering college jabalpur jec"
  },
  {
   "Institute": "LD COLLEGE OF ENGG, AHMEDABAD, GUJARAT",
@@ -5545,7 +5549,7 @@
   "Closing Rank": "1240750",
   "Rank Approx": true,
   "Year": "2025",
-  "College ID": "C-36223"
+  "College ID": "mp-dte:rewa engineering college rewa rec"
  },
  {
   "Institute": "SHRI GOVINDRAM SEKSARIA INSTITUTE OF TECHNOLOGY & SCIENCE, INDORE",
@@ -6131,7 +6135,8 @@
   "Opening Rank": "122396",
   "Closing Rank": "122396",
   "Rank Approx": false,
-  "Year": "2025"
+  "Year": "2025",
+  "College ID": "mp-dte:madhav institute technology science gwalior deemed universit"
  },
  {
   "Institute": "Maharshi Karve Stree Shikshan Samstha\u2019s Cummins College of Engg. for Women, Karvenagar, Pune, Maharashtra",
@@ -6334,7 +6339,8 @@
   "Opening Rank": "407550",
   "Closing Rank": "407550",
   "Rank Approx": false,
-  "Year": "2025"
+  "Year": "2025",
+  "College ID": "U-0287"
  },
  {
   "Institute": "SHRI GOVINDRAM SEKSARIA INSTITUTE OF TECHNOLOGY & SCIENCE, INDORE",
@@ -6419,7 +6425,7 @@
   "Closing Rank": "995110",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "U-1288"
+  "College ID": "kcet:univesity visvesvaraya college engineering k r circle bangal"
  },
  {
   "Institute": "UNIV. VISHVESWARAYA COLLEGE OF ENGG., K.R. CIRCLE, BANGALORE",
@@ -6436,7 +6442,7 @@
   "Closing Rank": "182656",
   "Rank Approx": false,
   "Year": "2025",
-  "College ID": "U-1288"
+  "College ID": "kcet:univesity visvesvaraya college engineering k r circle bangal"
  },
  {
   "Institute": "University College of Engineering (BIT Campus), Anna University, Tiruchirappalli, Tamil Nadu",

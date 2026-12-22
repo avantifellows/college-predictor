@@ -83,8 +83,6 @@ def load_existing_enrichment(data_dir):
     by_institute = {}
 
     for path in data_dir.glob("*.json"):
-        if path.name == "jac_data.json":
-            continue
         with path.open(encoding="utf-8") as handle:
             rows = json.load(handle)
         for row in rows:

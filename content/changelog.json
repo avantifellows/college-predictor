@@ -1,7 +1,7 @@
 {
   "about": "What's new on Futures, shown at /changelog to the people the staff dashboard admits (served by pages/api/changelog.js, never from public/). A PR that changes what students see adds one plain line to its month here, in the same PR. Themes: Data, Colleges, Exams & careers, Tools, Fixes. prs: PR numbers; commits: full or short hashes of changes merged without a PR.",
   "upcoming": [
-    "More state cut-offs, such as Bihar",
+    "More state cut-offs",
     "Fuller state medical (NEET) cut-offs",
     "Course lists for more top colleges"
   ],
@@ -15,6 +15,10 @@
         { "theme": "Data", "text": "New IP University (GGSIPU) B.Tech predictor: 2026 JEE Main closing ranks for 21 colleges such as USICT, MAIT and MSIT, for Delhi and Outside Delhi students", "prs": [419] },
         { "theme": "Data", "text": "New Madhya Pradesh (MP DTE) B.Tech predictor: 2026 JEE Main closing ranks for 126 colleges such as SGSITS Indore, showing MP students their domicile seats and other states' students the seats open to them", "prs": [419] },
         { "theme": "Data", "text": "New CSAB-NEUT predictor for students from the North-East and the Union Territories: 2025 closing ranks for 115 colleges, picked by home state and that state's category", "prs": [419] },
+        { "theme": "Data", "text": "New Bihar UGEAC predictor for Bihar residents: 2026 closing ranks for 41 government engineering colleges such as MIT Muzaffarpur and BCE Bhagalpur, on the UGEAC rank (not the JEE Main rank), with category seats on the UGEAC category rank", "prs": [422] },
+        { "theme": "Colleges", "text": "New college pages with courses and 2026 closing ranks: 125 Madhya Pradesh engineering colleges (MP DTE), 63 Bihar colleges (engineering on the UGEAC rank; nursing, pharmacy and agriculture on BCECE ranks) and 21 IP University (GGSIPU) colleges; SGSITS Indore also shows its MP DTE ranks", "prs": [422] },
+        { "theme": "Colleges", "text": "DTU, NSUT, IGDTUW and IIIT-Delhi pages now show 2026 JAC Delhi closing ranks instead of 2024, and DSEU has its own page; Bihar Agricultural University, IP University and RGPV link to their colleges", "prs": [422] },
+        { "theme": "Fixes", "text": "MP DTE, IP University and CSAB-NEUT predictor results now open the right college page (Jabalpur Engineering College, Rewa Engineering College and others), and Greater Noida Institute of Technology no longer opens a different college of the same name", "prs": [422] },
         { "theme": "Colleges", "text": "Added the 21 IIMs: each page leads with what a student can join after Class 12, with the MBA folded below", "prs": [396, 398] },
         { "theme": "Colleges", "text": "College pages now show courses for 40 more NIRF top-50 colleges, including dental colleges and IIIT Hyderabad", "prs": [416] },
         { "theme": "Colleges", "text": "9 engineering colleges that had two pages (PES University, UVCE, AU College of Engineering, Chennai Institute of Technology and others) now have one, with NIRF rank, placements and closing ranks together; Anna University, JNTU Kakinada and Anantapur, SV University, Panjab University and MSU Baroda link to their engineering campus colleges", "prs": [420] },

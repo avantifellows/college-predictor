@@ -3698,3 +3698,60 @@ MP-DTE,Mining Engineering,Mining Engineering,MININGENG,Mining Engineering,126,8,
 MP-DTE,Mining and Mineral Processing,Mining and Mineral Processing,MININGENG,Mining Engineering,4,1,curated mapping (Dec 2026)
 MP-DTE,Petrochemical Technology,Petrochemical Technology,CHEMENG,Chemical Engineering,65,1,curated mapping (Dec 2026)
 MP-DTE,Robotics and Artificial Intelligence,Robotics and Artificial Intelligence,AIML,Artificial Intelligence / Machine Learning / Data Science,108,3,taxonomy alias row
+BCECEB,3-D ANIMATION & GRAPHICS,3-D ANIMATION & GRAPHICS,DESIGN,Design,106,1,curated mapping (Dec 2026)
+BCECEB,AERONAUTICAL ENGG,AERONAUTICAL ENGG,AERO,Aerospace Engineering,213,2,curated mapping (Dec 2026)
+BCECEB,AGRICULTURE ENGINEERING,AGRICULTURE ENGINEERING,AGRIENG,Agricultural Engineering,32,1,same string as another exam
+BCECEB,ARTIFICIAL INTELLIGENCE & MACHINE LEARNING,ARTIFICIAL INTELLIGENCE & MACHINE LEARNING,AIML,Artificial Intelligence / Machine Learning / Data Science,245,2,same string as another exam
+BCECEB,Agri Engg.,Agri Engg.,AGRIENG,Agricultural Engineering,9,1,curated mapping (Dec 2026)
+BCECEB,Agri Sc.,Agri Sc.,AGRI,Agriculture,228,5,curated mapping (Dec 2026)
+BCECEB,B. O.T. TECH.,B. O.T. TECH.,PARAMED,Paramedical,32,1,curated mapping (Dec 2026)
+BCECEB,B. OPTOMETRY,B. OPTOMETRY,PARAMED,Paramedical,32,1,curated mapping (Dec 2026)
+BCECEB,B.M. LAB TECH,B.M. LAB TECH,LABTECH,Medical Lab Technology,32,1,curated mapping (Dec 2026)
+BCECEB,B.Ph.T.,B.Ph.T.,PHYSIO,Physiotherapy,25,1,curated mapping (Dec 2026)
+BCECEB,B.Pharma,B.Pharma,PHARMA,Pharmacy,74,2,curated mapping (Dec 2026)
+BCECEB,B.R.I.TECH.,B.R.I.TECH.,RADIOLOGY,Radiology,29,1,curated mapping (Dec 2026)
+BCECEB,B.SC (Horticulture),B.SC (Horticulture),HORTI,Horticulture,43,1,curated mapping (Dec 2026)
+BCECEB,B.SC IN POULTRY PRODUCTION,B.SC IN POULTRY PRODUCTION,VET,Veterinary,21,1,curated mapping (Dec 2026)
+BCECEB,B.Sc. Nursing,B.Sc. Nursing,NURSING,Nursing,291,9,curated mapping (Dec 2026)
+BCECEB,B.Th.O.,B.Th.O.,PARAMED,Paramedical,35,1,curated mapping (Dec 2026)
+BCECEB,BIOINFORMATICS (BI),BIOINFORMATICS (BI),BIOTECH,Biotechnology,27,1,curated mapping (Dec 2026)
+BCECEB,BIOMEDICAL ROBOTIC ENGG,BIOMEDICAL ROBOTIC ENGG,BIOMEDENG,Biomedical Engineering,129,1,curated mapping (Dec 2026)
+BCECEB,Bio-Tech,Bio-Tech,BIOTECH,Biotechnology,49,1,curated mapping (Dec 2026)
+BCECEB,CHEMICAL ENGG,CHEMICAL ENGG,CHEMENG,Chemical Engineering,184,2,curated mapping (Dec 2026)
+BCECEB,CHEMICAL ENGINEERING (PLASTIC AND POLYMER),CHEMICAL ENGINEERING (PLASTIC AND POLYMER),POLYMERTECH,Polymer Technology,80,1,curated mapping (Dec 2026)
+BCECEB,CHEMICAL TECHNOLOGY (LEATHER TECH),CHEMICAL TECHNOLOGY (LEATHER TECH),OTHER,Other,102,1,curated mapping (Dec 2026)
+BCECEB,CIVIL ENGG WITH COMPUTER APPLICATION,CIVIL ENGG WITH COMPUTER APPLICATION,CSIT,Computer Science / Information Technology,353,4,curated mapping (Dec 2026)
+BCECEB,CIVIL ENGINEERING,CIVIL ENGINEERING,CIVILENG,Civil Engineering,4092,38,taxonomy alias row
+BCECEB,COMPUTER SC AND ENGG (DATA SCIENCE),COMPUTER SC AND ENGG (DATA SCIENCE),AIML,Artificial Intelligence / Machine Learning / Data Science,80,1,curated mapping (Dec 2026)
+BCECEB,COMPUTER SC. & ENGINEERING,COMPUTER SC. & ENGINEERING,CSIT,Computer Science / Information Technology,3451,29,curated mapping (Dec 2026)
+BCECEB,COMPUTER SCIENCE & ENGG (ARTIFICAL INTELLIGENCE & MACHINE LEARNING),COMPUTER SCIENCE & ENGG (ARTIFICAL INTELLIGENCE & MACHINE LEARNING),AIML,Artificial Intelligence / Machine Learning / Data Science,671,6,curated mapping (Dec 2026)
+BCECEB,COMPUTER SCIENCE & ENGG (ARTIFICAL INTELLIGENCE),COMPUTER SCIENCE & ENGG (ARTIFICAL INTELLIGENCE),AIML,Artificial Intelligence / Machine Learning / Data Science,698,6,curated mapping (Dec 2026)
+BCECEB,COMPUTER SCIENCE & ENGG (CYBER SECURITY),COMPUTER SCIENCE & ENGG (CYBER SECURITY),CSIT,Computer Science / Information Technology,552,5,curated mapping (Dec 2026)
+BCECEB,COMPUTER SCIENCE & ENGG (DATA SCIENCE),COMPUTER SCIENCE & ENGG (DATA SCIENCE),AIML,Artificial Intelligence / Machine Learning / Data Science,789,8,curated mapping (Dec 2026)
+BCECEB,COMPUTER SCIENCE & ENGG (INTERNET OF THINGS & CYBER SECURITY INCLUDING BLOCK CHAIN ARTIFICAL INTELLIGENCE TECHNOLOGY),COMPUTER SCIENCE & ENGG (INTERNET OF THINGS & CYBER SECURITY INCLUDING BLOCK CHAIN ARTIFICAL INTELLIGENCE TECHNOLOGY),CSIT,Computer Science / Information Technology,104,1,curated mapping (Dec 2026)
+BCECEB,COMPUTER SCIENCE & ENGG (INTERNET OF THINGS),COMPUTER SCIENCE & ENGG (INTERNET OF THINGS),CSIT,Computer Science / Information Technology,671,7,curated mapping (Dec 2026)
+BCECEB,COMPUTER SCIENCE & ENGG (NETWORKS),COMPUTER SCIENCE & ENGG (NETWORKS),CSIT,Computer Science / Information Technology,104,1,curated mapping (Dec 2026)
+BCECEB,COMPUTER SCIENCE AND TECHNOLOGY,COMPUTER SCIENCE AND TECHNOLOGY,CSIT,Computer Science / Information Technology,91,1,taxonomy alias row
+BCECEB,DAIRY TECH (OPEN),DAIRY TECH (OPEN),DAIRYENG,Dairy Engineering,59,1,curated mapping (Dec 2026)
+BCECEB,DAIRY TECH SELF FINANCE,DAIRY TECH SELF FINANCE,DAIRYENG,Dairy Engineering,23,1,curated mapping (Dec 2026)
+BCECEB,ELECTRICAL & ELECTRONICS ENGINEERING,ELECTRICAL & ELECTRONICS ENGINEERING,ELEC,Electrical / Electronics / Communications Engineering,1146,10,same string as another exam
+BCECEB,ELECTRICAL ENGINEERING,ELECTRICAL ENGINEERING,ELEC,Electrical / Electronics / Communications Engineering,2376,28,taxonomy alias row
+BCECEB,ELECTRO & COMMUNICATION ENGINEERING,ELECTRO & COMMUNICATION ENGINEERING,ELEC,Electrical / Electronics / Communications Engineering,1791,20,curated mapping (Dec 2026)
+BCECEB,ELECTRO AND COMMUNICATION ENGINEERING (ACT),ELECTRO AND COMMUNICATION ENGINEERING (ACT),ELEC,Electrical / Electronics / Communications Engineering,92,1,curated mapping (Dec 2026)
+BCECEB,ELECTRONICS AND INSTRUMENTATION ENGG,ELECTRONICS AND INSTRUMENTATION ENGG,ELEC,Electrical / Electronics / Communications Engineering,39,1,curated mapping (Dec 2026)
+BCECEB,ELECTRONICS ENGG. (VLSI DESIGN & TECHNOLOGY),ELECTRONICS ENGG. (VLSI DESIGN & TECHNOLOGY),ELEC,Electrical / Electronics / Communications Engineering,338,5,curated mapping (Dec 2026)
+BCECEB,FIRE TECHNOLOGY & SAFETY,FIRE TECHNOLOGY & SAFETY,SAFETYENG,Safety Engineering,169,2,curated mapping (Dec 2026)
+BCECEB,FOOD PROCESSING & PRESERVATION,FOOD PROCESSING & PRESERVATION,FOODENG,Food Engineering,77,2,curated mapping (Dec 2026)
+BCECEB,FOOD TECHNOLOGY,FOOD TECHNOLOGY,FOODENG,Food Engineering,23,1,taxonomy alias row
+BCECEB,FOOD TECHNOLOGY AND MANAGEMENT,FOOD TECHNOLOGY AND MANAGEMENT,FOODENG,Food Engineering,61,1,taxonomy alias row
+BCECEB,Forestry & Environmental Sciences,Forestry & Environmental Sciences,FOREST,Forestry,43,1,curated mapping (Dec 2026)
+BCECEB,I.T.,I.T.,CSIT,Computer Science / Information Technology,169,2,curated mapping (Dec 2026)
+BCECEB,INSTRUMENTATION ENGINEERING,INSTRUMENTATION ENGINEERING,INSTRENG,Instrumentation Engineering,4,1,taxonomy alias row
+BCECEB,MECHANICAL AND SMART MANUFACTURING,MECHANICAL AND SMART MANUFACTURING,MECHENG,Mechanical / Mechatronics Engineering ,46,1,same string as another exam
+BCECEB,MECHANICAL ENGINEERING,MECHANICAL ENGINEERING,MECHENG,Mechanical / Mechatronics Engineering ,2765,39,taxonomy alias row
+BCECEB,MECHATRONICS ENGG,MECHATRONICS ENGG,MECHENG,Mechanical / Mechatronics Engineering ,110,3,curated mapping (Dec 2026)
+BCECEB,MINING ENGG,MINING ENGG,MININGENG,Mining Engineering,84,1,curated mapping (Dec 2026)
+BCECEB,Mathematics and Computing,Mathematics and Computing,MNC,Mathematics And Computing,447,10,taxonomy alias row
+BCECEB,PETROCHEMICAL ENGINEERING,PETROCHEMICAL ENGINEERING,CHEMENG,Chemical Engineering,66,1,curated mapping (Dec 2026)
+BCECEB,ROBOTICS AND AUTOMATION,ROBOTICS AND AUTOMATION,ROBOENG,Robotics Engineering,74,1,taxonomy alias row
+BCECEB,WASTE MANAGEMENT,WASTE MANAGEMENT,ENVENG,Environmental Engineering,4,1,curated mapping (Dec 2026)

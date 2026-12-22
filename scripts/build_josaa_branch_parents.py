@@ -62,7 +62,7 @@ def main():
     programmes = set()
     for path in glob.glob(str(ROOT / "public/data/JEE/*.json")):
         name = Path(path).name
-        if name in {"jac_data.json", "jee_adv_marks_at_rank.json",
+        if name in {"jee_adv_marks_at_rank.json",
                     "josaa_2025_all_rounds.json", "josaa_branch_parents.json"}:
             continue
         for row in json.load(open(path)):

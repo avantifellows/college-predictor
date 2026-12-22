@@ -40,7 +40,9 @@ const ROWS = [
     key: "closing",
     label: "Rank band",
     sub: (o) =>
-      o.college.counselling === "JoSAA"
+      o.program?.rank_scale
+        ? `${o.program.rank_scale}, open category`
+        : o.college.counselling === "JoSAA"
         ? "JoSAA opening to closing, open category"
         : `${
             o.college.entrance_exams?.[0] || "State"
@@ -48,9 +50,12 @@ const ROWS = [
     get: (o) => o.program?.indicative_closing_rank ?? null,
     // a JoSAA rank and an MHT-CET rank are different number lines — never
     // crown a winner across them; nor an AIIMS nursing rank and an MBBS
-    // seat's NEET rank, which share AIIMS cards
+    // seat's NEET rank, which share AIIMS cards; nor a rank on a list of
+    // its own (rank_scale: Bihar's UGEAC rank) and a JEE rank
     space: (o) =>
-      o.program?.rank_label === "AIIMS nursing"
+      o.program?.rank_scale
+        ? o.program.rank_scale
+        : o.program?.rank_label === "AIIMS nursing"
         ? "AIIMS nursing"
         : o.college.counselling,
     fmt: (v) => v.toLocaleString("en-IN"),

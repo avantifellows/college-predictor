@@ -23,6 +23,8 @@ const SOURCES = {
   GGSIPU: { name: "GGSIPU" },
   "MP DTE": { name: "MP DTE" },
   "CSAB-NEUT": { name: "CSAB-NEUT" },
+  // the regular rounds (round 1, rounds 1 and 2 combined)
+  "Bihar UGEAC": { name: "BCECEB (UGEAC)", round: "rounds 1 and 2" },
   "JAC Chandigarh": { name: "JAC Chandigarh" },
   UPTAC: { name: "UPTAC" },
   HBTU: { name: "HBTU" },

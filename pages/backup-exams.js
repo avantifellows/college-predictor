@@ -191,7 +191,10 @@ export default function BackupExams() {
               </h2>
               {viaJee.length ? (
                 <p className="mt-2 rounded-xl bg-[#fdf1ef] px-4 py-3 text-sm text-[#2f2320]">
-                  Your JEE Main rank also gets you into{" "}
+                  {/* UGEAC re-ranks JEE Main results: its own rank */}
+                  {viaJee.includes("Bihar UGEAC")
+                    ? "Your JEE Main results also get you into"
+                    : "Your JEE Main rank also gets you into"}{" "}
                   {viaJee.map((k, i) => (
                     <React.Fragment key={k}>
                       {i ? " and " : ""}

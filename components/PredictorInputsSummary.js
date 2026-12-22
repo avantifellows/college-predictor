@@ -28,6 +28,15 @@ const PredictorInputsSummary = ({ query }) => {
     .map((f) => {
       const value = query[f.name];
       if (!value) return null;
+      // a typed number (Bihar UGEAC's category rank) needs its name
+      if (f.input)
+        return {
+          key: f.name,
+          text: `${shortLabel(f.input.label).replace(
+            / \(optional\)$/,
+            ""
+          )} ${fmt(value)}`,
+        };
       if (!/^(yes|no)$/i.test(value)) return { key: f.name, text: value };
       const label = typeof f.label === "function" ? f.label(query) : f.label;
       return { key: f.name, text: `${shortLabel(label)}: ${value}` };

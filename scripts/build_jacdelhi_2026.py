@@ -16,8 +16,7 @@ One row per (institute, programme, campus, quota, category): the loosest
 closing over the year's rounds (each round's PDF is that round's last
 admitted rank), with the round it came from.
 
-The four universities with a Colleges-tab card carry its id ("College ID"),
-the same AISHE codes the old jac_data.json used. DSEU has no card yet.
+Each university's Colleges-tab card id ("College ID") is its AISHE code.
 
     GOOGLE_CLOUD_PROJECT=avantifellows python3 scripts/build_jacdelhi_2026.py
 """
@@ -36,7 +35,7 @@ INSTITUTE = {
     "DTU": ("Delhi Technological University (DTU)", "U-0098"),
     "NSUT": ("Netaji Subhas University of Technology (NSUT)", "U-1056"),
     "IGDTUW": ("Indira Gandhi Delhi Technical University for Women (IGDTUW)", "U-0685"),
-    "DSEU": ("Delhi Skill and Entrepreneurship University (DSEU)", None),
+    "DSEU": ("Delhi Skill and Entrepreneurship University (DSEU)", "U-1146"),
 }
 # a women's university: every seat is a girl's
 WOMEN_ONLY_INSTITUTES = {"IGDTUW"}

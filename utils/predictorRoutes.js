@@ -81,6 +81,14 @@ export const PREDICTOR_EXAMS = [
         key: "CSAB-NEUT",
         streams: ["Engineering"],
       },
+      // Bihar's government engineering colleges, on the UGEAC rank (JEE
+      // Main results re-ranked among UGEAC's applicants); Bihar residents
+      {
+        label: "Bihar UGEAC",
+        hint: "Bihar residents: MIT Muzaffarpur, BCE Bhagalpur, etc.",
+        key: "Bihar UGEAC",
+        streams: ["Engineering"],
+      },
       {
         label: "OJEE",
         hint: "OUTR Bhubaneswar, VSSUT Burla, etc.",

@@ -127,31 +127,31 @@ JoSAA,Uttar Pradesh,"Rajiv Gandhi National Aviation University, Fursatganj, Amet
 JoSAA,Sikkim,National Institute of Technology Sikkim,U-0614,U-0614,National Institute of Technology Sikkim,college id
 JoSAA,Jammu and Kashmir,Islamic University of Science and Technology Kashmir,U-0194,U-0194,Islamic University of Science and Technology Kashmir,college id
 JoSAA,,Shri G. S. Institute of Technology and Science Indore,C-36143,C-36143,Shri G. S. Institute of Technology and Science Indore,exact name
-JEE Main-JAC,Delhi,Delhi Skill and Entrepreneurship University (DSEU),,,,none
+JEE Main-JAC,Delhi,Delhi Skill and Entrepreneurship University (DSEU),U-1146,U-1146,Delhi Skill and Entrepreneurship University,college id
 JEE Main-JAC,Delhi,Delhi Technological University (DTU),U-0098,U-0098,Delhi Technological University,college id
 JEE Main-JAC,Delhi,Indira Gandhi Delhi Technical University for Women (IGDTUW),U-0685,U-0685,Indira Gandhi Delhi Technical University for Women,college id
 JEE Main-JAC,Delhi,Netaji Subhas University of Technology (NSUT),U-1056,U-1056,Netaji Subhas University of Technology,college id
-GGSIPU,Delhi,"Bhagwan Parshuram Institute of Technology, Rohini, Delhi",,,,none
-GGSIPU,Delhi,"Bharati Vidyapeeth's College of Engineering, Paschim Vihar, New Delhi",,,,none
-GGSIPU,Delhi,"Delhi Institute of Sciences & Technology (formerly Delhi Institute of Rural Development), Nangli Poona, Delhi",,,,none
-GGSIPU,Uttar Pradesh,"Delhi Technical Campus, Greater Noida",,,,none
-GGSIPU,Delhi,"Dr. Akhilesh Das Gupta Institute of Professional Studies (formerly ADGITM), Shastri Park, New Delhi",,,,none
-GGSIPU,Haryana,"Echelon Institute of Technology, Faridabad",,,,none
-GGSIPU,Delhi,"Fairfield Institute of Management & Technology, Kapashera, New Delhi",,,,none
-GGSIPU,Uttar Pradesh,"Greater Noida Institute of Technology, Greater Noida",uptac:greater noida institute technology gautam buddh nagar,C-63486,"Greater Noida Institute of Technology, Gautam Buddh Nagar",college id
-GGSIPU,Delhi,"Guru Tegh Bahadur 4th Centenary Engineering College, Rajouri Garden, New Delhi",,,,none
-GGSIPU,Delhi,"Guru Tegh Bahadur Institute of Technology (Sikh minority), Rajouri Garden, New Delhi",,,,none
-GGSIPU,Delhi,"HMR Institute of Technology & Management, Hamidpur, Delhi",,,,none
-GGSIPU,Uttar Pradesh,"JIMS Engineering Management Technical Campus, Greater Noida",,,,none
-GGSIPU,Delhi,"MBS College of Engineering, Dwarka, New Delhi",,,,none
-GGSIPU,Delhi,"Maharaja Agrasen Institute of Technology, Rohini, Delhi",,,,none
-GGSIPU,Delhi,"Maharaja Surajmal Institute of Technology, Janakpuri, New Delhi",,,,none
-GGSIPU,Haryana,"Shri Balwant Institute of Technology (Jain minority), Sonipat",,,,none
-GGSIPU,Delhi,"University School of Automation & Robotics (USAR), GGSIPU East Delhi Campus, Surajmal Vihar, Delhi",,,,none
-GGSIPU,Delhi,"University School of Basic & Applied Sciences (USBAS), GGSIPU, Dwarka, New Delhi",,,,none
-GGSIPU,Delhi,"University School of Chemical Technology (USCT), GGSIPU, Dwarka, New Delhi",,,,none
-GGSIPU,Delhi,"University School of Information, Communication & Technology (USICT), GGSIPU, Dwarka, New Delhi",,,,none
-GGSIPU,Delhi,"Vivekananda Institute of Professional Studies - Technical Campus, Pitampura, New Delhi",,,,none
+GGSIPU,Delhi,"Bhagwan Parshuram Institute of Technology, Rohini, Delhi",ggsipu:bhagwan parshuram institute technology rohini delhi,C-32912,"Bhagwan Parshuram Institute of Technology, Rohini, Delhi",exact name
+GGSIPU,Delhi,"Bharati Vidyapeeth's College of Engineering, Paschim Vihar, New Delhi",ggsipu:bharati vidyapeeths college engineering paschim vihar new de,C-32863,"Bharati Vidyapeeth's College of Engineering, Paschim Vihar, New Delhi",exact name
+GGSIPU,Delhi,"Delhi Institute of Sciences & Technology (formerly Delhi Institute of Rural Development), Nangli Poona, Delhi",ggsipu:delhi institute sciences technology nangli poona delhi,C-32928,"Delhi Institute of Sciences & Technology (formerly Delhi Institute of Rural Development), Nangli Poona, Delhi",exact name
+GGSIPU,Uttar Pradesh,"Delhi Technical Campus, Greater Noida",ggsipu:delhi technical campus greater noida,C-51763,"Delhi Technical Campus, Greater Noida",exact name
+GGSIPU,Delhi,"Dr. Akhilesh Das Gupta Institute of Professional Studies (formerly ADGITM), Shastri Park, New Delhi",ggsipu:dr akhilesh das gupta institute professional studies shastri,C-32842,"Dr. Akhilesh Das Gupta Institute of Professional Studies (formerly ADGITM), Shastri Park, New Delhi",exact name
+GGSIPU,Haryana,"Echelon Institute of Technology, Faridabad",ggsipu:echelon institute technology faridabad,C-28219,"Echelon Institute of Technology, Faridabad",exact name
+GGSIPU,Delhi,"Fairfield Institute of Management & Technology, Kapashera, New Delhi",ggsipu:fairfield institute management technology kapashera new delh,C-32897,"Fairfield Institute of Management & Technology, Kapashera, New Delhi",exact name
+GGSIPU,Uttar Pradesh,"Greater Noida Institute of Technology, Greater Noida",ggsipu:greater noida institute technology greater noida,C-63486,"Greater Noida Institute of Technology, Greater Noida",exact name
+GGSIPU,Delhi,"Guru Tegh Bahadur 4th Centenary Engineering College, Rajouri Garden, New Delhi",ggsipu:guru tegh bahadur 4th centenary engineering college rajouri ,C-70162,"Guru Tegh Bahadur 4th Centenary Engineering College, Rajouri Garden, New Delhi",exact name
+GGSIPU,Delhi,"Guru Tegh Bahadur Institute of Technology (Sikh minority), Rajouri Garden, New Delhi",ggsipu:guru tegh bahadur institute technology rajouri garden new de,C-32894,"Guru Tegh Bahadur Institute of Technology (Sikh minority), Rajouri Garden, New Delhi",exact name
+GGSIPU,Delhi,"HMR Institute of Technology & Management, Hamidpur, Delhi",ggsipu:hmr institute technology management hamidpur delhi,C-32846,"HMR Institute of Technology & Management, Hamidpur, Delhi",exact name
+GGSIPU,Uttar Pradesh,"JIMS Engineering Management Technical Campus, Greater Noida",ggsipu:jims engineering management technical campus greater noida,C-52689,"JIMS Engineering Management Technical Campus, Greater Noida",exact name
+GGSIPU,Delhi,"MBS College of Engineering, Dwarka, New Delhi",ggsipu:mbs college engineering dwarka new delhi,,"MBS College of Engineering, Dwarka, New Delhi",exact name
+GGSIPU,Delhi,"Maharaja Agrasen Institute of Technology, Rohini, Delhi",ggsipu:maharaja agrasen institute technology rohini delhi,C-32870,"Maharaja Agrasen Institute of Technology, Rohini, Delhi",exact name
+GGSIPU,Delhi,"Maharaja Surajmal Institute of Technology, Janakpuri, New Delhi",ggsipu:maharaja surajmal institute technology janakpuri new delhi,C-32861,"Maharaja Surajmal Institute of Technology, Janakpuri, New Delhi",exact name
+GGSIPU,Haryana,"Shri Balwant Institute of Technology (Jain minority), Sonipat",ggsipu:shri balwant institute technology sonipat,,"Shri Balwant Institute of Technology (Jain minority), Sonipat",exact name
+GGSIPU,Delhi,"University School of Automation & Robotics (USAR), GGSIPU East Delhi Campus, Surajmal Vihar, Delhi",ggsipu:university school automation robotics ggsipu east delhi camp,,"University School of Automation & Robotics (USAR), GGSIPU East Delhi Campus, Surajmal Vihar, Delhi",exact name
+GGSIPU,Delhi,"University School of Basic & Applied Sciences (USBAS), GGSIPU, Dwarka, New Delhi",ggsipu:university school basic applied sciences ggsipu dwarka new d,,"University School of Basic & Applied Sciences (USBAS), GGSIPU, Dwarka, New Delhi",exact name
+GGSIPU,Delhi,"University School of Chemical Technology (USCT), GGSIPU, Dwarka, New Delhi",ggsipu:university school chemical technology ggsipu dwarka new delh,,"University School of Chemical Technology (USCT), GGSIPU, Dwarka, New Delhi",exact name
+GGSIPU,Delhi,"University School of Information, Communication & Technology (USICT), GGSIPU, Dwarka, New Delhi",ggsipu:university school information communication technology ggsip,,"University School of Information, Communication & Technology (USICT), GGSIPU, Dwarka, New Delhi",exact name
+GGSIPU,Delhi,"Vivekananda Institute of Professional Studies - Technical Campus, Pitampura, New Delhi",ggsipu:vivekananda institute professional studies technical campus ,C-32878,"Vivekananda Institute of Professional Studies - Technical Campus, Pitampura, New Delhi",exact name
 JAC Chandigarh,Chandigarh,"Chandigarh College of Engineering & Technology, Chandigarh",jac-chandigarh:chandigarh college engineering technology chandigarh,C-29359,"Chandigarh College of Engineering & Technology, Chandigarh",exact name
 JAC Chandigarh,Chandigarh,"Dr. S.S. Bhatnagar University Institute of Chemical Engineering and Technology, Panjab University, Chandigarh",jac-chandigarh:dr s s bhatnagar university institute chemical engineering t,,"Dr. S.S. Bhatnagar University Institute of Chemical Engineering and Technology, Panjab University, Chandigarh",exact name
 JAC Chandigarh,Punjab,"University Institute of Engineering and Technology, PUSSG Regional Centre, Hoshiarpur",jac-chandigarh:university institute engineering technology pussg regional c,,"University Institute of Engineering and Technology, PUSSG Regional Centre, Hoshiarpur",exact name
@@ -209,7 +209,7 @@ UPTAC,Uttar Pradesh,"Galgotia's College of Engineering & Technology, Gautam Budd
 UPTAC,Uttar Pradesh,"Global Institute of Information Technology, Gautam Buddh Nagar",uptac:global institute information technology gautam buddh nagar,C-46234,"Global Institute of Information Technology, Gautam Buddh Nagar",exact name
 UPTAC,Uttar Pradesh,"Goel Institute of Technology & Management, Lucknow",uptac:goel institute technology management lucknow,C-46904,"Goel Institute of Technology & Management, Lucknow",exact name
 UPTAC,Uttar Pradesh,Greater Noida College,uptac:greater noida college,C-69958,Greater Noida College,exact name
-UPTAC,Uttar Pradesh,"Greater Noida Institute of Technology, Gautam Buddh Nagar",uptac:greater noida institute technology gautam buddh nagar,C-63486,"Greater Noida Institute of Technology, Gautam Buddh Nagar",exact name
+UPTAC,Uttar Pradesh,"Greater Noida Institute of Technology, Gautam Buddh Nagar",uptac:greater noida institute technology gautam buddh nagar,C-46231,"Greater Noida Institute of Technology, Gautam Buddh Nagar",exact name
 UPTAC,Uttar Pradesh,"HLM College, Ghaziabad",uptac:hlm college ghaziabad,C-46162,"HLM College, Ghaziabad",exact name
 UPTAC,Uttar Pradesh,"HMFA Memorial Institute of Engineering & Technology, Allahabad",uptac:hmfa memorial institute engineering technology allahabad,C-46675,"HMFA Memorial Institute of Engineering & Technology, Allahabad",exact name
 UPTAC,Uttar Pradesh,"Hi-Tech. Institute of Engineering &technology, Ghaziabad",uptac:hi tech institute engineering technology ghaziabad,C-46132,"Hi-Tech. Institute of Engineering &technology, Ghaziabad",exact name
@@ -355,132 +355,132 @@ UPTAC,Uttar Pradesh,"Sunrise Institute of Engineering Technical & Management, Un
 UPTAC,Uttar Pradesh,"Suyash Institute of Information Technology, Gorakhpur",uptac:suyash institute information technology gorakhpur,C-46777,"Suyash Institute of Information Technology, Gorakhpur",exact name
 UPTAC,Uttar Pradesh,"Veer Kunwar Institute of Technology, Bijnaur",uptac:veer kunwar institute technology bijnaur,C-46058,"Veer Kunwar Institute of Technology, Bijnaur",exact name
 HBTU,Uttar Pradesh,"Harcourt Butler Technical University, Kanpur",hbtu:harcourt butler technical university kanpur,U-0864,"Harcourt Butler Technical University, Kanpur",exact name
-MP DTE,Madhya Pradesh,"Acropolis Institute of Technology & Research, Indore",,,,none
-MP DTE,Madhya Pradesh,"Adina Institute of Science & Technology, Sagar",,,,none
-MP DTE,Madhya Pradesh,"Aditya College of Technology & Science, Satna",,,,none
-MP DTE,Madhya Pradesh,"All Saints College of Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Alpine Institute of Technology, Ujjain",,,,none
-MP DTE,Madhya Pradesh,"Annie Institute of Technology and Research Centre, Chhindwara",,,,none
-MP DTE,Madhya Pradesh,"Astral Institute of Technology & Research, Indore",,,,none
-MP DTE,Madhya Pradesh,"BADERIA GLOBAL INSTITUTE OF ENGINEERING & MANAGEMENT, JABALPUR",,,,none
-MP DTE,Madhya Pradesh,"BM College of Technology, Indore",,,,none
-MP DTE,Madhya Pradesh,"Babulal Tarabai Institute of Research & Technology, Sagar",,,,none
-MP DTE,Madhya Pradesh,"Bansal College of Engineering, Obedullaganj, Raisen",,,,none
-MP DTE,Madhya Pradesh,"Bansal Institute of Research & Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Bansal Institute of Research Technology & Science, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Bansal Institute of Science & Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Bethesda Institute of Technology and Science, Gwalior",,,,none
-MP DTE,Madhya Pradesh,"Bhopal Institute of Technology & Management, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Bhopal Institute of Technology & Science, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Bhopal Institute of Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Chameli Devi Group of Institutions, Indore",,,,none
-MP DTE,Madhya Pradesh,"Corporate Institute of Science & Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"DR. A.P.J. ABDUL KALAM UIT, JHABUA",,,,none
-MP DTE,Madhya Pradesh,"DR. BHAGAT SINGH RAI INSTITUTE OF TECHNOLOGY, SEONI",,,,none
-MP DTE,Madhya Pradesh,"Guru Ramdas Khalsa Institute of Science & Technology, Jabalpur",,,,none
-MP DTE,Madhya Pradesh,"Gwalior Institute of Information Technology, Gwalior",,,,none
-MP DTE,Madhya Pradesh,"Gyan Ganga College of Technology, Jabalpur",,,,none
-MP DTE,Madhya Pradesh,"Gyan Ganga Institute of Technology & Science, Jabalpur",,,,none
-MP DTE,Madhya Pradesh,"Gyan Sagar College of Engineering, Sagar",,,,none
-MP DTE,Madhya Pradesh,"Hitkarni College of Engineering & Technology, Jabalpur",,,,none
-MP DTE,Madhya Pradesh,"IASSCOM fortune Institute of Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"IES College of Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"IPS Academy Institute of Engineering and Science, Indore Off Campus-1",,,,none
-MP DTE,Madhya Pradesh,"IPS Academy, Institute of Engineering and Science, Indore",,,,none
-MP DTE,Madhya Pradesh,"IPS College of Technology & Management, Gwalior",,,,none
-MP DTE,Madhya Pradesh,"Indira Gandhi Engineering College, Sagar (IGEC)",,,,none
-MP DTE,Madhya Pradesh,"Indore Institute of Science & Technology, Indore",,,,none
-MP DTE,Madhya Pradesh,"Infinity Management & Engineering College, Sagar",,,,none
-MP DTE,Madhya Pradesh,"Institute of Engineering Jiwaji University, Gwalior",,,,none
-MP DTE,Madhya Pradesh,"Institute of Engineering and Technology, DAVV, Indore",,,,none
-MP DTE,Madhya Pradesh,"Institute of Technology and Management, Gwalior",,,,none
-MP DTE,Madhya Pradesh,"Jabalpur Engineering College, Jabalpur, (JEC)",,,,none
-MP DTE,Madhya Pradesh,"Jai Narain College of Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Jawaharlal Institute of Technology, Borawan, Khargone",,,,none
-MP DTE,Madhya Pradesh,"Jawaharlal Nehru College of Technology, Rewa",,,,none
-MP DTE,Madhya Pradesh,"Kailash Narayan Patidar College of Science & Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,LNCT (BHOPAL) INDORE CAMPUS,,,,none
-MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology & Science (RIT), Indore",,,,none
-MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology & Science, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology Excellence, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology, Bhopal",C-36022,C-36022,Lakshmi Narain College of Technology,college id
-MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology, Indore",,,,none
-MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology, Jabalpur",,,,none
-MP DTE,Madhya Pradesh,"Laxmipati Institute of Science & Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"MILLENNIUM COLLEGE OF TECHNOLOGY, BHOPAL",,,,none
-MP DTE,Madhya Pradesh,"Madhav Institute of Technology and Science, Gwalior (Deemed University)",,,,none
-MP DTE,Madhya Pradesh,"Mahakal Institute Technology & Management, Ujjain",,,,none
-MP DTE,Madhya Pradesh,"Mahakal Instute of Technology, Ujjain",,,,none
-MP DTE,Madhya Pradesh,"Maharana Pratap College of Technology, Gwalior",,,,none
-MP DTE,Madhya Pradesh,"Malwa Institute of Science & Technology, Indore",,,,none
-MP DTE,Madhya Pradesh,"Malwa Institute of Technology, Indore",,,,none
-MP DTE,Madhya Pradesh,"Millenium Institute of Technology and Science, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Millenium Institute of Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Mittal Institute of Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"NRI Institute of Information Science & Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Nowgong Engineering College, Nowgong (NEC)",,,,none
-MP DTE,Madhya Pradesh,"Oriental College of Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Oriental Institute of Science & Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"PRESTIGE INSTITUTE OF MANAGEMENT AND RESEARCH, BHOPAL",,,,none
-MP DTE,Madhya Pradesh,"PT. DEVPRABHAKAR SHASTRI COLLEGE OF TECHNOLOGY, Chhatarpur",,,,none
-MP DTE,Madhya Pradesh,"Patel College of Science & Technology, Indore",,,,none
-MP DTE,Madhya Pradesh,"Prashantee Institute of Technology & Science, Ujjain",,,,none
-MP DTE,Madhya Pradesh,"Prestige Institute of Engineering Management and Research, Indore",,,,none
-MP DTE,Madhya Pradesh,"Radha Raman Institute of Technology, & Science, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Radharaman Engineering College, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Rajeev Gandhi Prodyogiki Mahavidhyalaya, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Rewa Engineering College, Rewa (REC)",C-36223,C-36223,Rewa Engineering College,college id
-MP DTE,Madhya Pradesh,"Rewa Institute of Technology, Rewa",,,,none
-MP DTE,Madhya Pradesh,"Rustamji Institute of Technology, Tekanpur, Gwalior",C-36033,C-36033,Rustamji Institute of Technology,college id
-MP DTE,Madhya Pradesh,"SATPUDA COLLEGE OF ENGINEERING AND POLYTECHNIC, BALAGHAT",,,,none
-MP DTE,Madhya Pradesh,"SCHOOL OF ENGINEERING AND TECHNOLOGY, SAMRAT VIKRAMADITYA VISHWAVIDYALAYA, UJJAIN",,,,none
-MP DTE,Madhya Pradesh,"SCHOOL OF INFORMATION TECHNOLOGY, RGPV BHOPAL",,,,none
-MP DTE,Madhya Pradesh,"SHRI RAMA KRISHNA COLLEGE OF ENGINEERING SCIENCE AND MANAGEMENT (SRKCESM), SATNA",,,,none
-MP DTE,Madhya Pradesh,"Sagar Institute of Research & Technology - Excellence, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Sagar Institute of Research & Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,Sagar Institute of Science & Technology (SISTEC) Bhopal,,,,none
-MP DTE,Madhya Pradesh,"Sagar Institute of Science Technology & Research, (SISTec-R), Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Sagar Institute of Science, Technology & Engineering(SISTec-E), Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Samrat Ashok Technological Institute, Vidisha",C-35965,C-35965,"Samrat Ashok Technological Institute, Vidisha",college id
-MP DTE,Madhya Pradesh,"Sant Singaji Engineering College, Dewas",,,,none
-MP DTE,Madhya Pradesh,"Saraswati Institute of Engineering & Technology, Jabalpur",,,,none
-MP DTE,Madhya Pradesh,"Sha-Shib College of Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Shiv Kumar Singh Institute of Technology & Science, Indore",,,,none
-MP DTE,Madhya Pradesh,"Shivajirao Kadam Institute of Technology and Management-Technical Campus, Indore",,,,none
-MP DTE,Madhya Pradesh,"Shreejee Institute of Technology and Management, Khargone",,,,none
-MP DTE,Madhya Pradesh,"Shri Balaji Institute of Technology & Management, Betul",,,,none
-MP DTE,Madhya Pradesh,"Shri Dadaji Institute of Technology & Science, Khandwa",,,,none
+MP DTE,Madhya Pradesh,"Acropolis Institute of Technology & Research, Indore",mp-dte:acropolis institute technology research indore,C-29705,"Acropolis Institute of Technology & Research, Indore",exact name
+MP DTE,Madhya Pradesh,"Adina Institute of Science & Technology, Sagar",mp-dte:adina institute science technology sagar,C-36247,"Adina Institute of Science & Technology, Sagar",exact name
+MP DTE,Madhya Pradesh,"Aditya College of Technology & Science, Satna",mp-dte:aditya college technology science satna,C-31851,"Aditya College of Technology & Science, Satna",exact name
+MP DTE,Madhya Pradesh,"All Saints College of Technology, Bhopal",mp-dte:all saints college technology bhopal,C-36271,"All Saints College of Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Alpine Institute of Technology, Ujjain",mp-dte:alpine institute technology ujjain,C-31634,"Alpine Institute of Technology, Ujjain",exact name
+MP DTE,Madhya Pradesh,"Annie Institute of Technology and Research Centre, Chhindwara",mp-dte:annie institute technology research centre chhindwara,C-52267,"Annie Institute of Technology and Research Centre, Chhindwara",exact name
+MP DTE,Madhya Pradesh,"Astral Institute of Technology & Research, Indore",mp-dte:astral institute technology research indore,C-29886,"Astral Institute of Technology & Research, Indore",exact name
+MP DTE,Madhya Pradesh,"BADERIA GLOBAL INSTITUTE OF ENGINEERING & MANAGEMENT, JABALPUR",mp-dte:baderia global institute engineering management jabalpur,C-35931,"BADERIA GLOBAL INSTITUTE OF ENGINEERING & MANAGEMENT, JABALPUR",exact name
+MP DTE,Madhya Pradesh,"BM College of Technology, Indore",mp-dte:bm college technology indore,C-29694,"BM College of Technology, Indore",exact name
+MP DTE,Madhya Pradesh,"Babulal Tarabai Institute of Research & Technology, Sagar",mp-dte:babulal tarabai institute research technology sagar,C-36169,"Babulal Tarabai Institute of Research & Technology, Sagar",exact name
+MP DTE,Madhya Pradesh,"Bansal College of Engineering, Obedullaganj, Raisen",mp-dte:bansal college engineering obedullaganj raisen,C-36228,"Bansal College of Engineering, Obedullaganj, Raisen",exact name
+MP DTE,Madhya Pradesh,"Bansal Institute of Research & Technology, Bhopal",mp-dte:bansal institute research technology bhopal,C-36015,"Bansal Institute of Research & Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Bansal Institute of Research Technology & Science, Bhopal",mp-dte:bansal institute research technology science bhopal,C-36108,"Bansal Institute of Research Technology & Science, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Bansal Institute of Science & Technology, Bhopal",mp-dte:bansal institute science technology bhopal,C-35986,"Bansal Institute of Science & Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Bethesda Institute of Technology and Science, Gwalior",mp-dte:bethesda institute technology science gwalior,C-35949,"Bethesda Institute of Technology and Science, Gwalior",exact name
+MP DTE,Madhya Pradesh,"Bhopal Institute of Technology & Management, Bhopal",mp-dte:bhopal institute technology management bhopal,C-36020,"Bhopal Institute of Technology & Management, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Bhopal Institute of Technology & Science, Bhopal",mp-dte:bhopal institute technology science bhopal,C-51603,"Bhopal Institute of Technology & Science, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Bhopal Institute of Technology, Bhopal",mp-dte:bhopal institute technology bhopal,C-51609,"Bhopal Institute of Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Chameli Devi Group of Institutions, Indore",mp-dte:chameli devi group institutions indore,C-36096,"Chameli Devi Group of Institutions, Indore",exact name
+MP DTE,Madhya Pradesh,"Corporate Institute of Science & Technology, Bhopal",mp-dte:corporate institute science technology bhopal,C-36095,"Corporate Institute of Science & Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"DR. A.P.J. ABDUL KALAM UIT, JHABUA",mp-dte:dr a p j abdul kalam uit jhabua,C-56187,"DR. A.P.J. ABDUL KALAM UIT, JHABUA",exact name
+MP DTE,Madhya Pradesh,"DR. BHAGAT SINGH RAI INSTITUTE OF TECHNOLOGY, SEONI",mp-dte:dr bhagat singh rai institute technology seoni,C-71723,"DR. BHAGAT SINGH RAI INSTITUTE OF TECHNOLOGY, SEONI",exact name
+MP DTE,Madhya Pradesh,"Guru Ramdas Khalsa Institute of Science & Technology, Jabalpur",mp-dte:guru ramdas khalsa institute science technology jabalpur,C-66569,"Guru Ramdas Khalsa Institute of Science & Technology, Jabalpur",exact name
+MP DTE,Madhya Pradesh,"Gwalior Institute of Information Technology, Gwalior",mp-dte:gwalior institute information technology gwalior,C-36255,"Gwalior Institute of Information Technology, Gwalior",exact name
+MP DTE,Madhya Pradesh,"Gyan Ganga College of Technology, Jabalpur",mp-dte:gyan ganga college technology jabalpur,C-53648,"Gyan Ganga College of Technology, Jabalpur",exact name
+MP DTE,Madhya Pradesh,"Gyan Ganga Institute of Technology & Science, Jabalpur",mp-dte:gyan ganga institute technology science jabalpur,C-53649,"Gyan Ganga Institute of Technology & Science, Jabalpur",exact name
+MP DTE,Madhya Pradesh,"Gyan Sagar College of Engineering, Sagar",mp-dte:gyan sagar college engineering sagar,C-35943,"Gyan Sagar College of Engineering, Sagar",exact name
+MP DTE,Madhya Pradesh,"Hitkarni College of Engineering & Technology, Jabalpur",mp-dte:hitkarni college engineering technology jabalpur,C-36303,"Hitkarni College of Engineering & Technology, Jabalpur",exact name
+MP DTE,Madhya Pradesh,"IASSCOM fortune Institute of Technology, Bhopal",mp-dte:iasscom fortune institute technology bhopal,C-36288,"IASSCOM fortune Institute of Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"IES College of Technology, Bhopal",mp-dte:ies college technology bhopal,C-35964,"IES College of Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"IPS Academy Institute of Engineering and Science, Indore Off Campus-1",mp-dte:ips academy institute engineering science indore off campus ,C-73878,"IPS Academy Institute of Engineering and Science, Indore Off Campus-1",exact name
+MP DTE,Madhya Pradesh,"IPS Academy, Institute of Engineering and Science, Indore",mp-dte:ips academy institute engineering science indore,C-36010,"IPS Academy, Institute of Engineering and Science, Indore",exact name
+MP DTE,Madhya Pradesh,"IPS College of Technology & Management, Gwalior",mp-dte:ips college technology management gwalior,C-36080,"IPS College of Technology & Management, Gwalior",exact name
+MP DTE,Madhya Pradesh,"Indira Gandhi Engineering College, Sagar (IGEC)",mp-dte:indira gandhi engineering college sagar igec,C-36224,"Indira Gandhi Engineering College, Sagar (IGEC)",exact name
+MP DTE,Madhya Pradesh,"Indore Institute of Science & Technology, Indore",mp-dte:indore institute science technology indore,C-36075,"Indore Institute of Science & Technology, Indore",exact name
+MP DTE,Madhya Pradesh,"Infinity Management & Engineering College, Sagar",mp-dte:infinity management engineering college sagar,C-36100,"Infinity Management & Engineering College, Sagar",exact name
+MP DTE,Madhya Pradesh,"Institute of Engineering Jiwaji University, Gwalior",mp-dte:institute engineering jiwaji university gwalior,,"Institute of Engineering Jiwaji University, Gwalior",exact name
+MP DTE,Madhya Pradesh,"Institute of Engineering and Technology, DAVV, Indore",mp-dte:institute engineering technology davv indore,,"Institute of Engineering and Technology, DAVV, Indore",exact name
+MP DTE,Madhya Pradesh,"Institute of Technology and Management, Gwalior",mp-dte:institute technology management gwalior,C-36219,"Institute of Technology and Management, Gwalior",exact name
+MP DTE,Madhya Pradesh,"Jabalpur Engineering College, Jabalpur, (JEC)",mp-dte:jabalpur engineering college jabalpur jec,C-36305,"Jabalpur Engineering College, Jabalpur, (JEC)",exact name
+MP DTE,Madhya Pradesh,"Jai Narain College of Technology, Bhopal",mp-dte:jai narain college technology bhopal,C-35971,"Jai Narain College of Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Jawaharlal Institute of Technology, Borawan, Khargone",mp-dte:jawaharlal institute technology borawan khargone,C-36236,"Jawaharlal Institute of Technology, Borawan, Khargone",exact name
+MP DTE,Madhya Pradesh,"Jawaharlal Nehru College of Technology, Rewa",mp-dte:jawaharlal nehru college technology rewa,C-31858,"Jawaharlal Nehru College of Technology, Rewa",exact name
+MP DTE,Madhya Pradesh,"Kailash Narayan Patidar College of Science & Technology, Bhopal",mp-dte:kailash narayan patidar college science technology bhopal,C-36191,"Kailash Narayan Patidar College of Science & Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,LNCT (BHOPAL) INDORE CAMPUS,mp-dte:lnct bhopal indore campus,C-75745,LNCT (BHOPAL) INDORE CAMPUS,exact name
+MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology & Science (RIT), Indore",mp-dte:lakshmi narain college technology science rit indore,,"Lakshmi Narain College of Technology & Science (RIT), Indore",exact name
+MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology & Science, Bhopal",mp-dte:lakshmi narain college technology science bhopal,C-36009,"Lakshmi Narain College of Technology & Science, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology Excellence, Bhopal",mp-dte:lakshmi narain college technology excellence bhopal,C-36030,"Lakshmi Narain College of Technology Excellence, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology, Bhopal",mp-dte:lakshmi narain college technology bhopal,C-36022,"Lakshmi Narain College of Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology, Indore",mp-dte:lakshmi narain college technology indore,C-29649,"Lakshmi Narain College of Technology, Indore",exact name
+MP DTE,Madhya Pradesh,"Lakshmi Narain College of Technology, Jabalpur",mp-dte:lakshmi narain college technology jabalpur,C-35999,"Lakshmi Narain College of Technology, Jabalpur",exact name
+MP DTE,Madhya Pradesh,"Laxmipati Institute of Science & Technology, Bhopal",mp-dte:laxmipati institute science technology bhopal,C-48214,"Laxmipati Institute of Science & Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"MILLENNIUM COLLEGE OF TECHNOLOGY, BHOPAL",mp-dte:millennium college technology bhopal,,"MILLENNIUM COLLEGE OF TECHNOLOGY, BHOPAL",exact name
+MP DTE,Madhya Pradesh,"Madhav Institute of Technology and Science, Gwalior (Deemed University)",mp-dte:madhav institute technology science gwalior deemed universit,U-1329,"Madhav Institute of Technology and Science, Gwalior (Deemed University)",exact name
+MP DTE,Madhya Pradesh,"Mahakal Institute Technology & Management, Ujjain",mp-dte:mahakal institute technology management ujjain,C-35937,"Mahakal Institute Technology & Management, Ujjain",exact name
+MP DTE,Madhya Pradesh,"Mahakal Instute of Technology, Ujjain",mp-dte:mahakal instute technology ujjain,C-35963,"Mahakal Instute of Technology, Ujjain",exact name
+MP DTE,Madhya Pradesh,"Maharana Pratap College of Technology, Gwalior",mp-dte:maharana pratap college technology gwalior,C-36208,"Maharana Pratap College of Technology, Gwalior",exact name
+MP DTE,Madhya Pradesh,"Malwa Institute of Science & Technology, Indore",mp-dte:malwa institute science technology indore,C-36149,"Malwa Institute of Science & Technology, Indore",exact name
+MP DTE,Madhya Pradesh,"Malwa Institute of Technology, Indore",mp-dte:malwa institute technology indore,C-29854,"Malwa Institute of Technology, Indore",exact name
+MP DTE,Madhya Pradesh,"Millenium Institute of Technology and Science, Bhopal",mp-dte:millenium institute technology science bhopal,C-36299,"Millenium Institute of Technology and Science, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Millenium Institute of Technology, Bhopal",mp-dte:millenium institute technology bhopal,C-35969,"Millenium Institute of Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Mittal Institute of Technology, Bhopal",mp-dte:mittal institute technology bhopal,C-36081,"Mittal Institute of Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"NRI Institute of Information Science & Technology, Bhopal",mp-dte:nri institute information science technology bhopal,C-55559,"NRI Institute of Information Science & Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Nowgong Engineering College, Nowgong (NEC)",mp-dte:nowgong engineering college nowgong nec,C-62609,"Nowgong Engineering College, Nowgong (NEC)",exact name
+MP DTE,Madhya Pradesh,"Oriental College of Technology, Bhopal",mp-dte:oriental college technology bhopal,C-36262,"Oriental College of Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Oriental Institute of Science & Technology, Bhopal",mp-dte:oriental institute science technology bhopal,C-36117,"Oriental Institute of Science & Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"PRESTIGE INSTITUTE OF MANAGEMENT AND RESEARCH, BHOPAL",mp-dte:prestige institute management research bhopal,C-36185,"PRESTIGE INSTITUTE OF MANAGEMENT AND RESEARCH, BHOPAL",exact name
+MP DTE,Madhya Pradesh,"PT. DEVPRABHAKAR SHASTRI COLLEGE OF TECHNOLOGY, Chhatarpur",mp-dte:pt devprabhakar shastri college technology chhatarpur,C-36125,"PT. DEVPRABHAKAR SHASTRI COLLEGE OF TECHNOLOGY, Chhatarpur",exact name
+MP DTE,Madhya Pradesh,"Patel College of Science & Technology, Indore",mp-dte:patel college science technology indore,C-29800,"Patel College of Science & Technology, Indore",exact name
+MP DTE,Madhya Pradesh,"Prashantee Institute of Technology & Science, Ujjain",mp-dte:prashantee institute technology science ujjain,C-35950,"Prashantee Institute of Technology & Science, Ujjain",exact name
+MP DTE,Madhya Pradesh,"Prestige Institute of Engineering Management and Research, Indore",mp-dte:prestige institute engineering management research indore,C-36003,"Prestige Institute of Engineering Management and Research, Indore",exact name
+MP DTE,Madhya Pradesh,"Radha Raman Institute of Technology, & Science, Bhopal",mp-dte:radha raman institute technology science bhopal,C-35920,"Radha Raman Institute of Technology, & Science, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Radharaman Engineering College, Bhopal",mp-dte:radharaman engineering college bhopal,C-36290,"Radharaman Engineering College, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Rajeev Gandhi Prodyogiki Mahavidhyalaya, Bhopal",mp-dte:rajeev gandhi prodyogiki mahavidhyalaya bhopal,C-35112,"Rajeev Gandhi Prodyogiki Mahavidhyalaya, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Rewa Engineering College, Rewa (REC)",mp-dte:rewa engineering college rewa rec,C-36223,"Rewa Engineering College, Rewa (REC)",exact name
+MP DTE,Madhya Pradesh,"Rewa Institute of Technology, Rewa",mp-dte:rewa institute technology rewa,C-31827,"Rewa Institute of Technology, Rewa",exact name
+MP DTE,Madhya Pradesh,"Rustamji Institute of Technology, Tekanpur, Gwalior",mp-dte:rustamji institute technology tekanpur gwalior,C-36033,"Rustamji Institute of Technology, Tekanpur, Gwalior",exact name
+MP DTE,Madhya Pradesh,"SATPUDA COLLEGE OF ENGINEERING AND POLYTECHNIC, BALAGHAT",mp-dte:satpuda college engineering polytechnic balaghat,C-69207,"SATPUDA COLLEGE OF ENGINEERING AND POLYTECHNIC, BALAGHAT",exact name
+MP DTE,Madhya Pradesh,"SCHOOL OF ENGINEERING AND TECHNOLOGY, SAMRAT VIKRAMADITYA VISHWAVIDYALAYA, UJJAIN",mp-dte:school engineering technology samrat vikramaditya vishwavidy,,"SCHOOL OF ENGINEERING AND TECHNOLOGY, SAMRAT VIKRAMADITYA VISHWAVIDYALAYA, UJJAIN",exact name
+MP DTE,Madhya Pradesh,"SCHOOL OF INFORMATION TECHNOLOGY, RGPV BHOPAL",mp-dte:school information technology rgpv bhopal,C-64132,"SCHOOL OF INFORMATION TECHNOLOGY, RGPV BHOPAL",exact name
+MP DTE,Madhya Pradesh,"SHRI RAMA KRISHNA COLLEGE OF ENGINEERING SCIENCE AND MANAGEMENT (SRKCESM), SATNA",mp-dte:shri rama krishna college engineering science management srk,C-74110,"SHRI RAMA KRISHNA COLLEGE OF ENGINEERING SCIENCE AND MANAGEMENT (SRKCESM), SATNA",exact name
+MP DTE,Madhya Pradesh,"Sagar Institute of Research & Technology - Excellence, Bhopal",mp-dte:sagar institute research technology excellence bhopal,C-35957,"Sagar Institute of Research & Technology - Excellence, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Sagar Institute of Research & Technology, Bhopal",mp-dte:sagar institute research technology bhopal,C-36202,"Sagar Institute of Research & Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,Sagar Institute of Science & Technology (SISTEC) Bhopal,mp-dte:sagar institute science technology sistec bhopal,C-36296,Sagar Institute of Science & Technology (SISTEC) Bhopal,exact name
+MP DTE,Madhya Pradesh,"Sagar Institute of Science Technology & Research, (SISTec-R), Bhopal",mp-dte:sagar institute science technology research sistec r bhopal,C-35967,"Sagar Institute of Science Technology & Research, (SISTec-R), Bhopal",exact name
+MP DTE,Madhya Pradesh,"Sagar Institute of Science, Technology & Engineering(SISTec-E), Bhopal",mp-dte:sagar institute science technology engineering sistec e bhop,C-35929,"Sagar Institute of Science, Technology & Engineering(SISTec-E), Bhopal",exact name
+MP DTE,Madhya Pradesh,"Samrat Ashok Technological Institute, Vidisha",mp-dte:samrat ashok technological institute vidisha,C-35965,"Samrat Ashok Technological Institute, Vidisha",exact name
+MP DTE,Madhya Pradesh,"Sant Singaji Engineering College, Dewas",mp-dte:sant singaji engineering college dewas,C-75826,"Sant Singaji Engineering College, Dewas",exact name
+MP DTE,Madhya Pradesh,"Saraswati Institute of Engineering & Technology, Jabalpur",mp-dte:saraswati institute engineering technology jabalpur,C-36150,"Saraswati Institute of Engineering & Technology, Jabalpur",exact name
+MP DTE,Madhya Pradesh,"Sha-Shib College of Technology, Bhopal",mp-dte:sha shib college technology bhopal,C-36309,"Sha-Shib College of Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Shiv Kumar Singh Institute of Technology & Science, Indore",mp-dte:shiv kumar singh institute technology science indore,C-36018,"Shiv Kumar Singh Institute of Technology & Science, Indore",exact name
+MP DTE,Madhya Pradesh,"Shivajirao Kadam Institute of Technology and Management-Technical Campus, Indore",mp-dte:shivajirao kadam institute technology management technical c,,"Shivajirao Kadam Institute of Technology and Management-Technical Campus, Indore",exact name
+MP DTE,Madhya Pradesh,"Shreejee Institute of Technology and Management, Khargone",mp-dte:shreejee institute technology management khargone,C-36197,"Shreejee Institute of Technology and Management, Khargone",exact name
+MP DTE,Madhya Pradesh,"Shri Balaji Institute of Technology & Management, Betul",mp-dte:shri balaji institute technology management betul,C-36246,"Shri Balaji Institute of Technology & Management, Betul",exact name
+MP DTE,Madhya Pradesh,"Shri Dadaji Institute of Technology & Science, Khandwa",mp-dte:shri dadaji institute technology science khandwa,C-36266,"Shri Dadaji Institute of Technology & Science, Khandwa",exact name
 MP DTE,Madhya Pradesh,"Shri G.S. Institute of Technology & Science, Indore (M.P.)",C-36143,C-36143,Shri G. S. Institute of Technology and Science Indore,college id
-MP DTE,Madhya Pradesh,"Shri Guru Sandipani Institute of Technology & Science, Ujjain",,,,none
-MP DTE,Madhya Pradesh,"Shri Ram College of Engineering & Management, Banmore",,,,none
-MP DTE,Madhya Pradesh,"Shri Ram Group of Institution (Faculty of Engineering, Pharmacy, MBA, MCA), Jabalpur",,,,none
-MP DTE,Madhya Pradesh,"Shri Ram Institute of Information Technology, Banmore, Morena",,,,none
-MP DTE,Madhya Pradesh,"Shri Ram Institute of Science & Technology, Jabalpur",,,,none
-MP DTE,Madhya Pradesh,"Shri Ram Institute of Technology, Jabalpur",,,,none
-MP DTE,Madhya Pradesh,"Shri Yogendra Sagar Institute of Technology & Science, Ratlam",,,,none
-MP DTE,Madhya Pradesh,"Srajan Institute of Tech., Management & Science, Ratlam",,,,none
-MP DTE,Madhya Pradesh,"Sri Aurobindo Institute of Technology, Indore",,,,none
-MP DTE,Madhya Pradesh,"St. Aloysius Institute of Technology, Jabalpur",,,,none
-MP DTE,Madhya Pradesh,"Sushila Devi Bansal College of Engineering, Indore",,,,none
-MP DTE,Madhya Pradesh,"Sushila Devi Bansal College of Technology, indore",,,,none
-MP DTE,Madhya Pradesh,"Swami Vivekanand College of Engineering, Indore",,,,none
-MP DTE,Madhya Pradesh,"Swami Vivekanand College of Science & Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"TECHNOCRATS INSTITUTE OF TECHNOLOGY-COMPUTER SCIENCE AND ENGINEERING, BHOPAL",,,,none
-MP DTE,Madhya Pradesh,"Takshshila Institute of Engineering & Technology, Jabalpur",,,,none
-MP DTE,Madhya Pradesh,"Technocrats Institute of Technology & Science, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Technocrats Institute of Technology (Excellence), Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Technocrats Institute of Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"Thakur Shiv Kumar Singh Memorial Engineering College, Burhanpur",,,,none
-MP DTE,Madhya Pradesh,"Truba Institute of Engineering & Information Technology, Bhopal",,,,none
-MP DTE,Madhya Pradesh,UJJAIN ENGINEERING COLLEGE (FORMERLY GOVT. ENGG. COLLEGE ESTB. IN 1966),C-36192,C-36192,Ujjain Engineering College,college id
-MP DTE,Madhya Pradesh,"UNIVERSITY INSTITUTE OF TECHNOLOGY RGPV, SHIVPURI",,,,none
-MP DTE,Madhya Pradesh,"University Institute of Technology Barkatullah University, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"University Institute of Technology RGPV, Bhopal",,,,none
-MP DTE,Madhya Pradesh,"University Institute of Technology, Shahdol (Constituent College of RGPV)",,,,none
-MP DTE,Madhya Pradesh,"VNS GROUP OF INSTITUTIONS, BHOPAL",,,,none
-MP DTE,Madhya Pradesh,"Vaishnavi Institutes of Technology and Science, Raisen",,,,none
-MP DTE,Madhya Pradesh,Vikrant Institute of Technology & Management Indore,,,,none
-MP DTE,Madhya Pradesh,"Vindhya Institute of Technology & Science, Satna",,,,none
+MP DTE,Madhya Pradesh,"Shri Guru Sandipani Institute of Technology & Science, Ujjain",mp-dte:shri guru sandipani institute technology science ujjain,C-36195,"Shri Guru Sandipani Institute of Technology & Science, Ujjain",exact name
+MP DTE,Madhya Pradesh,"Shri Ram College of Engineering & Management, Banmore",mp-dte:shri ram college engineering management banmore,C-36181,"Shri Ram College of Engineering & Management, Banmore",exact name
+MP DTE,Madhya Pradesh,"Shri Ram Group of Institution (Faculty of Engineering, Pharmacy, MBA, MCA), Jabalpur",mp-dte:shri ram group institution faculty engineering pharmacy mba ,C-36058,"Shri Ram Group of Institution (Faculty of Engineering, Pharmacy, MBA, MCA), Jabalpur",exact name
+MP DTE,Madhya Pradesh,"Shri Ram Institute of Information Technology, Banmore, Morena",mp-dte:shri ram institute information technology banmore morena,C-35928,"Shri Ram Institute of Information Technology, Banmore, Morena",exact name
+MP DTE,Madhya Pradesh,"Shri Ram Institute of Science & Technology, Jabalpur",mp-dte:shri ram institute science technology jabalpur,C-35958,"Shri Ram Institute of Science & Technology, Jabalpur",exact name
+MP DTE,Madhya Pradesh,"Shri Ram Institute of Technology, Jabalpur",mp-dte:shri ram institute technology jabalpur,C-35992,"Shri Ram Institute of Technology, Jabalpur",exact name
+MP DTE,Madhya Pradesh,"Shri Yogendra Sagar Institute of Technology & Science, Ratlam",mp-dte:shri yogendra sagar institute technology science ratlam,C-36200,"Shri Yogendra Sagar Institute of Technology & Science, Ratlam",exact name
+MP DTE,Madhya Pradesh,"Srajan Institute of Tech., Management & Science, Ratlam",mp-dte:srajan institute tech management science ratlam,C-73913,"Srajan Institute of Tech., Management & Science, Ratlam",exact name
+MP DTE,Madhya Pradesh,"Sri Aurobindo Institute of Technology, Indore",mp-dte:sri aurobindo institute technology indore,C-35942,"Sri Aurobindo Institute of Technology, Indore",exact name
+MP DTE,Madhya Pradesh,"St. Aloysius Institute of Technology, Jabalpur",mp-dte:st aloysius institute technology jabalpur,C-36084,"St. Aloysius Institute of Technology, Jabalpur",exact name
+MP DTE,Madhya Pradesh,"Sushila Devi Bansal College of Engineering, Indore",mp-dte:sushila devi bansal college engineering indore,C-29720,"Sushila Devi Bansal College of Engineering, Indore",exact name
+MP DTE,Madhya Pradesh,"Sushila Devi Bansal College of Technology, indore",mp-dte:sushila devi bansal college technology indore,C-29658,"Sushila Devi Bansal College of Technology, indore",exact name
+MP DTE,Madhya Pradesh,"Swami Vivekanand College of Engineering, Indore",mp-dte:swami vivekanand college engineering indore,C-36244,"Swami Vivekanand College of Engineering, Indore",exact name
+MP DTE,Madhya Pradesh,"Swami Vivekanand College of Science & Technology, Bhopal",mp-dte:swami vivekanand college science technology bhopal,C-59176,"Swami Vivekanand College of Science & Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"TECHNOCRATS INSTITUTE OF TECHNOLOGY-COMPUTER SCIENCE AND ENGINEERING, BHOPAL",mp-dte:technocrats institute technology computer science engineerin,,"TECHNOCRATS INSTITUTE OF TECHNOLOGY-COMPUTER SCIENCE AND ENGINEERING, BHOPAL",exact name
+MP DTE,Madhya Pradesh,"Takshshila Institute of Engineering & Technology, Jabalpur",mp-dte:takshshila institute engineering technology jabalpur,C-35945,"Takshshila Institute of Engineering & Technology, Jabalpur",exact name
+MP DTE,Madhya Pradesh,"Technocrats Institute of Technology & Science, Bhopal",mp-dte:technocrats institute technology science bhopal,C-36310,"Technocrats Institute of Technology & Science, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Technocrats Institute of Technology (Excellence), Bhopal",mp-dte:technocrats institute technology excellence bhopal,C-36035,"Technocrats Institute of Technology (Excellence), Bhopal",exact name
+MP DTE,Madhya Pradesh,"Technocrats Institute of Technology, Bhopal",mp-dte:technocrats institute technology bhopal,C-36306,"Technocrats Institute of Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,"Thakur Shiv Kumar Singh Memorial Engineering College, Burhanpur",mp-dte:thakur shiv kumar singh memorial engineering college burhanp,C-36278,"Thakur Shiv Kumar Singh Memorial Engineering College, Burhanpur",exact name
+MP DTE,Madhya Pradesh,"Truba Institute of Engineering & Information Technology, Bhopal",mp-dte:truba institute engineering information technology bhopal,C-36092,"Truba Institute of Engineering & Information Technology, Bhopal",exact name
+MP DTE,Madhya Pradesh,UJJAIN ENGINEERING COLLEGE (FORMERLY GOVT. ENGG. COLLEGE ESTB. IN 1966),mp-dte:ujjain engineering college formerly government engg college ,C-36192,UJJAIN ENGINEERING COLLEGE (FORMERLY GOVT. ENGG. COLLEGE ESTB. IN 1966),exact name
+MP DTE,Madhya Pradesh,"UNIVERSITY INSTITUTE OF TECHNOLOGY RGPV, SHIVPURI",mp-dte:university institute technology rgpv shivpuri,C-63926,"UNIVERSITY INSTITUTE OF TECHNOLOGY RGPV, SHIVPURI",exact name
+MP DTE,Madhya Pradesh,"University Institute of Technology Barkatullah University, Bhopal",mp-dte:university institute technology barkatullah university bhopa,,"University Institute of Technology Barkatullah University, Bhopal",exact name
+MP DTE,Madhya Pradesh,"University Institute of Technology RGPV, Bhopal",mp-dte:university institute technology rgpv bhopal,C-35953,"University Institute of Technology RGPV, Bhopal",exact name
+MP DTE,Madhya Pradesh,"University Institute of Technology, Shahdol (Constituent College of RGPV)",mp-dte:university institute technology shahdol constituent college ,C-58039,"University Institute of Technology, Shahdol (Constituent College of RGPV)",exact name
+MP DTE,Madhya Pradesh,"VNS GROUP OF INSTITUTIONS, BHOPAL",mp-dte:vns group institutions bhopal,C-36061,"VNS GROUP OF INSTITUTIONS, BHOPAL",exact name
+MP DTE,Madhya Pradesh,"Vaishnavi Institutes of Technology and Science, Raisen",mp-dte:vaishnavi institutes technology science raisen,C-36089,"Vaishnavi Institutes of Technology and Science, Raisen",exact name
+MP DTE,Madhya Pradesh,Vikrant Institute of Technology & Management Indore,mp-dte:vikrant institute technology management indore,C-36315,Vikrant Institute of Technology & Management Indore,exact name
+MP DTE,Madhya Pradesh,"Vindhya Institute of Technology & Science, Satna",mp-dte:vindhya institute technology science satna,C-36093,"Vindhya Institute of Technology & Science, Satna",exact name
 CSAB-NEUT,Andhra Pradesh,"AU College of Engineering, Andhra University, Vishakhapatnam, Andhra Pradesh",ap-eapcet:AUCE,C-24004,"AU College of Engineering, Visakhapatnam",college id
 CSAB-NEUT,Karnataka,"BMS College Of Engg, Bangalore, Karnataka",kcet:b m s college engineering basavanagudi bangalore post box no,C-1262,"B M S College of Engineering, Basavanagudi, Bangalore (AUTONOMOUS) POST BOX NO 1908, BULL TEMPLE ROAD,BANGALORE",college id
 CSAB-NEUT,Telangana,"Chaitanya Bharati Institute of Technology, Gandipet, Hyderabad, Telangana",tg-eapcet:CBIT,C-25622,CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY,college id
@@ -544,7 +544,7 @@ CSAB-NEUT,Karnataka,"DR. AMBEDKAR INST. OF TECH., BANGALORE",kcet:dr ambedkar in
 CSAB-NEUT,Karnataka,THE NATIONAL INSTITUTE OF ENGINEERING MYSORE,,,,none
 CSAB-NEUT,Kerala,"Model Engineering College, Thrikkakara, Kochi, Kerala",,,,none
 CSAB-NEUT,Gujarat,"GOVT. ENGG. COLLEGE, MODASA",gujcet:government engineering college modasa,C-108,"Government Engineering College, Modasa",college id
-CSAB-NEUT,Chhattisgarh,"Govt. Engineering College, Bilaspur, Chattishgarh",,,,none
+CSAB-NEUT,Chhattisgarh,"Govt. Engineering College, Bilaspur, Chattishgarh",C-16635,C-16635,Government Engineering College Bilaspur,college id
 CSAB-NEUT,Maharashtra,"Gramaudyogik Shikshan Mandal's Marathwada Institute of Technology, Aurangabad, Maharashtra",mhtcet:02113,,"G. S. Mandal's Maharashtra Institute of Technology, Aurangabad",college id
 CSAB-NEUT,Maharashtra,"Janata Shikshan Prasarak Mandal's Babasaheb Naik College of Engineering, Pusad, Yavatmal, Maharastra",mhtcet:01117,,"Janata Shikshan Prasarak Mandal’s Babasaheb Naik College Of Engineering, Pusad",college id
 CSAB-NEUT,Maharashtra,"K K Wagh Education Society's K K Wagh Institute of Engineering Education & Research, Nashik, Maharastra",mhtcet:05121,,"K. K. Wagh Institute of Engineering Education and Research, Nashik",college id
@@ -555,13 +555,13 @@ CSAB-NEUT,Karnataka,"SIDDAGANGA INST. OF TECH., TUMKUR",kcet:siddaganga institut
 CSAB-NEUT,Karnataka,"SIR M. VISVESVARAYA INST. OF TECH., BANGALORE",kcet:sir m visvesvaraya institute technology bangalore krishnadev,C-1327,"Sir M.Visvesvaraya Institute of Technology, Bangalore KRISHNADEVARAYANAGAR, HUNASAMARANAHALLI, VIA YELAHANKA,BANGALORE - 562 157",college id
 CSAB-NEUT,Karnataka,"Shri Jayachamarajendra College of Engineering, Mysore, Karnataka",kcet:sri jayachamarajendra college engineering mysore jss technic,C-1412,"Sri Jayachamarajendra College of Engineering(Constituent College of JSS Science & Technology University), Mysore JSS TECHNICAL INSTITUTIONS CAMPUS,MANASAGANGOTHRI PO,MYSORE",college id
 CSAB-NEUT,Karnataka,"Sri Siddartha Institute of Technology, Tumkur, Karnataka",kcet:sri siddhartha institute technology maralur tumkur,C-36483,"Sri Siddhartha Institute of Technology MARALUR,TUMKUR",college id
-CSAB-NEUT,Madhya Pradesh,"Ujjain Engineering College, Ujjain, Madhya Pradesh",C-36192,C-36192,Ujjain Engineering College,college id
+CSAB-NEUT,Madhya Pradesh,"Ujjain Engineering College, Ujjain, Madhya Pradesh",mp-dte:ujjain engineering college formerly government engg college ,C-36192,UJJAIN ENGINEERING COLLEGE (FORMERLY GOVT. ENGG. COLLEGE ESTB. IN 1966),college id
 CSAB-NEUT,Maharashtra,"Aurangabad College of Engineering, Aurangabad",mhtcet:02250,C-51464,"Aurangabad College of Engineering, Naygaon Savangi, Aurangabad",college id
 CSAB-NEUT,Tamil Nadu,"GOVT. COLLEGE OF ENGG., TIRUNELLVELI",tnea:4974,C-27034,Government College of Engineering Tirunelveli District 627007,college id
 CSAB-NEUT,Maharashtra,"Government Engineering College, Chandrapur, Maharashtra",mhtcet:04004,,"Government College of Engineering, Chandrapur",college id
 CSAB-NEUT,Maharashtra,Govt. College of Engg. Aurangabad,mhtcet:02008,C-34341,"Government College of Engineering, Chhatrapati Sambhajinagar",college id
 CSAB-NEUT,Odisha,"INDIRA GANDHI INSTITUTE OF TECHNOLOGY, SARANG",ojee:indira gandhi institute technology sarang,C-30127,"Indira Gandhi Institute of Technology, Sarang",college id
-CSAB-NEUT,Madhya Pradesh,"Jabalpur Engineering College, Jabalpur, Madhya Pradesh",,,,none
+CSAB-NEUT,Madhya Pradesh,"Jabalpur Engineering College, Jabalpur, Madhya Pradesh",mp-dte:jabalpur engineering college jabalpur jec,C-36305,"Jabalpur Engineering College, Jabalpur, (JEC)",college id
 CSAB-NEUT,Uttar Pradesh,"Kamla Nehru Institute of Technology, Sultanpur, Uttar Pradesh",uptac:kamla nehru institute technology sultanpur,C-47019,"Kamla Nehru Institute of Technology, Sultanpur",college id
 CSAB-NEUT,Maharashtra,"Samarth Samaj's Shivajirao S. Jondhale College of Engg, Dombivli (E), Dist. Thane",mhtcet:03193,C-34225,"Shivajirao S. Jondhale College of Engineering, Dombivali,Mumbai",college id
 CSAB-NEUT,Odisha,"VSS University of Technology, Burla, Sambalpur, Odisha",ojee:veer surendra sai university technology burla,U-0367,"Veer Surendra Sai University of Technology, Burla",college id
@@ -582,20 +582,61 @@ CSAB-NEUT,Karnataka,"Dayanand Sagar College of Engineering, Bangalore, Karnataka
 CSAB-NEUT,Assam,"JORHAT ENGG. COLLEGE, JORHAT, ASSAM",,,,none
 CSAB-NEUT,Maharashtra,"LOK MANYA TILAK JANKALYAN SHIKHSHAN SANSTHA'S Lokmanya Tilak College of Engineering, VIKAS NAGAR, SEC-4 KOPARKHAIRANE, Navi Mumbai, MAHARASHTRA",mhtcet:03196,,"Lokmanya Tilak College of Engineering, Kopar Khairane, Navi Mumbai",college id
 CSAB-NEUT,Uttar Pradesh,"Madan Mohan Malaviya University of Technology, Gorakhpur",U-0739,U-0739,Madan Mohan Malaviya University of Technology,college id
-CSAB-NEUT,Madhya Pradesh,"Rewa Engineering College, Rewa, Madhya Pradesh",C-36223,C-36223,Rewa Engineering College,college id
+CSAB-NEUT,Madhya Pradesh,"Rewa Engineering College, Rewa, Madhya Pradesh",mp-dte:rewa engineering college rewa rec,C-36223,"Rewa Engineering College, Rewa (REC)",college id
 CSAB-NEUT,Madhya Pradesh,"SHRI GOVINDRAM SEKSARIA INSTITUTE OF TECHNOLOGY & SCIENCE, INDORE",C-36143,C-36143,Shri G. S. Institute of Technology and Science Indore,college id
 CSAB-NEUT,Karnataka,"MVJ College of Engineering, Bangalore, Karnataka",kcet:m v j college engineering bangalore near itpb channasandra k,C-1249,"M V J College of Engineering, Bangalore(AUTONOMOUS) NEAR ITPB,CHANNASANDRA,KADUGODI POST,BANGALORE",college id
 CSAB-NEUT,Karnataka,"PDA College of Engineering, Kalaburagi, Gulbarga, Karnataka",kcet:p d a college engineering gulbarga aiwan e shahi area statio,C-1301,"P D A College of Engineering, Gulbarga(AUTONOMOUS) AIWAN-E-SHAHI AREA,STATION ROAD,GULBARGA-585102",college id
 CSAB-NEUT,Maharashtra,"Deogiri Tech. Campus for Engg. & Management Studies, Aurangabad, Maharashtra",,,,none
 CSAB-NEUT,Uttar Pradesh,"Institute of Engineering & Technology, Lucknow, Uttar Pradesh",uptac:institute engineering technology lucknow,C-49311,"Institute of Engineering & Technology, Lucknow",college id
 CSAB-NEUT,Maharashtra,"Jawaharlal Darda Institute of Engineering & Technology, Gandhi Bhawan, Azad Maidan, Yavatmal, Maharashtra",mhtcet:01120,C-43070,"Jawaharlal Darda Institute of Engineering and Technology, Yavatmal",college id
-CSAB-NEUT,Madhya Pradesh,"Madhav Institute of Technology & Science, Gwalior, Madhya Pradesh",,,,none
+CSAB-NEUT,Madhya Pradesh,"Madhav Institute of Technology & Science, Gwalior, Madhya Pradesh",mp-dte:madhav institute technology science gwalior deemed universit,U-1329,"Madhav Institute of Technology and Science, Gwalior (Deemed University)",college id
 CSAB-NEUT,Maharashtra,"Maharshi Karve Stree Shikshan Samstha’s Cummins College of Engg. for Women, Karvenagar, Pune, Maharashtra",mhtcet:06276,,"MKSSS's Cummins College of Engineering for Women, Karvenagar,Pune",college id
 CSAB-NEUT,Gujarat,"Pandit Deendayal Energy University, Gandhinagar, Gujarat",gujcet:pandit deendayal energy university gandhinagar,U-0147,"Pandit Deendayal Energy University,Gandhinagar",college id
-CSAB-NEUT,Madhya Pradesh,"RAJIV GANDHI PROUDYOGIKI VISHWAVIDYALAYA, BHOPAL, MADHYA PRADESH",,,,none
+CSAB-NEUT,Madhya Pradesh,"RAJIV GANDHI PROUDYOGIKI VISHWAVIDYALAYA, BHOPAL, MADHYA PRADESH",U-0287,U-0287,Rajiv Gandhi Proudyogiki Vishwavidyalaya,college id
 CSAB-NEUT,Maharashtra,"Shah & Anchor Kutchi Engineering College, Shivaji Chowk, Chembur, Mumbai, Maharashtra",mhtcet:03148,,"Mahavir Education Trust's Shah & Anchor Kutchhi Engineering College, Mumbai",college id
 CSAB-NEUT,Tamil Nadu,"University College of Engineering (BIT Campus), Anna University, Tiruchirappalli, Tamil Nadu",tnea:3011,C-59033,University College of Engineering Tiruchirappalli (Bharathidasan Institute of Technology) Tiruchirappalli District 620024,college id
 CSAB-NEUT,Maharashtra,"Vidyalankar Institute of Technology, Mumbai, Maharashtra",mhtcet:03139,C-33588,"Vidyalankar Institute of Technology,Wadala, Mumbai",college id
+Bihar UGEAC,,"B. P. Mandal College of Engineering, Madhepura",bceceb:b p mandal college engineering madhepura,C-57157,"B. P. Mandal College of Engineering, Madhepura",exact name
+Bihar UGEAC,,"Bakhtiyarpur College of Engineering, Bakhtiyarpur",bceceb:bakhtiyarpur college engineering bakhtiyarpur,C-55756,"Bakhtiyarpur College of Engineering, Bakhtiyarpur",exact name
+Bihar UGEAC,,"Bhagalpur College of Engineering, Bhagalpur",bceceb:bhagalpur college engineering bhagalpur,C-42781,"Bhagalpur College of Engineering, Bhagalpur",exact name
+Bihar UGEAC,,"CIPET: Institute of Petrochemicals Technology, Bihta, Patna",bceceb:cipet institute petrochemicals technology bihta patna,C-73688,"CIPET: Institute of Petrochemicals Technology, Bihta, Patna",exact name
+Bihar UGEAC,,"Darbhanga College of Engineering, Darbhanga",bceceb:darbhanga college engineering darbhanga,C-8753,"Darbhanga College of Engineering, Darbhanga",exact name
+Bihar UGEAC,,"Dr. APJ Abdul Kalam Women's Institute of Technology, Darbhanga",bceceb:dr apj abdul kalam womens institute technology darbhanga,C-8765,"Dr. APJ Abdul Kalam Women's Institute of Technology, Darbhanga",exact name
+Bihar UGEAC,,"Gaya College of Engineering, Gaya",bceceb:gaya college engineering gaya,C-43567,"Gaya College of Engineering, Gaya",exact name
+Bihar UGEAC,,"Government Engineering College, Arwal",bceceb:government engineering college arwal,C-62677,"Government Engineering College, Arwal",exact name
+Bihar UGEAC,,"Government Engineering College, Aurangabad",bceceb:government engineering college aurangabad,C-62676,"Government Engineering College, Aurangabad",exact name
+Bihar UGEAC,,"Government Engineering College, Banka",bceceb:government engineering college banka,C-60330,"Government Engineering College, Banka",exact name
+Bihar UGEAC,,"Government Engineering College, Bhojpur",bceceb:government engineering college bhojpur,C-62666,"Government Engineering College, Bhojpur",exact name
+Bihar UGEAC,,"Government Engineering College, Buxar",bceceb:government engineering college buxar,C-62664,"Government Engineering College, Buxar",exact name
+Bihar UGEAC,,"Government Engineering College, Gopalganj",bceceb:government engineering college gopalganj,C-62675,"Government Engineering College, Gopalganj",exact name
+Bihar UGEAC,,"Government Engineering College, Jamui",bceceb:government engineering college jamui,C-60577,"Government Engineering College, Jamui",exact name
+Bihar UGEAC,,"Government Engineering College, Jehanabad",bceceb:government engineering college jehanabad,C-62663,"Government Engineering College, Jehanabad",exact name
+Bihar UGEAC,,"Government Engineering College, Kaimur",bceceb:government engineering college kaimur,C-62678,"Government Engineering College, Kaimur",exact name
+Bihar UGEAC,,"Government Engineering College, Khagaria",bceceb:government engineering college khagaria,C-62660,"Government Engineering College, Khagaria",exact name
+Bihar UGEAC,,"Government Engineering College, Kishanganj",bceceb:government engineering college kishanganj,C-64111,"Government Engineering College, Kishanganj",exact name
+Bihar UGEAC,,"Government Engineering College, Lakhisarai",bceceb:government engineering college lakhisarai,C-62289,"Government Engineering College, Lakhisarai",exact name
+Bihar UGEAC,,"Government Engineering College, Madhubani",bceceb:government engineering college madhubani,C-63224,"Government Engineering College, Madhubani",exact name
+Bihar UGEAC,,"Government Engineering College, Munger",bceceb:government engineering college munger,C-62290,"Government Engineering College, Munger",exact name
+Bihar UGEAC,,"Government Engineering College, Nawada",bceceb:government engineering college nawada,C-62680,"Government Engineering College, Nawada",exact name
+Bihar UGEAC,,"Government Engineering College, Samastipur",bceceb:government engineering college samastipur,C-62060,"Government Engineering College, Samastipur",exact name
+Bihar UGEAC,,"Government Engineering College, Sheikhpura",bceceb:government engineering college sheikhpura,C-62679,"Government Engineering College, Sheikhpura",exact name
+Bihar UGEAC,,"Government Engineering College, Sheohar",bceceb:government engineering college sheohar,C-63225,"Government Engineering College, Sheohar",exact name
+Bihar UGEAC,,"Government Engineering College, Siwan",bceceb:government engineering college siwan,C-62674,"Government Engineering College, Siwan",exact name
+Bihar UGEAC,,"Government Engineering College, Vaishali",bceceb:government engineering college vaishali,C-61216,"Government Engineering College, Vaishali",exact name
+Bihar UGEAC,,"Government Engineering College, West Champaran",bceceb:government engineering college west champaran,C-63223,"Government Engineering College, West Champaran",exact name
+Bihar UGEAC,,"Katihar Engineering College, Katihar",bceceb:katihar engineering college katihar,C-56063,"Katihar Engineering College, Katihar",exact name
+Bihar UGEAC,,"Lok Nayak Jai Prakash Institute of Technology, Chapra",bceceb:lok nayak jai prakash institute technology chapra,C-49166,"Lok Nayak Jai Prakash Institute of Technology, Chapra",exact name
+Bihar UGEAC,,"Motihari College of Engineering, Motihari",bceceb:motihari college engineering motihari,C-43251,"Motihari College of Engineering, Motihari",exact name
+Bihar UGEAC,,"Muzaffarpur Institute of Technology, Muzaffarpur",bceceb:muzaffarpur institute technology muzaffarpur,C-43247,"Muzaffarpur Institute of Technology, Muzaffarpur",exact name
+Bihar UGEAC,,"Nalanda College of Engineering, Chandi",bceceb:nalanda college engineering chandi,C-43565,"Nalanda College of Engineering, Chandi",exact name
+Bihar UGEAC,,"Purnea College of Engineering, Purnea",bceceb:purnea college engineering purnea,C-59212,"Purnea College of Engineering, Purnea",exact name
+Bihar UGEAC,,"Rashtrakavi Ramdhari Singh Dinkar College of Engineering, Begusarai",bceceb:rashtrakavi ramdhari singh dinkar college engineering begusa,C-55747,"Rashtrakavi Ramdhari Singh Dinkar College of Engineering, Begusarai",exact name
+Bihar UGEAC,,"Saharsa College of Engineering, Saharsa",bceceb:saharsa college engineering saharsa,C-59283,"Saharsa College of Engineering, Saharsa",exact name
+Bihar UGEAC,,"Sanjay Gandhi Institute of Dairy Technology, Patna",bceceb:sanjay gandhi institute dairy technology patna,C-8351,"Sanjay Gandhi Institute of Dairy Technology, Patna",exact name
+Bihar UGEAC,,"Sershah College of Engineering, Sasaram",bceceb:sershah college engineering sasaram,C-56062,"Sershah College of Engineering, Sasaram",exact name
+Bihar UGEAC,,"Shri Phanishwar Nath Renu Engineering College, Araria",bceceb:shri phanishwar nath renu engineering college araria,C-62957,"Shri Phanishwar Nath Renu Engineering College, Araria",exact name
+Bihar UGEAC,,"Sitamarhi Institute of Technology, Sitamarhi",bceceb:sitamarhi institute technology sitamarhi,C-56057,"Sitamarhi Institute of Technology, Sitamarhi",exact name
+Bihar UGEAC,,"Supaul College of Engineering, Supaul",bceceb:supaul college engineering supaul,C-59003,"Supaul College of Engineering, Supaul",exact name
 OJEE,Odisha,"Odisha University of Technology and Research (formerly College of Engineering and Technology), Bhubaneswar",ojee:odisha university technology research bhubaneswar,U-1239,"Odisha University of Technology and Research (formerly College of Engineering and Technology), Bhubaneswar",exact name
 OJEE,Odisha,"Veer Surendra Sai University of Technology, Burla",ojee:veer surendra sai university technology burla,U-0367,"Veer Surendra Sai University of Technology, Burla",exact name
 OJEE,Odisha,"BIJU PATNAIK UNIVERSITY OF TECHNOLOGY, ROURKELA",ojee:biju patnaik university technology rourkela,U-0351,"BIJU PATNAIK UNIVERSITY OF TECHNOLOGY, ROURKELA",exact name

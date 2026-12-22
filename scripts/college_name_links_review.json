@@ -220,10 +220,6 @@
       "name": "Delhi Technological University (DTU)",
       "card": "Delhi Technological University"
     },
-    "delhi|vivekananda-institute-of-professional-studies-technical-campus-pitampura-new-delhi": {
-      "college_id": null,
-      "name": "Vivekananda Institute of Professional Studies - Technical Campus, Pitampura, New Delhi"
-    },
     "gujarat|ananya-colege-of-medicine-and-research": {
       "college_id": "C-70391",
       "name": "Ananya Colege of Medicine and Research",
@@ -748,18 +744,6 @@
       "name": "ATAL BIHARI VAJPAYEE GOVERNMENT MEDICAL COLLEGE VIDISHA",
       "card": "Government Medical College, Vidisha, MP"
     },
-    "madhya-pradesh|bhopal-institute-of-technology-bhopal": {
-      "college_id": null,
-      "name": "Bhopal Institute of Technology, Bhopal"
-    },
-    "madhya-pradesh|bhopal-institute-of-technology-management-bhopal": {
-      "college_id": null,
-      "name": "Bhopal Institute of Technology & Management, Bhopal"
-    },
-    "madhya-pradesh|bhopal-institute-of-technology-science-bhopal": {
-      "college_id": null,
-      "name": "Bhopal Institute of Technology & Science, Bhopal"
-    },
     "madhya-pradesh|birsa-munda-government-medical-college-shahdol": {
       "college_id": "nmc:government-medical-college-shahdol-mp",
       "name": "BIRSA MUNDA GOVERNMENT MEDICAL COLLEGE SHAHDOL",
@@ -780,38 +764,6 @@
       "name": "Govt Medical College Ratlam, Gram Banjali",
       "card": "Government Medical College, Ratlam"
     },
-    "madhya-pradesh|gwalior-institute-of-information-technology-gwalior": {
-      "college_id": null,
-      "name": "Gwalior Institute of Information Technology, Gwalior"
-    },
-    "madhya-pradesh|indore-institute-of-science-technology-indore": {
-      "college_id": null,
-      "name": "Indore Institute of Science & Technology, Indore"
-    },
-    "madhya-pradesh|institute-of-technology-and-management-gwalior": {
-      "college_id": null,
-      "name": "Institute of Technology and Management, Gwalior"
-    },
-    "madhya-pradesh|jabalpur-engineering-college-jabalpur-madhya-pradesh": {
-      "college_id": null,
-      "name": "Jabalpur Engineering College, Jabalpur, Madhya Pradesh"
-    },
-    "madhya-pradesh|jai-narain-college-of-technology-bhopal": {
-      "college_id": null,
-      "name": "Jai Narain College of Technology, Bhopal"
-    },
-    "madhya-pradesh|lakshmi-narain-college-of-technology-excellence-bhopal": {
-      "college_id": null,
-      "name": "Lakshmi Narain College of Technology Excellence, Bhopal"
-    },
-    "madhya-pradesh|lakshmi-narain-college-of-technology-science-bhopal": {
-      "college_id": null,
-      "name": "Lakshmi Narain College of Technology & Science, Bhopal"
-    },
-    "madhya-pradesh|lnct-bhopal-indore-campus": {
-      "college_id": null,
-      "name": "LNCT (BHOPAL) INDORE CAMPUS"
-    },
     "madhya-pradesh|mahatma-gandhi-memorial-medical-college-indore": {
       "college_id": "C-67183",
       "name": "MAHATMA GANDHI MEMORIAL MEDICAL COLLEGE INDORE",
@@ -827,48 +779,20 @@
       "name": "PEOPLES DENTAL ACADAMY BHOPAL",
       "card": "People’s Dental Academy, Bhopal"
     },
-    "madhya-pradesh|rajeev-gandhi-prodyogiki-mahavidhyalaya-bhopal": {
-      "college_id": null,
-      "name": "Rajeev Gandhi Prodyogiki Mahavidhyalaya, Bhopal"
-    },
-    "madhya-pradesh|rajiv-gandhi-proudyogiki-vishwavidyalaya-bhopal-madhya-pradesh": {
-      "college_id": null,
-      "name": "RAJIV GANDHI PROUDYOGIKI VISHWAVIDYALAYA, BHOPAL, MADHYA PRADESH"
-    },
     "madhya-pradesh|rd-gardi-medical-college-ujjain": {
       "college_id": "C-31670",
       "name": "RD GARDI MEDICAL COLLEGE UJJAIN",
       "card": "Ruxmaniben Deepchand Gardi Medical College, Ujjain"
-    },
-    "madhya-pradesh|rewa-institute-of-technology-rewa": {
-      "college_id": null,
-      "name": "Rewa Institute of Technology, Rewa"
-    },
-    "madhya-pradesh|sagar-institute-of-research-technology-bhopal": {
-      "college_id": null,
-      "name": "Sagar Institute of Research & Technology, Bhopal"
-    },
-    "madhya-pradesh|school-of-information-technology-rgpv-bhopal": {
-      "college_id": null,
-      "name": "SCHOOL OF INFORMATION TECHNOLOGY, RGPV BHOPAL"
     },
     "madhya-pradesh|shrimant-rajmata-vijayaraje-scindia-medical-college-shivpuri": {
       "college_id": "nmc:government-medical-college-shivpuri-mp",
       "name": "SHRIMANT RAJMATA VIJAYARAJE SCINDIA MEDICAL COLLEGE SHIVPURI",
       "card": "Government Medical College, Shivpuri, MP"
     },
-    "madhya-pradesh|sri-aurobindo-institute-of-technology-indore": {
-      "college_id": null,
-      "name": "Sri Aurobindo Institute of Technology, Indore"
-    },
     "madhya-pradesh|sundarlal-patwa-govt-medical-college-mandsaur-dean-office": {
       "college_id": "C-73713",
       "name": "Sundarlal patwa Govt medical College mandsaur, Dean Office",
       "card": "Sundarlal Patwa Govt. Medical College"
-    },
-    "madhya-pradesh|truba-institute-of-engineering-information-technology-bhopal": {
-      "college_id": null,
-      "name": "Truba Institute of Engineering & Information Technology, Bhopal"
     },
     "maharashtra|ab-vajpayee-mc-pune": {
       "college_id": "C-68192",
@@ -1750,10 +1674,6 @@
     "uttar-pradesh|college-of-nursing-bhu-varanasi": {
       "college_id": null,
       "name": "College of Nursing BHU, VARANASI"
-    },
-    "uttar-pradesh|delhi-technical-campus-greater-noida": {
-      "college_id": null,
-      "name": "Delhi Technical Campus, Greater Noida"
     },
     "uttar-pradesh|dr-ziauddin-ahmed-dental-college-and-hospital-aligarh": {
       "college_id": "ndc:dr-ziauddin-ahmad-dental-college-aligarh",

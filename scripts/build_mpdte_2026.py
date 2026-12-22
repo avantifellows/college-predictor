@@ -25,8 +25,9 @@ One row per (institute, branch, fee-waiver seat, quota, category, class,
 seat gender): the loosest closing over the three rounds, with the round it
 came from, and the best opening over them.
 
-Six colleges have a Colleges-tab card today (checked by hand: name, city,
-state); their ids are set below. The rest come in a later PR.
+Every institute has a Colleges-tab card named as DTE prints it (the MP DTE
+cards in scripts/build_colleges_data.py), so rows link by name. SGSITS's
+card is its JoSAA one, under another name: its id is set below.
 
     GOOGLE_CLOUD_PROJECT=avantifellows python3 scripts/build_mpdte_2026.py
 """
@@ -42,12 +43,7 @@ COLLEGES = REPO / "public/data/colleges/colleges.json"
 TABLE = "avantifellows.external_data_sources.mpdte_fact_cutoffs"
 
 CARD = {
-    "Lakshmi Narain College of Technology, Bhopal": "C-36022",
-    "Rewa Engineering College, Rewa (REC)": "C-36223",
-    "Rustamji Institute of Technology, Tekanpur, Gwalior": "C-36033",
-    "Samrat Ashok Technological Institute, Vidisha": "C-35965",
     "Shri G.S. Institute of Technology & Science, Indore (M.P.)": "C-36143",
-    "UJJAIN ENGINEERING COLLEGE (FORMERLY GOVT. ENGG. COLLEGE ESTB. IN 1966)": "C-36192",
 }
 QUOTA = {
     "MP domicile": "MP students",
