@@ -2054,30 +2054,36 @@ NIRF_SAME_CARD = {
     "C-45515": "nmc:psg-institute-of-medical-sciences-coimbatore",
     "C-48124": "nmc:medical-college-thiruvananthapuram",
 }
-# NIRF ranks a university (or files a college under another code) for the
-# one unit whose programmes a card carries; the card keeps its own identity
-# and NIRF's code is noted on it (_nirf_codes): its rank comes from it, and
-# no second card is made.
+# NIRF files a college under another AISHE code: the card keeps its own
+# identity and notes NIRF's (_nirf_codes); its rank comes from it, and no
+# second card is made.
 NIRF_RANKS_CARD = {
-    # NIRF Pharmacy ranks MSU Baroda for its Faculty of Pharmacy (GUJCET)
-    "U-0143": "gujcet:faculty pharmacy maharaja sayajirao university vadodara",
-    # NIRF Dental: the deemed universities for their dental colleges (NDC)
-    "U-0169": "ndc:manav-rachana-dental-college-faridabad",
-    "U-0465": "ndc:meenakshi-ammal-dental-college-hospital-chennai",
-    # NIRF Medical: the deemed universities for their MBBS colleges (the
-    # NIRF Medical pins already give these cards the rank)
-    "U-0451": "C-7049",
-    "U-0295": "nmc:jawaharlal-nehru-medical-college-sawangi-meghe-wardha",
     # Madras Medical College: NIRF files it as "... & Government General
     # Hospital" (C-49008), AISHE and NMC as C-45415
     "C-49008": "C-45415",
+}
+# NIRF ranks a multi-college university in one subject list for the one
+# college or faculty that teaches it. That list's rank goes on the unit's
+# card (the list NIRF ranks it in only); the university keeps its own card
+# and its other lists. AISHE code -> (NIRF list, unit card id).
+NIRF_LIST_TO_CARD = {
+    # NIRF Pharmacy: MSU Baroda's Faculty of Pharmacy (GUJCET card)
+    "U-0143": ("Pharmacy", "gujcet:faculty pharmacy maharaja sayajirao university vadodara"),
+    # NIRF Dental: the deemed universities' dental colleges (NDC cards)
+    "U-0169": ("Dental", "ndc:manav-rachana-dental-college-faridabad"),
+    "U-0465": ("Dental", "ndc:meenakshi-ammal-dental-college-hospital-chennai"),
+    # NIRF Medical: the deemed universities' MBBS colleges (the NIRF Medical
+    # pins already give these cards the rank)
+    "U-0451": ("Medical", "C-7049"),
+    "U-0295": ("Medical", "nmc:jawaharlal-nehru-medical-college-sawangi-meghe-wardha"),
 }
 
 
 def _nirf_code(row):
     """The AISHE code NIRF files a card under."""
     code = row.get("aishe_code")
-    return NIRF_CODE_ALIASES.get(code, code) or next(iter(row.get("_nirf_codes", ())), None)
+    return (NIRF_CODE_ALIASES.get(code, code) or next(iter(row.get("_nirf_codes", ())), None)
+            or (row.get("_nirf_list_from") or (None,))[0])
 
 
 def add_nirf_only_cards(client, rows):
@@ -2130,6 +2136,12 @@ def add_nirf_only_cards(client, rows):
                 card["_nirf_codes"] = card.get("_nirf_codes", []) + [code]
             if not card.get("nirf"):
                 card["_nirf_lists"] = sorted(lists_of.get(code, []))
+    for code, (lst, cid) in NIRF_LIST_TO_CARD.items():
+        card = by_cid.get(cid)
+        assert card is not None, f"NIRF_LIST_TO_CARD {code}: no card {cid}"
+        card["_nirf_list_from"] = (code, lst)
+        if not card.get("nirf"):
+            card["_nirf_lists"] = [lst]
     have = ({x["aishe_code"] for x in rows if x.get("aishe_code")}
             | {c for x in rows for c in x.get("_nirf_codes", ())})
     ids = {x["college_id"] for x in rows}
@@ -2218,6 +2230,8 @@ def add_nirf_only_cards(client, rows):
         except (TypeError, ValueError):
             est = None
         disc = sorted({_NIRF_LIST_DISCIPLINE[l] for l in lists if l in _NIRF_LIST_DISCIPLINE})
+        # a list whose rank is its unit's card (NIRF_LIST_TO_CARD) isn't this card's
+        moved = {NIRF_LIST_TO_CARD[t.aishe][0]} if t.aishe in NIRF_LIST_TO_CARD else set()
         new.append({
             "college_id": t.aishe, "aishe_code": t.aishe, "name": name, "display_name": name,
             "state": str(info.state).title() if info.state else None, "state_is_inferred": False,
@@ -2235,7 +2249,8 @@ def add_nirf_only_cards(client, rows):
             "data_sources": {"identity": "AISHE 2024-25", "programs": None, "ranking": None,
                              "placement": None, "accreditation": None},
             # for nirf_from_aishe's list/placement choice; dropped before writing
-            "_nirf_lists": sorted(lists),
+            "_nirf_lists": sorted(lists - moved),
+            **({"_nirf_skip": sorted(moved)} if moved else {}),
         })
     # a name only of shared words, or one another card carries, takes its town
     # ("Government Dental College, Kozhikode"): card pages are found by name
@@ -2426,12 +2441,7 @@ FORMER_CARDS = {
     "C-45515": "PSG Institute of Medical Sciences and Research",
     "C-48124": "Government Medical College, Thiruvananthapuram",
     "C-49008": "Madras Medical College & Government General Hospital, Chennai",
-    "U-0143": "Maharaja Sayajirao University of Baroda",
-    "U-0169": "Manav Rachna International Institute of Research and Studies",
     "U-0179": "Chaudhary Sarwan Kumar Himachal Pardesh Krishi Vishvavidyalaya",
-    "U-0295": "Datta Meghe Institute of Higher Education and Research",
-    "U-0451": "Chettinad Academy of Research and Education",
-    "U-0465": "Meenakshi Academy of Higher Education and Research",
 }
 
 
@@ -2567,6 +2577,14 @@ def nirf_from_aishe(client, rows):
         g = by_aishe.get(_nirf_code(row))
         if g is None or "(Evening)" in row["name"] or not same_place(row):
             continue
+        # NIRF_LIST_TO_CARD: a unit card takes its one list, the university
+        # card every other
+        if row.get("_nirf_list_from"):
+            g = g[g.ranking_category == row["_nirf_list_from"][1]]
+        if row.get("_nirf_skip"):
+            g = g[~g.ranking_category.isin(row["_nirf_skip"])]
+        if g.empty:
+            continue
         n = row["nirf"]
         if n:
             cat = _NIRF_CAT_CANON.get(n["category"], n["category"])
@@ -2629,7 +2647,10 @@ def nirf_from_aishe(client, rows):
     num = lambda v: None if v != v or v is None else int(v)
     got = collections.Counter()
     for row in rows:
-        if row["placement"] or not _nirf_code(row) or "(Evening)" in row["name"]:
+        # a unit card takes its university's rank in one list, not the
+        # university's placement filing
+        if (row["placement"] or not _nirf_code(row) or "(Evening)" in row["name"]
+                or row.get("_nirf_list_from")):
             continue
         disc = set(row["disciplines"] or [])
         nl = set(row.get("_nirf_lists", ()))
@@ -4931,6 +4952,8 @@ def main():
     for x in rows:
         x.pop("_nirf_lists", None)
         x.pop("_nirf_codes", None)
+        x.pop("_nirf_list_from", None)
+        x.pop("_nirf_skip", None)
 
     def nirf_sort(z):
         n = z["nirf"]
