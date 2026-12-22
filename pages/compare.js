@@ -205,6 +205,9 @@ const matchBranchIdx = (college, programName) => {
   const degree = m ? m[3].trim() : null;
   const list = college.programs.list;
   if (!list.length) return WHOLE;
+  // a "Whole college" link saved before the college got its course list:
+  // open its first programme instead of dropping the college
+  if (base === WHOLE) return "0";
   let idx = list.findIndex(
     (p) => p.branch === base && p.years === years && p.degree === degree
   );
