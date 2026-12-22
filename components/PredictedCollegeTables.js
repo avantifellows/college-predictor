@@ -220,6 +220,14 @@ const expandedFields = {
     { key: "Round", label: "Round" },
     { key: "Opening Rank", label: "Opening Rank (JEE Main)" },
   ],
+  // Bihar UGEAC (latest year; UGEAC ranks, loosest over the regular rounds)
+  "Bihar UGEAC": [
+    { key: "Year", label: "Data Year" },
+    { key: "District", label: "District" },
+    { key: "rank_list_label", label: "Rank used" },
+    { key: "Round", label: "Rounds" },
+    { key: "Opening Rank", label: "Opening Rank (UGEAC)" },
+  ],
   // UPTAC (2026; JEE Main ranks, loosest over the rounds open to you)
   UPTAC: [
     { key: "Year", label: "Data Year" },
@@ -1057,6 +1065,13 @@ const PredictedCollegesTable = ({
       { key: "seat_label", label: "Category" },
       { key: "closing_rank", label: "Closing Rank (JEE Main)" },
     ],
+    // the UGEAC rank, never a JEE rank: each row names the list it is on
+    "Bihar UGEAC": [
+      { key: "institute", label: "Institute" },
+      { key: "academic_program_name", label: "Program" },
+      { key: "seat_label", label: "Seats" },
+      { key: "closing_rank", label: "Closing Rank (UGEAC)" },
+    ],
     BITSAT: [
       { key: "institute", label: "Campus" },
       { key: "academic_program_name", label: "Programme" },
@@ -1298,6 +1313,24 @@ const PredictedCollegesTable = ({
         ]
           .filter(Boolean)
           .join(" · "),
+      };
+    }
+    if (exam === "Bihar UGEAC") {
+      const common = item["Rank List"] === "Common";
+      return {
+        ...item,
+        institute: item["Institute"],
+        academic_program_name: item["Academic Program Name"],
+        closing_rank: item["Closing Rank"],
+        seat_label: [
+          item.Category,
+          item["Seat Gender"] === "Female" && "Women's seats",
+        ]
+          .filter(Boolean)
+          .join(" · "),
+        rank_list_label: common
+          ? "Common rank"
+          : `${item.Category} category rank`,
       };
     }
     if (exam === "BITSAT") {
@@ -2467,6 +2500,14 @@ const PredictedCollegesTable = ({
         className="cursor-help underline decoration-dotted decoration-[#d8c7c1] underline-offset-2"
       >
         {getDisplayValue(column, transformedItem)}
+      </span>
+    ) : exam === "Bihar UGEAC" && column.key === "closing_rank" ? (
+      // two scales in one list: each closing rank names its merit list
+      <span>
+        {getDisplayValue(column, transformedItem)}
+        <span className="ml-1.5 whitespace-nowrap text-xs text-[#7a6a65]">
+          {transformedItem.rank_list_label}
+        </span>
       </span>
     ) : exam === "KCET" &&
       column.key === "closing_rank" &&

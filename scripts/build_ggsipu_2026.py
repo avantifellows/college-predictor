@@ -16,9 +16,10 @@ Kashmiri-migrant seats). Defence seats go by priority group before rank;
 the printed priority notes are too uneven ('(P -VI)', '(01)', clipped
 cells) to show, so the predictor's legend says so instead.
 
-Only one institute has a Colleges-tab card today (Greater Noida Institute
-of Technology, the same college UPTAC fills); its id is set below, checked
-by hand (name, city and state). The rest come in a later PR.
+Every institute has a Colleges-tab card named "<institute>, <city>" as
+here (the GGSIPU cards in scripts/build_colleges_data.py), so rows link by
+name. Greater Noida Institute of Technology (gnitipu.in) is not UPTAC's
+GNIOT (gniot.net.in), whatever the near-identical names.
 
     GOOGLE_CLOUD_PROJECT=avantifellows python3 scripts/build_ggsipu_2026.py
 """
@@ -33,9 +34,7 @@ OUT = REPO / "public/data/GGSIPU/ggsipu_data.json"
 TABLE = "avantifellows.external_data_sources.ipucet_fact_cutoffs"
 
 # reviewed card links: institute_short -> Colleges-tab college_id
-CARD = {
-    "GNIOT": "uptac:greater noida institute technology gautam buddh nagar",
-}
+CARD = {}
 CATEGORY = {"GEN": "General", "EWS": "EWS", "OBC": "OBC", "SC": "SC", "ST": "ST"}
 POOL = {
     None: "None",

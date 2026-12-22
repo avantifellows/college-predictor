@@ -80,6 +80,8 @@ export const JEE_STATE_COUNSELLINGS = {
   Punjab: ["JAC Chandigarh"],
   "Uttar Pradesh": ["UPTAC", "HBTU"],
   "Madhya Pradesh": ["MP DTE"],
+  // UGEAC admits Bihar residents only, on its own rank of JEE Main results
+  Bihar: ["Bihar UGEAC"],
   Odisha: ["OJEE"],
   "West Bengal": ["WBJEE JEE Main"],
   // CSAB-NEUT's seats are for these states' and UTs' students only
@@ -380,6 +382,7 @@ export const COUNSELLING_LABEL = {
   GGSIPU: "GGSIPU",
   "MP DTE": "MP DTE",
   "CSAB-NEUT": "CSAB-NEUT",
+  "Bihar UGEAC": "Bihar UGEAC",
   OJEE: "OJEE",
   "WBJEE JEE Main": "WBJEEB",
 };
@@ -409,11 +412,14 @@ export function backupOption(key, a) {
   return {
     key,
     name: COUNSELLING_LABEL[key] || examName(key),
-    line: viaJee
-      ? "Takes your JEE Main rank"
-      : key === STATE_EXAM[a.state]
-      ? `${a.state}'s own entrance exam`
-      : EXAM_INFO[key]?.sub || "",
+    line:
+      key === "Bihar UGEAC"
+        ? "Ranks Bihar students on their JEE Main results"
+        : viaJee
+        ? "Takes your JEE Main rank"
+        : key === STATE_EXAM[a.state]
+        ? `${a.state}'s own entrance exam`
+        : EXAM_INFO[key]?.sub || "",
   };
 }
 
@@ -427,7 +433,12 @@ function backupStep(a) {
     uses: keys.map((k) => `predictor:${k}`),
     title: "Plan backup options",
     line: viaJee
-      ? `${listText(names.slice(0, 2))} also take your JEE Main rank`
+      ? `${listText(names.slice(0, 2))} also ${
+          // UGEAC re-ranks JEE Main results: it asks for its own rank
+          keys.includes("Bihar UGEAC")
+            ? "admit on your JEE Main results"
+            : "take your JEE Main rank"
+        }`
       : `Colleges through ${listText(names.slice(0, 2))}`,
     href: backupHref(keys, a.state),
   };

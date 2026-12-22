@@ -88,6 +88,26 @@ const cases = [
     expectJsonArray: true,
   },
   {
+    // a BC student with both UGEAC ranks: common-list seats, then BC seats
+    name: "Bihar UGEAC API",
+    path: "/api/exam-result?exam=Bihar%20UGEAC&category=BC%20(Backward%20Class)&categoryRank=2000&gender=Male&rank=8000",
+    expectJsonArray: true,
+    validate: (rows) => {
+      if (!rows.length) throw new Error("Bihar UGEAC returned no rows");
+      const bad = rows.find(
+        (r) =>
+          r["Seat Gender"] === "Female" ||
+          (r["Rank List"] === "Category" && r.Category !== "BC") ||
+          Number(r["Closing Rank"]) <
+            (r["Rank List"] === "Common" ? 8000 : 2000)
+      );
+      if (bad)
+        throw new Error(
+          `Bihar UGEAC row outside the query: ${JSON.stringify(bad)}`
+        );
+    },
+  },
+  {
     name: "Scholarship data",
     path: "/data/scholarships/scholarship_data.json",
     expectJsonArray: true,

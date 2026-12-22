@@ -2741,6 +2741,107 @@ export const mpDteConfig = {
   getSort: () => [["Closing Rank", "ASC"]],
 };
 
+// Bihar UGEAC: B.Tech at Bihar's government engineering colleges on the
+// UGEAC rank (JEE Main results re-ranked among UGEAC's applicants, never a
+// JEE rank), latest year, loosest closing over the regular rounds
+// (scripts/build_bceceb_ugeac_2026.py). Bihar residents only. UR seats go
+// by the common merit rank; SC, ST, EBC, BC and EWS seats by the rank
+// within that category, which the student gives separately.
+const UGEAC_CATEGORY = {
+  "General (UR)": "UR",
+  EWS: "EWS",
+  "BC (Backward Class)": "BC",
+  "EBC (Extremely Backward Class)": "EBC",
+  SC: "SC",
+  ST: "ST",
+};
+export const biharUgeacConfig = {
+  name: "Bihar UGEAC (Bihar residents only)",
+  searchKeys: ["Institute", "Academic Program Name", "District"],
+  primaryInput: {
+    ...integerInput(
+      "Enter UGEAC Rank (common merit list)",
+      "Enter your UGEAC common rank"
+    ),
+    helperText:
+      "The common rank on your UGEAC rank card, not your JEE Main rank. UGEAC admits Bihar residents only.",
+  },
+  fields: [
+    {
+      name: "category",
+      label: "Select Category",
+      helperText: "Reserved seats are for Bihar's own categories.",
+      options: Object.keys(UGEAC_CATEGORY),
+    },
+    {
+      name: "categoryRank",
+      label: "UGEAC category rank (optional)",
+      input: integerInput(
+        "UGEAC category rank (optional)",
+        "Your rank within your category"
+      ),
+      helperText:
+        "Printed on your UGEAC rank card beside the common rank. Without it you see the open (UR) seats only.",
+      optional: true,
+      // asked only of a reserved-category student
+      showWhen: (formData) =>
+        !!formData.category && UGEAC_CATEGORY[formData.category] !== "UR",
+    },
+    {
+      name: "gender",
+      label: "Select Gender",
+      options: ["Male", "Female"],
+    },
+  ],
+  legend: [
+    {
+      key: "Common",
+      value: "Open (UR) seats, by your common UGEAC rank",
+    },
+    {
+      key: "Category",
+      value: "Your category's seats, by your UGEAC category rank",
+    },
+    {
+      key: "Women's seats",
+      value: "One-third of each course's seats, for women resident in Bihar",
+    },
+  ],
+  getDataPath: () => {
+    return path.join(
+      process.cwd(),
+      "public",
+      "data",
+      "BCECEB",
+      "ugeac_data.json"
+    );
+  },
+  getFilters: (query) => {
+    const cat = UGEAC_CATEGORY[query.category];
+    const full = !query.rank;
+    const reached = (item, mine) => {
+      if (full) return true;
+      const closing = parseInt(item["Closing Rank"], 10);
+      const rank = parseInt(mine, 10);
+      return !isNaN(closing) && !isNaN(rank) && closing >= rank;
+    };
+    return [
+      (item) => query.gender === "Female" || item["Seat Gender"] !== "Female",
+      (item) =>
+        item["Rank List"] === "Common"
+          ? reached(item, query.rank)
+          : cat !== "UR" &&
+            item.Category === cat &&
+            (full || !!query.categoryRank) &&
+            reached(item, query.categoryRank),
+    ];
+  },
+  getSort: () => [
+    ["List Order", "ASC"],
+    ["Closing Rank", "ASC"],
+  ],
+};
+
 export const clatConfig = {
   name: "CLAT",
   searchKeys: ["Institute", "Academic Program Name"],
@@ -2984,6 +3085,7 @@ export const examConfigs = {
   "HBTU": hbtuConfig,
   "GGSIPU": ggsipuConfig,
   "MP DTE": mpDteConfig,
+  "Bihar UGEAC": biharUgeacConfig,
   "CSAB-NEUT": csabNeutConfig,
   "AP EAPCET": apEapcetConfig,
   "GUJCET": gujcetConfig,

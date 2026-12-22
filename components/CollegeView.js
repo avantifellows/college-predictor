@@ -43,6 +43,11 @@ const COUNSELLING_TO_EXAM = [
   [/\(CUET/, "CUET"],
   [/^CLAT/, "CLAT"],
   [/^JAC Chandigarh/, "JAC Chandigarh"],
+  // not IIIT-Delhi's "JAC Delhi (own merit list)": the predictor leaves it out
+  [/^JAC Delhi$/, "JEE Main-JAC"],
+  [/^GGSIPU/, "GGSIPU"],
+  [/^MP DTE/, "MP DTE"],
+  [/^BCECEB \(UGEAC\)/, "Bihar UGEAC"],
   [/^BITS/, "BITSAT"],
 ];
 const predictorHref = (counselling) => {
@@ -75,6 +80,8 @@ const NO_PREDICTOR = new Set([
   "IIM admissions",
   "Law admissions",
   "College admissions",
+  // Bihar's BCECE courses (nursing, pharmacy, agriculture): cards only
+  "BCECEB (BCECE)",
 ]);
 
 // What a college page shows (pages/colleges/[slug].js loads the data):
@@ -174,12 +181,13 @@ const LaterMba = ({ c, list }) => {
 
 // A university whose engineering seats are its campus colleges' own
 // counselling codes (Anna University's CEG / ACT / MIT on TNEA): links to
-// those cards, which carry the programmes and closing ranks
+// those cards, which carry the programmes and closing ranks. campus_subject
+// names another subject (Bihar Agricultural University's colleges)
 const CampusColleges = ({ c, hrefOf }) => (
-  <Section title="Engineering admissions">
+  <Section title={`${c.campus_subject || "Engineering"} admissions`}>
     <p className="text-sm text-[#5b3a34]">
-      Engineering admissions are through its campus colleges. Each has its own
-      page with programmes and closing ranks:
+      {c.campus_subject || "Engineering"} admissions are through its campus
+      colleges. Each has its own page with programmes and closing ranks:
     </p>
     <ul className="mt-3 space-y-1.5">
       {c.campus_colleges.map((x) => {

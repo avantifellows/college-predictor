@@ -256,9 +256,18 @@ export default function PlanChains({
             ? !aiims(x)
             : true
         );
+        // a rank on a card's own merit list (rank_scale: Bihar's UGEAC
+        // rank, IIIT-Delhi's reference JEE rank) is never read as the
+        // plan exam's rank; with no exam, only one list's ranks at a time
+        const plain = sameTest.filter((x) => !x.rank_scale);
+        const scales = new Set(sameTest.map((x) => x.rank_scale));
+        const cardScale =
+          !plain.length && !tag && scales.size === 1 ? [...scales][0] : null;
         const cardRanks = misfit
           ? []
-          : sameTest.map((x) => x.indicative_closing_rank);
+          : (plain.length ? plain : cardScale ? sameTest : []).map(
+              (x) => x.indicative_closing_rank
+            );
         const lo = cardRanks.length ? Math.min(...cardRanks) : null;
         const hi = cardRanks.length ? Math.max(...cardRanks) : null;
         const branchOptions = [
@@ -448,6 +457,7 @@ export default function PlanChains({
                     </div>
                     <div className="text-xs leading-snug text-[#7a635d]">
                       Last year, open category
+                      {cardScale ? ` · ${cardScale}` : ""}
                     </div>
                   </div>
                 ) : (
