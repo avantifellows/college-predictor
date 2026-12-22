@@ -1,0 +1,64 @@
+{
+ "Andaman and Nicobar Islands": [
+  "Category-2",
+  "Category-3 A",
+  "Category-3 B",
+  "Category-4"
+ ],
+ "Arunachal Pradesh": [
+  "Category-1",
+  "Category-2"
+ ],
+ "Assam": [
+  "UR",
+  "OBC-NCL",
+  "ST (Hills)",
+  "ST (Plains)"
+ ],
+ "Dadra and Nagar Haveli": [
+  "UR",
+  "ST"
+ ],
+ "Daman and Diu": [
+  "UR",
+  "OBC"
+ ],
+ "Ladakh": [
+  "Open",
+  "ST"
+ ],
+ "Lakshadweep": [
+  "UR",
+  "Category-1"
+ ],
+ "Manipur": [
+  "UR",
+  "OBC(Meitei)",
+  "OBC(Meitei-Pangal)",
+  "SC",
+  "ST"
+ ],
+ "Meghalaya": [
+  "UR",
+  "Other ST & SC",
+  "ST (Garo)",
+  "ST (Khasi & Jaintia)"
+ ],
+ "Mizoram": [
+  "ST - Permanent Resident of Mizoram"
+ ],
+ "Nagaland": [
+  "CATEGORY-1 (ST)",
+  "CATEGORY-2 (ST-BT)"
+ ],
+ "Sikkim": [
+  "UR",
+  "BHUTIA AND LEPCHA",
+  "OBC STATE"
+ ],
+ "Tripura": [
+  "UR",
+  "SC",
+  "ST"
+ ]
+}

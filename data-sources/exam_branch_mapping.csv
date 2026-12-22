@@ -3496,3 +3496,205 @@ IPM,IPM,IPM,MBA,MBA,323,4,curated mapping (Dec 2026)
 CAT,MBA,MBA,MBA,MBA,698,23,taxonomy parent by name
 CAT,MBA-ABM,MBA-ABM,AGRIBUSMGT,Agribusiness Management,30,1,curated mapping (Dec 2026)
 CAT,MBA-SM,MBA-SM,MBA,MBA,30,1,curated mapping (Dec 2026)
+JAC-Delhi,Artificial Intelligence,Artificial Intelligence,AIML,Artificial Intelligence / Machine Learning / Data Science,148,1,same string as another exam
+JAC-Delhi,Artificial Intelligence and Machine Learning,Artificial Intelligence and Machine Learning,AIML,Artificial Intelligence / Machine Learning / Data Science,200,1,same string as another exam
+JAC-Delhi,Bachelor of Architecture,Bachelor of Architecture,ARCH,Architecture,235,2,same string as another exam
+JAC-Delhi,Bio-Technology,Bio-Technology,BIOTECH,Biotechnology,469,2,same string as another exam
+JAC-Delhi,Chemical Engineering,Chemical Engineering,CHEMENG,Chemical Engineering,211,1,same string as another exam
+JAC-Delhi,Civil Engineering,Civil Engineering,CIVILENG,Civil Engineering,573,3,same string as another exam
+JAC-Delhi,Computer Science Engineering,Computer Science Engineering,CSIT,Computer Science / Information Technology,287,1,curated mapping (Dec 2026)
+JAC-Delhi,Computer Science and Applied Mathematics,Computer Science and Applied Mathematics,CSIT,Computer Science / Information Technology,216,1,same string as another exam
+JAC-Delhi,Computer Science and Artificial Intelligence,Computer Science and Artificial Intelligence,AIML,Artificial Intelligence / Machine Learning / Data Science,252,1,curated mapping (Dec 2026)
+JAC-Delhi,Computer Science and Biosciences,Computer Science and Biosciences,CSIT,Computer Science / Information Technology,206,1,curated mapping (Dec 2026)
+JAC-Delhi,Computer Science and Design,Computer Science and Design,CSIT,Computer Science / Information Technology,201,1,same string as another exam
+JAC-Delhi,Computer Science and Economics,Computer Science and Economics,CSIT,Computer Science / Information Technology,92,1,curated mapping (Dec 2026)
+JAC-Delhi,Computer Science and Engineering,Computer Science and Engineering,CSIT,Computer Science / Information Technology,1426,4,same string as another exam
+JAC-Delhi,Computer Science and Engineering (Artificial Intelligence),Computer Science and Engineering (Artificial Intelligence),AIML,Artificial Intelligence / Machine Learning / Data Science,376,1,same string as another exam
+JAC-Delhi,Computer Science and Engineering (Big Data Analytics),Computer Science and Engineering (Big Data Analytics),AIML,Artificial Intelligence / Machine Learning / Data Science,290,1,curated mapping (Dec 2026)
+JAC-Delhi,Computer Science and Engineering (Data Science & Analytics),Computer Science and Engineering (Data Science & Analytics),AIML,Artificial Intelligence / Machine Learning / Data Science,176,1,curated mapping (Dec 2026)
+JAC-Delhi,Computer Science and Engineering (Data Science),Computer Science and Engineering (Data Science),CSIT,Computer Science / Information Technology,280,1,same string as another exam
+JAC-Delhi,Computer Science and Engineering (Internet of Things),Computer Science and Engineering (Internet of Things),CSIT,Computer Science / Information Technology,278,1,same string as another exam
+JAC-Delhi,Computer Science and Engineering - Artificial Intelligence,Computer Science and Engineering - Artificial Intelligence,AIML,Artificial Intelligence / Machine Learning / Data Science,268,1,curated mapping (Dec 2026)
+JAC-Delhi,Computer Science and Engineering - Cyber Security,Computer Science and Engineering - Cyber Security,CSIT,Computer Science / Information Technology,60,1,curated mapping (Dec 2026)
+JAC-Delhi,Computer Science and Social Sciences,Computer Science and Social Sciences,CSIT,Computer Science / Information Technology,197,1,curated mapping (Dec 2026)
+JAC-Delhi,Data Analytics,Data Analytics,AIML,Artificial Intelligence / Machine Learning / Data Science,87,1,same string as another exam
+JAC-Delhi,Data Science,Data Science,AIML,Artificial Intelligence / Machine Learning / Data Science,93,1,same string as another exam
+JAC-Delhi,Dual Degree B.Tech. (Mechanical and Automation Engineering) + MBA,Dual Degree B.Tech. (Mechanical and Automation Engineering) + MBA,MECHENG,Mechanical / Mechatronics Engineering ,131,1,curated mapping (Dec 2026)
+JAC-Delhi,Electrical Engineering,Electrical Engineering,ELEC,Electrical / Electronics / Communications Engineering,720,3,same string as another exam
+JAC-Delhi,Electronics Engineering (VLSI Design and Technology),Electronics Engineering (VLSI Design and Technology),ELEC,Electrical / Electronics / Communications Engineering,433,2,same string as another exam
+JAC-Delhi,Electronics and Communication Engineering,Electronics and Communication Engineering,ELEC,Electrical / Electronics / Communications Engineering,1268,5,same string as another exam
+JAC-Delhi,Electronics and Communication Engineering (Artificial Intelligence and Machine Learning),Electronics and Communication Engineering (Artificial Intelligence and Machine Learning),ELEC,Electrical / Electronics / Communications Engineering,357,1,curated mapping (Dec 2026)
+JAC-Delhi,Electronics and Communication Engineering - Artificial Intelligence,Electronics and Communication Engineering - Artificial Intelligence,ELEC,Electrical / Electronics / Communications Engineering,211,1,curated mapping (Dec 2026)
+JAC-Delhi,Electronics and VLSI Engineering,Electronics and VLSI Engineering,ELEC,Electrical / Electronics / Communications Engineering,206,1,curated mapping (Dec 2026)
+JAC-Delhi,Engineering Physics,Engineering Physics,ENGPHY,Engineering Physics,234,1,curated mapping (Dec 2026)
+JAC-Delhi,Environmental Engineering,Environmental Engineering,ENVENG,Environmental Engineering,221,1,same string as another exam
+JAC-Delhi,Geoinformatics,Geoinformatics,CIVILENG,Civil Engineering,210,1,same string as another exam
+JAC-Delhi,Information Technology,Information Technology,CSIT,Computer Science / Information Technology,841,3,same string as another exam
+JAC-Delhi,Information Technology (Cyber Security),Information Technology (Cyber Security),CSIT,Computer Science / Information Technology,174,1,curated mapping (Dec 2026)
+JAC-Delhi,Information Technology (Network and Information Security),Information Technology (Network and Information Security),CSIT,Computer Science / Information Technology,277,1,curated mapping (Dec 2026)
+JAC-Delhi,Instrumentation and Control Engineering,Instrumentation and Control Engineering,INSTRENG,Instrumentation Engineering,335,1,same string as another exam
+JAC-Delhi,Mathematics and Computing,Mathematics and Computing,MNC,Mathematics And Computing,674,3,same string as another exam
+JAC-Delhi,Mechanical Engineering,Mechanical Engineering,MECHENG,Mechanical / Mechatronics Engineering ,820,3,same string as another exam
+JAC-Delhi,Mechanical Engineering (Electric Vehicles),Mechanical Engineering (Electric Vehicles),MECHENG,Mechanical / Mechatronics Engineering ,248,1,curated mapping (Dec 2026)
+JAC-Delhi,Mechanical Engineering with specialization in Automotive Engineering,Mechanical Engineering with specialization in Automotive Engineering,AUTOENG,Automobile Engineering,220,1,curated mapping (Dec 2026)
+JAC-Delhi,Mechanical and Automation Engineering,Mechanical and Automation Engineering,MECHENG,Mechanical / Mechatronics Engineering ,270,2,same string as another exam
+JAC-Delhi,Mechatronics Engineering,Mechatronics Engineering,MECHENG,Mechanical / Mechatronics Engineering ,55,1,same string as another exam
+JAC-Delhi,Network Engineering and Security,Network Engineering and Security,CSIT,Computer Science / Information Technology,131,1,curated mapping (Dec 2026)
+JAC-Delhi,Printing Technology,Printing Technology,PAPERENG,Paper And Printing Engineering,52,1,same string as another exam
+JAC-Delhi,Production & Industrial Engineering,Production & Industrial Engineering,INDENG,Industrial / Manufacturing / Production Engineering,204,1,same string as another exam
+JAC-Delhi,Production Engineering with Specialization in Advanced Manufacturing,Production Engineering with Specialization in Advanced Manufacturing,INDENG,Industrial / Manufacturing / Production Engineering,45,1,curated mapping (Dec 2026)
+JAC-Delhi,Robotics and Artificial Intelligence,Robotics and Artificial Intelligence,AIML,Artificial Intelligence / Machine Learning / Data Science,45,1,same string as another exam
+JAC-Delhi,Robotics and Artificial Intelligence Engineering,Robotics and Artificial Intelligence Engineering,AIML,Artificial Intelligence / Machine Learning / Data Science,56,1,curated mapping (Dec 2026)
+JAC-Delhi,Software Engineering,Software Engineering,CSIT,Computer Science / Information Technology,292,1,same string as another exam
+JAC-Delhi,Tool Engineering,Tool Engineering,INDENG,Industrial / Manufacturing / Production Engineering,44,1,curated mapping (Dec 2026)
+GGSIPU,Artificial Intelligence & Data Science,Artificial Intelligence & Data Science,AIML,Artificial Intelligence / Machine Learning / Data Science,175,7,curated mapping (Dec 2026)
+GGSIPU,Artificial Intelligence & Machine Learning,Artificial Intelligence & Machine Learning,AIML,Artificial Intelligence / Machine Learning / Data Science,209,9,same string as another exam
+GGSIPU,B. Tech. (Computer Science & Applied Mathematics),B. Tech. (Computer Science & Applied Mathematics),CSIT,Computer Science / Information Technology,45,3,curated mapping (Dec 2026)
+GGSIPU,B. Tech. (Computer Science),B. Tech. (Computer Science),CSIT,Computer Science / Information Technology,39,1,curated mapping (Dec 2026)
+GGSIPU,B. Tech. (Energy),B. Tech. (Energy),ENERGYENG,Energy Engineering,27,1,curated mapping (Dec 2026)
+GGSIPU,B. Tech./M. Tech. (Dual Degree in Chemical Engineering),B. Tech./M. Tech. (Dual Degree in Chemical Engineering),CHEMENG,Chemical Engineering,65,1,curated mapping (Dec 2026)
+GGSIPU,B. Tech./M. Tech.(DD) (CSE),B. Tech./M. Tech.(DD) (CSE),CSIT,Computer Science / Information Technology,95,1,curated mapping (Dec 2026)
+GGSIPU,B. Tech./M. Tech.(DD) (ECE),B. Tech./M. Tech.(DD) (ECE),ELEC,Electrical / Electronics / Communications Engineering,84,1,curated mapping (Dec 2026)
+GGSIPU,B. Tech./M. Tech.(DD) (IT),B. Tech./M. Tech.(DD) (IT),CSIT,Computer Science / Information Technology,85,1,curated mapping (Dec 2026)
+GGSIPU,B. Tech/M. Tech.(DD) (CSE-AI),B. Tech/M. Tech.(DD) (CSE-AI),AIML,Artificial Intelligence / Machine Learning / Data Science,76,1,curated mapping (Dec 2026)
+GGSIPU,B. Tech/M. Tech.(DD) (CSE-DS),B. Tech/M. Tech.(DD) (CSE-DS),AIML,Artificial Intelligence / Machine Learning / Data Science,69,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech (AI&ML),B.Tech (AI&ML),AIML,Artificial Intelligence / Machine Learning / Data Science,17,2,curated mapping (Dec 2026)
+GGSIPU,B.Tech (CS),B.Tech (CS),CSIT,Computer Science / Information Technology,22,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech (Computer Science & Business Systems),B.Tech (Computer Science & Business Systems),CSIT,Computer Science / Information Technology,19,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech (Energy Engineering),B.Tech (Energy Engineering),ENERGYENG,Energy Engineering,26,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech (Industrial Chemistry),B.Tech (Industrial Chemistry),INDCHEM,Industrial Chemistry,25,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech CSE (AI & DS),B.Tech CSE (AI & DS),AIML,Artificial Intelligence / Machine Learning / Data Science,36,2,curated mapping (Dec 2026)
+GGSIPU,B.Tech. (3D Modelling & Animation),B.Tech. (3D Modelling & Animation),DESIGN,Design,3,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech. (Architecture & interior Decoration),B.Tech. (Architecture & interior Decoration),DESIGN,Design,2,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech. (Mechatronics),B.Tech. (Mechatronics),MECHENG,Mechanical / Mechatronics Engineering ,6,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech. (Nanoscience & Technology),B.Tech. (Nanoscience & Technology),MEMS,Metallurgy Engineering And Material Science,2,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech. (Robotics & Artificial Intelligence),B.Tech. (Robotics & Artificial Intelligence),AIML,Artificial Intelligence / Machine Learning / Data Science,15,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech. CSE (IOT) & CS including Blockchain Technology,B.Tech. CSE (IOT) & CS including Blockchain Technology,CSIT,Computer Science / Information Technology,16,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech./M. Tech. (DD) (AI-DS),B.Tech./M. Tech. (DD) (AI-DS),AIML,Artificial Intelligence / Machine Learning / Data Science,79,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech./M. Tech. (DD) (AI-ML),B.Tech./M. Tech. (DD) (AI-ML),AIML,Artificial Intelligence / Machine Learning / Data Science,79,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech./M. Tech. (DD) (AR),B.Tech./M. Tech. (DD) (AR),ROBOENG,Robotics Engineering,69,1,curated mapping (Dec 2026)
+GGSIPU,B.Tech./M. Tech. (DD) (IIOT),B.Tech./M. Tech. (DD) (IIOT),INDENG,Industrial / Manufacturing / Production Engineering,69,1,curated mapping (Dec 2026)
+GGSIPU,CSE (Cyber Security),CSE (Cyber Security),CSIT,Computer Science / Information Technology,79,5,curated mapping (Dec 2026)
+GGSIPU,CSE (Data Science),CSE (Data Science),AIML,Artificial Intelligence / Machine Learning / Data Science,32,1,curated mapping (Dec 2026)
+GGSIPU,CSE-AI,CSE-AI,AIML,Artificial Intelligence / Machine Learning / Data Science,36,2,curated mapping (Dec 2026)
+GGSIPU,CSE-AIML,CSE-AIML,AIML,Artificial Intelligence / Machine Learning / Data Science,264,10,curated mapping (Dec 2026)
+GGSIPU,CSE-DS,CSE-DS,AIML,Artificial Intelligence / Machine Learning / Data Science,140,6,curated mapping (Dec 2026)
+GGSIPU,Civil Engineering,Civil Engineering,CIVILENG,Civil Engineering,48,3,taxonomy alias row
+GGSIPU,Computer Science & Engineering,Computer Science & Engineering,CSIT,Computer Science / Information Technology,895,20,same string as another exam
+GGSIPU,Computer Science & Technology,Computer Science & Technology,CSIT,Computer Science / Information Technology,156,6,same string as another exam
+GGSIPU,Computer Science and Technology,Computer Science and Technology,CSIT,Computer Science / Information Technology,22,1,taxonomy alias row
+GGSIPU,Electrical & Electronics Engineering,Electrical & Electronics Engineering,ELEC,Electrical / Electronics / Communications Engineering,145,5,same string as another exam
+GGSIPU,Electrical Engineering,Electrical Engineering,ELEC,Electrical / Electronics / Communications Engineering,12,1,taxonomy alias row
+GGSIPU,Electronics & Comm.- Advance Comm. Technology,Electronics & Comm.- Advance Comm. Technology,ELEC,Electrical / Electronics / Communications Engineering,17,1,curated mapping (Dec 2026)
+GGSIPU,Electronics & Communication Engineering,Electronics & Communication Engineering,ELEC,Electrical / Electronics / Communications Engineering,392,11,same string as another exam
+GGSIPU,Electronics Engg.- VLSI Design & Technology,Electronics Engg.- VLSI Design & Technology,ELEC,Electrical / Electronics / Communications Engineering,65,3,curated mapping (Dec 2026)
+GGSIPU,Industrial Internet of Things,Industrial Internet of Things,INDENG,Industrial / Manufacturing / Production Engineering,26,2,taxonomy alias row
+GGSIPU,Information Technology,Information Technology,CSIT,Computer Science / Information Technology,470,12,taxonomy alias row
+GGSIPU,Information Technology and Engineering,Information Technology and Engineering,CSIT,Computer Science / Information Technology,15,1,curated mapping (Dec 2026)
+GGSIPU,Instrumentation & Control Engineering,Instrumentation & Control Engineering,INSTRENG,Instrumentation Engineering,14,1,same string as another exam
+GGSIPU,Mechanical Engineering,Mechanical Engineering,MECHENG,Mechanical / Mechatronics Engineering ,110,5,taxonomy alias row
+GGSIPU,Mechatronics,Mechatronics,MECHENG,Mechanical / Mechatronics Engineering ,2,1,same string as another exam
+CSAB-NEUT,AGRICULTURAL ENGINEERING,AGRICULTURAL ENGINEERING,AGRIENG,Agricultural Engineering,23,1,taxonomy alias row
+CSAB-NEUT,Applied Electronics & Instrumentation,Applied Electronics & Instrumentation,ELEC,Electrical / Electronics / Communications Engineering,2,2,same string as another exam
+CSAB-NEUT,Architecture,Architecture,ARCH,Architecture,55,21,taxonomy alias row
+CSAB-NEUT,Architecture (E),Architecture (E),ARCH,Architecture,20,7,curated mapping (Dec 2026)
+CSAB-NEUT,Automobile Engineering,Automobile Engineering,AUTOENG,Automobile Engineering,3,1,taxonomy alias row
+CSAB-NEUT,Bio-Medical Technology,Bio-Medical Technology,BIOMEDENG,Biomedical Engineering,7,2,curated mapping (Dec 2026)
+CSAB-NEUT,Chemical Engineeirng,Chemical Engineeirng,CHEMENG,Chemical Engineering,2,1,curated mapping (Dec 2026)
+CSAB-NEUT,Chemical Engineering/Technology,Chemical Engineering/Technology,CHEMENG,Chemical Engineering,17,6,curated mapping (Dec 2026)
+CSAB-NEUT,Civil & Environmental Engineering program,Civil & Environmental Engineering program,CIVILENG,Civil Engineering,2,1,curated mapping (Dec 2026)
+CSAB-NEUT,Civil Engineering,Civil Engineering,CIVILENG,Civil Engineering,234,64,taxonomy alias row
+CSAB-NEUT,Computer Engineering,Computer Engineering,CSIT,Computer Science / Information Technology,23,10,taxonomy alias row
+CSAB-NEUT,Computer Engineering /Science/Technology,Computer Engineering /Science/Technology,CSIT,Computer Science / Information Technology,26,15,curated mapping (Dec 2026)
+CSAB-NEUT,Computer Science,Computer Science,CSIT,Computer Science / Information Technology,23,11,taxonomy alias row
+CSAB-NEUT,Computer Science & Engineering,Computer Science & Engineering,CSIT,Computer Science / Information Technology,89,23,same string as another exam
+CSAB-NEUT,Computer Science & Engineering (Data Science),Computer Science & Engineering (Data Science),AIML,Artificial Intelligence / Machine Learning / Data Science,2,1,same string as another exam
+CSAB-NEUT,Computer Science / Technology/ Engineering,Computer Science / Technology/ Engineering,CSIT,Computer Science / Information Technology,69,26,curated mapping (Dec 2026)
+CSAB-NEUT,Computer Science/ Technology/ Engineering/S&E,Computer Science/ Technology/ Engineering/S&E,CSIT,Computer Science / Information Technology,25,14,curated mapping (Dec 2026)
+CSAB-NEUT,Electrical Engineering,Electrical Engineering,ELEC,Electrical / Electronics / Communications Engineering,118,33,taxonomy alias row
+CSAB-NEUT,Electrical and Electronics Engineering,Electrical and Electronics Engineering,ELEC,Electrical / Electronics / Communications Engineering,66,19,taxonomy alias row
+CSAB-NEUT,Electronics & Communication Engineering,Electronics & Communication Engineering,ELEC,Electrical / Electronics / Communications Engineering,102,25,same string as another exam
+CSAB-NEUT,Electronics & Electrical Engineering,Electronics & Electrical Engineering,ELEC,Electrical / Electronics / Communications Engineering,7,3,curated mapping (Dec 2026)
+CSAB-NEUT,Electronics Engineering,Electronics Engineering,ELEC,Electrical / Electronics / Communications Engineering,10,7,taxonomy alias row
+CSAB-NEUT,Electronics and Telecommunication Engineering,Electronics and Telecommunication Engineering,ELEC,Electrical / Electronics / Communications Engineering,42,23,same string as another exam
+CSAB-NEUT,Electronics and Telecommunication Engineering / Electronics Engineering / Electronics and Communication Engineering,Electronics and Telecommunication Engineering / Electronics Engineering / Electronics and Communication Engineering,ELEC,Electrical / Electronics / Communications Engineering,39,16,curated mapping (Dec 2026)
+CSAB-NEUT,Environment Engg,Environment Engg,ENVENG,Environmental Engineering,3,1,curated mapping (Dec 2026)
+CSAB-NEUT,Food Technology,Food Technology,FOODENG,Food Engineering,3,2,taxonomy alias row
+CSAB-NEUT,Information Technology,Information Technology,CSIT,Computer Science / Information Technology,16,5,taxonomy alias row
+CSAB-NEUT,Instrumentation & Control Engg/Tech,Instrumentation & Control Engg/Tech,INSTRENG,Instrumentation Engineering,6,1,curated mapping (Dec 2026)
+CSAB-NEUT,Instrumentation and Control Engineering,Instrumentation and Control Engineering,INSTRENG,Instrumentation Engineering,4,2,taxonomy alias row
+CSAB-NEUT,Leather Technology,Leather Technology,OTHER,Other,3,2,same string as another exam
+CSAB-NEUT,Logistics and Supply Chain Management,Logistics and Supply Chain Management,INDENG,Industrial / Manufacturing / Production Engineering,1,1,curated mapping (Dec 2026)
+CSAB-NEUT,Mechanical Engineeering,Mechanical Engineeering,MECHENG,Mechanical / Mechatronics Engineering ,105,33,curated mapping (Dec 2026)
+CSAB-NEUT,Metallurgy / Metallurgical Engineering,Metallurgy / Metallurgical Engineering,MEMS,Metallurgy Engineering And Material Science,6,3,curated mapping (Dec 2026)
+CSAB-NEUT,Mining Engineering,Mining Engineering,MININGENG,Mining Engineering,3,2,taxonomy alias row
+CSAB-NEUT,Paint Technology,Paint Technology,OILPAINTTECH,"Oil, Paints, Dye Technology",3,2,same string as another exam
+CSAB-NEUT,Petroleum Engineering,Petroleum Engineering,PETROLENG,Petroleum Engineering,7,4,taxonomy parent by name
+CSAB-NEUT,Pharmaceutical Engineering,Pharmaceutical Engineering,PHARMAENG,Pharmaceutical Engineering,3,2,taxonomy parent by name
+CSAB-NEUT,Plastic Technology,Plastic Technology,POLYMERTECH,Polymer Technology,3,1,taxonomy alias row
+CSAB-NEUT,Polymer Tech.,Polymer Tech.,POLYMERTECH,Polymer Technology,2,1,curated mapping (Dec 2026)
+CSAB-NEUT,Production Engineering / Technology,Production Engineering / Technology,INDENG,Industrial / Manufacturing / Production Engineering,7,4,curated mapping (Dec 2026)
+CSAB-NEUT,Rubber Technology,Rubber Technology,POLYMERTECH,Polymer Technology,3,1,same string as another exam
+CSAB-NEUT,Textile Engineering,Textile Engineering,TEXTILE,Textile Engineering,1,1,taxonomy parent by name
+CSAB-NEUT,Textile Engineering/ Technology,Textile Engineering/ Technology,TEXTILE,Textile Engineering,9,4,taxonomy alias row
+MP-DTE,Agricultural Engineering,Agricultural Engineering,AGRIENG,Agricultural Engineering,27,2,taxonomy alias row
+MP-DTE,Agricultural Technology,Agricultural Technology,AGRIENG,Agricultural Engineering,7,1,same string as another exam
+MP-DTE,Agriculture Engineering,Agriculture Engineering,AGRIENG,Agricultural Engineering,43,4,same string as another exam
+MP-DTE,Aircraft Maintenance Engineering,Aircraft Maintenance Engineering,AERO,Aerospace Engineering,7,1,same string as another exam
+MP-DTE,Artificial Intelligence,Artificial Intelligence,AIML,Artificial Intelligence / Machine Learning / Data Science,147,3,taxonomy alias row
+MP-DTE,Artificial Intelligence (AI) and Data Science,Artificial Intelligence (AI) and Data Science,AIML,Artificial Intelligence / Machine Learning / Data Science,466,10,taxonomy alias row
+MP-DTE,Artificial Intelligence and Data Science,Artificial Intelligence and Data Science,AIML,Artificial Intelligence / Machine Learning / Data Science,168,9,same string as another exam
+MP-DTE,Artificial Intelligence and Machine Learning,Artificial Intelligence and Machine Learning,AIML,Artificial Intelligence / Machine Learning / Data Science,455,23,taxonomy alias row
+MP-DTE,Automation and Robotics,Automation and Robotics,ROBOENG,Robotics Engineering,27,1,taxonomy alias row
+MP-DTE,Automobile Engineering,Automobile Engineering,AUTOENG,Automobile Engineering,128,4,taxonomy alias row
+MP-DTE,Bio-Medical Engineering,Bio-Medical Engineering,BIOMEDENG,Biomedical Engineering,120,1,taxonomy alias row
+MP-DTE,Bio-Technology,Bio-Technology,BIOTECH,Biotechnology,10,1,taxonomy alias row
+MP-DTE,Chemical Engineering,Chemical Engineering,CHEMENG,Chemical Engineering,232,4,taxonomy alias row
+MP-DTE,Civil Engineering,Civil Engineering,CIVILENG,Civil Engineering,2100,117,taxonomy alias row
+MP-DTE,Civil Engineering (Indian Language - Hindi),Civil Engineering (Indian Language - Hindi),CIVILENG,Civil Engineering,27,1,curated mapping (Dec 2026)
+MP-DTE,Civil Engineering with Computer Application,Civil Engineering with Computer Application,CSIT,Computer Science / Information Technology,36,2,same string as another exam
+MP-DTE,Computer Engineering,Computer Engineering,CSIT,Computer Science / Information Technology,24,2,taxonomy alias row
+MP-DTE,Computer Science & Engineering (Regional Course - Hindi),Computer Science & Engineering (Regional Course - Hindi),CSIT,Computer Science / Information Technology,15,1,curated mapping (Dec 2026)
+MP-DTE,Computer Science and Business System,Computer Science and Business System,CSIT,Computer Science / Information Technology,352,8,same string as another exam
+MP-DTE,Computer Science and Design,Computer Science and Design,CSIT,Computer Science / Information Technology,151,2,taxonomy alias row
+MP-DTE,Computer Science and Engineering,Computer Science and Engineering,CSIT,Computer Science / Information Technology,4952,135,taxonomy alias row
+MP-DTE,Computer Science and Engineering (Artificial Intelligence and Data Science),Computer Science and Engineering (Artificial Intelligence and Data Science),CSIT,Computer Science / Information Technology,290,10,taxonomy alias row
+MP-DTE,Computer Science and Engineering (Artificial Intelligence and Machine Learning),Computer Science and Engineering (Artificial Intelligence and Machine Learning),AIML,Artificial Intelligence / Machine Learning / Data Science,1623,50,same string as another exam
+MP-DTE,Computer Science and Engineering (Artificial Intelligence),Computer Science and Engineering (Artificial Intelligence),AIML,Artificial Intelligence / Machine Learning / Data Science,136,5,same string as another exam
+MP-DTE,Computer Science and Engineering (Block Chain),Computer Science and Engineering (Block Chain),CSIT,Computer Science / Information Technology,106,1,curated mapping (Dec 2026)
+MP-DTE,Computer Science and Engineering (Cyber Security),Computer Science and Engineering (Cyber Security),CSIT,Computer Science / Information Technology,386,14,same string as another exam
+MP-DTE,Computer Science and Engineering (Data Science),Computer Science and Engineering (Data Science),CSIT,Computer Science / Information Technology,667,22,taxonomy alias row
+MP-DTE,Computer Science and Engineering (Indian Language - Hindi),Computer Science and Engineering (Indian Language - Hindi),CSIT,Computer Science / Information Technology,66,2,curated mapping (Dec 2026)
+MP-DTE,Computer Science and Engineering (Internet of Things and Cyber Security Including Block Chain Technology),Computer Science and Engineering (Internet of Things and Cyber Security Including Block Chain Technology),CSIT,Computer Science / Information Technology,204,8,same string as another exam
+MP-DTE,Computer Science and Engineering (IoT),Computer Science and Engineering (IoT),CSIT,Computer Science / Information Technology,153,4,taxonomy alias row
+MP-DTE,Computer Science and Information Technology,Computer Science and Information Technology,CSIT,Computer Science / Information Technology,242,8,taxonomy alias row
+MP-DTE,Computer Science and Technology,Computer Science and Technology,CSIT,Computer Science / Information Technology,93,1,taxonomy alias row
+MP-DTE,Cyber Security,Cyber Security,CSIT,Computer Science / Information Technology,4,1,taxonomy alias row
+MP-DTE,Dairy Technology,Dairy Technology,DAIRYENG,Dairy Engineering,4,1,same string as another exam
+MP-DTE,Data Science,Data Science,AIML,Artificial Intelligence / Machine Learning / Data Science,20,3,taxonomy alias row
+MP-DTE,Electric Vehicles,Electric Vehicles,ELEC,Electrical / Electronics / Communications Engineering,6,1,curated mapping (Dec 2026)
+MP-DTE,Electrical & Electronics Engineering,Electrical & Electronics Engineering,ELEC,Electrical / Electronics / Communications Engineering,793,58,same string as another exam
+MP-DTE,Electrical Engineering,Electrical Engineering,ELEC,Electrical / Electronics / Communications Engineering,990,34,taxonomy alias row
+MP-DTE,Electrical Engineering (Internet of Things),Electrical Engineering (Internet of Things),ELEC,Electrical / Electronics / Communications Engineering,25,1,curated mapping (Dec 2026)
+MP-DTE,Electrical and Computer Engineering,Electrical and Computer Engineering,ELEC,Electrical / Electronics / Communications Engineering,70,1,taxonomy alias row
+MP-DTE,Electronics,Electronics,ELEC,Electrical / Electronics / Communications Engineering,153,2,curated mapping (Dec 2026)
+MP-DTE,Electronics & Instrumentation,Electronics & Instrumentation,ELEC,Electrical / Electronics / Communications Engineering,335,4,same string as another exam
+MP-DTE,Electronics & Telecommunication,Electronics & Telecommunication,ELEC,Electrical / Electronics / Communications Engineering,139,1,curated mapping (Dec 2026)
+MP-DTE,Electronics Engineering (VLSI Design and Technology),Electronics Engineering (VLSI Design and Technology),ELEC,Electrical / Electronics / Communications Engineering,40,1,same string as another exam
+MP-DTE,Electronics and Communication (Advanced Communication Technology),Electronics and Communication (Advanced Communication Technology),ELEC,Electrical / Electronics / Communications Engineering,125,3,same string as another exam
+MP-DTE,Electronics and Communication Engineering,Electronics and Communication Engineering,ELEC,Electrical / Electronics / Communications Engineering,1906,94,same string as another exam
+MP-DTE,Electronics and Computer Science,Electronics and Computer Science,ELEC,Electrical / Electronics / Communications Engineering,121,3,taxonomy alias row
+MP-DTE,Electronics and Telecommunications,Electronics and Telecommunications,ELEC,Electrical / Electronics / Communications Engineering,286,2,curated mapping (Dec 2026)
+MP-DTE,Fire Technology & Safety,Fire Technology & Safety,SAFETYENG,Safety Engineering,70,4,curated mapping (Dec 2026)
+MP-DTE,Industrial & Production Engineering,Industrial & Production Engineering,INDENG,Industrial / Manufacturing / Production Engineering,230,3,same string as another exam
+MP-DTE,Information Technology,Information Technology,CSIT,Computer Science / Information Technology,1630,39,taxonomy alias row
+MP-DTE,Information Technology (Artificial Intelligence and Robotics),Information Technology (Artificial Intelligence and Robotics),CSIT,Computer Science / Information Technology,117,1,curated mapping (Dec 2026)
+MP-DTE,Information Technology (Internet of Things),Information Technology (Internet of Things),CSIT,Computer Science / Information Technology,35,1,curated mapping (Dec 2026)
+MP-DTE,Internet of Things (IoT),Internet of Things (IoT),CSIT,Computer Science / Information Technology,72,1,taxonomy alias row
+MP-DTE,Mathematics and Computing,Mathematics and Computing,MNC,Mathematics And Computing,127,1,taxonomy alias row
+MP-DTE,Mechanical Engineering,Mechanical Engineering,MECHENG,Mechanical / Mechatronics Engineering ,2132,128,taxonomy alias row
+MP-DTE,Mechatronics Engineering,Mechatronics Engineering,MECHENG,Mechanical / Mechatronics Engineering ,132,2,taxonomy alias row
+MP-DTE,Mining Engineering,Mining Engineering,MININGENG,Mining Engineering,126,8,taxonomy alias row
+MP-DTE,Mining and Mineral Processing,Mining and Mineral Processing,MININGENG,Mining Engineering,4,1,curated mapping (Dec 2026)
+MP-DTE,Petrochemical Technology,Petrochemical Technology,CHEMENG,Chemical Engineering,65,1,curated mapping (Dec 2026)
+MP-DTE,Robotics and Artificial Intelligence,Robotics and Artificial Intelligence,AIML,Artificial Intelligence / Machine Learning / Data Science,108,3,taxonomy alias row

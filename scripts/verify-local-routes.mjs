@@ -84,7 +84,7 @@ const cases = [
   },
   {
     name: "JEE Main-JAC API",
-    path: "/api/exam-result?exam=JEE%20Main-JAC&category=General&gender=Gender-Neutral&homeState=Delhi&isPWD=No&isDefenseWard=No&rank=10000",
+    path: "/api/exam-result?exam=JEE%20Main-JAC&category=General&gender=Male&homeState=Delhi&subCategory=None&rank=10000",
     expectJsonArray: true,
   },
   {
