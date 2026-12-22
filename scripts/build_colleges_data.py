@@ -3075,6 +3075,17 @@ def build_iim_rows(client):
     return out
 
 
+# AISHE-listed websites whose domain has lapsed and now serves something
+# else (checked by hand). The card shows no link rather than a bad one.
+DEAD_WEBSITES = {
+    "sgclaw.in",  # Sikkim Govt Law College: a gambling page since 2026
+}
+
+
+def _site_host(url):
+    return re.sub(r"^(https?://)?(www\.)?", "", str(url).strip().lower()).split("/")[0]
+
+
 # the Colleges tab's state names (see the end of main)
 STATE_CANON = {
     "Uttrakhand": "Uttarakhand",
@@ -4790,6 +4801,8 @@ def main():
     for r in rows:
         if r.get("state") in STATE_CANON:
             r["state"] = STATE_CANON[r["state"]]
+        if r.get("website") and _site_host(r["website"]) in DEAD_WEBSITES:
+            r["website"] = None
     OUT.write_text(json.dumps(rows, indent=1, allow_nan=False))
     print(f"\nWrote {OUT}")
 
