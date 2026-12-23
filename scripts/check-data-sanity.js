@@ -78,7 +78,10 @@ const noCourses = colleges
       c.nirf?.rank != null &&
       c.nirf.rank <= TOP &&
       Array.isArray(c.programs?.list) &&
-      c.programs.list.length === 0
+      // a course list a Class 12 student can use: master's rows (postgrad)
+      // don't count, unless the card admits graduates only (ug_route false)
+      c.programs.list.filter((p) => !p.postgrad || c.ug_route === false)
+        .length === 0
   )
   .map((c) => ({
     id: c.college_id,

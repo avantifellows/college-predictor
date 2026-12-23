@@ -4025,6 +4025,229 @@ def add_campus_cards(rows):
     print(f"  {len(UNIVERSITY_CAMPUSES)} university card(s) link their campus colleges")
 
 
+# ── M.Tech and other master's on GATE (Dec 2026) ────────────────────────────
+# After a B.Tech, so `postgrad` programme rows: shown folded below the
+# after-Class-12 programmes (CollegeView), never in a list sort, a filter,
+# Compare or the predictor's UG ranks. They carry no indicative_closing_rank
+# and no career_id: a GATE SCORE (out of 1000, higher is harder) is not a
+# rank, so it sits in its own field, gate_closing_score, named with its
+# source, year and category in gate_score_label.
+#
+# CCMT (NITs, IIITs, IIEST and the other centrally funded institutes):
+# ccmt_fact_cutoffs, the latest year with all six rounds. A programme's
+# closing score is the lowest GATE score allotted a seat across the rounds
+# (the table's own rule: special rounds list only new or upgraded seats).
+# Seats are split into eligibility groups by GATE paper or degree; the row
+# shows group 1, every institute's base group (CCMT converts unfilled
+# group 2+ seats into it), and says when other groups exist.
+# CCMT institute code -> card, reviewed by hand (the JoSAA crosswalk's names,
+# and AISHE names for the five that JoSAA lacks). Not linked, no card on
+# Futures: Sardar Patel University of Police, Jodhpur (441999); NITTTR Kolkata
+# (442999) and Bhopal (444999); NIELIT Srinagar, Calicut, Imphal, Kohima,
+# Agartala, Itanagar, Aizawl (449999, 450999, 453999-456999, 458999); Central
+# Universities of Kashmir (452999) and Karnataka (459999); Sindhu Central
+# University, Ladakh (462999).
+CCMT_CARDS = {
+    "201999": "U-0374", "202999": "U-0410", "203999": "U-0284", "204999": "U-0530",
+    "205999": "U-0493", "206999": "U-0263", "207999": "U-0622", "208999": "U-0577",
+    "209999": "U-0620", "210999": "U-0189", "211999": "U-0237", "212999": "U-0619",
+    "213999": "U-0618", "214999": "U-0072", "215999": "U-0621", "216999": "U-0092",
+    "217999": "U-0614", "218999": "U-0615", "219999": "U-0207", "220999": "U-0172",
+    "221999": "U-0613", "222999": "U-0617", "223999": "U-0357", "224999": "U-0055",
+    "225999": "U-0197", "226999": "U-0467", "227999": "U-0616", "228999": "U-0025",
+    "229999": "U-0149", "230999": "U-0334", "231999": "U-0855",
+    "232999": "U-0584",  # IIEST Shibpur
+    "301999": "U-0267", "309999": "U-0516", "310999": "U-0455", "311999": "U-0286",
+    "314999": "U-0754", "315999": "U-0801", "316999": "U-0796", "317999": "U-0863",
+    "321999": "U-0804", "322999": "U-0953", "323999": "U-0797", "324999": "U-0799",
+    "325999": "U-1193",
+    "326999": "U-0798",  # IIIT Vadodara (its Gandhinagar campus)
+    "327999": "C-63929",  # IIIT Vadodara, Diu campus
+    "328999": "U-0954",
+    "408999": "C-34391",  # NIELIT Aurangabad
+    "409999": "U-1339",  # NIAMT Ranchi (was NIFFT)
+    "410999": "U-0384", "420999": "U-0970", "421999": "U-0042", "422999": "U-0080",
+    "424999": "U-1032", "425999": "U-1067",
+    "428999": "U-0392",  # Central University of Rajasthan
+    "434999": "U-0297",  # DIAT Pune
+    "435999": "U-0372",  # Central University of Punjab
+    "436999": "U-0085", "438999": "U-0765",
+    "440999": "U-0255",  # IIST Thiruvananthapuram
+    "445999": "U-0109",
+    "446999": "U-1394",  # NIELIT Ropar
+    "447999": "C-71846",  # NIELIT Ajmer
+    "448999": "josaa:national-institute-of-electronics-and-information-technology-62e6f7",  # NIELIT Gorakhpur
+    "457999": "U-0266",  # SCTIMST Thiruvananthapuram
+    "460999": "S-14559",  # GKCIET Malda
+    "461999": "U-0556",
+    "463999": "U-0201",  # SMVDU Katra
+    "464999": "U-0631",
+}
+
+# COAP (the IITs' M.Tech offers): coap_fact_cutoffs, only where an IIT's own
+# document gives one GATE score per programme and category, the latest year
+# it has. Left out, each for a stated reason: IIT Gandhinagar and IIT Jammu
+# rank on GATE plus academic marks; IIT Kanpur prints General and OBC as one
+# column; IIT Madras splits each programme by qualifying degree and stipend;
+# IIT Roorkee prints normalised marks out of 100, not GATE scores; IIT
+# Dharwad and IIT Palakkad split by GATE paper or candidate pool; IIT Bombay's
+# only file is 2020. IIT Bhilai's composite-score rows are dropped (row note).
+# code -> (card, stage, what the number is)
+COAP_CARDS = {
+    "iitbbs": ("U-0355", "final_admit", "the last admitted candidate's"),
+    "iitbhilai": ("U-0946", "offer", "the lowest offered"),
+    "iitbhu": ("U-0701", "offer", "the lowest offered"),
+    "iitg": ("U-0053", "offer", "the lowest offered"),
+    "iitgoa": ("U-0907", "offer", "the lowest offered"),
+    "iith": ("U-0013", "offer", "the lowest offered"),
+    "iitj": ("U-0395", "offer", "the lowest offered"),
+    "iitkgp": ("U-0573", "offer", "the lowest offered"),
+    "iitmandi": ("U-0184", "offer", "the lowest offered"),
+}
+GATE_CATS = ["EWS", "OBC-NCL", "SC", "ST"]
+
+
+def _pg_degree(name):
+    """The degree a CCMT programme leads to, from its printed name. CCMT
+    names no degree: a name that says M.Plan / M.Arch / Master of Science is
+    that; an architecture or planning programme that doesn't say is
+    "Master's" (it may be an M.Arch, M.Plan or M.Tech); the rest M.Tech."""
+    low = name.lower()
+    if re.search(r"^m\.?\s?plan\b|master of planning|master of urban (&|and) regional planning", low):
+        return "M.Plan"
+    if re.search(r"^m\.?\s?arch\b|master of architecture", low):
+        return "M.Arch"
+    if low.startswith("master of science"):
+        return "Master of Science"
+    if re.search(r"^m\.?\s?tech", low):
+        return "M.Tech"
+    if re.search(r"architect|\bplanning\b|urban design", low) and not re.search(r"transport|traffic", low):
+        return "Master's"
+    return "M.Tech"
+
+
+def _pg_branch(name):
+    """The programme's name without the degree printed in front of it
+    ("M.Tech. in Cyber Physical System" -> "Cyber Physical System",
+    "M.Plan. (Urban Planning)" -> "Urban Planning")."""
+    b = re.sub(r"^(m\.?\s?tech\.?|m\.?\s?plan\.?|m\.?\s?arch\.?)\s*(in\s+)?", "", name.strip(), flags=re.I)
+    m = re.fullmatch(r"\((.*)\)", b.strip())
+    return (m.group(1) if m else b).strip() or name.strip()
+
+
+def _gate_row(branch, degree, scores, label):
+    """One postgrad programme row: the General closing score and, beside
+    it, the other categories'."""
+    gen = scores.get("GEN")
+    return {
+        "branch": branch, "years": 2, "degree": degree, "postgrad": True,
+        "indicative_closing_rank": None, "indicative_opening_rank": None,
+        "gate_closing_score": int(gen) if gen is not None else None,
+        "gate_category_scores": {k: int(scores[k]) for k in GATE_CATS if scores.get(k) is not None},
+        "gate_score_label": label,
+    }
+
+
+def add_gate_pg_courses(client, rows):
+    by_id = {r["college_id"]: r for r in rows}
+    missing = sorted({*CCMT_CARDS.values(), *(v[0] for v in COAP_CARDS.values())} - set(by_id))
+    assert not missing, f"CCMT_CARDS / COAP_CARDS name cards that are gone: {missing}"
+
+    cc = client.query(f"""
+    WITH latest AS (
+      SELECT MAX(year) AS year FROM (
+        SELECT year FROM `{D}.ccmt_fact_cutoffs` GROUP BY year HAVING MAX(round_order) = 6))
+    SELECT c.year, institute_code, ANY_VALUE(institute_name) AS institute_name, program_name,
+           group_no, category, MIN(min_gate_score) AS closing
+    FROM `{D}.ccmt_fact_cutoffs` c JOIN latest USING (year)
+    WHERE NOT pwd
+    GROUP BY 1, 2, 4, 5, 6""").to_dataframe()
+    year = int(cc.year.iloc[0])
+    cc["category"] = cc.category.replace({"OPEN": "GEN"})
+    added = collections.Counter()
+    cards = set()
+    unlinked = sorted(set(cc.institute_code.dropna()) - set(CCMT_CARDS))
+    for (code, prog), g in cc.groupby(["institute_code", "program_name"], sort=True):
+        cid = CCMT_CARDS.get(code)
+        if cid is None:
+            continue
+        groups = sorted(g.group_no.unique())
+        grp = 1 if 1 in groups else groups[0]
+        s = g[g.group_no == grp].set_index("category").closing.to_dict()
+        label = f"General · CCMT {year}"
+        if len(groups) > 1 or grp != 1:
+            label += f" · group {grp}"
+        degree = _pg_degree(prog)
+        by_id[cid]["programs"]["list"].append(_gate_row(_pg_branch(prog), degree, s, label))
+        added[degree] += 1
+        cards.add(cid)
+    for cid in cards:
+        by_id[cid].setdefault("pg_exams", []).append("GATE")
+        ds = by_id[cid]["data_sources"]
+        ds["programs"] = f"{ds['programs']}; CCMT {year} (master's)" if ds.get("programs") else f"CCMT {year} (master's)"
+        by_id[cid]["programs"]["pg_note"] = (
+            f"Closing GATE score: the lowest score (out of 1000) that got a seat in CCMT {year}, "
+            "across all six rounds, General category, not PwD. CCMT accepts GATE "
+            f"{year - 2}, {year - 1} and {year} scores. Some programmes split their seats into groups by GATE paper or "
+            "degree, each with its own cut-off: the score shown is group 1's, and the row says "
+            "so when there are others (CCMT's eligibility matrix lists who fits which group).")
+    print(f"  CCMT {year}: {sum(added.values())} master's programmes on {len(cards)} cards "
+          f"({dict(added)}); institutes with no card: {len(unlinked)} {unlinked}")
+
+    co = client.query(f"""
+    SELECT institute_code, year, stage, program_name, category, applicant_pool, note,
+           gate_paper, MIN(min_gate_score) AS closing
+    FROM `{D}.coap_fact_cutoffs`
+    WHERE score_type = 'gate_score' AND pwd = FALSE
+      AND category IN ('GEN', 'EWS', 'OBC-NCL', 'SC', 'ST')
+      AND institute_code IN ({", ".join(f"'{k}'" for k in COAP_CARDS)})
+    GROUP BY 1, 2, 3, 4, 5, 6, 7, 8""").to_dataframe()
+    n_iit = collections.Counter()
+    for code, (cid, stage, what) in COAP_CARDS.items():
+        g = co[(co.institute_code == code) & (co.stage == stage)]
+        g = g[g.year == g.year.max()]
+        # IIT Bhilai: composite scores (GATE + marks) and GATE/GPAT
+        # normalised, as the document's own notes say
+        g = g[~g.note.fillna("").str.contains("composite|normali[sz]ed|cumulative", case=False)]
+        # IIT Kharagpur: the seats for the programme's main GATE papers
+        g = g[g.applicant_pool.isna() | (g.applicant_pool == "Major")]
+        assert g.applicant_pool.isna().all() or code == "iitkgp", code
+        yr = int(g.year.iloc[0])
+        card = by_id[cid]
+        for prog, p in g.groupby("program_name", sort=True):
+            if p.gate_paper.nunique() > 1 or p.applicant_pool.nunique() > 1:
+                continue
+            s = p.groupby("category").closing.min().to_dict()
+            if "GEN" not in s:
+                continue
+            card["programs"]["list"].append(_gate_row(
+                _pg_branch(prog), "M.Tech", s,
+                f"General · COAP {yr}" + (", last admitted" if stage == "final_admit" else "")))
+            n_iit[code] += 1
+        if n_iit[code]:
+            card.setdefault("pg_exams", []).append("GATE")
+            card["programs"]["pg_note"] = (
+                f"Closing GATE score: {what} GATE score (out of 1000) in this IIT's own M.Tech "
+                f"cut-off document for {yr}, across its COAP rounds, General category, not PwD. "
+                "COAP is the portal the IITs make offers through; each IIT publishes its own "
+                "cut-offs, so programmes whose document splits seats by GATE paper are left out.")
+            ds = card["data_sources"]
+            src = f"the IIT's COAP cut-offs {yr} (M.Tech)"
+            ds["programs"] = f"{ds['programs']}; {src}" if ds.get("programs") else src
+    print(f"  COAP: M.Tech programmes on {len(n_iit)} IIT cards: {dict(n_iit)}")
+    for cid in cards | {COAP_CARDS[k][0] for k in n_iit}:
+        card = by_id[cid]
+        # after the card's own programmes; the hardest to get first, as the
+        # after-Class-12 list is ordered by closing rank
+        lst = card["programs"]["list"]
+        ug = [p for p in lst if "gate_score_label" not in p]
+        pg = sorted((p for p in lst if "gate_score_label" in p),
+                    key=lambda p: (p["gate_closing_score"] is None, -(p["gate_closing_score"] or 0), p["branch"]))
+        card["programs"]["list"] = ug + pg
+        card["programs"]["count"] = len(card["programs"]["list"])
+        card["programs"]["degrees"] = sorted({p["degree"] for p in card["programs"]["list"]})
+
+
 def main():
     careers_by_branch = career_lookup()
     careers_by_branch_mhtcet = career_lookup("MHT-CET")
@@ -5657,6 +5880,7 @@ def main():
     relabel_non_mbbs_placement(rows)
     add_campus_cards(rows)
     add_neet_cutoffs(client, rows)
+    add_gate_pg_courses(client, rows)
     # the IIMs after every matching pass: pinned cards no other card shares
     # a source with, so no pass may merge or re-pin them
     have = {r["college_id"] for r in rows}

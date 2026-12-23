@@ -146,10 +146,17 @@ const ROWS = [
 
 const OptionPicker = ({ idx, colleges, option, setOption, remove }) => {
   const college = colleges.find((c) => c.college_id === option.collegeId);
+  // the after-Class-12 programmes; a card's M.Tech / MBA rows (postgrad)
+  // only when it has nothing else. The value stays the index in the full
+  // list, so saved links keep opening the same programme.
+  const indexed = college
+    ? college.programs.list.map((p, i) => ({ p, i }))
+    : [];
+  const ug = indexed.filter(({ p }) => !p.postgrad);
   const branches = !college
     ? []
-    : college.programs.list.length
-    ? college.programs.list.map((p, i) => ({
+    : indexed.length
+    ? (ug.length ? ug : indexed).map(({ p, i }) => ({
         value: String(i),
         label: `${p.branch}${
           p.degree ? ` (${p.degree}${p.years ? `, ${p.years} yr` : ""})` : ""

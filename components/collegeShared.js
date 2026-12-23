@@ -45,6 +45,16 @@ export const Dash = () => <span className="text-[#b9a8a2]">—</span>;
 // card mixing annual seats (MBBS) and closing ranks (AIIMS nursing) gets
 // both, so a rank never sits under an "Annual seats" header.
 export const valueCols = (list, scoreLabel = "CUET score") => {
+  // M.Tech and other master's (postgrad rows): a GATE SCORE out of 1000,
+  // higher is harder, so never under a "Closing rank" header
+  if (list.some((p) => p.gate_score_label))
+    return [
+      {
+        key: "gate",
+        label: "Closing GATE score",
+        value: (p) => p.gate_closing_score,
+      },
+    ];
   // IIM cards: the test each programme admits on and, where the IIM
   // publishes one, its shortlist or offer threshold in words (never a
   // closing rank, so never under a "Closing rank" header)
@@ -139,6 +149,28 @@ const NeetRanks = ({ p }) => {
     ))
   ) : (
     <Dash />
+  );
+};
+
+// a master's row's GATE closing score: General, its source and year, and
+// the other categories' scores in a line under it
+const GATE_CATS = ["EWS", "OBC-NCL", "SC", "ST"];
+const GateScore = ({ p }) => {
+  const others = GATE_CATS.filter(
+    (k) => p.gate_category_scores?.[k] != null
+  ).map((k) => `${k} ${p.gate_category_scores[k]}`);
+  return (
+    <>
+      {p.gate_closing_score ?? <Dash />}
+      <span className="block text-[11px] text-[#7a6159]">
+        {p.gate_score_label}
+      </span>
+      {others.length ? (
+        <span className="block text-[11px] text-[#7a6159]">
+          {others.join(" · ")}
+        </span>
+      ) : null}
+    </>
   );
 };
 
@@ -259,8 +291,9 @@ export const NirfCell = ({ nirf }) => (
   </>
 );
 
-// the programmes a student joins after Class 12; an IIM's MBA (after a
-// degree) is flagged postgrad and shown apart, lower down its card
+// the programmes a student joins after Class 12; an IIM's MBA and the
+// M.Tech and other master's on GATE (after a degree) are flagged postgrad
+// and shown apart, lower down the card
 export const ugPrograms = (c) => c.programs.list.filter((p) => !p.postgrad);
 
 /** Programmes with their closing ranks / seats / CUET scores. */
@@ -329,6 +362,8 @@ export const ProgramsTable = ({ c, list = ugPrograms(c) }) => (
                     >
                       {col.key === "neet" ? (
                         <NeetRanks p={p} />
+                      ) : col.key === "gate" ? (
+                        <GateScore p={p} />
                       ) : (
                         col.value(p) ?? <Dash />
                       )}

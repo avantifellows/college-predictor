@@ -183,8 +183,13 @@ const sortFn = (key) =>
 // Gujarat's nursing & allied colleges admit on Class 12 merit, no exam:
 // a choice of its own, so the exam filter doesn't hide them all
 const CLASS12 = "Class 12 marks";
+// pg_exams: the after-a-degree test a card's master's admit on (GATE). Not
+// a filter choice of its own, but a link in (an exam card's "Colleges
+// accepting it", ?exam=GATE) lists those colleges
 const admitsOn = (c, x) =>
-  x === CLASS12 ? !!c.class12_merit : c.entrance_exams.includes(x);
+  x === CLASS12
+    ? !!c.class12_merit
+    : c.entrance_exams.includes(x) || !!c.pg_exams?.includes(x);
 
 const Colleges = () => {
   const router = useRouter();

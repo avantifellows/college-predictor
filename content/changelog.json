@@ -19,6 +19,7 @@
         { "theme": "Colleges", "text": "The 21 IIMs added, leading with what a student can join after Class 12", "prs": [396, 398] },
         { "theme": "Colleges", "text": "One page per college: 9 duplicate pages merged; universities link to their campus colleges", "prs": [420] },
         { "theme": "Colleges", "text": "Any college can be compared, including DU colleges such as SRCC", "prs": [404] },
+        { "theme": "Colleges", "text": "After B.Tech: M.Tech closing GATE scores on 80 NIT, IIIT and IIT pages, folded below; GATE exam page", "prs": [428] },
         { "theme": "Exams & careers", "text": "New exam pages: IIM Bangalore's UG test and IIM Kozhikode's BMS test", "prs": [399] },
         { "theme": "Exams & careers", "text": "Business, fashion and hotel careers lead to their exams (IPM, NIFT, NCHM JEE)", "prs": [394, 397] },
         { "theme": "Exams & careers", "text": "14 careers and 12 exams that had no links are now connected", "prs": [400] },
