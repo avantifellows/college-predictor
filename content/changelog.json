@@ -27,6 +27,7 @@
         { "theme": "Tools", "text": "Every predictor result says which year and round its data is from", "prs": [389] },
         { "theme": "Tools", "text": "Filters only offer options that still match the other choices", "prs": [404, 406, 408] },
         { "theme": "Tools", "text": "Staff dashboard: how students use Futures by region, counsellor and school", "prs": [409, 410, 411, 412, 413] },
+        { "theme": "Tools", "text": "What's new opens with Futures in numbers: engineering, medical and other, UG and PG, growth each month", "prs": [425] },
         { "theme": "Tools", "text": "Saved plans and bookmarks kept in Avanti's main database", "prs": [390] },
         { "theme": "Tools", "text": "Microsoft Clarity added to see how students use each page", "prs": [393] },
         { "theme": "Fixes", "text": "Women's colleges such as Cummins show girls' seat ranks; MBBS salaries no longer shown as placements", "prs": [420] },
