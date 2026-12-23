@@ -16,3 +16,18 @@ Avanti team (same login as the staff dashboard).
 - Several PRs on one thing share a line. Refactors, CI, tests and reverts get
   none.
 - Work that is under way goes in `upcoming`; move it to its month when it ships.
+
+### Keep lines short
+
+One line, about 15 words, that a counsellor reads at a glance: what changed
+and one or two examples. The detail belongs in the PR.
+
+### The numbers at the top
+
+"Futures in numbers" counts the live site (pages/api/changelog.js) against
+month-end counts in `content/changelog_stats.json`. After a month ends, run
+`node scripts/build_changelog_stats.mjs` and commit the file, so the page
+can say what each month added. What is counted, and how courses and colleges
+are split into engineering / medical & health / other and UG / PG, is
+`utils/futuresCounts.mjs`; change it there and rerun the script so past months
+are counted the same way.

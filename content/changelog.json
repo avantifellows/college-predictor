@@ -1,119 +1,104 @@
 {
-  "about": "What's new on Futures, shown at /changelog to the people the staff dashboard admits (served by pages/api/changelog.js, never from public/). A PR that changes what students see adds one plain line to its month here, in the same PR. Themes: Data, Colleges, Exams & careers, Tools, Fixes. prs: PR numbers; commits: full or short hashes of changes merged without a PR.",
+  "about": "What's new on Futures, shown at /changelog to the people the staff dashboard admits (served by pages/api/changelog.js, never from public/). A PR that changes what students see adds one short, plain line to its month here, in the same PR. Themes: Data, Colleges, Exams & careers, Tools, Fixes. prs: PR numbers; commits: full or short hashes of changes merged without a PR.",
   "upcoming": [
     "More state cut-offs",
-    "Fuller state medical (NEET) cut-offs",
-    "Course lists for more top colleges"
+    "Course lists for the last few top colleges"
   ],
   "months": [
     {
       "month": "2026-12",
       "items": [
-        { "theme": "Data", "text": "MHT CET predictor shows each seat's closing percentile, and students can enter their MHT CET percentile instead of a rank", "prs": [391] },
-        { "theme": "Data", "text": "MHT CET: students from outside Maharashtra now see the All India seats open to them (2,635 cut-offs), not Maharashtra-only seats", "prs": [392] },
-        { "theme": "Data", "text": "JAC Delhi predictor now uses 2026 cut-offs for DTU, NSUT, IGDTUW and DSEU (1,207 cut-offs), with Delhi and Outside Delhi seats, women's seats and special quotas", "prs": [419] },
-        { "theme": "Data", "text": "New IP University (GGSIPU) B.Tech predictor: 2026 JEE Main closing ranks for 21 colleges such as USICT, MAIT and MSIT, for Delhi and Outside Delhi students", "prs": [419] },
-        { "theme": "Data", "text": "New Madhya Pradesh (MP DTE) B.Tech predictor: 2026 JEE Main closing ranks for 126 colleges such as SGSITS Indore, showing MP students their domicile seats and other states' students the seats open to them", "prs": [419] },
-        { "theme": "Data", "text": "New CSAB-NEUT predictor for students from the North-East and the Union Territories: 2025 closing ranks for 115 colleges, picked by home state and that state's category", "prs": [419] },
-        { "theme": "Data", "text": "New Bihar UGEAC predictor for Bihar residents: 2026 closing ranks for 41 government engineering colleges such as MIT Muzaffarpur and BCE Bhagalpur, on the UGEAC rank (not the JEE Main rank), with category seats on the UGEAC category rank", "prs": [422] },
-        { "theme": "Colleges", "text": "New college pages with courses and 2026 closing ranks: 125 Madhya Pradesh engineering colleges (MP DTE), 63 Bihar colleges (engineering on the UGEAC rank; nursing, pharmacy and agriculture on BCECE ranks) and 21 IP University (GGSIPU) colleges; SGSITS Indore also shows its MP DTE ranks", "prs": [422] },
-        { "theme": "Colleges", "text": "DTU, NSUT, IGDTUW and IIIT-Delhi pages now show 2026 JAC Delhi closing ranks instead of 2024, and DSEU has its own page; Bihar Agricultural University, IP University and RGPV link to their colleges", "prs": [422] },
-        { "theme": "Fixes", "text": "MP DTE, IP University and CSAB-NEUT predictor results now open the right college page (Jabalpur Engineering College, Rewa Engineering College and others), and Greater Noida Institute of Technology no longer opens a different college of the same name", "prs": [422] },
-        { "theme": "Data", "text": "NEET predictor: Bihar, Madhya Pradesh, Rajasthan and Haryana state quota seats now use 2026 cut-offs, Jharkhand and Delhi (IP University seats) are added, and each result shows the year of its cut-off", "prs": [423] },
-        { "theme": "Data", "text": "NEET predictor: Jharkhand students can enter their JCECEB state merit rank to see Jharkhand's state quota seats, which go by that rank and not the NEET All India Rank", "prs": [423, 424] },
-        { "theme": "Colleges", "text": "42 Rajasthan medical and dental college pages such as SMS Medical College, Jaipur now show 2026 state quota NEET ranks, and 55 more pages show one for the first time, including RIMS Ranchi, MGM Jamshedpur and new Bihar and Rajasthan medical colleges", "prs": [423] },
-        { "theme": "Colleges", "text": "Added the 21 IIMs: each page leads with what a student can join after Class 12, with the MBA folded below", "prs": [396, 398] },
-        { "theme": "Colleges", "text": "College pages now show courses for 40 more NIRF top-50 colleges, including dental colleges and IIIT Hyderabad", "prs": [416] },
-        { "theme": "Colleges", "text": "9 engineering colleges that had two pages (PES University, UVCE, AU College of Engineering, Chennai Institute of Technology and others) now have one, with NIRF rank, placements and closing ranks together; Anna University, JNTU Kakinada and Anantapur, SV University, Panjab University and MSU Baroda link to their engineering campus colleges", "prs": [420] },
-        { "theme": "Colleges", "text": "MBBS and BDS courses on 902 medical and dental college pages now show NEET closing ranks for open-category seats: the All India Quota rank and the home-state quota rank, each with its year (Jharkhand's is its own state merit rank, not an All India rank)", "prs": [421] },
-        { "theme": "Fixes", "text": "Cummins College of Engineering for Women (Pune and Nagpur) and 14 other women's colleges in Maharashtra now show closing ranks, marked as girls' seats; KIIT, SOA, SRM, Parul and AMU no longer show MBBS salaries as their placements", "prs": [420] },
-        { "theme": "Colleges", "text": "Law courses added for 12 NIRF-ranked law colleges that had none, such as NLU Delhi, each from the college's own admission notice", "prs": [407] },
-        { "theme": "Colleges", "text": "Every college can now be added to Compare, including Delhi University colleges such as SRCC", "prs": [404] },
-        { "theme": "Exams & careers", "text": "New exam pages for IIM Bangalore's UG Admissions Test and IIM Kozhikode's BMS Aptitude Test", "prs": [399] },
-        { "theme": "Exams & careers", "text": "Seven business careers (Finance, Marketing, HR and others) now lead to the IPM tests and the IIMs", "prs": [397] },
-        { "theme": "Exams & careers", "text": "Fashion Designing now leads to NIFT, NID, FDDI and other fashion exams, and Hotel Management to NCHM JEE", "prs": [394] },
-        { "theme": "Exams & careers", "text": "14 careers and 12 exams that had no links between them are now connected", "prs": [400] },
-        { "theme": "Tools", "text": "Homepage Announcements box with news for the student's own exams, plus a full Announcements page", "prs": [395] },
-        { "theme": "Tools", "text": "JoSAA predictor: new 'Cutoff for a specific college' shows last year's closing rank for a college and branch, and roughly the marks needed", "prs": [389] },
-        { "theme": "Tools", "text": "Every predictor result now says which year and round its data is from, e.g. 'Based on JoSAA 2025 round 5 official data'", "prs": [389] },
-        { "theme": "Tools", "text": "Filters on every list page now only list options that still match the other choices", "prs": [404, 406, 408] },
-        { "theme": "Tools", "text": "Staff dashboard: how students use Futures by region, counsellor and school, with Last 7 days / Today views and pathway lists for follow-up", "prs": [409, 410, 411, 412, 413] },
-        { "theme": "Tools", "text": "Students' saved plans and bookmarks are now kept in Avanti's main database, next to their school and class", "prs": [390] },
-        { "theme": "Tools", "text": "Microsoft Clarity added (session recordings and heatmaps) to see how students use each page", "prs": [393] },
-        { "theme": "Fixes", "text": "The state filter lists each state once (no more Orissa next to Odisha), with a build check so it stays that way", "prs": [404, 405] },
-        { "theme": "Fixes", "text": "Old Compare links for a whole college now open its first course", "prs": [414] },
-        { "theme": "Fixes", "text": "Removed a college website link that had been taken over by a gambling site", "prs": [415] }
+        { "theme": "Data", "text": "New predictors: IP University, Madhya Pradesh, Bihar UGEAC and CSAB-NEUT (North-East and UTs)", "prs": [419, 422] },
+        { "theme": "Data", "text": "JAC Delhi predictor on 2026 cut-offs (DTU, NSUT, IGDTUW, DSEU)", "prs": [419] },
+        { "theme": "Data", "text": "NEET: 2026 state quota cut-offs for Bihar, MP, Rajasthan and Haryana; Jharkhand and Delhi added", "prs": [423, 424] },
+        { "theme": "Data", "text": "MHT CET: enter a percentile instead of a rank; students from other states see their All India seats", "prs": [391, 392] },
+        { "theme": "Colleges", "text": "New pages for 125 Madhya Pradesh, 63 Bihar and 21 IP University colleges, with 2026 closing ranks", "prs": [422] },
+        { "theme": "Colleges", "text": "MBBS and BDS courses show NEET closing ranks, All India and home state, on 900+ pages", "prs": [421, 423] },
+        { "theme": "Colleges", "text": "Course lists for about 140 top NIRF colleges that had none, such as IIIT Hyderabad and NLU Delhi", "prs": [407, 416, 418] },
+        { "theme": "Colleges", "text": "DTU, NSUT, IGDTUW and IIIT-Delhi show 2026 ranks instead of 2024", "prs": [422] },
+        { "theme": "Colleges", "text": "The 21 IIMs added, leading with what a student can join after Class 12", "prs": [396, 398] },
+        { "theme": "Colleges", "text": "One page per college: 9 duplicate pages merged; universities link to their campus colleges", "prs": [420] },
+        { "theme": "Colleges", "text": "Any college can be compared, including DU colleges such as SRCC", "prs": [404] },
+        { "theme": "Exams & careers", "text": "New exam pages: IIM Bangalore's UG test and IIM Kozhikode's BMS test", "prs": [399] },
+        { "theme": "Exams & careers", "text": "Business, fashion and hotel careers lead to their exams (IPM, NIFT, NCHM JEE)", "prs": [394, 397] },
+        { "theme": "Exams & careers", "text": "14 careers and 12 exams that had no links are now connected", "prs": [400] },
+        { "theme": "Tools", "text": "Announcements: news for the student's own exams on the homepage", "prs": [395] },
+        { "theme": "Tools", "text": "JoSAA: last year's closing rank and rough marks needed for any college and branch", "prs": [389] },
+        { "theme": "Tools", "text": "Every predictor result says which year and round its data is from", "prs": [389] },
+        { "theme": "Tools", "text": "Filters only offer options that still match the other choices", "prs": [404, 406, 408] },
+        { "theme": "Tools", "text": "Staff dashboard: how students use Futures by region, counsellor and school", "prs": [409, 410, 411, 412, 413] },
+        { "theme": "Tools", "text": "Saved plans and bookmarks kept in Avanti's main database", "prs": [390] },
+        { "theme": "Tools", "text": "Microsoft Clarity added to see how students use each page", "prs": [393] },
+        { "theme": "Fixes", "text": "Women's colleges such as Cummins show girls' seat ranks; MBBS salaries no longer shown as placements", "prs": [420] },
+        { "theme": "Fixes", "text": "Predictor results open the right college page (MP, IP University, CSAB-NEUT)", "prs": [422] },
+        { "theme": "Fixes", "text": "State filter lists each state once (no Orissa next to Odisha)", "prs": [404, 405] },
+        { "theme": "Fixes", "text": "Old Compare links work again; a hijacked college website link removed", "prs": [414, 415] }
       ]
     },
     {
       "month": "2026-11",
       "items": [
-        { "theme": "Data", "text": "KCET: all cut-offs are now 2025, with pharmacy and agriculture added; each row shows its seat quota (Kannada medium, Rural, Kalyana-Karnataka)", "prs": [384] },
-        { "theme": "Data", "text": "IAT predictor for the seven IISERs (2025 closing ranks); AIIMS Nursing now also shows under Medical", "prs": [381] },
-        { "theme": "Colleges", "text": "291 dental colleges added from the National Dental Commission list, with BDS seats and MDS specialities", "prs": [382] },
-        { "theme": "Colleges", "text": "98% of NEET predictor colleges (1,304 of 1,335) now link to their college page, so they can be saved and show NIRF rank and salary", "prs": [379, 380, 383] },
-        { "theme": "Colleges", "text": "College pages for JAC Delhi colleges (DTU, NSUT, IIIT-Delhi, IGDTUW) and 196 KCET pharmacy and agriculture colleges", "prs": [385] },
-        { "theme": "Colleges", "text": "Colleges with the same name in one state (6 pairs) now each have their own page", "commits": ["cb2cff4"] },
-        { "theme": "Exams & careers", "text": "57 government job exams under a new Government Jobs stream: UPSC, SSC, railways, banks, state PSCs and state police", "prs": [387] },
-        { "theme": "Exams & careers", "text": "Added Indian Coast Guard entries, CA Foundation and Inter, and UP CPET; Sports is now its own career area", "prs": [385, 387] },
-        { "theme": "Exams & careers", "text": "Exam pages show who can apply (after Class 10, Class 12 or graduation), the selection stages, vacancies, and applicants for 19 exams", "prs": [385, 387] },
-        { "theme": "Exams & careers", "text": "Patterns, dates and fees for 20 exams updated to the 2026 cycle, and JEE Main Paper 1 to the 2027 pattern (75 questions)", "prs": [358, 385] },
-        { "theme": "Exams & careers", "text": "Career pay ranges checked against sources; 67 corrected", "prs": [385] },
-        { "theme": "Exams & careers", "text": "Exam pages put 'Predict your colleges' at the top", "prs": [370] },
-        { "theme": "Tools", "text": "Get started: a few questions (class, stream, state, exams), then the homepage becomes a step-by-step plan for that student", "prs": [359, 361, 362, 371] },
-        { "theme": "Tools", "text": "Plans follow the time of year (preparing vs. admissions), with a backup-exam finder, and the mock allotment for gap-year students", "prs": [362, 367, 377, 385], "commits": ["13f139a"] },
-        { "theme": "Tools", "text": "Log in and Sign up free on Futures: each student goes to their own programme's login; new students sign up with a mobile number", "prs": [363, 374] },
-        { "theme": "Tools", "text": "Anyone can star a college, exam or career; guests are asked to sign up, and the star is saved once they do", "prs": [364, 374, 375] },
-        { "theme": "Tools", "text": "Student Corner: My plans (career → exam → college → rank needed) and Favourites", "prs": [365] },
-        { "theme": "Tools", "text": "JoSAA mock allotment: intro cards, freeze / float / slide explained, High / Moderate / Low chance results and 'Help me improve my list'", "prs": [366, 388] },
-        { "theme": "Tools", "text": "College, exam and career pages (about 5,480) are now listed for Google search", "commits": ["f712882", "83a90df"] },
-        { "theme": "Tools", "text": "Back links return to the page the student came from, and Edit inputs reopens the filled-in form", "prs": [368, 373] },
-        { "theme": "Fixes", "text": "Opening some long-named exam pages (e.g. Ashoka Aptitude Test) no longer freezes the site", "prs": [376, 377] },
-        { "theme": "Fixes", "text": "Dragging colleges in the mock allotment's choice list now drops them where they are let go", "prs": [388] },
-        { "theme": "Fixes", "text": "Counselling quiz: Previous keeps the answer already given", "prs": [360] }
+        { "theme": "Data", "text": "KCET: all cut-offs now 2025, with pharmacy and agriculture added", "prs": [384] },
+        { "theme": "Data", "text": "IAT predictor for the seven IISERs", "prs": [381] },
+        { "theme": "Colleges", "text": "291 dental college pages added", "prs": [382] },
+        { "theme": "Colleges", "text": "98% of NEET predictor colleges now open their college page", "prs": [379, 380, 383] },
+        { "theme": "Colleges", "text": "Pages for JAC Delhi colleges and 196 KCET pharmacy and agriculture colleges", "prs": [385] },
+        { "theme": "Colleges", "text": "Same-name colleges in one state get their own pages", "commits": ["cb2cff4"] },
+        { "theme": "Exams & careers", "text": "57 government job exams: UPSC, SSC, railways, banks, state PSCs and police", "prs": [387] },
+        { "theme": "Exams & careers", "text": "Coast Guard, CA Foundation and Inter, and UP CPET added; Sports is its own career area", "prs": [385, 387] },
+        { "theme": "Exams & careers", "text": "Exam pages show who can apply, the selection stages and vacancies", "prs": [385, 387] },
+        { "theme": "Exams & careers", "text": "20 exams updated to the 2026 cycle; JEE Main to the 2027 pattern", "prs": [358, 385] },
+        { "theme": "Exams & careers", "text": "67 career pay ranges corrected; exam pages lead with 'Predict your colleges'", "prs": [370, 385] },
+        { "theme": "Tools", "text": "Get started: a few questions, then a step-by-step plan on the homepage", "prs": [359, 361, 362, 371] },
+        { "theme": "Tools", "text": "Plans follow the time of year, with a backup-exam finder", "prs": [362, 367, 377, 385], "commits": ["13f139a"] },
+        { "theme": "Tools", "text": "Log in or sign up on Futures; new students sign up with a mobile number", "prs": [363, 374] },
+        { "theme": "Tools", "text": "Star colleges, exams and careers; Student Corner holds plans and favourites", "prs": [364, 365, 374, 375] },
+        { "theme": "Tools", "text": "JoSAA mock allotment explained, with High / Moderate / Low chances", "prs": [366, 388] },
+        { "theme": "Tools", "text": "About 5,480 pages listed for Google search", "commits": ["f712882", "83a90df"] },
+        { "theme": "Tools", "text": "Back links and Edit inputs return students to where they were", "prs": [368, 373] },
+        { "theme": "Fixes", "text": "Long-named exam pages no longer freeze; mock allotment dragging and the quiz's Previous fixed", "prs": [360, 376, 377, 388] }
       ]
     },
     {
       "month": "2026-10",
       "items": [
-        { "theme": "Data", "text": "BITSAT added: predictor with 2026 cut-offs per campus, and pages for the Pilani, Goa and Hyderabad campuses", "commits": ["2b8f9d9", "aed85d3"] },
-        { "theme": "Data", "text": "CUET UG predictor for DU and BHU, where students enter each paper's score; later JNU, Jamia Millia Islamia, Allahabad and Central University of South Bihar", "commits": ["9b2b6b9", "9a6e14c", "fe82ea9", "55449cc"] },
-        { "theme": "Data", "text": "Gujarat nursing and allied courses (Class 12 marks, 368 colleges) and Gujarat AYUSH (BAMS, BHMS; 89 colleges) in the predictor", "prs": [355, 356] },
-        { "theme": "Data", "text": "JoSAA rank estimate now takes JEE Advanced marks too, so IITs show for students who only know their marks", "commits": ["7b69d71"] },
-        { "theme": "Data", "text": "Predictor results always compare against the kind of rank the student typed (e.g. WBJEE's JEE Main seats moved to their own option)", "prs": [357] },
-        { "theme": "Colleges", "text": "371 more colleges with NIRF data get a page, even with no exam on Futures", "commits": ["fabcac2"] },
-        { "theme": "Colleges", "text": "Gujarat pharmacy, nursing, paramedical, dental and AYUSH colleges (485 new pages) and 32 West Bengal pharmacy colleges", "prs": [352, 354] },
-        { "theme": "Colleges", "text": "NIRF placement figures for 27 more colleges in Gujarat, Tamil Nadu, Andhra Pradesh, UP, Uttarakhand, MP, Odisha and Chhattisgarh", "prs": [341, 343] },
-        { "theme": "Exams & careers", "text": "Careers grow from 107 to 156, including six armed forces careers; Career Quiz updated", "prs": [340] },
-        { "theme": "Exams & careers", "text": "10 defence entries added (CDS, AFCAT, Agniveer, Navy and Army technical entries)", "commits": ["bbc0baf"] },
-        { "theme": "Exams & careers", "text": "Exams tab shows who can apply (All India or one state) and public vs private, with a home-state view", "prs": [349, 350, 351] },
-        { "theme": "Exams & careers", "text": "Exam search: 'cet' now finds GUJCET and EAPCET, and 'jee' finds WBJEE", "prs": [353] },
-        { "theme": "Tools", "text": "JoSAA predictor redesigned: JEE Main and Advanced in one list with NIRF rank and salary, and 'Help me choose' to order a choice list", "prs": [339] },
-        { "theme": "Tools", "text": "MHT CET mock allotment (CAP round 1)", "prs": [336], "commits": ["0a3c6f2"] },
-        { "theme": "Tools", "text": "Signed-in students can save colleges, careers, exams and scholarships, and build a pathway in Student Corner", "prs": [345, 346, 347] },
-        { "theme": "Fixes", "text": "Colleges that appeared twice (from two counsellings) merged into one page", "commits": ["453014e"] },
-        { "theme": "Fixes", "text": "Searching for one exam or college and then going back no longer jumps straight back to it", "prs": [348] }
+        { "theme": "Data", "text": "BITSAT predictor (2026) and pages for its three campuses", "commits": ["2b8f9d9", "aed85d3"] },
+        { "theme": "Data", "text": "CUET UG predictor for DU, BHU, JNU, Jamia and more", "commits": ["9b2b6b9", "9a6e14c", "fe82ea9", "55449cc"] },
+        { "theme": "Data", "text": "Gujarat nursing, allied and AYUSH courses in the predictor (457 colleges)", "prs": [355, 356] },
+        { "theme": "Data", "text": "JoSAA rank estimate also takes JEE Advanced marks", "commits": ["7b69d71"] },
+        { "theme": "Data", "text": "Results always compare against the kind of rank the student typed", "prs": [357] },
+        { "theme": "Colleges", "text": "Pages for 371 more NIRF colleges", "commits": ["fabcac2"] },
+        { "theme": "Colleges", "text": "517 Gujarat and West Bengal health and pharmacy colleges added", "prs": [352, 354] },
+        { "theme": "Colleges", "text": "NIRF placements for 27 more colleges", "prs": [341, 343] },
+        { "theme": "Exams & careers", "text": "Careers grow from 107 to 156, including six armed forces careers", "prs": [340] },
+        { "theme": "Exams & careers", "text": "10 defence entries: CDS, AFCAT, Agniveer, Navy and Army technical", "commits": ["bbc0baf"] },
+        { "theme": "Exams & careers", "text": "Exams tab shows All India vs one state, and public vs private", "prs": [349, 350, 351] },
+        { "theme": "Exams & careers", "text": "Exam search finds GUJCET for 'cet' and WBJEE for 'jee'", "prs": [353] },
+        { "theme": "Tools", "text": "JoSAA predictor redesigned, with 'Help me choose' to order a choice list", "prs": [339] },
+        { "theme": "Tools", "text": "MHT CET mock allotment", "prs": [336], "commits": ["0a3c6f2"] },
+        { "theme": "Tools", "text": "Save colleges, careers, exams and scholarships; build a pathway in Student Corner", "prs": [345, 346, 347] },
+        { "theme": "Fixes", "text": "Colleges listed twice merged; going back after a search no longer jumps forward", "prs": [348], "commits": ["453014e"] }
       ]
     },
     {
       "month": "2026-09",
       "items": [
-        { "theme": "Data", "text": "New predictors: UPTAC (198 UP colleges), HBTU Kanpur, JAC Chandigarh, AIIMS B.Sc. Nursing and ICAR-UG (agriculture, through CUET)", "commits": ["0d41117", "5170092", "34db1e2", "d54063d", "914bbb4"] },
-        { "theme": "Data", "text": "The predictor asks Male / Female instead of seat pools, and girls now see both pools they compete in", "commits": ["440cd1f", "4124d36"] },
-        { "theme": "Data", "text": "JEE Main marks-to-rank estimate updated to a revised model", "commits": ["7f6b2ba"] },
-        { "theme": "Data", "text": "KCET: Kannada medium and Rural are now yes/no questions, which fixes results that came up empty", "prs": [333] },
-        { "theme": "Colleges", "text": "Colleges tab launched with the 128 JoSAA colleges, then grew to about 3,400: medical, MHT CET, state CETs, 67 DU colleges, IISERs, BHU and 72 agricultural universities", "prs": [321], "commits": ["58ac69a", "fc5ebe8", "8a0350d", "d1f3820", "d937fa0", "914bbb4"] },
-        { "theme": "Colleges", "text": "Year founded, website, district and NAAC grade for 1,700 more colleges, and current NIRF bands for state colleges", "commits": ["b9126ed", "128ae5c"] },
+        { "theme": "Data", "text": "New predictors: UPTAC, HBTU Kanpur, JAC Chandigarh, AIIMS Nursing and ICAR-UG", "commits": ["0d41117", "5170092", "34db1e2", "d54063d", "914bbb4"] },
+        { "theme": "Data", "text": "The predictor asks Male / Female; girls see both seat pools they compete in", "commits": ["440cd1f", "4124d36"] },
+        { "theme": "Data", "text": "JEE Main marks-to-rank estimate revised", "commits": ["7f6b2ba"] },
+        { "theme": "Data", "text": "KCET: Kannada medium and Rural as yes/no, fixing empty results", "prs": [333] },
+        { "theme": "Colleges", "text": "Colleges tab launched with 128 JoSAA colleges, growing to about 3,400", "prs": [321], "commits": ["58ac69a", "fc5ebe8", "8a0350d", "d1f3820", "d937fa0", "914bbb4"] },
+        { "theme": "Colleges", "text": "Year founded, website, district and NAAC grade for 1,700 colleges", "commits": ["b9126ed", "128ae5c"] },
         { "theme": "Colleges", "text": "Public / private filter on the Colleges tab", "commits": ["8254ae0"] },
-        { "theme": "Exams & careers", "text": "Careers tab: 107 careers, each linked to the exams that lead there, with pay by career stage and a stream filter", "prs": [334], "commits": ["3d1f41c"] },
-        { "theme": "Tools", "text": "New look: homepage, section pages and menus; colleges, exams and careers each open on their own page", "commits": ["4e32030", "2787b15"] },
-        { "theme": "Tools", "text": "Compare colleges: 2 or 3 college and branch picks side by side with closing rank, NIRF, salary and fees", "commits": ["4ce9ed1"] },
-        { "theme": "Tools", "text": "JoSAA mock allotment: build a choice list and run the counselling rounds", "prs": [328] },
-        { "theme": "Tools", "text": "Career Quiz: guess the degree, college and cut-off for a career, then see the real numbers", "commits": ["7717868"] },
-        { "theme": "Tools", "text": "Avanti students can open Futures from the portal already signed in, with their details filled in", "prs": [337, 338], "commits": ["ccf7785"] },
-        { "theme": "Tools", "text": "One search across the site that understands short names (iiser, nit trichy, srcc, vjti)", "commits": ["97bee78"] },
-        { "theme": "Fixes", "text": "Career pages that crashed (Ayurveda, Botany and others) fixed, and every page is now test-rendered before each release", "commits": ["d57d074", "5f25445"] },
-        { "theme": "Fixes", "text": "Mock allotment no longer crashes for visitors who aren't signed in, and a whole school lab can use the predictor at once", "commits": ["72eb923"] }
+        { "theme": "Exams & careers", "text": "Careers tab: 107 careers linked to their exams, with pay by stage", "prs": [334], "commits": ["3d1f41c"] },
+        { "theme": "Tools", "text": "New look; colleges, exams and careers each get their own page", "commits": ["4e32030", "2787b15"] },
+        { "theme": "Tools", "text": "Compare 2 or 3 college and branch picks side by side", "commits": ["4ce9ed1"] },
+        { "theme": "Tools", "text": "JoSAA mock allotment: build a choice list and run the rounds", "prs": [328] },
+        { "theme": "Tools", "text": "Career Quiz: guess the degree, college and cut-off for a career", "commits": ["7717868"] },
+        { "theme": "Tools", "text": "Avanti students open Futures from the portal already signed in", "prs": [337, 338], "commits": ["ccf7785"] },
+        { "theme": "Tools", "text": "One site search that knows short names (iiser, nit trichy, vjti)", "commits": ["97bee78"] },
+        { "theme": "Fixes", "text": "Crashing career pages fixed; every page is test-rendered before release", "commits": ["d57d074", "5f25445"] },
+        { "theme": "Fixes", "text": "Mock allotment works signed out; a whole school lab can use the predictor at once", "commits": ["72eb923"] }
       ]
     },
     {
@@ -189,23 +174,33 @@
     },
     {
       "month": "2025-04",
-      "items": [{ "theme": "Data", "text": "TNEA cut-offs updated", "commits": ["8d0d505"] }]
+      "items": [
+        { "theme": "Data", "text": "TNEA cut-offs updated", "commits": ["8d0d505"] }
+      ]
     },
     {
       "month": "2025-03",
-      "items": [{ "theme": "Fixes", "text": "Results searched by branch are sorted by closing rank", "prs": [55] }]
+      "items": [
+        { "theme": "Fixes", "text": "Results searched by branch are sorted by closing rank", "prs": [55] }
+      ]
     },
     {
       "month": "2025-02",
-      "items": [{ "theme": "Tools", "text": "Show more / Show less on result rows, and an 'Any' gender option", "prs": [51, 52] }]
+      "items": [
+        { "theme": "Tools", "text": "Show more / Show less on result rows, and an 'Any' gender option", "prs": [51, 52] }
+      ]
     },
     {
       "month": "2025-01",
-      "items": [{ "theme": "Fixes", "text": "Search box no longer disappears for some searches", "prs": [48] }]
+      "items": [
+        { "theme": "Fixes", "text": "Search box no longer disappears for some searches", "prs": [48] }
+      ]
     },
     {
       "month": "2024-11",
-      "items": [{ "theme": "Data", "text": "TNEA (Tamil Nadu engineering) added", "commits": ["3d4fbdc", "167acca"] }]
+      "items": [
+        { "theme": "Data", "text": "TNEA (Tamil Nadu engineering) added", "commits": ["3d4fbdc", "167acca"] }
+      ]
     },
     {
       "month": "2024-10",
@@ -216,31 +211,45 @@
     },
     {
       "month": "2024-08",
-      "items": [{ "theme": "Tools", "text": "Edit your answers from the results page", "prs": [25, 26, 27] }]
+      "items": [
+        { "theme": "Tools", "text": "Edit your answers from the results page", "prs": [25, 26, 27] }
+      ]
     },
     {
       "month": "2024-07",
-      "items": [{ "theme": "Tools", "text": "Search within predictor and scholarship results; one setup for every exam", "prs": [15, 19, 22, 24] }]
+      "items": [
+        { "theme": "Tools", "text": "Search within predictor and scholarship results; one setup for every exam", "prs": [15, 19, 22, 24] }
+      ]
     },
     {
       "month": "2024-06",
-      "items": [{ "theme": "Data", "text": "JAC Delhi cut-offs added; KCET results show the course type", "prs": [17, 18] }]
+      "items": [
+        { "theme": "Data", "text": "JAC Delhi cut-offs added; KCET results show the course type", "prs": [17, 18] }
+      ]
     },
     {
       "month": "2024-05",
-      "items": [{ "theme": "Data", "text": "MHT CET and KCET cut-offs added", "prs": [12] }]
+      "items": [
+        { "theme": "Data", "text": "MHT CET and KCET cut-offs added", "prs": [12] }
+      ]
     },
     {
       "month": "2023-10",
-      "items": [{ "theme": "Data", "text": "Scholarship eligibility data updated", "commits": ["8c3cb1f"] }]
+      "items": [
+        { "theme": "Data", "text": "Scholarship eligibility data updated", "commits": ["8c3cb1f"] }
+      ]
     },
     {
       "month": "2023-09",
-      "items": [{ "theme": "Tools", "text": "Scholarship finder", "prs": [3] }]
+      "items": [
+        { "theme": "Tools", "text": "Scholarship finder", "prs": [3] }
+      ]
     },
     {
       "month": "2023-07",
-      "items": [{ "theme": "Tools", "text": "College predictor for JoSAA and NEET moves to Avanti Fellows", "commits": ["03faf4a"] }]
+      "items": [
+        { "theme": "Tools", "text": "College predictor for JoSAA and NEET moves to Avanti Fellows", "commits": ["03faf4a"] }
+      ]
     }
   ]
 }
