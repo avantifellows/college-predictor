@@ -33,7 +33,7 @@ const RULES = {
   2: {
     tag: "Stuck",
     color: "bg-[#5b3a34]",
-    text: "Came 3 or more times, hasn't completed any plan step",
+    text: "Came 3 or more times, hasn't done any homepage step",
   },
 };
 
@@ -47,7 +47,7 @@ const TOOLS = {
   careers: "Career pages",
   josaaMock: "JoSAA mock allotment",
   mhtcetMock: "MHT CET mock allotment",
-  pathway: "Pathway builder",
+  pathway: "Career goals (Student Corner)",
   starred: "Starred something",
   cv: "CV builder",
 };
@@ -71,12 +71,12 @@ const SPLIT_NAMES = {
 const COLUMNS = [
   ["signedIn", "Signed in"],
   ["returned", "Came back"],
-  ["s1", "Plan started"],
-  ["allButScholarships", "Plan done, except scholarships"],
-  ["all", "Plan fully done"],
+  ["s1", "Started the steps"],
+  ["allButScholarships", "Steps done, except scholarships"],
+  ["all", "All steps done"],
   ["predictor", "College predictor"],
   ["quiz", "Career quiz"],
-  ["pathway", "Built a pathway"],
+  ["pathway", "Saved a career goal"],
 ];
 
 // the same table for a recent period (utils/server/dashboard.js "recent")
@@ -86,7 +86,7 @@ const RECENT_COLUMNS = [
   ["back", "Came back"],
   ["predictor", "College predictor, 1st time"],
   ["quiz", "Career quiz, 1st time"],
-  ["pathway", "Built a first pathway"],
+  ["pathway", "Saved a first career goal"],
 ];
 
 // All time, or a recent period against the one before it (the server's
@@ -361,8 +361,8 @@ function Dashboard({ data }) {
     ["visit", isSap ? "Students" : "Meet on a school visit"],
     ...(listedHere.length > 0
       ? [
-          ["none", "No pathway yet"],
-          ["built", "Built a pathway"],
+          ["none", "No career goal yet"],
+          ["built", "Saved a career goal"],
         ]
       : []),
   ];
@@ -585,6 +585,18 @@ function Dashboard({ data }) {
           <Tools used={tools} n={total.signedIn} names={data.toolNames} />
         )}
 
+        {!recent && data.plans?.rows?.length > 0 && (
+          <Plans
+            plans={data.plans}
+            keys={new Set(scopeRows.map((r) => r[0]))}
+            inCls={inCls}
+          />
+        )}
+
+        {nav.tab === "india" && !nav.region && !recent && (
+          <Ranks ranks={data.site?.ranks} />
+        )}
+
         {nav.tab === "india" && !nav.region && (
           <Site site={data.site} period={period} />
         )}
@@ -709,18 +721,18 @@ function Tiles({ t, who, schools }) {
         : "",
     },
     {
-      label: "Started their plan",
+      label: "Started the homepage steps",
       value: fmt(t.s1),
       sub: `${pct(t.s1, n)} of signed in · 1+ step completed`,
     },
     {
-      label: "Plan done, except scholarships",
+      label: "Steps done, except scholarships",
       value: fmt(t.allButScholarships),
       sub: `${pct(t.allButScholarships, n)} of signed in`,
       hi: true,
     },
     {
-      label: "Plan fully done",
+      label: "All homepage steps done",
       value: fmt(t.all),
       sub: `${pct(t.all, n)} of signed in`,
     },
@@ -735,7 +747,7 @@ function Tiles({ t, who, schools }) {
       sub: `${pct(t.quiz, n)} of signed in`,
     },
     {
-      label: "Built a pathway",
+      label: "Saved a career goal",
       value: fmt(t.pathway),
       sub: `${pct(t.pathway, n)} of signed in`,
     },
@@ -775,7 +787,7 @@ function RecentTiles({ t, was, prev }) {
     ["Came back", "back", "had signed in before"],
     ["Used the college predictor", "predictor", "for the first time"],
     ["Took the career quiz", "quiz", "for the first time"],
-    ["Built a pathway", "pathway", "their first"],
+    ["Saved a career goal", "pathway", "their first"],
   ];
   return (
     <section
@@ -827,11 +839,11 @@ function Steps({ t }) {
   return (
     <section className="flex min-w-0 flex-[1_1_420px] flex-col gap-3 rounded-2xl border border-[#eaded8] bg-white p-5">
       <div>
-        <h2 className="text-[17px] font-bold">Their homepage plan</h2>
+        <h2 className="text-[17px] font-bold">Homepage steps</h2>
         <p className="text-[13px] text-[#6d5550]">
-          Every student's Futures homepage shows “Your plan”: 3–4 steps such as
-          Predict your colleges, Plan backup options, Find scholarships. Steps
-          completed, out of {fmt(n)} signed in.
+          Every student's Futures homepage shows 3–4 steps (the box called “Your
+          plan”), such as Predict your colleges, Plan backup options, Find
+          scholarships. Steps completed, out of {fmt(n)} signed in.
         </p>
       </div>
       {rows.map(([label, v, color]) => (
@@ -1050,6 +1062,284 @@ function Tools({ used, n, names, recent = false }) {
   );
 }
 
+// The pathway explorer: what students saved in Student Corner (career → exam
+// → college → branch). Each pick narrows the others; every count is students.
+const FACETS = [
+  ["career", 3, "Career", "careers", "Any career is fine"],
+  ["exam", 4, "Exam", "exams"],
+  ["college", 5, "College", "colleges"],
+  ["branch", 6, "Branch / course", "branches", "Any branch is fine"],
+];
+const NO_PICK = { career: null, exam: null, college: null, branch: null };
+
+function Plans({ plans, keys, inCls }) {
+  const [pick, setPick] = useState(NO_PICK);
+  const [firstOnly, setFirstOnly] = useState(false);
+  const [open, setOpen] = useState({});
+  const label = (f, v) => (v === -2 ? f[4] : plans[f[3]][v]);
+
+  // the pathways of students in this place
+  const base = useMemo(() => {
+    const ok = plans.cells.map((c) => {
+      const [k, g] = c.split("|");
+      return keys.has(k) && inCls(g);
+    });
+    return plans.rows.filter((r) => ok[r[0]] && (!firstOnly || r[2]));
+  }, [plans, keys, inCls, firstOnly]);
+  const students = (rows) => new Set(rows.map((r) => r[1])).size;
+  const fits = (r, skip) =>
+    FACETS.every(
+      ([id, col]) => id === skip || pick[id] === null || r[col] === pick[id]
+    );
+  const matching = base.filter((r) => fits(r));
+  const picked = FACETS.filter(([id]) => pick[id] !== null);
+
+  // per facet: students per choice, given the other picks
+  const counts = FACETS.map((f) => {
+    const [id, col] = f;
+    const by = new Map();
+    for (const r of base) {
+      if (r[col] === -1 || !fits(r, id)) continue;
+      if (!by.has(r[col])) by.set(r[col], new Set());
+      by.get(r[col]).add(r[1]);
+    }
+    // a pick the other picks rule out still shows, at 0
+    if (pick[id] !== null && !by.has(pick[id])) by.set(pick[id], new Set());
+    return [...by]
+      .map(([v, set]) => [v, label(f, v), set.size])
+      .sort((a, b) => b[2] - a[2] || a[1].localeCompare(b[1]));
+  });
+  const toggle = (id, v) =>
+    setPick((p) => ({ ...p, [id]: p[id] === v ? null : v }));
+
+  return (
+    <section className="flex flex-col gap-4 rounded-2xl border border-[#eaded8] bg-white p-5">
+      <div>
+        <h2 className="text-[17px] font-bold">Career goals students saved</h2>
+        <p className="text-[13px] text-[#6d5550]">
+          {fmt(students(base))} students here saved {fmt(base.length)}{" "}
+          {firstOnly ? "first-choice " : ""}career goals in Student Corner
+          (career → exam → college). Pick from a list or click a bar to narrow
+          the rest; every number is students.
+        </p>
+      </div>
+
+      <div className="flex flex-wrap items-end gap-3">
+        {FACETS.map((f, i) => (
+          <label
+            key={f[0]}
+            className="flex min-w-[150px] flex-[1_1_180px] flex-col gap-1 text-[12.5px] font-semibold text-[#6d5550]"
+          >
+            {f[2]}
+            <select
+              value={pick[f[0]] ?? ""}
+              onChange={(e) =>
+                setPick((p) => ({
+                  ...p,
+                  [f[0]]: e.target.value === "" ? null : Number(e.target.value),
+                }))
+              }
+              className="min-h-[40px] w-full rounded-lg border border-[#eaded8] bg-white px-2 text-[14px] font-normal text-[#3a2c28] focus:outline-none focus:ring-2 focus:ring-[#B52326]/30"
+            >
+              <option value="">Any {f[2].toLowerCase()}</option>
+              {counts[i].map(([v, name, n]) => (
+                <option key={v} value={v}>
+                  {name} ({fmt(n)})
+                </option>
+              ))}
+            </select>
+          </label>
+        ))}
+      </div>
+
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px]">
+        <div
+          role="group"
+          aria-label="Which career goals"
+          className="inline-flex rounded-full border border-[#eaded8] p-0.5"
+        >
+          {[
+            [false, "All their goals"],
+            [true, "First choice only"],
+          ].map(([v, name]) => (
+            <button
+              key={name}
+              type="button"
+              aria-pressed={firstOnly === v}
+              onClick={() => setFirstOnly(v)}
+              className={`min-h-[32px] rounded-full px-3 font-semibold ${
+                firstOnly === v
+                  ? "bg-[#B52326] text-white"
+                  : "text-[#5b4a45] hover:bg-[#fbeeec]"
+              }`}
+            >
+              {name}
+            </button>
+          ))}
+        </div>
+        {picked.length > 0 && (
+          <>
+            <span className="text-[#3a2c28]">
+              <strong className="tabular-nums">
+                {fmt(students(matching))}
+              </strong>{" "}
+              students picked{" "}
+              {picked.map((f) => label(f, pick[f[0]])).join(" → ")}
+            </span>
+            <button
+              type="button"
+              onClick={() => setPick(NO_PICK)}
+              className="min-h-[32px] font-semibold text-[#8f2e31] underline underline-offset-2"
+            >
+              Clear
+            </button>
+          </>
+        )}
+      </div>
+
+      <div className="grid gap-x-8 gap-y-5 md:grid-cols-2">
+        {FACETS.map((f, i) => {
+          const list = counts[i];
+          const LIMIT = 8;
+          const shown = open[f[0]] ? list : list.slice(0, LIMIT);
+          const max = list[0]?.[2] || 0;
+          return (
+            <div key={f[0]} className="flex min-w-0 flex-col gap-1.5">
+              <h3 className="text-[14px] font-bold">
+                {f[2]}{" "}
+                <span className="font-normal text-[#6d5550]">
+                  · {fmt(list.length)} different
+                </span>
+              </h3>
+              {list.length === 0 && (
+                <p className="text-[13px] text-[#6d5550]">None saved.</p>
+              )}
+              {shown.map(([v, name, n]) => {
+                const on = pick[f[0]] === v;
+                return (
+                  <button
+                    key={v}
+                    type="button"
+                    aria-pressed={on}
+                    onClick={() => toggle(f[0], v)}
+                    title={on ? "Click again to clear" : `Only ${name}`}
+                    className={`grid min-h-[30px] grid-cols-[minmax(0,1fr)_minmax(60px,35%)_auto] items-center gap-3 rounded-md px-1.5 text-left text-[13.5px] ${
+                      on ? "bg-[#fbeeec] font-semibold" : "hover:bg-[#fffaf7]"
+                    }`}
+                  >
+                    <span className="truncate" title={name}>
+                      {name}
+                    </span>
+                    <Bar
+                      value={n}
+                      of={max}
+                      color={on ? "#8f2e31" : "#B52326"}
+                    />
+                    <span className="w-12 text-right tabular-nums">
+                      {fmt(n)}
+                    </span>
+                  </button>
+                );
+              })}
+              {list.length > LIMIT && (
+                <button
+                  type="button"
+                  onClick={() => setOpen((o) => ({ ...o, [f[0]]: !o[f[0]] }))}
+                  className="self-start px-1.5 text-[12.5px] font-semibold text-[#8f2e31] underline underline-offset-2"
+                >
+                  {open[f[0]] ? "fewer" : `all ${fmt(list.length)}`}
+                </button>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
+// Ranks typed into the college predictor (utils/server/siteUsage.js): the
+// whole site, last 30 days, by exam and category
+const RANK_CATS = ["All", "General", "OBC", "EWS", "SC", "ST", "Other"];
+
+function Ranks({ ranks }) {
+  const [exam, setExam] = useState(0);
+  const [cat, setCat] = useState("All");
+  if (!ranks?.exams?.length) return null;
+  const e = ranks.exams[Math.min(exam, ranks.exams.length - 1)];
+  const cats = RANK_CATS.filter((c) => e.cats[c]?.n > 0);
+  const m = e.cats[cat] || e.cats.All;
+  const max = Math.max(1, ...m.bands);
+  return (
+    <section className="flex flex-col gap-4 rounded-2xl border border-[#eaded8] bg-white p-5">
+      <div>
+        <h2 className="text-[17px] font-bold">
+          Ranks students enter in the college predictor
+        </h2>
+        <p className="text-[13px] text-[#6d5550]">
+          Whole site, last 30 days. Futures doesn&apos;t save ranks; these are
+          read from the predictor&apos;s results address in Google Analytics, so
+          they can&apos;t be split by school or tied to a career goal. Ranks as
+          students typed them (some type a category rank); each rank counted
+          once however many filters they tried.
+        </p>
+      </div>
+      <div className="flex flex-wrap items-end gap-3">
+        <label className="flex min-w-[180px] flex-col gap-1 text-[12.5px] font-semibold text-[#6d5550]">
+          Exam
+          <select
+            value={exam}
+            onChange={(ev) => {
+              setExam(Number(ev.target.value));
+              setCat("All");
+            }}
+            className="min-h-[40px] rounded-lg border border-[#eaded8] bg-white px-2 text-[14px] font-normal text-[#3a2c28] focus:outline-none focus:ring-2 focus:ring-[#B52326]/30"
+          >
+            {ranks.exams.map((x, i) => (
+              <option key={x.name} value={i}>
+                {x.name} ({fmt(x.cats.All.n)})
+              </option>
+            ))}
+          </select>
+        </label>
+        <label className="flex min-w-[140px] flex-col gap-1 text-[12.5px] font-semibold text-[#6d5550]">
+          Category
+          <select
+            value={cats.includes(cat) ? cat : "All"}
+            onChange={(ev) => setCat(ev.target.value)}
+            className="min-h-[40px] rounded-lg border border-[#eaded8] bg-white px-2 text-[14px] font-normal text-[#3a2c28] focus:outline-none focus:ring-2 focus:ring-[#B52326]/30"
+          >
+            {cats.map((c) => (
+              <option key={c} value={c}>
+                {c === "All" ? "All categories" : c} ({fmt(e.cats[c].n)})
+              </option>
+            ))}
+          </select>
+        </label>
+        <p className="pb-2 text-[13.5px] text-[#3a2c28]">
+          {fmt(m.n)} ranks · middle rank{" "}
+          <strong className="tabular-nums">{fmt(m.median)}</strong>
+        </p>
+      </div>
+      <div className="flex flex-col gap-1.5">
+        {ranks.bands.map((name, i) => (
+          <div
+            key={name}
+            className="grid grid-cols-[minmax(110px,150px)_1fr_auto] items-center gap-3 text-[13.5px]"
+          >
+            <span>{name}</span>
+            <Bar value={m.bands[i]} of={max} color="#B52326" />
+            <span className="w-20 text-right tabular-nums">
+              <strong>{fmt(m.bands[i])}</strong>{" "}
+              <span className="text-[#6d5550]">{pct(m.bands[i], m.n)}</span>
+            </span>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 // the top few of a tool's parts as chips; more on request, never all 200
 function Split({ parts, what }) {
   const [open, setOpen] = useState(false);
@@ -1243,9 +1533,9 @@ function ByClass({ rows, sum }) {
                 "Students",
                 "Signed in",
                 "Came back",
-                "Plan started",
-                "Plan done, except scholarships",
-                "Plan fully done",
+                "Started the steps",
+                "Steps done, except scholarships",
+                "All steps done",
                 "College predictor",
                 "Career quiz",
               ].map((h) => (
@@ -1287,9 +1577,9 @@ function ByClass({ rows, sum }) {
 
 // what each list is, under its name
 const LIST_NOTES = {
-  none: "Class 11–12 students who haven't saved a career → exam → college pathway: those who signed in first, then those who never did",
+  none: "Class 11–12 students who haven't saved a career goal (career → exam → college): those who signed in first, then those who never did",
   built:
-    "Students who saved at least one career → exam → college pathway in Student Corner",
+    "Students who saved at least one career goal (career → exam → college) in Student Corner",
 };
 
 function People({
@@ -1334,7 +1624,7 @@ function People({
       "Steps done",
       "Steps",
       "Next step",
-      "Built a pathway",
+      "Saved a career goal",
       ...(visitList ? ["Reason"] : []),
     ];
     const lines = people.map((p) =>
@@ -1361,9 +1651,9 @@ function People({
     a.href = URL.createObjectURL(blob);
     a.download =
       kind === "none"
-        ? "futures-no-pathway-yet.csv"
+        ? "futures-no-career-goal-yet.csv"
         : kind === "built"
-        ? "futures-built-a-pathway.csv"
+        ? "futures-saved-a-career-goal.csv"
         : sap
         ? "futures-sap-students.csv"
         : "futures-meet-on-a-visit.csv";
@@ -1536,11 +1826,11 @@ function Glossary() {
       "Signed in to Futures on 2 or more different days. “3+ days”: on 3 or more different days. Several sign-ins on one day count as one day.",
     ],
     [
-      "Homepage plan",
-      "Every student's Futures homepage shows “Your plan”: 3–4 steps picked for their class and exam (for example: see JEE cutoffs, find backup exams, find scholarships). A step is completed when the student actually does it, not when they open it.",
+      "Homepage steps",
+      "Every student's Futures homepage shows 3–4 steps (the box called “Your plan” there) picked for their class and exam (for example: see JEE cutoffs, find backup exams, find scholarships). A step is completed when the student actually does it, not when they open it.",
     ],
     [
-      "Plan started · Plan done · Plan fully done",
+      "Started the steps · Steps done · All steps done",
       "Started: one or more steps completed. Done, except scholarships: every step apart from the scholarship one (scholarships matter most after the exams). Fully done: every step.",
     ],
     [
@@ -1548,16 +1838,16 @@ function Glossary() {
       "Students who used each tool at least once, out of those signed in: saw college predictor results, reached the career quiz result, opened a scholarship, got backup exam results, ran a mock allotment round, opened an exam or career page.",
     ],
     [
-      "Built a pathway",
-      "Saved at least one career → exam → college pathway in Student Corner. Separate from the homepage steps.",
+      "Career goal",
+      "What a student saved in Student Corner (“My plans” there): a career → exam → college (→ branch) they are aiming for, e.g. Doctor → NEET → AIIMS Delhi. A student can save several; the first is their first choice. Nothing to do with the homepage steps.",
     ],
     [
       "Last 7 days · Today",
-      "What happened in that period: students who signed in, of them new to Futures (first sign-in ever) or coming back, and students who used a tool for the first time. Each against the period before; today against all of yesterday, so early in the day today is lower. The homepage plan is all-time only.",
+      "What happened in that period: students who signed in, of them new to Futures (first sign-in ever) or coming back, and students who used a tool for the first time. Each against the period before; today against all of yesterday, so early in the day today is lower. The homepage steps are all-time only.",
     ],
     [
       "Meet on a school visit",
-      "Backups: Class 12, saw college predictor results, hasn't looked at backup exams. Stuck: came 3 or more times, no plan step completed. Only students of schools you look after.",
+      "Backups: Class 12, saw college predictor results, hasn't looked at backup exams. Stuck: came 3 or more times, no homepage step done. Only students of schools you look after.",
     ],
   ];
   return (

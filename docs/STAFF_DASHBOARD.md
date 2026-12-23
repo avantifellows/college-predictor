@@ -23,9 +23,15 @@ server instance, not once per visitor. The page shows when its numbers were
 built. If a rebuild fails, the last build stays up and the next try is five
 minutes later.
 
-Plan steps are worked out with `utils/onboarding.js`, the code the homepage
-uses, so "steps done" here is what students see. A student who never answered
-Get started gets the plan their Avanti record gives them, as on the homepage.
+Homepage steps are worked out with `utils/onboarding.js`, the code the
+homepage uses, so "steps done" here is what students see. A student who never
+answered Get started gets the steps their Avanti record gives them, as on the
+homepage.
+
+Two words, never mixed (the site calls both "plan"): **homepage steps** are
+the 3–4 to-dos in the homepage box "Your plan"; a **career goal** is a
+career → exam → college (→ branch) a student saved in Student Corner ("My
+plans" there).
 
 Everyone on the site, signed in or not, comes from Google Analytics
 (`utils/server/siteUsage.js`): the site's GA4 property "ViewTracker"
@@ -121,9 +127,9 @@ that person; the `_FILE` settings take plain JSON files.
   % of the Class 11–12 students enrolled this academic year.
 - **Came back another day**: signed in on 2 or more different days (IST);
   also 3 or more. Visits (every sign-in) are in the named lists.
-- **Homepage plan**: "Your plan" on the student's homepage, 3–4 steps.
-  Plan started = one or more completed; plan done, except scholarships
-  (scholarships matter after the exams); plan fully done.
+- **Homepage steps**: the "Your plan" box on the student's homepage, 3–4
+  steps. Started the steps = one or more done; steps done, except
+  scholarships (scholarships matter after the exams); all steps done.
 - **Tools students use**: students who used each tool at least once (what
   counts as a use is in `utils/onboarding.js`); the college predictor also
   per exam.
@@ -131,14 +137,24 @@ that person; the `_FILE` settings take plain JSON files.
   signed in then, of them new to Futures (first sign-in ever) or coming back
   (signed in before), and students who used a tool for the first time then
   (af-db's first-use times, in IST). Each against the period before: the 7
-  days before, or all of yesterday. The homepage plan stays all-time.
-- **Built a pathway**: at least one saved career → exam → college pathway.
+  days before, or all of yesterday. The homepage steps stay all-time.
+- **Saved a career goal**: at least one career goal saved in Student Corner.
+- **Career goals students saved** (the explorer): every career goal of the
+  students in the place picked, with dropdowns for career, exam, college and
+  branch; each pick narrows the others, and every count is students. "First
+  choice only" keeps each student's first goal.
+- **Ranks students enter in the college predictor** (All India tab): the
+  whole site, last 30 days, by exam and category, in rank bands with the
+  middle rank. Futures doesn't save ranks; they come from the predictor's
+  results address in Google Analytics (`siteUsage.js`), counting each
+  exam/category/rank once however many filters a person tried. Only exams
+  whose "rank" is a rank (not BITSAT's or TNEA's marks).
 - **Meet on a school visit**: Backups (Class 12, saw predictor results, no
-  backup exams yet) and Stuck (3+ visits, no plan step completed). Students
+  backup exams yet) and Stuck (3+ visits, no homepage step done). Students
   have no phone numbers here; this is for the next visit to their school.
-- **No pathway yet / Built a pathway** (the dropdown on that list): every
+- **No career goal yet / Saved a career goal** (the dropdown on that list): every
   Class 11–12 student of the counsellors' schools and the SAP schools,
-  signed in or not, split by whether they saved a pathway. "No pathway yet"
+  signed in or not, split by whether they saved a career goal. "No career goal yet"
   lists those who signed in first, then those who never did. It follows the
   tab, counsellor and school picked above it; Download list saves the list
   picked.

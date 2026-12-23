@@ -111,6 +111,88 @@ const totals = (r = {}) => ({
   pageViews: r.screenPageViews || 0,
 });
 
+// Ranks students typed into the college predictor. Futures doesn't save
+// them; the results page keeps them in its address (/college_predictor?
+// exam=JoSAA&mainRank=...), which GA records, so this is every visitor, not
+// only signed-in students, and can't be split by school.
+const RANK_PAGE = "/college_predictor\\?(.*&)?(rank|mainRank|advRank)=[0-9].*";
+const BANDS = [1e3, 5e3, 1e4, 25e3, 5e4, 1e5, 2e5, Infinity];
+export const BAND_NAMES = [
+  "Under 1,000",
+  "1,000–5,000",
+  "5,000–10,000",
+  "10,000–25,000",
+  "25,000–50,000",
+  "50,000–1 lakh",
+  "1–2 lakh",
+  "Over 2 lakh",
+];
+// the exam's rank in the address, for the exams whose "rank" is a rank
+// (BITSAT's and TNEA's are marks, MHT CET's a percentile)
+const RANK_OF = [
+  ["JEE Main", (q) => q.exam === "JoSAA" && q.mainRank],
+  ["JEE Advanced", (q) => q.exam === "JoSAA" && q.advRank],
+  ["NEET UG", (q) => q.exam === "NEETUG" && q.rank],
+  ["CLAT", (q) => q.exam === "CLAT" && q.rank],
+  ["KCET", (q) => q.exam === "KCET" && q.rank],
+  ["JEE Main (JAC Delhi)", (q) => q.exam === "JEE Main-JAC" && q.rank],
+];
+// each exam's own category names, as the few everyone knows
+const categoryOf = (c = "") => {
+  const x = c.toUpperCase();
+  if (/OBC|\bBC\b/.test(x)) return "OBC";
+  if (/^SC|\bSC\b/.test(x)) return "SC";
+  if (/^ST|\bST\b/.test(x)) return "ST";
+  if (/EWS/.test(x)) return "EWS";
+  if (/OPEN|GENERAL|^UR|^OC|^GM/.test(x)) return "General";
+  return "Other";
+};
+
+function ranksFrom(rows) {
+  // a person who changes a filter gets a new address with the same rank:
+  // count each (exam, category, rank) once, at its most people
+  const seen = new Map();
+  for (const r of rows) {
+    const q = Object.fromEntries(
+      new URLSearchParams(r.pagePathPlusQueryString.split("?")[1] || "")
+    );
+    for (const [name, of] of RANK_OF) {
+      const rank = Math.round(Number(of(q)));
+      if (!(rank > 0)) continue;
+      const key = [name, categoryOf(q.category), rank].join("|");
+      seen.set(key, Math.max(seen.get(key) || 0, r.activeUsers));
+    }
+  }
+  const exams = {};
+  for (const [key, n] of seen) {
+    const [exam, cat, rank] = key.split("|");
+    const e = (exams[exam] = exams[exam] || {});
+    for (const c of ["All", cat]) (e[c] = e[c] || []).push([Number(rank), n]);
+  }
+  const summary = (list) => {
+    const bands = BANDS.map(() => 0);
+    let n = 0;
+    for (const [rank, k] of list) {
+      bands[BANDS.findIndex((b) => rank < b)] += k;
+      n += k;
+    }
+    // the middle rank entered
+    list.sort((a, b) => a[0] - b[0]);
+    let acc = 0;
+    const median = list.find(([, k]) => (acc += k) >= n / 2)?.[0] || null;
+    return { n, bands, median };
+  };
+  return Object.entries(exams)
+    .map(([name, cats]) => ({
+      name,
+      cats: Object.fromEntries(
+        Object.entries(cats).map(([c, list]) => [c, summary(list)])
+      ),
+    }))
+    .filter((e) => e.cats.All.n >= 10)
+    .sort((a, b) => b.cats.All.n - a.cats.All.n);
+}
+
 /** Counts only; nothing that names a person. */
 export async function siteUsage(token) {
   // one report per list, over all three periods at once (GA adds a
@@ -168,7 +250,7 @@ export async function siteUsage(token) {
       metrics: TOTALS.map((name) => ({ name })),
     },
   ]);
-  const [states, devices, kinds] = await batch(token, [
+  const [states, devices, kinds, rankRows] = await batch(token, [
     list("region", "activeUsers", {
       dimensionFilter: {
         andGroup: {
@@ -186,6 +268,25 @@ export async function siteUsage(token) {
     }),
     list("deviceCategory", "activeUsers"),
     list("newVsReturning", "activeUsers"),
+    {
+      dateRanges: [RANGES.all],
+      dimensions: [{ name: "pagePathPlusQueryString" }],
+      metrics: [{ name: "activeUsers" }],
+      dimensionFilter: {
+        andGroup: {
+          expressions: [
+            onFutures,
+            {
+              filter: {
+                fieldName: "pagePathPlusQueryString",
+                stringFilter: { matchType: "FULL_REGEXP", value: RANK_PAGE },
+              },
+            },
+          ],
+        },
+      },
+      limit: 25000,
+    },
   ]);
   const perPart = []; // in PARTS' order
   for (let i = 0; i < partReports.length; i += 5)
@@ -239,5 +340,8 @@ export async function siteUsage(token) {
     daily: days.map((d) => byDay.get(d) || 0),
     periods,
     prev,
+    // ranks typed into the college predictor, last 30 days, by exam and
+    // category: people per rank band, and the middle rank
+    ranks: { bands: BAND_NAMES, exams: ranksFrom(rankRows) },
   };
 }
