@@ -1,5 +1,5 @@
 {
- "_comment": "Who can sit each exam and who runs it, keyed by exam_id. eligible_in: 'All India' when a student from any state can apply on equal terms (national tests, central institutes, every private university), else the state whose students it is for (state CETs, state universities with domicile quotas). It is NOT where the admitting colleges are: BITSAT is All India though BITS sits in Pilani, Goa and Hyderabad. run_by: 'Public' (central/state government, a public university or statutory body) or 'Private' (a private or deemed university, private institute or private colleges' consortium like COMEDK). Audited Oct 2026. subjects: which Class 12 subject group can sit the exam for a stream, read by the backup-exam finder: 'pcm', 'pcb' or 'any', keyed by stream ('_' for every stream). Unset streams default to pcm for Engineering, pcb for Nursing and Medical, any otherwise; 'none' leaves the exam out (it admits after a diploma or Class 10). fills_private: a state CET whose counselling also fills private colleges' seats (Nov 2026).",
+ "_comment": "Who can sit each exam and who runs it, keyed by exam_id. eligible_in: 'All India' when a student from any state can apply on equal terms (national tests, central institutes, every private university), else the state whose students it is for (state CETs, state universities with domicile quotas). It is NOT where the admitting colleges are: BITSAT is All India though BITS sits in Pilani, Goa and Hyderabad. run_by: 'Public' (central/state government, a public university or statutory body) or 'Private' (a private or deemed university, private institute or private colleges' consortium like COMEDK). Audited Oct 2026. subjects: which Class 12 subject group can sit the exam for a stream, read by the backup-exam finder: 'pcm', 'pcb' or 'any', keyed by stream ('_' for every stream). Unset streams default to pcm for Engineering, pcb for Nursing and Medical, any otherwise; 'none' leaves the exam out (it admits after a diploma or Class 10, or after a degree: GATE). fills_private: a state CET whose counselling also fills private colleges' seats (Nov 2026).",
  "aat": {
   "eligible_in": "All India",
   "run_by": "Public"
@@ -1306,5 +1306,14 @@
  "iimk-bms-aptitude-test": {
   "eligible_in": "All India",
   "run_by": "Public"
+ },
+ "_comment_gate": "gate: after a degree, so subjects 'none' keeps it out of the backup-exam finder and careers [] off the career pages (no chip can say 'after B.Tech' yet); the M.Tech colleges it admits to fold below a card's after-Class-12 programmes.",
+ "gate": {
+  "eligible_in": "All India",
+  "run_by": "Public",
+  "subjects": {
+   "_": "none"
+  },
+  "careers": []
  }
 }

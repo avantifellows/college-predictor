@@ -369,6 +369,10 @@ MENTION_PREFERS = {"cuet": "cuet-ug"}
 # "IIM" names the institutes, not one test ("the IIM integrated programmes"
 # would otherwise open IIM Bangalore's own test)
 AMBIGUOUS_MENTIONS = {"upsc", "iim"}
+# exams taken after a degree that the sheet names as a LATER step ("GATE
+# for higher studies"): a chip can't say "after B.Tech", and beside the
+# JEE chips it would read as another way in after Class 12
+LATER_MENTIONS = {"gate"}
 # the sheet's name for an exam whose card spells it differently: read as
 # "NCHMCT" + "JEE", the hotel-management exam became a JEE Advanced chip
 MENTION_REWRITES = {"NCHMCT JEE": "NCHM-JEE"}
@@ -393,7 +397,7 @@ def exam_mentions(text, exam_cards):
         re.findall(r"\b[A-Z][A-Z-]{2,}[A-Za-z]*\b(?:\s*\(UG\))?", str(text)))
     for tok in tokens:
         k = norm(tok)
-        if k in AMBIGUOUS_MENTIONS:
+        if k in AMBIGUOUS_MENTIONS or k in LATER_MENTIONS:
             continue
         preferred = [c for c in exam_cards if c["exam_id"] == MENTION_PREFERS.get(k)]
         for card in preferred + exam_cards:

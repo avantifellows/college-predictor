@@ -41,8 +41,13 @@ SPINE_EXAM_LABEL = {
     "AP-EAPCET": "AP EAPCET", "TG-EAPCET": "TG-EAPCET", "OJEE": "OJEE",
     "CLAT": "CLAT", "GUJCET": "GUJCET",
 }
-# exam labels the Colleges tab filters on
-TAB_EXAMS = {e for c in json.load(open("public/data/colleges/colleges.json")) for e in c["entrance_exams"]}
+# exam labels the Colleges tab filters on (pg_exams: GATE, which a card's
+# M.Tech rows admit on, reachable by a link in though not a filter choice)
+TAB_EXAMS = {e for c in json.load(open("public/data/colleges/colleges.json"))
+             for e in c["entrance_exams"] + c.get("pg_exams", [])}
+# GATE's page: each paper's qualifying marks and counts, latest year
+# (scripts/build_gate_facts.py writes it from BigQuery)
+GATE_FACTS = "scripts/gate_qualifying_marks.json"
 # exam cards whose colleges the Colleges tab names under another label: the
 # IIMs' IPM tests (IIM Indore's test admits at Indore, Ranchi, Shillong,
 # Amritsar, Sambalpur and Sirmaur, not only the two this card is named for)
@@ -404,6 +409,12 @@ def main():
                            "basis": basis,
                            "year": whole(r.applicants_year, "applicants_year"),
                            "source": r.source_applicants_url}
+    # GATE: pass marks per paper and category group, and paper counts. A
+    # pass mark, not an admission cut-off (those are GATE scores, on the
+    # M.Tech rows of the college pages)
+    gate = by_id.get("gate")
+    assert gate, "no GATE card (exam_id gate) for scripts/gate_qualifying_marks.json"
+    gate["qualifying_marks"] = json.load(open(GATE_FACTS))
     print("with applicants:", sum(1 for c in cards if c["applicants"]))
     print("with vacancies:", sum(1 for c in cards if c["vacancies"]))
     stages = {"After Class 10", "After Class 12", "After graduation"}

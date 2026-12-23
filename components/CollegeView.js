@@ -131,24 +131,41 @@ const cohortOf = (pl) =>
     ? "4- and 5-year"
     : "4-year degree";
 
-// An IIM's MBA: after a degree, so below the after-Class-12 programmes,
-// smaller and folded shut (open on an IIM with nothing after Class 12)
-const LaterMba = ({ c, list }) => {
+// An IIM's MBA, or the M.Tech and other master's a college admits to on
+// GATE: after a degree, so below the after-Class-12 programmes, smaller and
+// folded shut (open on a card with nothing after Class 12)
+const LaterPg = ({ c, list, open }) => {
   const pl = c.mba_placement;
+  const gate = list.some((p) => p.gate_score_label);
   return (
     <details
-      open={c.ug_route === false}
+      open={open}
       className="group mt-6 rounded-2xl border border-dashed border-[#e3d1cb] bg-[#fdf8f6] p-4 sm:p-5"
     >
       <summary className="cursor-pointer select-none text-sm font-bold text-[#5b3a34]">
-        Later: MBA at this IIM{" "}
+        {gate
+          ? `Later: M.Tech and other master's (${list.length})`
+          : "Later: MBA at this IIM"}{" "}
         <span className="font-normal text-[#6d5550]">
-          (postgraduate, after a bachelor&apos;s degree)
+          {gate
+            ? "(postgraduate, after a B.Tech or other bachelor's degree, on the GATE score)"
+            : "(postgraduate, after a bachelor's degree)"}
         </span>
       </summary>
       <div className="mt-3 overflow-x-auto">
         <ProgramsTable c={c} list={list} />
       </div>
+      {gate && c.programs.pg_note ? (
+        <p className="mt-2 text-xs text-[#6d5550]">
+          {c.programs.pg_note}{" "}
+          <Link
+            href="/exams/gate"
+            className="font-semibold text-[#8f2e31] hover:underline"
+          >
+            About GATE
+          </Link>
+        </p>
+      ) : null}
       {pl ? (
         <div className="mt-3 text-sm text-[#5b3a34]">
           <div className="flex flex-wrap gap-x-5 gap-y-1">
@@ -368,7 +385,13 @@ export default function CollegeView({
           <CampusColleges c={c} hrefOf={hrefOf} />
         ) : null}
 
-        {pg.length || c.mba_placement ? <LaterMba c={c} list={pg} /> : null}
+        {pg.length || c.mba_placement ? (
+          <LaterPg
+            c={c}
+            list={pg}
+            open={c.ug_route === false || (!ug.length && pg.length > 0)}
+          />
+        ) : null}
 
         {c.placement ? (
           <Section title="Placements">

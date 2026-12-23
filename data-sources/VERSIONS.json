@@ -6,12 +6,12 @@
         "row_id"
       ],
       "sheet": "Google sheet: List of entrance exams in India",
-      "version": 7,
-      "updated": "2026-12-11",
-      "rows": 513,
-      "sha256": "a5afeb916e947cd8f157678d2544b7497d66b39129d95c6a2c145e0c722a5b68",
+      "version": 8,
+      "updated": "2026-12-23",
+      "rows": 514,
+      "sha256": "bc266d0cdf5a3fa9f620a68aa122b203b9b028e15feeeb5c7539c897f2e73479",
       "sheet_synced_version": 0,
-      "blob": "a345e94e3ae8e3f58e1a908aefb86bfb4b610acd",
+      "blob": "8f8406d50301d87cb395de3452523c7ad576b007",
       "first_ids": {
         "format": "x{:04d}",
         "start": 1
@@ -119,12 +119,12 @@
         "audit_id"
       ],
       "sheet": null,
-      "version": 6,
-      "updated": "2026-12-11",
-      "rows": 191,
-      "sha256": "9d6350cb3287bcc82c8f73067dddec66fa04ed646e83d6286b0329f6dc211101",
+      "version": 7,
+      "updated": "2026-12-23",
+      "rows": 192,
+      "sha256": "1467c09eec4b00cfee120257c6c2b7b0169a375e3e3b1d52f6022b5bd195c8c3",
       "sheet_synced_version": null,
-      "blob": "6c27733917170c0bfd4b7375cdd9ef5cf96df5d2",
+      "blob": "d3fb4d2bbc3427cee29732a5b43d27e08564fae4",
       "first_ids": {
         "format": "a{:04d}",
         "start": 1

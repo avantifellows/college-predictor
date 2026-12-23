@@ -21,6 +21,103 @@ const InfoCard = ({ icon: Icon, label, children }) => (
   </div>
 );
 
+// GATE: each paper's qualifying (pass) marks by category group and how many
+// sat and passed it, from the organiser's report. The main engineering
+// papers first; the rest folded
+const MAIN_PAPERS = ["CS", "DA", "EC", "EE", "ME", "CE", "CH", "IN"];
+const fmtN = (n) => n.toLocaleString("en-IN");
+const PaperRows = ({ papers }) =>
+  papers.map((p) => (
+    <tr key={p.code} className="border-t border-[#f0e6e1]">
+      <td className="px-2 py-1.5 text-[#332724]">
+        <span className="font-semibold">{p.code}</span>{" "}
+        <span className="text-[#6d5550]">{p.name}</span>
+        {p.normalised ? (
+          <span className="block text-[11px] text-[#7a6159]">
+            several sessions: normalised marks
+          </span>
+        ) : null}
+      </td>
+      <td className="px-2 py-1.5 text-right tabular-nums">{p.gen}</td>
+      <td className="px-2 py-1.5 text-right tabular-nums">{p.obc_ews}</td>
+      <td className="px-2 py-1.5 text-right tabular-nums">{p.sc_st_pwd}</td>
+      <td className="px-2 py-1.5 text-right tabular-nums">
+        {fmtN(p.appeared)}
+      </td>
+      <td className="px-2 py-1.5 text-right tabular-nums">
+        {fmtN(p.qualified)}
+      </td>
+    </tr>
+  ));
+const PaperTable = ({ papers }) => (
+  <div className="overflow-x-auto rounded-lg border border-[#eaded8] bg-white">
+    <table className="w-full text-sm">
+      <thead className="bg-[#f8efec] text-[#5b1f20]">
+        <tr>
+          <th className="px-2 py-1.5 text-left font-semibold">Paper</th>
+          <th className="px-2 py-1.5 text-right font-semibold">General</th>
+          <th className="px-2 py-1.5 text-right font-semibold">
+            OBC-NCL / EWS
+          </th>
+          <th className="px-2 py-1.5 text-right font-semibold">
+            SC / ST / PwD
+          </th>
+          <th className="px-2 py-1.5 text-right font-semibold">Appeared</th>
+          <th className="px-2 py-1.5 text-right font-semibold">Qualified</th>
+        </tr>
+      </thead>
+      <tbody>
+        <PaperRows papers={papers} />
+      </tbody>
+    </table>
+  </div>
+);
+const QualifyingMarks = ({ q }) => {
+  const main = MAIN_PAPERS.map((c) =>
+    q.papers.find((p) => p.code === c)
+  ).filter(Boolean);
+  const rest = q.papers.filter((p) => !MAIN_PAPERS.includes(p.code));
+  return (
+    <div className="mt-6 rounded-2xl border border-[#eaded8] bg-white p-4 sm:p-6">
+      <h2 className="text-lg font-black text-[#2f2320]">
+        GATE {q.year}: qualifying marks
+      </h2>
+      <p className="mt-1 text-sm leading-6 text-[#5b3a34]">
+        The pass mark out of 100 for each paper. Passing gives a GATE score (out
+        of 1000); an M.Tech seat needs a much higher score, shown on each
+        college&apos;s page. In {q.year}, {fmtN(q.totals.registered)} paper
+        registrations, {fmtN(q.totals.appeared)} appeared and{" "}
+        {fmtN(q.totals.qualified)} qualified (a candidate who sat two papers
+        counts twice).
+      </p>
+      <div className="mt-3">
+        <PaperTable papers={main} />
+      </div>
+      {rest.length ? (
+        <details className="mt-3">
+          <summary className="cursor-pointer select-none text-sm font-semibold text-[#8f2e31]">
+            The other {rest.length} papers
+          </summary>
+          <div className="mt-2">
+            <PaperTable papers={rest} />
+          </div>
+        </details>
+      ) : null}
+      <p className="mt-3 text-xs text-[#6d5550]">
+        GATE {q.year}, run by {q.organiser}.{" "}
+        <a
+          href={q.source}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline hover:text-[#8f2e31]"
+        >
+          Statistical and performance report
+        </a>
+      </p>
+    </div>
+  );
+};
+
 export default function ExamView({ e, back = "/exams", backSlot }) {
   const scope =
     e.scope_state && e.scope_type === "University"
@@ -100,6 +197,8 @@ export default function ExamView({ e, back = "/exams", backSlot }) {
         <div className="mt-6 rounded-2xl border border-[#eaded8] bg-white p-4 sm:p-6">
           <ExamDetailBody e={e} />
         </div>
+
+        {e.qualifying_marks ? <QualifyingMarks q={e.qualifying_marks} /> : null}
 
         <p className="mt-4 text-xs text-[#6d5550]">
           Dates are the typical cycle, not this year&apos;s. Always confirm on
