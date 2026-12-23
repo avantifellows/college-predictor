@@ -8,6 +8,7 @@
     {
       "month": "2026-12",
       "items": [
+        { "theme": "Colleges", "text": "After B.Tech: M.Tech closing GATE scores on 80 NIT, IIIT and IIT pages, folded below; GATE exam page", "prs": [428] },
         { "theme": "Data", "text": "New predictors: IP University, Madhya Pradesh, Bihar UGEAC and CSAB-NEUT (North-East and UTs)", "prs": [419, 422] },
         { "theme": "Data", "text": "JAC Delhi predictor on 2026 cut-offs (DTU, NSUT, IGDTUW, DSEU)", "prs": [419] },
         { "theme": "Data", "text": "NEET: 2026 state quota cut-offs for Bihar, MP, Rajasthan and Haryana; Jharkhand and Delhi added", "prs": [423, 424] },
