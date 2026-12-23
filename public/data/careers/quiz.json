@@ -1021,6 +1021,20 @@
   ],
   "Zoology": [
    "Biology"
+  ],
+  "Product Management": [
+   "Computer Science",
+   "Maths",
+   "Economics / Accountancy"
+  ],
+  "Management Consulting": [
+   "Maths",
+   "Economics / Accountancy",
+   "Languages"
+  ],
+  "Sales and Business Development": [
+   "Languages",
+   "Economics / Accountancy"
   ]
  }
 }

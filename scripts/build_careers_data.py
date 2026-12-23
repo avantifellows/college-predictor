@@ -129,6 +129,11 @@ CAREER_BRANCH = {
     # JNU's B.A. (Hons.) Japanese and BHU's Japanese majors, on CUET (UG)
     # (Dec 2026; unmapped while no cutoff table carried them)
     "Japanese (Language & Translation)": "JAPANESE",
+    # Dec 2026: careers open after any degree, on the management branch
+    # like Marketing Management (their exams come from ROUTE_EXAMS)
+    "Product Management": "MBA",
+    "Management Consulting": "MBA",
+    "Sales and Business Development": "MBA",
     # deliberately unmapped: CA
 }
 
@@ -232,6 +237,17 @@ ROUTE_EXAMS = {
     "Speech-Language Pathology": ["met"],
     # WB JENPAS (UG) 2026: B.EMT (Bachelor of Emergency Medical Technology)
     "Emergency Medical Services": ["wb-jenpas-ug"],
+    # Dec 2026: careers that start after almost any degree. The after-Class-12
+    # routes, B.Tech first where firms hire engineers straight from campus;
+    # the MBA is a later option, so CAT is no chip
+    "Product Management": ["jee-main-paper-1", "jee-advanced", "bitsat",
+                           "ipm-at-indore-ranchi", "ipm-at-rohtak", "jipmat",
+                           "cuet-ug", "uceed"],
+    "Management Consulting": ["jee-main-paper-1", "jee-advanced",
+                              "ipm-at-indore-ranchi", "ipm-at-rohtak", "jipmat",
+                              "cuet-ug", "ca-foundation"],
+    "Sales and Business Development": ["cuet-ug", "ipm-at-indore-ranchi",
+                                       "ipm-at-rohtak", "jipmat", "nmims-npat"],
 }
 
 # careers whose own exams (CAREER_EXAMS) are the whole route: their branch's

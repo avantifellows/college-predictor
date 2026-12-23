@@ -8959,6 +8959,131 @@
   "has_colleges": true
  },
  {
+  "career_id": "management-consulting",
+  "name": "Management Consulting",
+  "branch_id": "MBA",
+  "domain": "Commerce & Management",
+  "eligible_streams": [
+   "All"
+  ],
+  "parent_stream": "Commerce",
+  "pay_tier": "High",
+  "day_in_life": "A management consultant is hired by companies and governments to solve a business problem, like why a bank is losing customers or how a company should start selling in a new state. Many join a consulting firm straight after a B.Tech, BBA, B.Com or economics degree as an analyst; others join after an MBA. A typical day: meeting the client's managers, digging through sales and cost numbers in Excel, making slides, and presenting a recommendation to the client's leaders. Long hours and travel are common.",
+  "impact": "Consulting teams help ministries and state governments plan and track large schemes, help banks move customers to digital banking, and help companies decide which businesses to enter or leave. One good recommendation can save a company crores or change how a public service reaches people.",
+  "entry_exams_text": "There is no exam for consulting itself; firms hire from strong colleges after almost any degree. Routes after Class 12: a B.Tech through JEE Main or JEE Advanced (the IITs are a big hiring ground); a business or management degree (such as a BMS, or the IIMs' five-year programme) through IPMAT, JIPMAT or CUET (UG); or a B.Com or B.A. Economics through CUET (UG), at colleges like SRCC and St. Stephen's. Chartered Accountants (CA Foundation after Class 12) often join the advisory teams of Deloitte, EY, KPMG and PwC. Many consultants take an MBA later, the usual way into McKinsey, BCG and Bain as an associate, but analyst jobs hire straight from college.",
+  "exams": [
+   {
+    "label": "JEE Main- Paper 1",
+    "href": "/exams/jee-main-paper-1"
+   },
+   {
+    "label": "JEE Advanced",
+    "href": "/exams/jee-advanced"
+   },
+   {
+    "label": "IPM-AT (Indore & Ranchi)",
+    "href": "/exams/ipm-at-indore-ranchi"
+   },
+   {
+    "label": "IPM-AT (Rohtak)",
+    "href": "/exams/ipm-at-rohtak"
+   },
+   {
+    "label": "JIPMAT",
+    "href": "/exams/jipmat"
+   },
+   {
+    "label": "CUET (UG)",
+    "href": "/exams/cuet-ug"
+   },
+   {
+    "label": "CA Foundation",
+    "href": "/exams/ca-foundation"
+   },
+   {
+    "label": "CUET (central universities)",
+    "href": "/predictor?exam=CUET"
+   }
+  ],
+  "exam_ids": [
+   "jee-main-paper-1",
+   "jee-advanced",
+   "ipm-at-indore-ranchi",
+   "ipm-at-rohtak",
+   "jipmat",
+   "cuet-ug",
+   "ca-foundation"
+  ],
+  "pay": {
+   "start": "\u20b97-25 LPA",
+   "mid": "\u20b925-60 LPA",
+   "senior": "\u20b945-80+ LPA"
+  },
+  "recruiters": [
+   "McKinsey & Company",
+   "Boston Consulting Group",
+   "Bain & Company",
+   "Deloitte",
+   "EY",
+   "PwC"
+  ],
+  "stability": "Medium",
+  "automation_risk": "Medium",
+  "where_work": "Metro cities mainly, with frequent travel to client offices",
+  "notable_people": [
+   "Arun Maira: former chairman of BCG India and member of the Planning Commission",
+   "Ireena Vittal: former McKinsey partner, now on the boards of large Indian companies"
+  ],
+  "sources": "AmbitionBox salaries for Management Consultant, Strategy Consultant and Engagement Manager, and for analyst to director levels at McKinsey, BCG, Bain, Deloitte, EY, KPMG and PwC (Dec 2026)",
+  "specializations": [
+   {
+    "name": "Strategy Consulting",
+    "blurb": "helps a company's top leaders decide where to grow and what to stop"
+   },
+   {
+    "name": "Operations Consulting",
+    "blurb": "makes factories, supply chains and service centres run faster and cheaper"
+   },
+   {
+    "name": "Public Sector Consulting",
+    "blurb": "works with ministries and state governments on schemes and reforms"
+   },
+   {
+    "name": "Technology Consulting",
+    "blurb": "helps companies choose and set up new software and digital systems"
+   }
+  ],
+  "riasec": {
+   "code": "CIE",
+   "scores": [
+    9.7,
+    74.3,
+    9.7,
+    29.5,
+    62.7,
+    85.5
+   ]
+  },
+  "college_ids": [
+   "C-33555",
+   "U-0100",
+   "U-0306",
+   "U-0456",
+   "U-0548",
+   "U-0573",
+   "du:college-of-vocational-studies",
+   "du:hindu-college",
+   "du:lady-shri-ram-college-for-women-w",
+   "du:shaheed-sukhdev-college-business-studies",
+   "du:shri-ram-college-of-commerce",
+   "du:st-stephen-s-college",
+   "iim:bangalore",
+   "iim:indore",
+   "iim:rohtak"
+  ],
+  "has_colleges": true
+ },
+ {
   "career_id": "marine-ocean-engineering",
   "name": "Marine / Ocean Engineering",
   "branch_id": "MARINE",
@@ -12268,6 +12393,133 @@
   "has_colleges": true
  },
  {
+  "career_id": "product-management",
+  "name": "Product Management",
+  "branch_id": "MBA",
+  "domain": "Commerce & Management",
+  "eligible_streams": [
+   "All"
+  ],
+  "parent_stream": "Science (PCM)",
+  "pay_tier": "High",
+  "day_in_life": "A product manager decides what an app or product should do next and makes sure it gets built. Many start straight after college, with a B.Tech, BBA, B.Com, economics or design degree, as a product analyst or associate product manager; an MBA is not needed. A typical day: talking to users about what annoys them, looking at data on how people use the app, writing a short plan for a new feature, and working with engineers and designers to build and launch it. They don't write the code themselves, but they need to understand how it works.",
+  "impact": "Product managers decide things like how few taps it should take to pay a shopkeeper by UPI, or how a food or grocery app shows when your order will arrive. Their choices shape apps that crores of Indians use every day, from PhonePe and Paytm to Swiggy, Flipkart and DigiLocker.",
+  "entry_exams_text": "There is no exam for product management itself; companies hire after almost any degree. Routes after Class 12: a B.Tech in computer science or any branch through JEE Main, JEE Advanced or BITSAT; a business or management degree (such as a BMS, or the IIMs' five-year programme) through IPMAT, JIPMAT or CUET (UG); a B.Com, B.A. Economics or B.Sc. through CUET (UG); or a design degree through UCEED. Some people take an MBA later to switch into product roles, but it is one option, not a requirement.",
+  "exams": [
+   {
+    "label": "JEE Main- Paper 1",
+    "href": "/exams/jee-main-paper-1"
+   },
+   {
+    "label": "JEE Advanced",
+    "href": "/exams/jee-advanced"
+   },
+   {
+    "label": "BITSAT",
+    "href": "/exams/bitsat"
+   },
+   {
+    "label": "IPM-AT (Indore & Ranchi)",
+    "href": "/exams/ipm-at-indore-ranchi"
+   },
+   {
+    "label": "IPM-AT (Rohtak)",
+    "href": "/exams/ipm-at-rohtak"
+   },
+   {
+    "label": "JIPMAT",
+    "href": "/exams/jipmat"
+   },
+   {
+    "label": "CUET (UG)",
+    "href": "/exams/cuet-ug"
+   },
+   {
+    "label": "UCEED",
+    "href": "/exams/uceed"
+   },
+   {
+    "label": "CUET (central universities)",
+    "href": "/predictor?exam=CUET"
+   }
+  ],
+  "exam_ids": [
+   "jee-main-paper-1",
+   "jee-advanced",
+   "bitsat",
+   "ipm-at-indore-ranchi",
+   "ipm-at-rohtak",
+   "jipmat",
+   "cuet-ug",
+   "uceed"
+  ],
+  "pay": {
+   "start": "\u20b98-20 LPA",
+   "mid": "\u20b922-40 LPA",
+   "senior": "\u20b940-75 LPA"
+  },
+  "recruiters": [
+   "Flipkart",
+   "Amazon",
+   "Google",
+   "Microsoft",
+   "PhonePe",
+   "Swiggy"
+  ],
+  "stability": "Medium",
+  "automation_risk": "Low",
+  "where_work": "Metro cities mainly, especially Bengaluru, Gurugram, Mumbai and Hyderabad",
+  "notable_people": [
+   "Sundar Pichai: joined Google as a product manager and led Chrome before becoming CEO",
+   "Girish Mathrubootham: led product management at Zoho, then founded Freshworks"
+  ],
+  "sources": "AmbitionBox salaries for Product Analyst, Associate Product Manager, Product Manager, Senior Product Manager and Director Product Management, and at Flipkart and Razorpay (Dec 2026)",
+  "specializations": [
+   {
+    "name": "Product Analyst",
+    "blurb": "the usual first job, studying app data to find what to build next"
+   },
+   {
+    "name": "Technical Product Manager",
+    "blurb": "works on the technology underneath, like payment systems, often after a B.Tech"
+   },
+   {
+    "name": "Growth Product Manager",
+    "blurb": "runs experiments to bring more people to an app and keep them using it"
+   },
+   {
+    "name": "AI Product Manager",
+    "blurb": "builds features that use AI, like chat assistants or recommendations"
+   }
+  ],
+  "riasec": {
+   "code": "ECI",
+   "scores": [
+    13.0,
+    44.3,
+    16.2,
+    26.9,
+    84.1,
+    70.2
+   ]
+  },
+  "college_ids": [
+   "U-0014",
+   "U-0100",
+   "U-0306",
+   "U-0456",
+   "U-0548",
+   "bits:pilani",
+   "du:college-of-vocational-studies",
+   "du:shaheed-sukhdev-college-business-studies",
+   "du:shri-ram-college-of-commerce",
+   "iim:bangalore",
+   "iim:indore",
+   "iim:rohtak"
+  ],
+  "has_colleges": true
+ },
+ {
   "career_id": "professional-athlete-sports-quota-and-khelo-india",
   "name": "Professional Athlete (Sports Quota and Khelo India)",
   "branch_id": "PHYSED",
@@ -13233,6 +13485,118 @@
    "ojee:veer surendra sai university technology burla",
    "tnea:2006",
    "tnea:2618"
+  ],
+  "has_colleges": true
+ },
+ {
+  "career_id": "sales-and-business-development",
+  "name": "Sales and Business Development",
+  "branch_id": "MBA",
+  "domain": "Commerce & Management",
+  "eligible_streams": [
+   "All"
+  ],
+  "parent_stream": "Commerce",
+  "pay_tier": "Mid",
+  "day_in_life": "A sales or business development person finds new customers for a company's product and keeps existing ones happy. Most start straight after a B.Com, BBA, B.A. or B.Tech as a sales or business development executive. A typical day: calling or visiting shops, offices or hospitals, showing them the product, agreeing on a price, closing deals and checking progress against the month's target. With experience they lead a team, then a whole region.",
+  "impact": "Sales teams are why a new biscuit reaches the kirana shop in your town, why a hospital in a small city gets new scanning machines, and why a startup's software finds its first paying customers. Every company, from Hindustan Unilever to a two-person startup, grows only as fast as it sells.",
+  "entry_exams_text": "There is no exam for sales itself; companies hire graduates from every stream. Routes after Class 12: a B.Com, B.A. or business degree through CUET (UG) or your state university's admissions; a management degree (such as the IIMs' five-year programme) through IPMAT, JIPMAT or NPAT; or a B.Tech, for selling technical products like machines or software. Some people take an MBA later and join companies like HUL or ITC as management trainees, but many sales managers rise without one.",
+  "exams": [
+   {
+    "label": "CUET (UG)",
+    "href": "/exams/cuet-ug"
+   },
+   {
+    "label": "IPM-AT (Indore & Ranchi)",
+    "href": "/exams/ipm-at-indore-ranchi"
+   },
+   {
+    "label": "IPM-AT (Rohtak)",
+    "href": "/exams/ipm-at-rohtak"
+   },
+   {
+    "label": "JIPMAT",
+    "href": "/exams/jipmat"
+   },
+   {
+    "label": "NMIMS-NPAT",
+    "href": "/exams/nmims-npat"
+   },
+   {
+    "label": "CUET (central universities)",
+    "href": "/predictor?exam=CUET"
+   }
+  ],
+  "exam_ids": [
+   "cuet-ug",
+   "ipm-at-indore-ranchi",
+   "ipm-at-rohtak",
+   "jipmat",
+   "nmims-npat"
+  ],
+  "pay": {
+   "start": "\u20b93-6 LPA",
+   "mid": "\u20b97-18 LPA",
+   "senior": "\u20b916-40 LPA"
+  },
+  "recruiters": [
+   "Hindustan Unilever",
+   "ITC",
+   "Asian Paints",
+   "HDFC Bank",
+   "Amazon",
+   "Zoho"
+  ],
+  "stability": "High",
+  "automation_risk": "Low",
+  "where_work": "Tier-2 and tier-3 towns work well; field jobs mean daily travel",
+  "notable_people": [
+   "Karsanbhai Patel: sold Nirma detergent door to door on his bicycle before it became a national brand",
+   "Nitin Paranjpe: started as an area sales manager for detergents and became CEO of Hindustan Unilever"
+  ],
+  "sources": "AmbitionBox salaries for Sales Executive, Business Development Executive and Associate, Business Development Manager, Key Account Manager, Area, Regional, Zonal and National Sales Manager and Vice President Sales (Dec 2026)",
+  "specializations": [
+   {
+    "name": "Field Sales",
+    "blurb": "visits shops, distributors or offices in an area, common in consumer goods and medicines"
+   },
+   {
+    "name": "Inside Sales",
+    "blurb": "sells over phone and video calls, common in software and online education"
+   },
+   {
+    "name": "Key Account Management",
+    "blurb": "looks after a few big customers, like a supermarket chain"
+   },
+   {
+    "name": "Business Development",
+    "blurb": "finds new partners and markets for a company, often at startups"
+   }
+  ],
+  "riasec": {
+   "code": "ECS",
+   "scores": [
+    4.8,
+    13.3,
+    6.2,
+    41.8,
+    97.6,
+    72.2
+   ]
+  },
+  "college_ids": [
+   "C-11881",
+   "C-33555",
+   "C-44006",
+   "U-0217",
+   "U-0548",
+   "du:college-of-vocational-studies",
+   "du:hans-raj-college",
+   "du:hindu-college",
+   "du:shaheed-sukhdev-college-business-studies",
+   "du:shri-ram-college-of-commerce",
+   "iim:indore",
+   "iim:rohtak"
   ],
   "has_colleges": true
  },
