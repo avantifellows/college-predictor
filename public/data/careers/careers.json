@@ -8970,7 +8970,7 @@
   "pay_tier": "High",
   "day_in_life": "A management consultant is hired by companies and governments to solve a business problem, like why a bank is losing customers or how a company should start selling in a new state. Many join a consulting firm straight after a B.Tech, BBA, B.Com or economics degree as an analyst; others join after an MBA. A typical day: meeting the client's managers, digging through sales and cost numbers in Excel, making slides, and presenting a recommendation to the client's leaders. Long hours and travel are common.",
   "impact": "Consulting teams help ministries and state governments plan and track large schemes, help banks move customers to digital banking, and help companies decide which businesses to enter or leave. One good recommendation can save a company crores or change how a public service reaches people.",
-  "entry_exams_text": "There is no exam for consulting itself; firms hire from strong colleges after almost any degree. Routes after Class 12: a B.Tech through JEE Main or JEE Advanced (the IITs are a big hiring ground); a BBA or management degree through IPMAT, JIPMAT or CUET (UG); or a B.Com or B.A. Economics through CUET (UG), at colleges like SRCC and St. Stephen's. Chartered Accountants (CA Foundation after Class 12) often join the advisory teams of Deloitte, EY, KPMG and PwC. Many consultants take an MBA later, the usual way into McKinsey, BCG and Bain as an associate, but analyst jobs hire straight from college.",
+  "entry_exams_text": "There is no exam for consulting itself; firms hire from strong colleges after almost any degree. Routes after Class 12: a B.Tech through JEE Main or JEE Advanced (the IITs are a big hiring ground); a business or management degree (such as a BMS, or the IIMs' five-year programme) through IPMAT, JIPMAT or CUET (UG); or a B.Com or B.A. Economics through CUET (UG), at colleges like SRCC and St. Stephen's. Chartered Accountants (CA Foundation after Class 12) often join the advisory teams of Deloitte, EY, KPMG and PwC. Many consultants take an MBA later, the usual way into McKinsey, BCG and Bain as an associate, but analyst jobs hire straight from college.",
   "exams": [
    {
     "label": "JEE Main- Paper 1",
@@ -9003,10 +9003,6 @@
    {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
-   },
-   {
-    "label": "BBA-CET (125)",
-    "href": "/exams?q=BBA-CET (125)"
    }
   ],
   "exam_ids": [
@@ -9016,8 +9012,7 @@
    "ipm-at-rohtak",
    "jipmat",
    "cuet-ug",
-   "ca-foundation",
-   "bba-cet-125"
+   "ca-foundation"
   ],
   "pay": {
    "start": "\u20b97-25 LPA",
@@ -12409,7 +12404,7 @@
   "pay_tier": "High",
   "day_in_life": "A product manager decides what an app or product should do next and makes sure it gets built. Many start straight after college, with a B.Tech, BBA, B.Com, economics or design degree, as a product analyst or associate product manager; an MBA is not needed. A typical day: talking to users about what annoys them, looking at data on how people use the app, writing a short plan for a new feature, and working with engineers and designers to build and launch it. They don't write the code themselves, but they need to understand how it works.",
   "impact": "Product managers decide things like how few taps it should take to pay a shopkeeper by UPI, or how a food or grocery app shows when your order will arrive. Their choices shape apps that crores of Indians use every day, from PhonePe and Paytm to Swiggy, Flipkart and DigiLocker.",
-  "entry_exams_text": "There is no exam for product management itself; companies hire after almost any degree. Routes after Class 12: a B.Tech in computer science or any branch through JEE Main, JEE Advanced or BITSAT; a BBA or management degree through IPMAT, JIPMAT or CUET (UG); a B.Com, B.A. Economics or B.Sc. through CUET (UG); or a design degree through UCEED. Some people take an MBA later to switch into product roles, but it is one option, not a requirement.",
+  "entry_exams_text": "There is no exam for product management itself; companies hire after almost any degree. Routes after Class 12: a B.Tech in computer science or any branch through JEE Main, JEE Advanced or BITSAT; a business or management degree (such as a BMS, or the IIMs' five-year programme) through IPMAT, JIPMAT or CUET (UG); a B.Com, B.A. Economics or B.Sc. through CUET (UG); or a design degree through UCEED. Some people take an MBA later to switch into product roles, but it is one option, not a requirement.",
   "exams": [
    {
     "label": "JEE Main- Paper 1",
@@ -12446,10 +12441,6 @@
    {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
-   },
-   {
-    "label": "BBA-CET (125)",
-    "href": "/exams?q=BBA-CET (125)"
    }
   ],
   "exam_ids": [
@@ -12460,8 +12451,7 @@
    "ipm-at-rohtak",
    "jipmat",
    "cuet-ug",
-   "uceed",
-   "bba-cet-125"
+   "uceed"
   ],
   "pay": {
    "start": "\u20b98-20 LPA",
@@ -12483,7 +12473,7 @@
    "Sundar Pichai: joined Google as a product manager and led Chrome before becoming CEO",
    "Girish Mathrubootham: led product management at Zoho, then founded Freshworks"
   ],
-  "sources": "AmbitionBox salaries for Product Analyst, Associate Product Manager, Product Manager, Senior Product Manager and Director Product Management (Dec 2026), company career pages",
+  "sources": "AmbitionBox salaries for Product Analyst, Associate Product Manager, Product Manager, Senior Product Manager and Director Product Management, and at Flipkart and Razorpay (Dec 2026)",
   "specializations": [
    {
     "name": "Product Analyst",
@@ -13510,7 +13500,7 @@
   "pay_tier": "Mid",
   "day_in_life": "A sales or business development person finds new customers for a company's product and keeps existing ones happy. Most start straight after a B.Com, BBA, B.A. or B.Tech as a sales or business development executive. A typical day: calling or visiting shops, offices or hospitals, showing them the product, agreeing on a price, closing deals and checking progress against the month's target. With experience they lead a team, then a whole region.",
   "impact": "Sales teams are why a new biscuit reaches the kirana shop in your town, why a hospital in a small city gets new scanning machines, and why a startup's software finds its first paying customers. Every company, from Hindustan Unilever to a two-person startup, grows only as fast as it sells.",
-  "entry_exams_text": "There is no exam for sales itself; companies hire graduates from every stream. Routes after Class 12: a B.Com, BBA or B.A. through CUET (UG) or your state university's admissions; a BBA or management degree through IPMAT, JIPMAT or NPAT; or a B.Tech, for selling technical products like machines or software. Some people take an MBA later and join companies like HUL or ITC as management trainees, but many sales managers rise without one.",
+  "entry_exams_text": "There is no exam for sales itself; companies hire graduates from every stream. Routes after Class 12: a B.Com, B.A. or business degree through CUET (UG) or your state university's admissions; a management degree (such as the IIMs' five-year programme) through IPMAT, JIPMAT or NPAT; or a B.Tech, for selling technical products like machines or software. Some people take an MBA later and join companies like HUL or ITC as management trainees, but many sales managers rise without one.",
   "exams": [
    {
     "label": "CUET (UG)",
@@ -13535,10 +13525,6 @@
    {
     "label": "CUET (central universities)",
     "href": "/predictor?exam=CUET"
-   },
-   {
-    "label": "BBA-CET (125)",
-    "href": "/exams?q=BBA-CET (125)"
    }
   ],
   "exam_ids": [
@@ -13546,8 +13532,7 @@
    "ipm-at-indore-ranchi",
    "ipm-at-rohtak",
    "jipmat",
-   "nmims-npat",
-   "bba-cet-125"
+   "nmims-npat"
   ],
   "pay": {
    "start": "\u20b93-6 LPA",
