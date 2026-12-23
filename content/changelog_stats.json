@@ -1,0 +1,146 @@
+{
+  "about": "Month-end counts behind /changelog's 'Futures in numbers' (utils/futuresCounts.mjs), one per finished month from the last commit on main that month. Written by scripts/build_changelog_stats.mjs; rerun it after a month ends.",
+  "snapshots": [
+    {
+      "month": "2026-09",
+      "date": "2026-09-30",
+      "commit": "4df2e62",
+      "colleges": {
+        "eng": 2178,
+        "med": 1323,
+        "other": 245,
+        "total": 3746
+      },
+      "collegesWithRanks": {
+        "eng": 2156,
+        "med": 556,
+        "other": 99,
+        "total": 2811
+      },
+      "ugCourses": {
+        "eng": 13528,
+        "med": 1390,
+        "other": 3284,
+        "total": 18202
+      },
+      "pgCourses": {
+        "eng": 0,
+        "med": 0,
+        "other": 0,
+        "total": 0
+      },
+      "exams": {
+        "eng": 30,
+        "med": 24,
+        "other": 121,
+        "total": 175
+      },
+      "careers": {
+        "eng": 51,
+        "med": 13,
+        "other": 43,
+        "total": 107
+      },
+      "predictors": {
+        "eng": 14,
+        "med": 2,
+        "other": 2,
+        "total": 18
+      }
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-31",
+      "commit": "c671dd8",
+      "colleges": {
+        "eng": 2296,
+        "med": 2048,
+        "other": 407,
+        "total": 4751
+      },
+      "collegesWithRanks": {
+        "eng": 2149,
+        "med": 698,
+        "other": 103,
+        "total": 2950
+      },
+      "ugCourses": {
+        "eng": 13553,
+        "med": 2044,
+        "other": 3337,
+        "total": 18934
+      },
+      "pgCourses": {
+        "eng": 0,
+        "med": 0,
+        "other": 18,
+        "total": 18
+      },
+      "exams": {
+        "eng": 29,
+        "med": 24,
+        "other": 131,
+        "total": 184
+      },
+      "careers": {
+        "eng": 48,
+        "med": 29,
+        "other": 79,
+        "total": 156
+      },
+      "predictors": {
+        "eng": 15,
+        "med": 4,
+        "other": 3,
+        "total": 22
+      }
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-30",
+      "commit": "0ec7ba3",
+      "colleges": {
+        "eng": 2307,
+        "med": 2572,
+        "other": 445,
+        "total": 5324
+      },
+      "collegesWithRanks": {
+        "eng": 2160,
+        "med": 846,
+        "other": 141,
+        "total": 3147
+      },
+      "ugCourses": {
+        "eng": 13607,
+        "med": 2611,
+        "other": 3386,
+        "total": 19604
+      },
+      "pgCourses": {
+        "eng": 0,
+        "med": 1675,
+        "other": 18,
+        "total": 1693
+      },
+      "exams": {
+        "eng": 32,
+        "med": 25,
+        "other": 192,
+        "total": 249
+      },
+      "careers": {
+        "eng": 48,
+        "med": 29,
+        "other": 86,
+        "total": 163
+      },
+      "predictors": {
+        "eng": 16,
+        "med": 4,
+        "other": 4,
+        "total": 24
+      }
+    }
+  ]
+}
