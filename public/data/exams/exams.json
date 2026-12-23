@@ -4793,7 +4793,7 @@
   "aliases": [
    "Graduate Aptitude Test in Engineering"
   ],
-  "predictor_exam": null,
+  "predictor_exam": "CCMT",
   "open_data_id": null,
   "careers": null,
   "colleges_link": "/colleges?exam=GATE",

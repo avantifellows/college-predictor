@@ -6,12 +6,12 @@
         "row_id"
       ],
       "sheet": "Google sheet: List of entrance exams in India",
-      "version": 8,
+      "version": 9,
       "updated": "2026-12-23",
       "rows": 514,
-      "sha256": "bc266d0cdf5a3fa9f620a68aa122b203b9b028e15feeeb5c7539c897f2e73479",
+      "sha256": "07c6dc8ef7552b08f0937af64be3eefc2ae529a82adb581fc11c8bdfdaa14141",
       "sheet_synced_version": 0,
-      "blob": "8f8406d50301d87cb395de3452523c7ad576b007",
+      "blob": "113de4aef05c66f424e1995f3e331432596ad9a6",
       "first_ids": {
         "format": "x{:04d}",
         "start": 1
