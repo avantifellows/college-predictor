@@ -236,6 +236,15 @@ const expandedFields = {
     { key: "Round", label: "Round" },
     { key: "Opening Rank", label: "Opening Rank (JEE Main)" },
   ],
+  // CCMT (M.Tech after B.Tech; GATE scores, lowest over the six rounds)
+  CCMT: [
+    { key: "Branch", label: "Branch" },
+    { key: "Degree", label: "Degree" },
+    { key: "round1_score", label: "Round 1 closing (GATE score)" },
+    { key: "Previous Year", label: "Last year's closing (GATE score)" },
+    { key: "Institute Type", label: "Institute type" },
+    { key: "Year", label: "Data Year" },
+  ],
   // BITSAT (latest year; one cut-off per campus and programme)
   BITSAT: [
     { key: "Previous Years", label: "Earlier years (of 390)" },
@@ -1073,6 +1082,15 @@ const PredictedCollegesTable = ({
       { key: "seat_label", label: "Seats" },
       { key: "closing_rank", label: "Closing Rank (UGEAC)" },
     ],
+    // GATE scores, never ranks; "group" is CCMT's eligibility group
+    CCMT: [
+      { key: "institute", label: "Institute" },
+      { key: "academic_program_name", label: "Programme" },
+      { key: "group_label", label: "Group" },
+      { key: "Seat", label: "Seat" },
+      { key: "closing_score", label: "Closing GATE score" },
+      { key: "margin_label", label: "Your score vs closing" },
+    ],
     BITSAT: [
       { key: "institute", label: "Campus" },
       { key: "academic_program_name", label: "Programme" },
@@ -1332,6 +1350,22 @@ const PredictedCollegesTable = ({
         rank_list_label: common
           ? "Common rank"
           : `${item.Category} category rank`,
+      };
+    }
+    if (exam === "CCMT") {
+      const m = item.Margin;
+      return {
+        ...item,
+        institute: item["Institute"],
+        academic_program_name: item["Academic Program Name"],
+        group_label:
+          item.Groups > 1
+            ? `Group ${item.Group} of ${item.Groups}`
+            : "One group",
+        closing_score: `${item["Closing Score"]} / 1000`,
+        round1_score: item["Round 1 Score"],
+        margin_label:
+          m == null ? null : m >= 0 ? `${m} above` : `${-m} short (a stretch)`,
       };
     }
     if (exam === "BITSAT") {

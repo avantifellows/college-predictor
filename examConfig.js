@@ -2991,6 +2991,140 @@ export const bitsatConfig = {
   getSort: () => [["Cutoff Score", "DESC"]],
 };
 
+// CCMT: M.Tech / M.Arch / M.Plan at the NITs, IIITs, IIEST and other central
+// institutes, AFTER a B.Tech, on the GATE SCORE (out of 1000, higher is
+// better; never a rank). One row per institute x programme x eligibility
+// group x category, latest year with all six rounds; the closing score is
+// the lowest allotted across them (scripts/build_ccmt_2026.py). CCMT's data
+// doesn't say which GATE papers each group takes, so the form asks for the
+// branch, and every row shows its group.
+const CCMT_CATEGORY = {
+  General: "OPEN",
+  EWS: "EWS",
+  "OBC-NCL": "OBC-NCL",
+  SC: "SC",
+  ST: "ST",
+};
+// a seat a few points above your score is still worth listing: one CCMT
+// cell mixes GATE scores of three years, and seats reopen in the special
+// rounds. Rows that need up to this many more points show as a stretch.
+export const CCMT_STRETCH = 20;
+
+export const ccmtConfig = {
+  name: "CCMT (M.Tech after B.Tech, on GATE score)",
+  code: "GATE",
+  searchKeys: ["Institute", "Academic Program Name", "Branch"],
+  primaryInput: {
+    ...decimalInput(
+      "Enter your GATE score (out of 1000, not your rank)",
+      "e.g., 600",
+      "1000"
+    ),
+    helperText:
+      "For after your B.Tech or other degree. The score on your GATE scorecard; CCMT takes GATE scores of the last three years. Also listed: seats up to 20 points above your score, as a stretch.",
+  },
+  fields: [
+    {
+      name: "branch",
+      label: "M.Tech branch",
+      helperText:
+        "By branch, not by GATE paper: CCMT doesn't publish which papers each programme's seat groups take. Some programmes split seats into groups by GATE paper or degree; check CCMT's eligibility matrix that yours fits the row's group.",
+      options: [
+        "Any",
+        "Aerospace Engineering",
+        "Architecture",
+        "Artificial Intelligence / Machine Learning / Data Science",
+        "Automobile Engineering",
+        "Biomedical Engineering",
+        "Biotechnology",
+        "Ceramic Engineering",
+        "Chemical Engineering",
+        "Civil Engineering",
+        "Computer Science / Information Technology",
+        "Design",
+        "Electrical / Electronics / Communications Engineering",
+        "Energy Engineering",
+        "Engineering Design",
+        "Engineering Physics",
+        "Environmental Engineering",
+        "Food Engineering",
+        "General Engineering",
+        "Geology / Geophysics / Geological Technology",
+        "Industrial / Manufacturing / Production Engineering",
+        "Instrumentation Engineering",
+        "MBA",
+        "Marine / Ocean Engineering",
+        "Mathematics And Computing",
+        "Mechanical / Mechatronics Engineering",
+        "Metallurgy Engineering And Material Science",
+        "Mining Engineering",
+        "Physics",
+        "Planning",
+        "Robotics Engineering",
+        "Safety Engineering",
+        "Teaching",
+        "Textile Engineering",
+      ],
+    },
+    {
+      name: "category",
+      label: "Select Category",
+      options: Object.keys(CCMT_CATEGORY),
+    },
+    {
+      name: "isPWD",
+      label: "Are you a PwD Student?",
+      options: ["No", "Yes"],
+    },
+  ],
+  getDataPath: () => {
+    return path.join(process.cwd(), "public", "data", "CCMT", "ccmt_data.json");
+  },
+  annotate: (rows, query) => {
+    const score = parseFloat(query.rank);
+    return rows.map((item) => ({
+      ...item,
+      Seat: `${item.Category === "OPEN" ? "General" : item.Category}${
+        item.PwD ? " · PwD" : ""
+      }`,
+      // your score minus the closing score: below 0 is a stretch
+      Margin: Number.isFinite(score) ? score - item["Closing Score"] : null,
+    }));
+  },
+  getFilters: (query) => {
+    // a reserved-category student can take General (OPEN) seats too; PwD
+    // seats only for a PwD student
+    const cats = ["OPEN", CCMT_CATEGORY[query.category] || "OPEN"];
+    return [
+      (item) => cats.includes(item.Category),
+      (item) => !item.PwD || query.isPWD === "Yes",
+      (item) =>
+        !query.branch || query.branch === "Any" || item.Branch === query.branch,
+      (item) =>
+        query.view === "full" ||
+        (item.Margin !== null && item.Margin >= -CCMT_STRETCH),
+    ];
+  },
+  // General and your category's seats in one programme and group are two
+  // cut-offs for one choice: keep the one you clear more easily
+  finalize: (rows) => {
+    const best = new Map();
+    for (const item of rows) {
+      const k = [
+        item.Institute,
+        item["Academic Program Name"],
+        item.Group,
+      ].join("|");
+      const seen = best.get(k);
+      if (!seen || item["Closing Score"] < seen["Closing Score"])
+        best.set(k, item);
+    }
+    return [...best.values()];
+  },
+  // the hardest seats you can reach first
+  getSort: () => [["Closing Score", "DESC"]],
+};
+
 const CUET_CATEGORY = {
   General: "UR",
   OBC: "OBC",
@@ -3128,6 +3262,8 @@ export const examConfigs = {
   "TNEA": tneaConfig,
   "WBJEE": wbjeeConfig,
   "WBJEE JEE Main": wbjeeJeeMainConfig,
+  // after a B.Tech, on the GATE score: last
+  CCMT: ccmtConfig,
 };
 
 export default examConfigs;

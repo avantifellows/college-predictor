@@ -15,6 +15,8 @@ const SOURCES = {
   CLAT: { name: "CLAT", round: "final allotment list" },
   CUET: { name: "CUET (UG)" },
   BITSAT: { name: "BITSAT" },
+  // the lowest GATE score allotted across the six rounds
+  CCMT: { name: "CCMT", round: "all six rounds" },
   "ICAR-UG": { name: "ICAR-UG" },
   "AIIMS Nursing": { name: "AIIMS B.Sc. Nursing" },
   IAT: { name: "IISER (IAT)" },

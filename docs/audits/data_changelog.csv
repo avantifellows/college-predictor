@@ -38,3 +38,4 @@ docs/audits/exams_audit.csv,7,2026-12-23,192,1,0,,,,"GATE (Graduate Aptitude Tes
 data-sources/career_streams.csv,2,2026-12-23,166,3,0,,,,"Add Product Management, Management Consulting, and Sales and Business Development (pay: docs/audits/career_pay_sources.csv; RIASEC: O*NET 30.1 interest profiles). Not yet in careers.xlsx: add them before the next import"
 data-sources/career_subjects.csv,2,2026-12-23,166,3,0,,,,"Subjects for Product Management, Management Consulting, and Sales and Business Development"
 docs/audits/career_pay_sources.csv,2,2026-12-23,477,9,0,,,,"Start, mid and senior pay sources for Product Management, Management Consulting, and Sales and Business Development (AmbitionBox, 23 Dec 2026)"
+data-sources/exams_cleaned.csv,9,2026-12-23,514,0,1,,,,GATE: links to the CCMT (M.Tech) predictor

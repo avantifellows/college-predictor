@@ -313,6 +313,21 @@ export const PREDICTOR_EXAMS = [
       },
     ],
   },
+  // AFTER a B.Tech, on the GATE score: last, and labelled so. Not in the
+  // homepage, Get started or backup-exam flows (utils/onboarding.js)
+  {
+    id: "gate",
+    examIds: ["gate"],
+    label: "GATE (after B.Tech)",
+    counsellings: [
+      {
+        label: "CCMT",
+        hint: "M.Tech at NITs, IIITs, GFTIs",
+        key: "CCMT",
+        streams: ["Engineering"],
+      },
+    ],
+  },
 ];
 
 export const counsellingLabel = (c) =>
