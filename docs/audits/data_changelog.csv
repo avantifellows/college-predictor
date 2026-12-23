@@ -35,3 +35,6 @@ data-sources/exam_branch_mapping.csv,5,2026-12-23,3699,202,0,,,,"JAC Delhi (cura
 data-sources/exam_branch_mapping.csv,6,2026-12-23,3756,57,0,,,,"Bihar BCECEB (UGEAC and BCECE) course strings, as in BigQuery exam_branch_mapping"
 data-sources/exams_cleaned.csv,8,2026-12-23,514,1,0,,,,"GATE (Graduate Aptitude Test in Engineering): new exam card, after graduation, from gate2027.iitm.ac.in"
 docs/audits/exams_audit.csv,7,2026-12-23,192,1,0,,,,"GATE (Graduate Aptitude Test in Engineering): new exam card, after graduation, from gate2027.iitm.ac.in"
+data-sources/career_streams.csv,2,2026-12-23,166,3,0,,,,"Add Product Management, Management Consulting, and Sales and Business Development (pay: docs/audits/career_pay_sources.csv; RIASEC: O*NET 30.1 interest profiles). Not yet in careers.xlsx: add them before the next import"
+data-sources/career_subjects.csv,2,2026-12-23,166,3,0,,,,"Subjects for Product Management, Management Consulting, and Sales and Business Development"
+docs/audits/career_pay_sources.csv,2,2026-12-23,477,9,0,,,,"Start, mid and senior pay sources for Product Management, Management Consulting, and Sales and Business Development (AmbitionBox, 23 Dec 2026)"

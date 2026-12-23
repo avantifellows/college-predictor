@@ -34,24 +34,24 @@
         "Career Name"
       ],
       "sheet": "Google sheet: careers.xlsx Sheet1 (scripts/import_career_sheet.py)",
-      "version": 1,
-      "updated": "2026-11-25",
-      "rows": 163,
-      "sha256": "840f32565b641a2da263d960d7ad4fb898ff3da69a812d521c15749bec5611b8",
+      "version": 2,
+      "updated": "2026-12-23",
+      "rows": 166,
+      "sha256": "e38630cd857694731db5f014468e7eb6f46d2187e550a86f6a4f3495c2d657af",
       "sheet_synced_version": 0,
-      "blob": "2878bfb5a01770b79be65b3f62582a99a796284d"
+      "blob": "7be8852c474a281e41ba1f2f640ffa2255e95382"
     },
     "data-sources/career_subjects.csv": {
       "key": [
         "Career Name"
       ],
       "sheet": null,
-      "version": 1,
-      "updated": "2026-11-25",
-      "rows": 163,
-      "sha256": "c969cb6c957a2b4ccd5d04f49d4eb31486dd0341a566ee87ff94b5fc12466346",
+      "version": 2,
+      "updated": "2026-12-23",
+      "rows": 166,
+      "sha256": "e56d1351f0ba5d2cd176a68120ea0a844f02d4bffd14c211e8f41b6f8706233a",
       "sheet_synced_version": null,
-      "blob": "16f76e45b460c5079b397493bbeaa6a322d311f6"
+      "blob": "cdc1519dd48f0cefdb6e806c58a863593fa21dd4"
     },
     "data-sources/branch_taxonomy.csv": {
       "key": [
@@ -137,12 +137,12 @@
         "listed_range"
       ],
       "sheet": null,
-      "version": 1,
-      "updated": "2026-11-25",
-      "rows": 468,
-      "sha256": "efaa9d6f90115b3d2c6b0f38273c648083ab5b225dad9b2699a7b8ac2c231ec1",
+      "version": 2,
+      "updated": "2026-12-23",
+      "rows": 477,
+      "sha256": "13ca98138dde842fc7f08f041232bbe1364146e7a101aea2f06278aac683bdc0",
       "sheet_synced_version": null,
-      "blob": "e279ff1dbc6fac8d1f50035e9e5e5f5ae1b521ff"
+      "blob": "e6ce22dec78b7074621dd74ca4ece3b716972a0f"
     },
     "data-sources/law_programmes.csv": {
       "key": [

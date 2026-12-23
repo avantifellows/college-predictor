@@ -212,6 +212,18 @@ async function loadSaves(db) {
     s.plans = r.n;
     s.at.plans = r.day;
   }
+  // and each of those pathways, the student's first choice first
+  for (const r of await q(
+    `SELECT user_id, career_id, career_label, career_is_any, exam_id,
+            exam_label, college_id, college_label, branch
+       FROM futures_student_plans
+      WHERE career_is_any OR career_id IS NOT NULL OR exam_id IS NOT NULL
+         OR college_id IS NOT NULL
+      ORDER BY user_id, position`
+  )) {
+    const s = get(r.user_id);
+    (s.chains = s.chains || []).push(r);
+  }
   for (const r of await q(
     `SELECT user_id, ${IST_DAY("min(inserted_at)")} AS day
        FROM futures_student_career_quiz_results GROUP BY 1`
@@ -498,6 +510,34 @@ async function buildSnapshot(key, config) {
     (recent[id] =
       recent[id] || PERIODS.map(() => ({ n: [0, 0, 0], tools: {} })));
 
+  // every saved pathway, for the pathway explorer: rows of [school|class,
+  // student (a number for this build only), first choice 1/0, career, exam,
+  // college, branch], each an index into its list (-1 none, -2 "any")
+  const plans = {
+    cells: [],
+    careers: [],
+    exams: [],
+    colleges: [],
+    branches: [],
+    rows: [],
+  };
+  const indexer = (list) => {
+    const m = new Map();
+    return (id, label) => {
+      if (!m.has(id)) {
+        m.set(id, list.length);
+        list.push(label || String(id));
+      }
+      return m.get(id);
+    };
+  };
+  const ixCell = indexer(plans.cells);
+  const ixCareer = indexer(plans.careers);
+  const ixExam = indexer(plans.exams);
+  const ixCollege = indexer(plans.colleges);
+  const ixBranch = indexer(plans.branches);
+  let planners = 0;
+
   for (const L of logins) {
     if (exclude.has(L.user_id)) {
       excluded++;
@@ -513,6 +553,30 @@ async function buildSnapshot(key, config) {
     const k = school(rec || {});
     const g = gradeOf(rec);
     where.set(L.user_id, [k, g]);
+    const chains = saves.get(L.user_id)?.chains;
+    if (chains) {
+      const who = planners++;
+      const cellIx = ixCell(`${k}|${g}`);
+      chains.forEach((c, i) =>
+        plans.rows.push([
+          cellIx,
+          who,
+          i === 0 ? 1 : 0,
+          c.career_is_any
+            ? -2
+            : c.career_id
+            ? ixCareer(c.career_id, c.career_label)
+            : -1,
+          c.exam_id ? ixExam(c.exam_id, c.exam_label) : -1,
+          c.college_id ? ixCollege(c.college_id, c.college_label) : -1,
+          c.branch === "any"
+            ? -2
+            : c.branch
+            ? ixBranch(c.branch, c.branch)
+            : -1,
+        ])
+      );
+    }
     const visits = Number(L.visits);
     const st = student(saves.get(L.user_id), rec);
     const used = (tools[`${k}|${g}`] = tools[`${k}|${g}`] || {});
@@ -632,6 +696,7 @@ async function buildSnapshot(key, config) {
       [...toolIx.keys()].filter((t) => NAMES[t]).map((t) => [t, NAMES[t]])
     ),
     people: [...named.values()],
+    plans,
     site: await site,
   };
   console.log(
@@ -732,6 +797,8 @@ export function viewFor(snap, email) {
       udise: g.udise || null,
     })),
     people: data.people.filter((p) => mayName(p.k)),
+    // saved pathways, counts only (a student is a number, not a person)
+    plans: data.plans || null,
     // everyone on the site, from Google Analytics (counts only); null if
     // it could not be read
     site: data.site || null,
