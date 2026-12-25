@@ -4,7 +4,7 @@
 
 export const PORTAL_BACKEND_URL = (
   process.env.NEXT_PUBLIC_PORTAL_BACKEND_URL ||
-  "https://uza9ixusuh.execute-api.ap-south-1.amazonaws.com"
+  "https://portal-backend.avantifellows.org"
 ).replace(/\/$/, "");
 
 const GRADE_ID_TO_CLASS = {
