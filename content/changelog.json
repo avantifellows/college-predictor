@@ -36,7 +36,8 @@
         { "theme": "Fixes", "text": "Women's colleges such as Cummins show girls' seat ranks; MBBS salaries no longer shown as placements", "prs": [420] },
         { "theme": "Fixes", "text": "Predictor results open the right college page (MP, IP University, CSAB-NEUT)", "prs": [422] },
         { "theme": "Fixes", "text": "State filter lists each state once (no Orissa next to Odisha)", "prs": [404, 405] },
-        { "theme": "Fixes", "text": "Old Compare links work again; a hijacked college website link removed", "prs": [414, 415] }
+        { "theme": "Fixes", "text": "Old Compare links work again; a hijacked college website link removed", "prs": [414, 415] },
+        { "theme": "Fixes", "text": "JoSAA batch sheet: girls get gender-neutral and female-only seats, as in the predictor", "prs": [432] }
       ]
     },
     {

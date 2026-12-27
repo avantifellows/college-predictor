@@ -293,28 +293,6 @@ const parseRank = (rankStr) => {
 const hasPSuffix = (rankStr) =>
   Boolean(rankStr && rankStr.toString().trim().toUpperCase().endsWith("P"));
 
-const applyProgramFilter = (item) => {
-  const academicProgram = String(
-    item["Academic Program Name"] || ""
-  ).toLowerCase();
-  return (
-    !academicProgram.includes("architecture") &&
-    !academicProgram.includes("planning")
-  );
-};
-
-const applyStateFilter = (item, homeState) => {
-  if (item.Quota === "AI") return true;
-  const specialQuotaByHomeState = {
-    Goa: "GO",
-    "Jammu and Kashmir": "JK",
-    Ladakh: "LA",
-  };
-  if (item.Quota === specialQuotaByHomeState[homeState]) return true;
-  if (homeState === item.State) return item.Quota === "HS";
-  return item.Quota === "OS";
-};
-
 const applyRankFilter = (item, rank) => {
   const itemRankStr = item["Closing Rank"]?.toString().trim() || "";
   const itemRank = parseRank(itemRankStr);
@@ -335,6 +313,16 @@ const predictJosaaColleges = async ({
   const josaaConfig = examConfigs.JoSAA;
   const dataPath = josaaConfig.getDataPath(category);
   const data = JSON.parse(await fs.readFile(dataPath, "utf8"));
+  // the predictor's own gender, program and quota filters (examConfig.js
+  // josaaConfig); "full" leaves out its rank filter, applied below per exam
+  const filters = josaaConfig.getFilters({
+    gender,
+    program: "engineering",
+    homeState,
+    view: "full",
+  });
+  // a girl can match both seat pools of one course: list the course once
+  const seen = new Set();
 
   return data
     .filter((item) =>
@@ -342,14 +330,18 @@ const predictJosaaColleges = async ({
         ? item.Exam === "JEE Advanced"
         : item.Exam !== "JEE Advanced"
     )
-    .filter((item) => item.Gender === gender || item.Gender === "All")
-    .filter((item) => applyProgramFilter(item))
-    .filter((item) => applyStateFilter(item, homeState))
+    .filter((item) => filters.every((f) => f(item)))
     .filter((item) => applyRankFilter(item, rank))
     .sort((collegeA, collegeB) => {
       const rankA = parseFloat(collegeA["Closing Rank"]) || 0;
       const rankB = parseFloat(collegeB["Closing Rank"]) || 0;
       return rankA - rankB;
+    })
+    .filter((item) => {
+      const course = `${item.Institute}|${item["Academic Program Name"]}`;
+      if (seen.has(course)) return false;
+      seen.add(course);
+      return true;
     })
     .slice(0, MAX_RECOMMENDATIONS);
 };
