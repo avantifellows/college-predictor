@@ -161,9 +161,9 @@ export default function GetStarted() {
     if (!draft) return;
     const a = draft;
     // nothing answered: the homepage's "I want to …" chooser; otherwise a
-    // plan from what was answered (no exam yet: interests first)
-    if (a.cls) return finish(a);
-    save({ skipped: true });
+    // plan from what was answered (no exam yet: interests first). Saved
+    // without `answered`: they didn't finish the questions
+    save(a.cls ? a : { skipped: true });
     router.push("/");
   };
 
