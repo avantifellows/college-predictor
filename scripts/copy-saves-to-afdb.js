@@ -24,7 +24,8 @@
 //    added, changed or removed on the old site in that gap), and skips every
 //    student who has saved or removed anything on the new site since the
 //    switch: their new-site saves win. (A save is told by its date; a removal
-//    by something the first run copied being gone.) Filling gaps again
+//    by something the first run copied being gone. Opening a page only
+//    records activity, which is not a save.) Filling gaps again
 //    instead would bring back what a student removed on the new site.
 //
 // Without --apply it runs everything inside transactions that are rolled
@@ -278,15 +279,22 @@ async function put(db, uid, it, replace) {
   }
 }
 
+// $2 is SWITCHED_AT; the tables' dates are UTC without a time zone
+const SINCE_SWITCH = `($2::timestamptz AT TIME ZONE 'UTC')`;
+
 // An item the student removed on the old site between the two scans.
 async function remove(db, uid, it) {
   if (it.sk === "ONBOARDING") {
     await db.query(`DELETE FROM futures_student_profiles WHERE user_id = $1`, [
       uid,
     ]);
-    await db.query(`DELETE FROM futures_student_activity WHERE user_id = $1`, [
-      uid,
-    ]);
+    // what they did on the new site since the switch stays
+    await db.query(
+      `DELETE FROM futures_student_activity
+        WHERE user_id = $1
+          AND (last_done_at IS NULL OR last_done_at < ${SINCE_SWITCH})`,
+      [uid, SWITCHED_AT]
+    );
   } else if (it.sk.startsWith("STAR#")) {
     await db.query(
       `DELETE FROM futures_student_bookmarks
@@ -307,15 +315,14 @@ async function remove(db, uid, it) {
 }
 
 // Has the student saved anything on the new site since the switch? Copied
-// rows carry DynamoDB's dates (activity: the first run's, before the switch);
-// the site's own saves carry now().
+// rows carry DynamoDB's dates; the site's own saves carry now(). Activity is
+// left out: every career / exam page view moves its last_done_at, and copying
+// it only adds actions, so it never overwrites what the new site recorded.
 async function savedSince(db, uid) {
-  const since = `($2::timestamptz AT TIME ZONE 'UTC')`;
+  const since = SINCE_SWITCH;
   const { rows } = await db.query(
     `SELECT
        EXISTS (SELECT 1 FROM futures_student_profiles WHERE user_id = $1 AND updated_at >= ${since})
-       OR EXISTS (SELECT 1 FROM futures_student_activity WHERE user_id = $1
-                   AND (inserted_at >= ${since} OR last_done_at >= ${since}))
        OR EXISTS (SELECT 1 FROM futures_student_bookmarks WHERE user_id = $1 AND updated_at >= ${since})
        OR EXISTS (SELECT 1 FROM futures_student_plans WHERE user_id = $1 AND updated_at >= ${since})
        OR EXISTS (SELECT 1 FROM futures_student_career_quiz_results WHERE user_id = $1 AND updated_at >= ${since})
